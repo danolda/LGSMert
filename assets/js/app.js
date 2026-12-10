@@ -37,8 +37,12 @@
   function save(tid, obj) {
     try { localStorage.setItem(KEY + tid, JSON.stringify(obj)); } catch (e) {}
   }
+  // Temizle: konu kaydı silinmez, "_clr" zamanı yazılır; böylece diğer cihazlardaki eski işaretlemeler de eşitlemede düşer
   function clearTopic(tid) {
-    try { localStorage.removeItem(KEY + tid); } catch (e) {}
+    var o = { _clr: Date.now() }, a = load(tid);
+    if (a._total) o._total = a._total;
+    save(tid, o);
+    if (window.LGSCloud) window.LGSCloud.push();
   }
 
   /* ---------- yardımcılar ---------- */
@@ -138,7 +142,8 @@
   function stats(tid, total) {
     var a = load(tid), n = 0, ok = 0;
     for (var k in a) if (a.hasOwnProperty(k) && k.charAt(0) !== '_') { n++; if (a[k].ok) ok++; }
-    return { n: n, ok: ok, bad: n - ok, total: total || (a._total || 30) };
+    if (!total) { var mt = subjOf(tid); total = (mt && mt.t.n) || a._total || 30; }   // n: data/index.js (node tools/counts.js --write)
+    return { n: n, ok: ok, bad: n - ok, total: total };
   }
   function setCrumbs(parts) {
     crumbs.innerHTML = parts.map(function (p) {
@@ -301,6 +306,19 @@
       }).join('') + '</div></div>';
   }
 
+  var curTopic = null;   // açık konu sayfası: başka cihazdan gelen cevaplar yerinde boyanır
+  function refreshTopic() {
+    var c = curTopic;
+    if (!c || !document.getElementById('qs') || location.hash !== '#/k/' + c.tid) return;
+    var a = load(c.tid), ch = 0;
+    c.list.forEach(function (q, i) {
+      var art = document.getElementById('q' + i); if (!art) return;
+      var st = a[q.key] ? a[q.key].c : '';
+      if (st !== (art.getAttribute('data-st') || '')) { paint(c.tid, q, i); ch++; }
+    });
+    if (ch) { applyFilter(c.list, c.tid); updateScore(c.tid, c.list); }
+  }
+
   function renderTopic(s, meta, t, idx) {
     var list = buildList(t);
     var altA = altTag(t, list);
@@ -348,6 +366,7 @@
     list.forEach(function (q, i) { paint(t.id, q, i); });
     applyFilter(list, t.id);
     updateScore(t.id, list);
+    curTopic = { tid: t.id, list: list };
 
     var picked = {};   // şık seçimi kilitlemez; İşaretle ile cevap verilir
     qsBox.addEventListener('click', function (e) {
@@ -370,7 +389,7 @@
         if (a[q.key] || !picked[i]) return;
         var pick = picked[i]; delete picked[i];
         b = document.querySelector('#q' + i + ' button[data-ch="' + pick + '"]');
-        a[q.key] = { c: pick, ok: pick === q.a };
+        a[q.key] = { c: pick, ok: pick === q.a, t: Date.now() };
         if (q.rev) a[q.key].r = q.rev;
         a._total = list.length;
         save(t.id, a);
@@ -451,6 +470,7 @@
     var sol = document.getElementById('sol' + i);
     var sb = art.querySelector('button[data-show]');
     var mk = art.querySelector('button[data-mark]');
+    art.setAttribute('data-st', a ? a.c : '');
     if (mk) { mk.hidden = !!a; mk.disabled = true; mk.textContent = 'İşaretle'; }
     [].forEach.call(btns, function (b) {
       var L = b.getAttribute('data-ch');
@@ -543,6 +563,9 @@
     var e = s.t[tid] || (s.t[tid] = { ok: 0, bad: 0 });
     var g = s.days[d] || (s.days[d] = { ok: 0, bad: 0 });
     if (ok) { e.ok++; g.ok++; } else { e.bad++; g.bad++; }
+    // dv: bu cihazda yapılan toplam artış (cihazlar arası toplamada her cihazın payı ayrı sayılır, hiçbiri kaybolmaz)
+    var dv = s.dv || (s.dv = { t: {}, days: {} }), pt = dv.t[tid] || (dv.t[tid] = [0, 0]), pg = dv.days[d] || (dv.days[d] = [0, 0]);
+    pt[ok ? 0 : 1]++; pg[ok ? 0 : 1]++;
     jset(SKEY, s);
     if (g.ok + g.bad === DAILY_N) setTimeout(function () { toast('🎯 Günün 100 sorusu tamam! Görevler’den ' + BONUS + ' EXP ödülünü al.'); updateBadge(); }, 900);
     if (g.ok + g.bad === 1) setTimeout(updateBadge, 300);
@@ -578,7 +601,7 @@
   function remAdd(tid, key) {
     var l = remList();
     for (var i = 0; i < l.length; i++) if (l[i].tid === tid && l[i].key === key) return;
-    l.push({ tid: tid, key: key, due: addDays(remDays()), n: 0, added: ymd() });
+    l.push({ tid: tid, key: key, due: addDays(remDays()), n: 0, added: ymd(), u: Date.now() });
     jset(RKEY, l);
     updateBadge();
   }
@@ -668,11 +691,12 @@
           var res = document.getElementById('res' + (9000 + i));
           var l = remList().filter(function (y) { return !(y.tid === it.r.tid && y.key === it.r.key); });
           if (ok) {
+            var gone = jget(KEY + 'remGone', {}); gone[it.r.tid + '|' + it.r.key] = Date.now(); jset(KEY + 'remGone', gone);   // diğer cihazda da silinsin
             res.className = 'res ok'; res.textContent = '✓ Doğru! Soru hatırlatıcıdan silindi.';
             onCorrect(it.r.tid, it.r.key, b);
           } else {
             var nd = addDays(remDays());
-            l.push({ tid: it.r.tid, key: it.r.key, due: nd, n: (it.r.n || 0) + 1, added: it.r.added });
+            l.push({ tid: it.r.tid, key: it.r.key, due: nd, n: (it.r.n || 0) + 1, added: it.r.added, u: Date.now() });
             res.className = 'res bad'; res.textContent = '✗ Yanlış. Doğru cevap: ' + it.q.a + ' · ' + fmtDate(nd) + ' tarihinde tekrar gelecek.';
           }
           jset(RKEY, l);
@@ -935,6 +959,8 @@
     });
     return x.f;
   }
+  // x.dv: bu cihazda kazanılan toplam EXP (gün gün). Bulutta her cihazın payı ayrı tutulur; iki cihazda aynı anda kazanılan EXP kaybolmaz
+  function xpPend(x, amt, d) { var v = x.dv || (x.dv = { tot: 0, d: {} }); v.tot += amt; v.d[d] = (v.d[d] || 0) + amt; }
   function awardXP(tid, key, fromTopic) {
     var x = xpGet(), id = tid + '|' + key, r = x.q[id] || [0, 0], now = Date.now();
     var first = false;
@@ -943,6 +969,7 @@
     var amt = XP_BASE[grpOfKey(key)];
     var before = x.total, d = istDay();
     x.q[id] = [r[0] + 1, now]; x.total += amt; x.days[d] = (x.days[d] || 0) + amt;
+    xpPend(x, amt, d);
     jset(XKEY, x);
     if (window.LGSCloud) window.LGSCloud.push();
     return { xp: amt, before: before, after: x.total, rep: r[0] + 1 };
@@ -971,6 +998,7 @@
     if (x.cl[tag]) return;
     var before = x.total, d = istDay();
     x.cl[tag] = Date.now(); x.total += BONUS; x.days[d] = (x.days[d] || 0) + BONUS;
+    xpPend(x, BONUS, d);
     // eski ödül kayıtlarını temizle (30 günden eski)
     var lim = ymd(new Date(Date.now() - 30 * 864e5));
     for (var k in x.cl) if (k.split(':')[1] < lim) delete x.cl[k];
@@ -1215,6 +1243,16 @@
   window.LGSApp.route = route;
   var A_ = window.LGSApp;
   A_.buildList = buildList; A_.loadTopic = loadTopic; A_.loadScript = loadScript; A_.subjOf = subjOf; A_.fmt = fmt; A_.esc = esc; A_.avatarHtml = avatarHtml;
+  A_.topicIds = function () { var o = []; LGS.subjects.forEach(function (s) { s.topics.forEach(function (t) { o.push(t.id); }); }); return o; };
+  A_.loadAns = load; A_.saveAns = save; A_.RKEY = RKEY;
+  // bulut eşitlemesinden sonra: açık sayfayı kaydırmadan güncelle (soru çözerken sayfa yenilenmez)
+  A_.onCloudMerge = function (ch) {
+    ch = ch || {};
+    xpBarSet(xpGet().total); updateBadge(); drawNavUser();
+    var h = location.hash.replace(/^#\/?/, '').split('/')[0];
+    if (h === 'k') { if (curTopic && ch.topics && ch.topics[curTopic.tid]) refreshTopic(); }
+    else if (h === '' || h === 'd') { if (ch.topics || ch.stats) { var y = window.scrollY; if (h === 'd') subjectPage(location.hash.split('/')[2]); else home(); window.scrollTo(0, y); } }
+  };
   A_.levelOf = levelOf; A_.rankOf = rankOf; A_.rankTag = rankTag; A_.setCrumbs = setCrumbs; A_.fitSvgs = fitSvgs; A_.toast = toast; A_.nf = nf; A_.awardXP = awardXP; A_.gainFx = gainFx; A_.logAnswer = logAnswer; A_.xpBarSet = xpBarSet;
   setTimeout(route, 0);
 })();
