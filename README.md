@@ -3,13 +3,14 @@
 Tarayıcıda çalışan, kurulum gerektirmeyen bir LGS hazırlık sitesi.
 
 - **6 ders:** Türkçe, Matematik, Fen Bilimleri, T.C. İnkılap Tarihi ve Atatürkçülük, Din Kültürü ve Ahlak Bilgisi, İngilizce
-- **Her konu için:** görsellerle desteklenmiş konu özeti + 30 soru
-  - MEB'in yayımladığı 2022, 2023, 2024 ve 2026 LGS sorularından ilgili olanlar (orijinal kitapçıktan görsel olarak)
+- **Her konu için:** görsellerle desteklenmiş konu özeti + konu soruları
+  - MEB'in yayımladığı 2018–2026 LGS sorularından ilgili olanlar (orijinal kitapçıktan görsel olarak)
+  - MEB örnek soruları ve MEBİ denemelerinden ilgili olanlar
   - Kalanı LGS tarzında, orta zorlukta yeni nesil sorular
 - Her sorunun ayrıntılı çözümü
 - Seçtiğin şıklar tarayıcıda (localStorage) saklanır; **Temizle** düğmesi o konudaki işaretlemeleri siler
 - Açık/koyu tema, mobil uyumlu
-- Toplam **55 konu, 1650 soru** (360'ı çıkmış LGS sorusu)
+- Toplam **55 konu, yaklaşık 11.400 soru** (805'i çıkmış LGS sorusu, 4.846'sı MEB kaynaklı); güncel sayılar `node tools/counts.js` ile görülür
 
 ## Çalıştırma
 
