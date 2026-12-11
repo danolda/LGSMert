@@ -10,7 +10,8 @@
     'Palangada makara değil, hareketli kısmı taşıyan ip kolu sayılır. Kuvvet = yük ÷ ip kolu sayısı; ip, yükün yükselmesinin ip kolu sayısı katı kadar çekilir.',
     'Eğik düzlemde kuvvet yükten küçüktür. Eğim azalırsa kuvvet azalır; eğimleri aynı iki eğik düzlemde kuvvet aynıdır.',
     'Çıkrıkta kolu uzatmak ya da silindiri inceltmek kuvveti azaltır; ipin uzunluğu ya da silindirin boyu kuvveti değiştirmez.',
-    'Bileşik makine birden fazla basit makineden oluşur: makas, bisiklet, kıyma makinesi.'
+    'Bileşik makine birden fazla basit makineden oluşur: makas, bisiklet, kıyma makinesi.',
+    'Değen dişliler ve çapraz kayışla bağlı kasnaklar zıt, düz kayış ya da zincirle bağlılar aynı yönde döner; ortak mildekiler aynı yönde aynı sayıda tur atar. Diş sayısı ya da yarıçapı küçük olan daha çok tur atar.'
   ],
   scenes: [
     { t: 'Basit makine ve altın kural',
@@ -229,6 +230,71 @@
           h: '<div class="an-trap">Sabit makara (ya da sabit noktaya bağlı halka, ağaç) <b>kuvvet kazancı sağlamaz</b>, yalnızca yönü değiştirir.</div>' }
       ] },
 
+    { t: 'Dişli ve kasnakta dönme yönü',
+      base: '<svg class="an-svg" viewBox="0 0 340 210" role="img" aria-label="Dört bağlantı: değen dişliler zıt, düz kayış aynı, çapraz kayış zıt yönde döner; ortak mildeki kasnaklar aynı yönde aynı tur atar"><defs><marker id="fenMakineOk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" class="acc"/></marker></defs>' +
+        '<rect x="1" y="1" width="163" height="98" rx="8" class="box"/><rect x="176" y="1" width="163" height="98" rx="8" class="box"/><rect x="1" y="109" width="163" height="98" rx="8" class="box"/><rect x="176" y="109" width="163" height="98" rx="8" class="box"/>' +
+        '<text x="82" y="16" font-size="12" font-weight="700" text-anchor="middle">Değen dişliler</text><text x="257" y="16" font-size="12" font-weight="700" text-anchor="middle">Düz kayış, zincir</text><text x="82" y="124" font-size="12" font-weight="700" text-anchor="middle">Çapraz kayış</text><text x="257" y="124" font-size="12" font-weight="700" text-anchor="middle">Ortak mil</text>' +
+        '<g class="rv p1"><circle cx="66" cy="50" r="20" class="box"/><circle cx="66" cy="50" r="20" fill="none" class="st" stroke-width="6" stroke-dasharray="5.2 5.27"/><circle cx="100" cy="50" r="14" class="box"/><circle cx="100" cy="50" r="14" fill="none" class="st" stroke-width="6" stroke-dasharray="5.5 5.5"/><circle cx="66" cy="50" r="3" class="mut"/><circle cx="100" cy="50" r="3" class="mut"/><text x="82" y="93" font-size="12" font-weight="700" text-anchor="middle" class="acc">zıt yönde</text></g>' +
+        '<path d="M43.8 68.6 A29 29 0 0 1 43.8 31.4" class="st dr p1" stroke-width="2.5" marker-end="url(#fenMakineOk)"/><path d="M117.6 64.8 A23 23 0 0 0 117.6 35.2" class="st dr p1" stroke-width="2.5" marker-end="url(#fenMakineOk)"/>' +
+        '<g class="rv p2"><line x1="225" y1="32" x2="293" y2="38" class="st2"/><line x1="225" y1="68" x2="293" y2="62" class="st2"/><circle cx="225" cy="50" r="18" class="box"/><circle cx="293" cy="50" r="12" class="box"/><circle cx="225" cy="50" r="3" class="mut"/><circle cx="293" cy="50" r="3" class="mut"/><text x="257" y="93" font-size="12" font-weight="700" text-anchor="middle" class="acc">aynı yönde</text></g>' +
+        '<path d="M205.1 66.7 A26 26 0 0 1 205.1 33.3" class="st dr p2" stroke-width="2.5" marker-end="url(#fenMakineOk)"/><path d="M308.3 37.1 A20 20 0 0 1 308.3 62.9" class="st dr p2" stroke-width="2.5" marker-end="url(#fenMakineOk)"/>' +
+        '<g class="rv p3"><line x1="50" y1="140" x2="118" y2="170" class="st2"/><line x1="50" y1="176" x2="118" y2="146" class="st2"/><circle cx="50" cy="158" r="18" class="box"/><circle cx="118" cy="158" r="12" class="box"/><circle cx="50" cy="158" r="3" class="mut"/><circle cx="118" cy="158" r="3" class="mut"/><text x="82" y="201" font-size="12" font-weight="700" text-anchor="middle" class="acc">zıt yönde</text></g>' +
+        '<path d="M30.1 174.7 A26 26 0 0 1 30.1 141.3" class="st dr p3" stroke-width="2.5" marker-end="url(#fenMakineOk)"/><path d="M133.3 170.9 A20 20 0 0 0 133.3 145.1" class="st dr p3" stroke-width="2.5" marker-end="url(#fenMakineOk)"/>' +
+        '<g class="rv p4"><circle cx="257" cy="158" r="26" class="box"/><circle cx="257" cy="158" r="12" class="boxa"/><circle cx="257" cy="158" r="3" class="mut"/><text x="257" y="201" font-size="12" font-weight="700" text-anchor="middle" class="acc">aynı yön, aynı tur</text></g>' +
+        '<path d="M231.7 179.2 A33 33 0 0 1 231.7 136.8" class="st dr p4" stroke-width="2.5" marker-end="url(#fenMakineOk)"/><path d="M282.3 136.8 A33 33 0 0 1 282.3 179.2" class="st dr p4" stroke-width="2.5" marker-end="url(#fenMakineOk)"/></svg>',
+      steps: [
+        { s: 'Dişli ve kasnak sorularında en çok dönme yönü sorulur. Dört bağlantı türünü tek tek görelim: her birinde yön ya korunur ya da ters döner.' },
+        { s: 'Birbirine değen iki dişli her zaman zıt yönde döner. Biri saat yönünde dönerse öteki saatin tersine döner.', on: '.p1', w: 600 },
+        { s: 'Düz bir kayışla bağlı kasnaklar aynı yönde döner. Bisikletin zinciri de düz kayış gibidir; iki dişliyi aynı yönde döndürür.', on: '.p2', w: 600 },
+        { s: 'Kayış iki kasnağın arasında çarpı gibi kesişiyorsa buna çapraz kayış denir. Çapraz kayışla bağlı kasnaklar zıt yönde döner.', on: '.p3', w: 600 },
+        { s: 'Aynı mile takılı kasnaklar tek parça gibidir. Büyük ya da küçük olsalar da aynı yönde döner, aynı sürede aynı sayıda tur atarlar.', on: '.p4', w: 600 },
+        { s: 'Uzun bir düzenekte yönü halka halka izle. Değen dişli ve çapraz kayış yönü ters çevirir; düz kayış, zincir ve ortak mil yönü korur.',
+          h: '<div class="an-rule"><b>Yön ters döner:</b> değen dişliler, çapraz kayış &nbsp;·&nbsp; <b>Yön korunur:</b> düz kayış, zincir, ortak mil</div>' },
+        { s: 'Sık yapılan hata, kayış gördüğü her yerde aynı yön demek. Önce kayışın düz mü çapraz mı olduğuna bak. Yan yana üç dişlide birinci ile üçüncü aynı yönde döner.',
+          h: '<div class="an-trap"><span class="an-bad-t">Kayışla bağlı kasnaklar hep aynı yönde döner.</span><br>Çapraz kayışta yön <b>ters</b> döner.</div>' }
+      ] },
+    { t: 'Dokun: hangileri aynı yönde?',
+      steps: [{ s: 'Bu düzenekte dişliler, bir ortak mil ve iki kayış var. A dişlisinden başla, her bağlantıda yönü izle ve A ile aynı yönde dönenleri bul.' }],
+      ia: { tip: 'gorselsec', q: '<p>A dişlisi saat yönünde dönüyor. <b>A ile aynı yönde</b> dönenlerin hepsine dokun.</p>',
+        svg: '<svg class="an-svg" viewBox="0 0 340 210" role="group" aria-label="A, B, C dişlileri yan yana değiyor; C ile D kasnağı ortak milde; D ile E çapraz kayışla, E ile F düz kayışla bağlı"><defs><marker id="fenMakineOk2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" class="acc"/></marker></defs>' +
+          '<line x1="120" y1="78" x2="120" y2="126" class="st" stroke-width="7" opacity="0.45"/><text x="130" y="106" font-size="12" class="mut">ortak mil</text>' +
+          '<line x1="120" y1="128" x2="210" y2="172" class="st2"/><line x1="120" y1="172" x2="210" y2="128" class="st2"/><line x1="210" y1="128" x2="300" y2="128" class="st2"/><line x1="210" y1="172" x2="300" y2="172" class="st2"/>' +
+          '<text x="165" y="200" font-size="12" text-anchor="middle" class="mut">çapraz kayış</text><text x="255" y="200" font-size="12" text-anchor="middle" class="mut">düz kayış</text>' +
+          '<circle cx="40" cy="52" r="22" class="boxa"/><circle cx="40" cy="52" r="22" fill="none" class="st" stroke-width="6" stroke-dasharray="5.3 5.33"/><text x="40" y="57" font-size="15" font-weight="700" text-anchor="middle">A</text><path d="M16.3 71.9 A31 31 0 0 1 16.3 32.1" class="st" stroke-width="2.5" marker-end="url(#fenMakineOk2)"/>' +
+          '<g data-b="b" aria-label="B dişlisi"><circle cx="80" cy="52" r="18" class="box"/><circle cx="80" cy="52" r="18" fill="none" class="st" stroke-width="6" stroke-dasharray="5.1 5.18"/><text x="80" y="57" font-size="15" font-weight="700" text-anchor="middle">B</text></g>' +
+          '<g data-b="c" aria-label="C dişlisi"><circle cx="120" cy="52" r="22" class="box"/><circle cx="120" cy="52" r="22" fill="none" class="st" stroke-width="6" stroke-dasharray="5.3 5.33"/><text x="120" y="57" font-size="15" font-weight="700" text-anchor="middle">C</text></g>' +
+          '<g data-b="d" aria-label="D kasnağı"><circle cx="120" cy="150" r="22" class="box"/><text x="120" y="155" font-size="15" font-weight="700" text-anchor="middle">D</text></g>' +
+          '<g data-b="e" aria-label="E kasnağı"><circle cx="210" cy="150" r="22" class="box"/><text x="210" y="155" font-size="15" font-weight="700" text-anchor="middle">E</text></g>' +
+          '<g data-b="f" aria-label="F kasnağı"><circle cx="300" cy="150" r="22" class="box"/><text x="300" y="155" font-size="15" font-weight="700" text-anchor="middle">F</text></g></svg>',
+        dogru: ['c', 'd'],
+        hint: 'A’dan başla ve her bağlantıda dur: bu bağlantı yönü ters mi çeviriyor, yoksa koruyor mu? F’ye gelmeden önce E’nin yönünü bulmalısın.',
+        why: 'A saat yönünde, B tersine, C yine saat yönünde döner. D, C ile ortak milde: saat yönü. Çapraz kayış E’yi ters çevirir, F de düz kayışla E gibi döner. Tuzak: F’yi kayışla bağlı diye A ile aynı sanmak.' } },
+    { t: 'Diş sayısı, tur ve bisiklet',
+      base: '<svg class="an-svg" viewBox="0 0 340 172" role="img" aria-label="24 dişli büyük çark 1 tur atarken ona değen 12 dişli küçük çark 2 tur atar"><defs><marker id="fenMakineOk3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" class="acc"/></marker></defs>' +
+        '<g class="rv t1"><circle cx="100" cy="78" r="44" class="box"/><circle cx="100" cy="78" r="44" fill="none" class="st" stroke-width="7" stroke-dasharray="5.8 5.72"/><circle cx="166" cy="78" r="22" class="box"/><circle cx="166" cy="78" r="22" fill="none" class="st" stroke-width="7" stroke-dasharray="5.8 5.72"/><circle cx="100" cy="78" r="4" class="mut"/><circle cx="166" cy="78" r="3" class="mut"/><circle cx="100" cy="34" r="5" class="acc"/><circle cx="166" cy="56" r="5" class="acc"/><text x="100" y="146" font-size="13" text-anchor="middle">24 diş</text><text x="166" y="146" font-size="13" text-anchor="middle">12 diş</text></g>' +
+        '<path d="M54.1 104.5 A53 53 0 0 1 54.1 51.5" class="st dr t1" stroke-width="2.5" marker-end="url(#fenMakineOk3)"/><path d="M189.7 97.9 A31 31 0 0 0 189.7 58.1" class="st dr t1" stroke-width="2.5" marker-end="url(#fenMakineOk3)"/>' +
+        '<g class="rv t2"><text x="100" y="166" font-size="13" font-weight="700" text-anchor="middle" class="acc">1 tur</text><text x="166" y="166" font-size="13" font-weight="700" text-anchor="middle" class="acc">2 tur</text></g>' +
+        '<g class="rv t3"><text x="212" y="62" font-size="13" font-weight="700" class="acc">24 × 1 = 12 × 2</text><text x="212" y="82" font-size="12" class="mut">diş × tur sayısı</text><text x="212" y="98" font-size="12" class="mut">iki çarkta eşittir</text></g></svg>',
+      steps: [
+        { s: 'Şimdi tur sayısına bakalım. Büyük çarkta 24, küçük çarkta 12 diş var. Dönerken aynı sürede iki çarktan da eşit sayıda diş geçer.', on: '.t1', w: 600 },
+        { s: 'Büyük çark 1 tur atınca 24 dişi geçer. Küçük çarkın 24 dişi geçirmesi için 2 tur atması gerekir.', on: '.t2' },
+        { s: 'Kısacası diş sayısı ile tur sayısının çarpımı iki çarkta eşittir. Diş sayısı yarıysa tur sayısı iki katıdır; küçük çark daha hızlı döner.', on: '.t3' },
+        { s: 'Kayışla bağlı kasnaklarda aynı ilişki yarıçapla kurulur, çünkü kayış iki kasnakta da eşit yol alır. Bir örnek çözelim.',
+          h: '<div class="an-ex"><span class="an-l">Düz kayışla bağlı kasnaklar: yarıçaplar 30 cm ve 10 cm. Büyük kasnak 2 tur atıyor.</span><span class="an-l rv x1">30 × 2 = 10 × ? → küçük kasnak <b>6 tur</b></span><span class="an-l rv x2">düz kayış → <b>aynı yönde</b></span></div>' },
+        { s: 'Büyük kasnağın 2 turunda kayış küçük kasnağı 6 tur döndürür. Yarıçap üçte bir, tur sayısı 3 katı.', v: 'Büyük kasnağın iki turunda kayış küçük kasnağı altı tur döndürür. Yarıçap üçte bir, tur sayısı üç katı.', on: '.x1' },
+        { s: 'Kayış düz olduğu için ikisi aynı yönde döner. Kayış çapraz olsaydı tur sayısı yine 6 olurdu, yalnızca yön ters dönerdi.', v: 'Kayış düz olduğu için ikisi aynı yönde döner. Kayış çapraz olsaydı tur sayısı yine altı olurdu, yalnızca yön ters dönerdi.', on: '.x2' },
+        { s: 'Bisiklet bu bilgilerin birleştiği bir bileşik makinedir. Pedal kolu ön dişliyi çevirir, zincir dönmeyi arka dişliye taşır.',
+          h: '<table class="an-tbl"><tr><th>Parça</th><th>Basit makine</th><th>Görevi</th></tr><tr><td>pedal kolu ve ön dişli</td><td>çıkrık</td><td>ayağın kuvvetiyle dişliyi döndürmek</td></tr><tr><td>zincir ve iki dişli</td><td>dişli çark</td><td>dönmeyi arka tekere aynı yönde taşımak</td></tr><tr><td>fren kolu</td><td>kaldıraç</td><td>az kuvvetle freni sıkmak</td></tr></table>' },
+        { s: 'Ön dişli arka dişliden büyük, bu yüzden arka tekerlek pedaldan çok tur atar. Bisiklet hızdan kazandırır; altın kurala göre bedeli kuvvetten kayıptır.' }
+      ] },
+    { t: 'Boşluk: kaç tur, hangi yön?',
+      steps: [{ s: 'Diş sayılarından tur sayısını, bağlantının türünden de yönü bul. Boşlukları doğru kartlarla doldur.' }],
+      ia: { tip: 'bosluk', q: '<p>36 dişli büyük çark ile 12 dişli küçük çark birbirine değiyor. Cümleleri tamamla.</p>',
+        metin: 'Büyük çark 1 tur atınca küçük çark [_] tur atar.<br>Küçük çark 6 tur atınca büyük çark [_] tur atar.<br>İki çark [_] yönde döner.',
+        secenek: ['3', '{{1|3}}', '2', '18', 'aynı', 'zıt'], cevap: ['3', '2', 'zıt'],
+        hint: 'Aynı sürede iki çarktan eşit sayıda diş geçer. Önce kaç diş geçtiğini bul, sonra bunu soruda istenen çarkın diş sayısına böl.',
+        why: 'Büyük çarkın 1 turunda 36 diş geçer; küçük çark 36 ÷ 12 = 3 tur atar. Küçüğün 6 turunda 72 diş geçer; büyük 72 ÷ 36 = 2 tur atar. Değen çarklar zıt döner. Tuzak: 6 × 3 = 18 demek.',
+        whyV: 'Büyük çarkın bir turunda otuz altı diş geçer; küçük çark otuz altı bölü on iki, üç tur atar. Küçüğün altı turunda yetmiş iki diş geçer; büyük çark yetmiş iki bölü otuz altı, iki tur atar. Değen çarklar zıt yönde döner. Tuzak: altı çarpı üç, on sekiz demek.' } },
     { t: 'Ele: kuvvetten kazanç yok',
       steps: [{ s: 'Son etkinlik. Aşağıdakilerden kuvvetten kazanç sağlamayanları ele.' }],
       ia: { tip: 'eleme', q: '<p><b>Kuvvetten kazanç sağlamayanları</b> ele.</p>',

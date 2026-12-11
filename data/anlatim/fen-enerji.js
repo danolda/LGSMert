@@ -10,7 +10,8 @@
     'Solunum bütün canlılarda, gece ve gündüz sürer. Oksijenli solunum çok enerji verir; etil alkol fermantasyonunda CO₂ çıkar (hamur kabarır), laktik asit fermantasyonunda gaz çıkmaz.',
     'Bitkiler gündüz de solunum yapar. Solunum, ayrışma ve yanma havaya CO₂ verir; fotosentez CO₂’yi azaltır.',
     'Azot bağlayıcı bakteriler ve yıldırım havadaki azotu toprağa bağlar; azot ayrıştırıcı bakteriler havaya geri verir. Bitkiler azotu kökleriyle topraktan alır.',
-    'Sera gazlarının artması küresel ısınmaya yol açar. Yeniden kullanım işlemden geçirmeden tekrar kullanmaktır; geri dönüşüm atığı işleyip ham madde yapmaktır.'
+    'Sera gazlarının artması küresel ısınmaya yol açar. Yeniden kullanım işlemden geçirmeden tekrar kullanmaktır; geri dönüşüm atığı işleyip ham madde yapmaktır.',
+    'Sera etkisi doğaldır ve yaşam için gereklidir; küresel ısınma, sera gazları artınca bu etkinin güçlenmesidir. Ozonun incelmesi küresel ısınmanın nedeni değildir. Ayak izi biyolojik kapasiteyi aşınca ekolojik açık oluşur.'
   ],
   scenes: [
     { t: 'Besin zinciri',
@@ -271,6 +272,66 @@
         { s: 'Atıkları kaynağında ayırmak önemlidir: kâğıt, plastik, cam, metal ve piller ayrı toplanır. Geri dönüşüm ham madde ve enerji tasarrufu sağlar, ekonomiye katkı yapar.' }
       ] },
 
+    { t: 'Sera etkisi yakından',
+      base: '<svg class="an-svg" viewBox="0 0 340 200" role="img" aria-label="Solda doğal sera etkisi: ince gaz tabakası, ısının çoğu uzaya gider. Sağda güçlenmiş sera etkisi: kalın tabaka, ısının çoğu geri döner"><defs><marker id="fenEnerjiIsi" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" class="acc"/></marker><marker id="fenEnerjiIsik" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1 L9 5 L1 9" class="st2" stroke-width="1.6"/></marker></defs>' +
+        '<rect x="1" y="1" width="163" height="198" rx="8" class="box"/><rect x="176" y="1" width="163" height="198" rx="8" class="box"/>' +
+        '<text x="82" y="16" font-size="12" font-weight="700" text-anchor="middle">Doğal sera etkisi</text><text x="257" y="16" font-size="12" font-weight="700" text-anchor="middle">Güçlenmiş sera etkisi</text>' +
+        '<circle cx="22" cy="38" r="9" class="st2"/><circle cx="197" cy="38" r="9" class="st2"/>' +
+        '<rect x="6" y="66" width="153" height="10" rx="3" class="boxa"/><text x="158" y="61" font-size="10" text-anchor="end" class="mut">sera gazları</text>' +
+        '<rect x="6" y="166" width="153" height="28" rx="4" class="box"/><text x="82" y="185" font-size="11" text-anchor="middle" class="mut">yeryüzü</text><rect x="181" y="166" width="153" height="28" rx="4" class="box"/><text x="257" y="185" font-size="11" text-anchor="middle" class="mut">yeryüzü</text>' +
+        '<path d="M28 48 L52 162" class="st2 dr s1" stroke-width="2.5" marker-end="url(#fenEnerjiIsik)"/>' +
+        '<path d="M70 164 L70 28" class="st dr s2" stroke-width="2.5" marker-end="url(#fenEnerjiIsi)"/><path d="M96 164 L96 28" class="st dr s2" stroke-width="2.5" marker-end="url(#fenEnerjiIsi)"/>' +
+        '<path d="M120 164 L120 82 Q126 70 132 82 L132 160" class="st dr s3" stroke-width="2.5" marker-end="url(#fenEnerjiIsi)"/>' +
+        '<g class="rv s4"><rect x="181" y="58" width="153" height="26" rx="3" class="boxa"/><text x="334" y="53" font-size="10" text-anchor="end" class="mut">artan sera gazı</text></g>' +
+        '<path d="M203 48 L222 162" class="st2 dr s4" stroke-width="2.5" marker-end="url(#fenEnerjiIsik)"/><path d="M236 164 L236 28" class="st dr s4" stroke-width="2.5" marker-end="url(#fenEnerjiIsi)"/>' +
+        '<path d="M262 164 L262 90 Q268 76 274 90 L274 160" class="st dr s4" stroke-width="2.5" marker-end="url(#fenEnerjiIsi)"/><path d="M292 164 L292 90 Q298 76 304 90 L304 160" class="st dr s4" stroke-width="2.5" marker-end="url(#fenEnerjiIsi)"/></svg>',
+      steps: [
+        { s: 'Güneş ışığı atmosferden geçip yeryüzünü ısıtır. Isınan yeryüzü de bu enerjinin bir kısmını ısı olarak uzaya doğru geri yayar.', on: '.s1,.s2', w: 700 },
+        { s: 'Karbondioksit, metan ve su buharı gibi sera gazları bu ısının bir kısmını tutup yeryüzüne geri gönderir. Bu, doğal sera etkisidir.', on: '.s3', w: 600 },
+        { s: 'Sera etkisi olmasaydı Dünya’nın ortalama sıcaklığı yaklaşık −18 °C olurdu; bugün yaklaşık 15 °C. Yani sera etkisi yaşam için gereklidir.',
+          v: 'Sera etkisi olmasaydı Dünya’nın ortalama sıcaklığı yaklaşık eksi on sekiz derece olurdu; bugün yaklaşık on beş derece. Yani sera etkisi yaşam için gereklidir.',
+          h: '<div class="an-rule"><b>Sera etkisi</b> doğaldır ve gereklidir. <b>Küresel ısınma</b>, sera gazları artınca bu etkinin güçlenmesidir.</div>' },
+        { s: 'Fosil yakıtlar ve ormansızlaşma sera gazlarını artırır. Tabaka kalınlaşır, ısının daha çoğu geri döner, ortalama sıcaklık yükselir: küresel ısınma.', on: '.s4', w: 800 },
+        { s: 'LGS bunu neden sonuç zinciriyle sorar. Zinciri baştan sona kurabilmelisin.',
+          h: '<div class="an-ex"><span class="an-l">fosil yakıt ↑ → CO₂ ↑ → sera etkisi güçlenir</span><span class="an-l">→ ortalama sıcaklık ↑ → buzullar erir → deniz seviyesi ↑</span><span class="an-l">→ kuraklık, şiddetli fırtına ve sel, canlıların göç etmesi ya da yok olması</span></div>' },
+        { s: 'Sık karıştırılan bir konu: ozon tabakası güneşin zararlı morötesi ışınlarını tutar. Ozonun incelmesi ayrı bir sorundur, küresel ısınmanın nedeni değildir.',
+          h: '<div class="an-trap"><span class="an-bad-t">Küresel ısınmanın nedeni ozon tabakasının incelmesidir.</span><br>Nedeni <b>sera gazlarının artmasıdır</b>. Ozon morötesi ışınları tutar.</div>' }
+      ] },
+    { t: 'Doğru mu, yanlış mı: sera etkisi',
+      steps: [{ s: 'Sera etkisi ile küresel ısınmayı ayırabildin mi? Her ifadeyi oku, doğru mu yanlış mı karar ver.' }],
+      ia: { tip: 'dogruyanlis', q: '<p>Her ifade için <b>doğru</b> ya da <b>yanlış</b> de.</p>', ifadeler: [
+          { m: 'Atmosferde hiç sera gazı olmasaydı Dünya bugünkünden soğuk olurdu.', d: true, a: 'Sera gazları ısının bir kısmını tutar; olmasalar ortalama sıcaklık sıfırın altına düşerdi.' },
+          { m: 'Sera etkisi tamamen insanların yol açtığı zararlı bir olaydır.', d: false, a: 'Sera etkisi doğaldır; insan etkinlikleri onu güçlendirir.' },
+          { m: 'Küresel ısınmanın temel nedeni ozon tabakasının incelmesidir.', d: false, a: 'Temel neden sera gazlarının artmasıdır; ozon morötesi ışınları tutar.' },
+          { m: 'Ormanların yok edilmesi havadaki karbondioksiti artırarak ısınmayı hızlandırır.', d: true, a: 'Ağaçlar fotosentezle CO₂ kullanır; kesilir ya da yanarlarsa CO₂ artar.' },
+          { m: 'Karalardaki buzulların erimesi deniz seviyesini düşürür.', d: false, a: 'Eriyen buzul suyu denize karışır; deniz seviyesi yükselir.' }],
+        hint: 'Doğal olanla insanın güçlendirdiğini ayır. Ozon tabakasının hangi ışınları tuttuğunu ve eriyen buzun suyunun nereye gittiğini düşün.',
+        why: 'Sera etkisi doğal ve gereklidir; sorun, sera gazları artınca güçlenmesidir. Ozonun incelmesi ayrı bir sorundur. Ormansızlaşma CO₂’yi artırır, eriyen kara buzulları deniz seviyesini yükseltir.',
+        whyV: 'Sera etkisi doğal ve gereklidir; sorun, sera gazları artınca güçlenmesidir. Ozonun incelmesi ayrı bir sorundur. Ormansızlaşma karbondioksiti artırır, eriyen kara buzulları deniz seviyesini yükseltir.' } },
+    { t: 'Ayak izi, ekolojik açık ve sürdürülebilirlik',
+      base: '<svg class="an-svg" viewBox="0 0 340 186" role="img" aria-label="Zamanla biyolojik kapasite azalıyor, ekolojik ayak izi artıyor; ayak izi kapasiteyi geçince aradaki fark ekolojik açıktır">' +
+        '<line x1="40" y1="160" x2="326" y2="160" class="ln" stroke-width="2"/><line x1="40" y1="20" x2="40" y2="160" class="ln" stroke-width="2"/><text x="322" y="176" font-size="11" text-anchor="end" class="mut">zaman (yıl)</text><text x="46" y="16" font-size="11" class="mut">kişi başına alan</text>' +
+        '<path d="M40 50 L320 110" class="st2 dr k1" stroke-width="3"/><text x="48" y="42" font-size="11" class="rv k1">biyolojik kapasite</text>' +
+        '<path d="M40 125 L320 75" class="st dr k2" stroke-width="3"/><text x="48" y="144" font-size="11" class="rv k2">ekolojik ayak izi</text>' +
+        '<g class="rv k3"><polygon points="230.9,90.9 320,75 320,110" class="boxa"/><line x1="230.9" y1="91" x2="230.9" y2="160" class="ln" stroke-dasharray="4 4"/><text x="290" y="134" font-size="12" font-weight="700" text-anchor="middle" class="acc">ekolojik açık</text><line x1="296" y1="122" x2="304" y2="102" class="ln"/></g></svg>',
+      steps: [
+        { s: 'Karbon ayak izi, bir kişinin ya da etkinliğin havaya verdiği sera gazının ölçüsüdür. Araba yerine yürümek, bisiklet ya da toplu taşıma onu küçültür.',
+          h: '<div class="an-grid"><div><b>Ulaşım</b>yürümek, bisiklet, toplu taşıma</div><div><b>Evde enerji</b>LED, ısı yalıtımı, güneş enerjisi</div><div><b>Tüketim</b>yerel ürün, az atık, onarıp kullanmak</div></div>' },
+        { s: 'Ekolojik ayak izi, tükettiklerimizi üretmek ve atıklarımızı yok etmek için gereken alandır. Doğanın bir yılda yenileyebildiği kısma biyolojik kapasite denir.', on: '.k1', w: 600 },
+        { s: 'Grafikte tüketim arttıkça ayak izi büyüyor, ormanlar ve verimli topraklar azaldıkça kapasite düşüyor.', on: '.k2', w: 600 },
+        { s: 'Ayak izi kapasiteyi geçtiği anda doğa, tükettiğimizi yerine koyamaz. Aradaki farka ekolojik açık denir; açık büyüdükçe kaynaklar tükenmeye gider.', on: '.k3' },
+        { s: 'Kişi başı ile toplam salımı karıştırma. Toplam salım, nüfus ile kişi başı salımın çarpımıdır. Kişi başı salımı büyük ülkenin toplamı küçük olabilir.',
+          h: '<div class="an-ex"><span class="an-l">K ülkesi: 10 milyon kişi × 15 ton = 150 milyon ton</span><span class="an-l">L ülkesi: 100 milyon kişi × 5 ton = 500 milyon ton</span><span class="an-l">Kişi başı salım K’de, toplam salım <b>L’de</b> büyük.</span></div>' },
+        { s: 'Sürdürülebilir kalkınmada çevre, ekonomi ve toplum birlikte gözetilir. Al, kullan, at yerine onar, yeniden kullan, geri dönüştür; ham madde daha geç tükenir.',
+          h: '<div class="an-rule"><b>Doğrusal:</b> ham madde → üret → kullan → at &nbsp;·&nbsp; <b>Döngüsel:</b> üret → kullan → onar, yeniden kullan, geri dönüştür → yeniden kullan</div>' }
+      ] },
+    { t: 'Grupla: sera gazına doğrudan etkisi',
+      steps: [{ s: 'LGS bazen küresel ısınmayı doğrudan azaltan önlemi sorar. Her davranışı, havadaki sera gazına doğrudan etkisine göre ayır.' }],
+      ia: { tip: 'grup', q: '<p>Her davranışı havadaki sera gazına <b>doğrudan</b> etkisine göre grupla.</p>', gruplar: ['Sera gazını azaltır', 'Başka bir yararı var'],
+        ogeler: [{ m: 'Kömür yerine güneş enerjisi', g: 0 }, { m: 'Akarsuya atık dökmemek', g: 1 }, { m: 'Kısa yolu yürüyerek gitmek', g: 0 }, { m: 'Atık pili ayrı toplamak', g: 1 }, { m: 'Evin duvarlarını yalıtmak', g: 0 }, { m: 'Damlatan musluğu onarmak', g: 1 }, { m: 'Ağaç dikmek', g: 0 }],
+        hint: 'Her davranış için sor: fosil yakıt yakmayı azaltıyor mu, ya da havadaki karbondioksiti tutuyor mu? Yoksa suyu, toprağı mı koruyor?',
+        why: 'Güneş enerjisi, yürümek ve ısı yalıtımı fosil yakıt kullanımını azaltır; ağaçlar fotosentezle CO₂ tutar. Suyu ve toprağı korumak çevreye yararlıdır ama sera gazını doğrudan azaltmaz.',
+        whyV: 'Güneş enerjisi, yürümek ve ısı yalıtımı fosil yakıt kullanımını azaltır; ağaçlar fotosentezle karbondioksit tutar. Suyu ve toprağı korumak çevreye yararlıdır ama sera gazını doğrudan azaltmaz.' } },
     { t: 'Ara soru', cp: {
         q: '<p>Aşağıdakilerden hangisi bir <b>geri dönüşüm</b> örneğidir?</p>',
         c: ['Boş reçel kavanozunu kalemlik olarak kullanmak', 'Alışverişte bez çanta kullanmak', 'Atık kâğıtları işleyerek yeni kâğıt üretmek', 'Damlatan musluğu tamir ettirmek'], a: 'C',

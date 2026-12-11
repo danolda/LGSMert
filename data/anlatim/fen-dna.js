@@ -9,6 +9,7 @@
     'Eşlenmede iplikler fermuar gibi açılır, her eski ipliğin karşısına yeni iplik kurulur. Yeni iplik eski ipliğin tamamlayıcısıdır; oluşan iki DNA birbirinin aynısıdır.',
     'Baskın gen büyük harf, çekinik küçük harf. Çekinik fenotip (mm) kesin genotiptir; baskın fenotip MM ya da Mm olabilir.',
     'Mm × Mm → {{1|4}} MM, {{2|4}} Mm, {{1|4}} mm (%75 baskın, %25 çekinik). Mm × mm → %50 – %50. Baskın iki ebeveynden çekinik yavru doğduysa ikisi de melezdir.',
+    'Soy ağacında kare erkek, daire kadın, boyalı simge özelliği göstereni belirtir. Sağlıklı anne-babadan hasta çocuk → hastalık çekinik, anne-baba Aa; hasta bireyin sağlıklı ebeveyni ve çocukları kesin Aa. Akraba evliliği genleri değiştirmez, aynı çekinik alellerin buluşma olasılığını artırır.',
     'Mutasyon DNA dizilimini değiştirir, üreme hücresindeyse kalıtsaldır. Modifikasyon çevre etkisidir, DNA aynı kalır, kalıtsal değildir.',
     'Canlı ortama uymak için özellik geliştiremez; doğal seçilim var olan uygun bireyleri seçer. Klon, çekirdeği veren canlının genetik kopyasıdır.'
   ],
@@ -245,6 +246,93 @@
         why: 'Ebeveynler Ss × Ss’dir, I doğru. Yavrular SS, Ss, Ss, ss olur; sarıların bir kısmı SS (saf) olduğundan II yanlış. Beklenen yeşil oranı {{1|4}}, III doğru.',
         whyV: 'Ebeveynler iki melezdir, bu yüzden birinci yargı doğru. Yavruların bir kısmı saf sarı olur, yani sarıların hepsi melez değil; ikinci yargı yanlış. Beklenen yeşil oranı dörtte bir; üçüncü yargı doğru.' },
       steps: [{ s: 'LGS tarzı bir yargı sorusu geldi. Her yargıyı tek tek kontrol et.' }] },
+
+    { t: 'Soy ağacı okuma',
+      base: '<svg class="an-svg" viewBox="0 0 340 196" role="img" aria-label="Üç kuşaklı soy ağacı: sağlıklı anne-babanın hasta oğlu, onun eşi ve iki sağlıklı çocuğu">' +
+        '<path d="M133 30 L207 30" class="ln" stroke-width="2"/><path d="M170 30 L170 62 M70 62 L170 62 M70 62 L70 87 M170 62 L170 87" class="ln dr p1" stroke-width="2"/>' +
+        '<path d="M183 100 L257 100 M220 100 L220 132 M170 132 L270 132 M170 132 L170 157 M270 132 L270 157" class="ln dr p2" stroke-width="2"/>' +
+        '<rect x="107" y="17" width="26" height="26" class="box"/><text x="120" y="35" font-size="12" text-anchor="middle">1</text>' +
+        '<circle cx="220" cy="30" r="13" class="box"/><text x="220" y="35" font-size="12" text-anchor="middle">2</text>' +
+        '<g class="rv p1"><circle cx="70" cy="100" r="13" class="box"/><text x="70" y="105" font-size="12" text-anchor="middle">3</text>' +
+        '<rect x="157" y="87" width="26" height="26" fill="#ef4444" stroke="#ef4444"/><text x="170" y="105" font-size="12" text-anchor="middle" fill="#fff">4</text></g>' +
+        '<g class="rv p2"><circle cx="270" cy="100" r="13" class="box"/><text x="270" y="105" font-size="12" text-anchor="middle">5</text>' +
+        '<rect x="157" y="157" width="26" height="26" class="box"/><text x="170" y="175" font-size="12" text-anchor="middle">6</text>' +
+        '<circle cx="270" cy="170" r="13" class="box"/><text x="270" y="175" font-size="12" text-anchor="middle">7</text></g>' +
+        '<g class="rv q1" font-size="13" font-weight="700"><text x="101" y="35" text-anchor="end" class="acc">Aa</text><text x="239" y="35" class="acc">Aa</text><text x="152" y="105" text-anchor="end" class="acc g4">aa</text></g>' +
+        '<g class="rv q2" font-size="13" font-weight="700"><text x="152" y="175" text-anchor="end" class="acc">Aa</text><text x="289" y="175" class="acc">Aa</text></g>' +
+        '<g class="rv q3" font-size="12"><text x="70" y="132" text-anchor="middle" class="mut">AA / Aa</text><text x="289" y="105" class="mut">AA / Aa</text></g></svg>',
+      steps: [
+        { s: 'Bir özelliğin ailede kuşaktan kuşağa nasıl geçtiğini soy ağacı gösterir. MEB örnek sorularında ve denemelerde sık çıkar; okumayı öğrenelim.',
+          h: '<div class="an-rule">□ kare: erkek · ○ daire: kadın · <b>boyalı</b>: özelliği gösteren (hasta) · yatay çizgi: evlilik · aşağı inen çizgi: çocuklar</div>' },
+        { s: 'Bu ailede 1 ve 2 sağlıklı, ama 4 numaralı oğulları hasta. Anne-babada görünmeyen özellik çocukta ortaya çıktıysa o özellik çekiniktir.',
+          v: 'Bu ailede bir ve iki numara sağlıklı, ama dört numaralı oğulları hasta. Anne-babada görünmeyen özellik çocukta ortaya çıktıysa o özellik çekiniktir.', on: '.p1', w: 600 },
+        { s: 'Hastalık aleline a diyelim. Hasta 4 kesinlikle aa. İki a’yı anne ve babadan birer tane almış; demek ki 1 ve 2 kesinlikle Aa, yani taşıyıcı.',
+          v: 'Hastalık aleline küçük a diyelim. Hasta dört numara kesinlikle küçük a küçük a. Bu iki aleli anne ve babadan birer tane almış; demek ki bir ve iki numara kesinlikle büyük A küçük a, yani taşıyıcı.', on: '.q1', mk: '.g4' },
+        { s: '4 evlenmiş, iki sağlıklı çocuğu olmuş. Hasta babadan her çocuğa mutlaka bir a geçer. Görünüşleri sağlıklı olduğuna göre 6 ve 7 de kesin Aa.',
+          v: 'Dört numara evlenmiş, iki sağlıklı çocuğu olmuş. Hasta babadan her çocuğa mutlaka bir küçük a geçer. Görünüşleri sağlıklı olduğuna göre altı ve yedi numara da kesinlikle büyük A küçük a.', on: '.p2,.q2', w: 600 },
+        { s: 'Peki 3 ve 5? Sağlıklılar ama AA mı, Aa mı, bu soy ağacından bilinemez. Çocuklarının hepsi sağlıklı diye 5’e kesin AA diyemeyiz.',
+          v: 'Peki üç ve beş numara? Sağlıklılar ama saf mı, taşıyıcı mı, bu soy ağacından bilinemez. Çocuklarının hepsi sağlıklı diye beş numaraya kesin saf diyemeyiz.', on: '.q3',
+          h: '<div class="an-trap">Baskın görünüşlü birey için “kesin AA” demek en sık tuzaktır. Çekinik bir çocuğu ya da ebeveyni yoksa genotipi <b>AA ya da Aa</b> olabilir.</div>' },
+        { s: 'Soy ağacında hep şu sırayla düşün. Ters durumu da unutma: iki hasta ebeveynden sağlıklı çocuk doğarsa hastalık baskındır.',
+          h: '<div class="an-rule"><b>Soy ağacı kuralları</b><br>1. Anne-babada olmayan özellik çocukta çıktı → çekinik; anne-baba Aa.<br>2. Çekinik özelliği gösteren → kesin aa.<br>3. aa bireyin baskın görünüşlü anne-babası ve çocukları → kesin Aa.<br>4. Kalan baskın görünüşlüler → AA ya da Aa.</div>' }
+      ] },
+
+    { t: 'Dokun: kesin taşıyıcılar',
+      steps: [{ s: 'Yeni bir soy ağacı. Boyalı bireyler çekinik bir hastalığı gösteriyor. Genotipi kesinlikle taşıyıcı olan bireylerin hepsini bul.' }],
+      ia: { tip: 'gorselsec', q: '<p>Hastalık <b>çekinik</b> bir alelle (a) taşınıyor; boyalı bireyler hasta. Genotipi <b>kesinlikle Aa</b> olan bireylerin hepsine dokun.</p>',
+        svg: '<svg class="an-svg" viewBox="0 0 340 196" role="group" aria-label="Soy ağacı: 1 ve 2 sağlıklı anne-baba; çocukları 4 sağlıklı erkek ve 3 hasta kadın; 3 ile sağlıklı 6 evli; çocukları 7 sağlıklı erkek ve 8 hasta kadın">' +
+          '<path d="M142 30 L198 30 M170 30 L170 60 M70 60 L170 60 M70 60 L70 78 M170 60 L170 78 M192 100 L248 100 M220 100 L220 130 M170 130 L270 130 M170 130 L170 148 M270 130 L270 148" class="ln" stroke-width="2"/>' +
+          '<g data-b="b1" aria-label="1: sağlıklı erkek"><rect x="98" y="8" width="44" height="44" rx="8" class="box"/><rect x="107" y="17" width="26" height="26" class="ln" stroke-width="2"/><text x="120" y="35" text-anchor="middle" font-size="14">1</text></g>' +
+          '<g data-b="b2" aria-label="2: sağlıklı kadın"><rect x="198" y="8" width="44" height="44" rx="8" class="box"/><circle cx="220" cy="30" r="13" class="ln" stroke-width="2"/><text x="220" y="35" text-anchor="middle" font-size="14">2</text></g>' +
+          '<g data-b="b4" aria-label="4: sağlıklı erkek"><rect x="48" y="78" width="44" height="44" rx="8" class="box"/><rect x="57" y="87" width="26" height="26" class="ln" stroke-width="2"/><text x="70" y="105" text-anchor="middle" font-size="14">4</text></g>' +
+          '<g data-b="b3" aria-label="3: hasta kadın"><rect x="148" y="78" width="44" height="44" rx="8" class="box"/><circle cx="170" cy="100" r="13" fill="#ef4444"/><text x="170" y="105" text-anchor="middle" font-size="14" fill="#fff">3</text></g>' +
+          '<g data-b="b6" aria-label="6: sağlıklı erkek"><rect x="248" y="78" width="44" height="44" rx="8" class="box"/><rect x="257" y="87" width="26" height="26" class="ln" stroke-width="2"/><text x="270" y="105" text-anchor="middle" font-size="14">6</text></g>' +
+          '<g data-b="b7" aria-label="7: sağlıklı erkek"><rect x="148" y="148" width="44" height="44" rx="8" class="box"/><rect x="157" y="157" width="26" height="26" class="ln" stroke-width="2"/><text x="170" y="175" text-anchor="middle" font-size="14">7</text></g>' +
+          '<g data-b="b8" aria-label="8: hasta kadın"><rect x="248" y="148" width="44" height="44" rx="8" class="box"/><circle cx="270" cy="170" r="13" fill="#ef4444"/><text x="270" y="175" text-anchor="middle" font-size="14" fill="#fff">8</text></g></svg>',
+        dogru: ['b1', 'b2', 'b6', 'b7'],
+        hint: 'Önce hastalara aa yaz. Her çocuk anne ve babasından birer alel alır, her ebeveyn de çocuğuna birini verir. Sağlıklı bireyleri bu iki yönden düşün.',
+        hintV: 'Önce hastalara küçük a küçük a yaz. Her çocuk anne ve babasından birer alel alır, her ebeveyn de çocuğuna birini verir. Sağlıklı bireyleri bu iki yönden düşün.',
+        why: '1 ve 2 hasta kızları 3’e birer a vermiş; 6 da hasta kızı 8’e a vermiş. 7, hasta annesi 3’ten kesin a almış. 4 ise AA da olabilir Aa da. 3 ve 8 aa’dır, taşıyıcı değil, hastadır.',
+        whyV: 'Bir ve iki numara, hasta kızları üçe birer küçük a vermiş; altı numara da hasta kızı sekize küçük a vermiş. Yedi numara, hasta annesinden kesin küçük a almış. Dört numara ise saf da olabilir taşıyıcı da. Üç ve sekiz numara taşıyıcı değil, hasta.' } },
+    { t: 'Akraba evliliği neden riskli?',
+      base: '<svg class="an-svg" viewBox="0 0 340 240" role="img" aria-label="Taşıyıcı ortak atadan iki kardeşe, onlardan kuzenlere geçen çekinik gen; kuzenlerin evliliğinden hasta çocuk">' +
+        '<path d="M148 28 L192 28" class="ln" stroke-width="2"/>' +
+        '<rect x="122" y="15" width="26" height="26" class="box"/><rect x="122" y="15" width="13" height="26" fill="#ef4444"/>' +
+        '<circle cx="205" cy="28" r="13" class="box"/><text x="118" y="33" font-size="12" text-anchor="end" class="acc">Aa</text>' +
+        '<text x="170" y="12" font-size="11" text-anchor="middle" class="mut rv k1">ortak ata (taşıyıcı)</text>' +
+        '<path d="M170 28 L170 58 M110 58 L230 58 M110 58 L110 80 M230 58 L230 80 M58 93 L97 93 M243 93 L282 93" class="ln dr k2" stroke-width="2"/>' +
+        '<g class="rv k2"><circle cx="45" cy="93" r="13" class="box"/><rect x="97" y="80" width="26" height="26" class="box"/><rect x="97" y="80" width="13" height="26" fill="#ef4444"/>' +
+        '<circle cx="230" cy="93" r="13" class="box"/><path d="M230 80 A13 13 0 0 0 230 106 Z" fill="#ef4444"/><rect x="282" y="80" width="26" height="26" class="box"/>' +
+        '<text x="110" y="120" font-size="12" text-anchor="middle" class="acc">Aa</text><text x="230" y="120" font-size="12" text-anchor="middle" class="acc">Aa</text><text x="170" y="98" font-size="11" text-anchor="middle" class="mut">kardeşler</text></g>' +
+        '<path d="M77 93 L77 128 L135 128 L135 145 M262 93 L262 128 L205 128 L205 145" class="ln dr k3" stroke-width="2"/>' +
+        '<g class="rv k3"><rect x="122" y="145" width="26" height="26" class="box"/><rect x="122" y="145" width="13" height="26" fill="#ef4444"/>' +
+        '<circle cx="205" cy="158" r="13" class="box"/><path d="M205 145 A13 13 0 0 0 205 171 Z" fill="#ef4444"/>' +
+        '<text x="117" y="163" font-size="12" text-anchor="end" class="acc">Aa</text><text x="223" y="163" font-size="12" class="acc">Aa</text><text x="170" y="146" font-size="11" text-anchor="middle" class="mut">kuzenler</text></g>' +
+        '<path d="M148 158 L192 158 M170 158 L170 205" class="ln dr k4" stroke-width="2"/>' +
+        '<g class="rv k4"><circle cx="170" cy="218" r="13" fill="#ef4444"/><text x="188" y="223" font-size="12" class="acc">aa</text><text x="196" y="236" font-size="11" class="mut">olasılık ¼</text></g></svg>',
+      steps: [
+        { s: 'Akraba evliliğine bir soy ağacıyla yakından bakalım. Yarı boyalı simge taşıyıcıyı gösterir: kişi sağlıklıdır ama çekinik hastalık alelini taşır.', on: '.k1' },
+        { s: 'Ortak atadaki a aleli çocuklarına geçebilir. Bu ailede iki kardeşe de geçmiş; ikisi de sağlıklı görünen taşıyıcılar.', v: 'Ortak atadaki küçük a aleli çocuklarına geçebilir. Bu ailede iki kardeşe de geçmiş; ikisi de sağlıklı görünen taşıyıcılar.', on: '.k2', w: 600 },
+        { s: 'Kardeşlerin çocukları birbirinin kuzenidir. Aynı atadan geldikleri için ikisinin de aynı a alelini taşıması şaşırtıcı değildir.', v: 'Kardeşlerin çocukları birbirinin kuzenidir. Aynı atadan geldikleri için ikisinin de aynı küçük a alelini taşıması şaşırtıcı değildir.', on: '.k3', w: 600 },
+        { s: 'Bu iki kuzen evlenirse iki taşıyıcı evlenmiş olur. Her çocuklarının hasta olma olasılığı dörtte birdir.', on: '.k4', w: 600,
+          h: '<div class="an-ex"><div class="an-l">Aa × Aa → AA · Aa · Aa · aa</div><div class="an-l">sağlam {{1|4}} · taşıyıcı {{2|4}} · <b>hasta {{1|4}}</b></div></div>' },
+        { s: 'Akraba olmayan iki kişinin aynı nadir alel için taşıyıcı olması çok daha düşük bir olasılıktır. Riskin artması buradan gelir.' },
+        { s: 'Burada çok dikkat et: akraba evliliği yeni bir gen ya da mutasyon oluşturmaz. Var olan aynı çekinik alellerin çocukta buluşma olasılığını artırır.',
+          h: '<div class="an-trap"><span class="an-bad-t">Akraba evliliği mutasyona yol açar. · Her çocuk hasta doğar.</span><br><span class="an-ok-t">Genler değişmez; yalnızca aynı çekinik alellerin bir araya gelme olasılığı artar. Evlilik öncesi genetik tarama riski önceden gösterir.</span></div>' }
+      ] },
+
+    { t: 'Doğru mu, yanlış mı: aile ve kalıtım',
+      steps: [{ s: 'Soy ağacı ve akraba evliliği tuzaklarını tarayalım. Her ifadeye doğru ya da yanlış de.' }],
+      ia: { tip: 'dogruyanlis', q: '<p>Çekinik bir hastalık için her ifadeye karar ver.</p>',
+        ifadeler: [
+          { m: 'Sağlıklı bir anne-babanın hasta çocuğu olduysa anne de baba da taşıyıcıdır.', d: true, a: 'Hasta çocuk aa; a’lardan biri anneden, biri babadan gelir.' },
+          { m: 'Hasta bir annenin sağlıklı oğlu taşıyıcı olabilir de olmayabilir de.', d: false, a: 'Annesinden kesin a almıştır; kesinlikle Aa’dır.' },
+          { m: 'İki taşıyıcının ilk çocuğu hasta doğduysa ikinci çocuk sağlıklı doğar.', d: false, a: 'Her doğum bağımsızdır; olasılık yine {{1|4}}.' },
+          { m: 'Kuzenlerin aynı çekinik aleli taşıma olasılığı, akraba olmayan iki kişininkinden yüksektir.', d: true, a: 'Ortak atadan aynı aleli almış olabilirler.' },
+          { m: 'Akraba evliliği çocukta yeni çekinik genler oluşturur.', d: false, a: 'Yeni gen oluşmaz; var olan aleller bir araya gelir.' }],
+        hint: 'Her çocuk her ebeveynden bir alel alır ve her doğum öncekinden bağımsızdır. Akraba evliliği genleri mi değiştirir, olasılığı mı?',
+        why: 'Hasta çocuğun iki a’sı anne ve babadan gelir; hasta annenin her çocuğu a alır. Olasılık her doğumda yeniden {{1|4}}’tür. Akraba evliliği gen üretmez, aynı alellerin buluşma olasılığını artırır.',
+        whyV: 'Hasta çocuğun iki küçük a aleli anne ve babadan gelir; hasta annenin her çocuğu bir küçük a alır. Olasılık her doğumda yeniden dörtte birdir. Akraba evliliği gen üretmez, aynı alellerin buluşma olasılığını artırır.' } },
 
     { t: 'Mutasyon mu, modifikasyon mu?',
       base: '<table class="an-tbl"><tr><th></th><th>Mutasyon</th><th>Modifikasyon</th></tr>' +

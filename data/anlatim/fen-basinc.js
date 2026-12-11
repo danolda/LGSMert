@@ -10,6 +10,7 @@
     'Sıvı basıncı derinliğe ve sıvının yoğunluğuna bağlıdır; kabın şekline, genişliğine, ölçerin yönüne bağlı değildir. Derinlik sıvının açık yüzeyinden aşağı ölçülür.',
     'Sıvı miktarı tek başına basıncı belirlemez; ancak derinlik değişirse basınç değişir.',
     'Açık hava basıncı havanın ağırlığından doğar, yükseldikçe azalır (Torricelli: deniz seviyesinde 76 cm cıva). Pipet, vantuz, şırıngada sıvıyı açık hava basıncı iter, “çeken” bir kuvvet yoktur.',
+    'Açık hava basıncı azaldıkça su daha düşük sıcaklıkta kaynar (yaylada yemek geç pişer); düdüklü tencerede basınç artar, su 100 dereceden yüksek sıcaklıkta kaynar. Dağda kapatılıp aşağı indirilen şişe büzülür.',
     'Pascal: kapalı kaptaki sıvıya uygulanan basınç her yöne aynen iletilir. Hidrolik sistemde büyüyen kuvvettir, iki pistondaki basınç eşittir.'
   ],
   scenes: [
@@ -227,6 +228,42 @@
           h: '<div class="an-trap"><span class="an-bad-t">Pipet sıvıyı çeker. · İçerideki hava yumurtayı çekti.</span><br><span class="an-ok-t">Çeken bir kuvvet yok: dışarıdaki açık hava basıncı iter.</span></div>' }
       ] },
 
+    { t: 'Yükseldikçe: basınç ve kaynama',
+      base: '<svg class="an-svg" viewBox="0 0 340 218" role="img" aria-label="Dağda yükseldikçe açık hava basıncı azalır: cıva 76, 60 ve 46 santimetre; su 100, yaklaşık 93 ve 87 derecede kaynar">' +
+        '<polygon points="10,185 110,40 200,185" fill="#94a3b8" fill-opacity=".35"/><line x1="5" y1="185" x2="335" y2="185" class="ln" stroke-width="2"/>' +
+        '<g class="mut"><circle cx="30" cy="172" r="2"/><circle cx="48" cy="166" r="2"/><circle cx="66" cy="174" r="2"/><circle cx="84" cy="164" r="2"/><circle cx="102" cy="172" r="2"/><circle cx="120" cy="166" r="2"/><circle cx="140" cy="174" r="2"/><circle cx="160" cy="166" r="2"/><circle cx="178" cy="174" r="2"/>' +
+        '<circle cx="62" cy="130" r="2"/><circle cx="92" cy="122" r="2"/><circle cx="124" cy="132" r="2"/><circle cx="150" cy="124" r="2"/><circle cx="96" cy="78" r="2"/><circle cx="128" cy="86" r="2"/><circle cx="110" cy="22" r="2"/></g>' +
+        '<g class="rv m1"><circle cx="110" cy="40" r="4" class="acc"/><text x="122" y="44" font-size="11">≈ 4000 m</text><circle cx="165" cy="128" r="4" class="acc"/><text x="173" y="126" font-size="11">≈ 2000 m</text><text x="203" y="180" font-size="11">deniz</text></g>' +
+        '<text x="285" y="30" font-size="11" text-anchor="middle" class="mut">barometre</text>' +
+        '<rect x="243" y="40" width="14" height="145" class="ln" stroke-width="1.5"/><rect x="278" y="40" width="14" height="145" class="ln" stroke-width="1.5"/><rect x="313" y="40" width="14" height="145" class="ln" stroke-width="1.5"/>' +
+        '<g class="rv m2"><rect x="245" y="63" width="10" height="122" fill="#94a3b8"/><rect x="280" y="89" width="10" height="96" fill="#94a3b8"/><rect x="315" y="111" width="10" height="74" fill="#94a3b8"/>' +
+        '<text x="250" y="198" font-size="11" text-anchor="middle">76 cm</text><text x="285" y="198" font-size="11" text-anchor="middle">60 cm</text><text x="320" y="198" font-size="11" text-anchor="middle">46 cm</text></g>' +
+        '<g class="rv m3" font-size="11" font-weight="700"><text x="250" y="214" text-anchor="middle" class="acc">100 °C</text><text x="285" y="214" text-anchor="middle" class="acc">≈ 93 °C</text><text x="320" y="214" text-anchor="middle" class="acc">≈ 87 °C</text><text x="228" y="214" text-anchor="end" class="mut">su kaynar</text></g></svg>',
+      steps: [
+        { s: 'Açık hava basıncını bir dağda inceleyelim. Yukarı çıktıkça üstümüzde kalan hava tabakası incelir ve seyrekleşir; açık hava basıncı azalır.', on: '.m1' },
+        { s: 'Barometre bunu gösterir. Deniz kıyısında cıva 76 santimetre yükselir; yaklaşık 2000 metrede 60, 4000 metrede 46 santimetre civarındadır.',
+          v: 'Barometre bunu gösterir. Deniz kıyısında cıva yetmiş altı santimetre yükselir; yaklaşık iki bin metrede altmış, dört bin metrede kırk altı santimetre civarındadır.', on: '.m2', w: 600 },
+        { s: 'Açık hava basıncı suyun kaynama sıcaklığını da belirler. Basınç azaldıkça su daha düşük sıcaklıkta kaynar.', on: '.m3' },
+        { s: 'Bu yüzden yüksek yaylalarda yemek geç pişer: su 100 derecenin altında kaynar ve kaynarken sıcaklığı daha fazla yükselmez.',
+          v: 'Bu yüzden yüksek yaylalarda yemek geç pişer: su yüz derecenin altında kaynar ve kaynarken sıcaklığı daha fazla yükselmez.',
+          h: '<div class="an-trap"><span class="an-bad-t">Dağda su çabuk kaynadığı için yemek çabuk pişer.</span><br><span class="an-ok-t">Su daha düşük sıcaklıkta kaynar; yemek daha geç pişer.</span></div>' },
+        { s: 'Düdüklü tencere bunun tersini yapar. Kapağı buharı içeride tutar, içerideki basınç artar ve su 100 dereceden daha yüksek sıcaklıkta kaynar.',
+          v: 'Düdüklü tencere bunun tersini yapar. Kapağı buharı içeride tutar, içerideki basınç artar ve su yüz dereceden daha yüksek sıcaklıkta kaynar.',
+          h: '<div class="an-rule">Basınç ↓ → kaynama sıcaklığı ↓ (dağ, yayla) &nbsp;·&nbsp; Basınç ↑ → kaynama sıcaklığı ↑ (düdüklü tencere)</div>' },
+        { s: 'Dış basıncın değişmesi gündelik hayatta da hissedilir: uçak yükselirken kulağımız tıkanır, ağzı kapalı pet şişe şişer. Peki tersi olursa?',
+          h: '<div class="an-ex"><div class="an-l"><b>Soru:</b> Dağın tepesinde ağzı sıkıca kapatılan boş pet şişe aşağı indiriliyor. Şişeye ne olur?</div>' +
+            '<div class="an-l rv x1">Aşağıda açık hava basıncı tepedekinden büyüktür.</div><div class="an-l rv x1">İçerideki hava tepedeki gibi kaldı; dışarıdan bastıran hava arttı.</div><div class="an-l rv x2"><b>Şişe içe doğru büzülür.</b></div></div>' },
+        { s: 'Aşağıda dışarıdaki hava daha çok bastırır. İçeride değişen bir şey yok, dışarıdaki basınç arttı.', on: '.x1' },
+        { s: 'Sonuç: şişe içe doğru büzülür. Pipet, vantuz ve şırıngada olduğu gibi burada da işi yapan dışarıdaki havanın itmesidir.', on: '.x2' }
+      ] },
+
+    { t: 'Sırala: su nerede daha sıcakken kaynar?',
+      steps: [{ s: 'Bilgiyi kullanma zamanı. Beş tencerede su kaynatılıyor. Kaynama sıcaklığına göre büyükten küçüğe sırala.' }],
+      ia: { tip: 'sirala', q: '<p>Suyun <b>kaynama sıcaklığına</b> göre büyükten küçüğe sırala. (cıva: o yerde Torricelli deneyinde cıvanın yüksekliği)</p>', ust: 'en yüksek sıcaklık', alt: 'en düşük sıcaklık',
+        ogeler: ['Düdüklü tencere · deniz kıyısı', 'Açık tencere · deniz kıyısı', 'Açık tencere · cıva 66 cm', 'Açık tencere · cıva 54 cm', 'Açık tencere · cıva 42 cm'],
+        hint: 'Kısa cıva sütunu büyük basıncı mı, küçük basıncı mı gösterir? Düdüklü tencerenin içindeki basınç açık havadan büyük mü, küçük mü?',
+        why: 'Basınç büyüdükçe su daha yüksek sıcaklıkta kaynar. Düdüklü tencerede basınç açık havadan da büyüktür. Cıva sütunu kısaldıkça basınç azalır; 42 cm en yüksek yeri ve en düşük kaynama sıcaklığını gösterir.',
+        whyV: 'Basınç büyüdükçe su daha yüksek sıcaklıkta kaynar. Düdüklü tencerede basınç açık havadan da büyüktür. Cıva sütunu kısaldıkça basınç azalır; kırk iki santimetre en yüksek yeri ve en düşük kaynama sıcaklığını gösterir.' } },
     { t: 'Pascal prensibi',
       base: '<svg class="an-svg" viewBox="0 0 340 185" role="img" aria-label="Hidrolik sistem: küçük pistona uygulanan basınç büyük pistona aynen iletilir">' +
         '<rect x="40" y="70" width="30" height="80" fill="#3b82f6" fill-opacity=".3"/><rect x="210" y="92" width="90" height="58" fill="#3b82f6" fill-opacity=".3"/><rect x="40" y="150" width="260" height="20" fill="#3b82f6" fill-opacity=".3"/>' +
@@ -245,6 +282,32 @@
           h: '<table class="an-tbl"><tr><th>Hâl</th><th>Neyi iletir?</th><th>Basınç neye bağlı?</th></tr><tr><td>Katı</td><td>kuvveti</td><td>ağırlık, temas alanı</td></tr><tr><td>Sıvı</td><td>basıncı her yöne</td><td>derinlik, yoğunluk</td></tr><tr><td>Gaz</td><td>her yüzeye basınç</td><td>açık hava basıncı örnekleri</td></tr></table>' }
       ] },
 
+    { t: 'Pascal topu ve su cenderesi',
+      base: '<svg class="an-svg" viewBox="0 0 340 152" role="img" aria-label="Pascal topu: şırınganın pistonu itilince su kürenin bütün deliklerinden eşit fışkırır">' +
+        '<line x1="14" y1="75" x2="62" y2="75" class="ln" stroke-width="4"/><line x1="14" y1="63" x2="14" y2="87" class="ln" stroke-width="4"/>' +
+        '<rect x="40" y="62" width="112" height="26" class="box"/><rect x="70" y="64" width="82" height="22" fill="#3b82f6" fill-opacity=".3"/><rect x="62" y="62" width="8" height="26" fill="#94a3b8"/>' +
+        '<rect x="150" y="70" width="24" height="10" fill="#3b82f6" fill-opacity=".3"/>' +
+        '<circle cx="210" cy="75" r="40" class="box"/><circle cx="210" cy="75" r="38" fill="#3b82f6" fill-opacity=".3"/>' +
+        '<g class="mut"><circle cx="250" cy="75" r="3"/><circle cx="238.3" cy="46.7" r="3"/><circle cx="210" cy="35" r="3"/><circle cx="181.7" cy="46.7" r="3"/><circle cx="238.3" cy="103.3" r="3"/><circle cx="210" cy="115" r="3"/><circle cx="181.7" cy="103.3" r="3"/></g>' +
+        '<g class="rv j1"><line x1="2" y1="40" x2="40" y2="40" class="st"/><path d="M32 33 L42 40 L32 47" class="st"/><text x="22" y="30" font-size="11" text-anchor="middle" class="acc">it</text></g>' +
+        '<path d="M253 75 L282 75 M240 45 L261 24 M210 32 L210 4 M180 45 L159 24 M240 105 L261 126 M210 118 L210 146 M180 105 L159 126" class="st dr j1" stroke-width="3"/>' +
+        '<text x="80" y="118" font-size="12" text-anchor="middle" class="mut">Pascal topu</text><text x="80" y="140" font-size="12" text-anchor="middle" class="acc rv j1">her delikten eşit</text></svg>',
+      steps: [
+        { s: 'Pascal prensibini gösteren basit bir düzenek: içi su dolu, delikli bir küreye bağlı şırınga. Buna Pascal topu da denir.' },
+        { s: 'Pistonu itince su yalnızca karşıdaki delikten değil, bütün deliklerden aynı şekilde fışkırır. Uygulanan basınç her yöne aynen iletildi.', on: '.j1', w: 800 },
+        { s: 'Su cenderesi de bu ilkeyle çalışır: küçük pistona uygulanan küçük kuvvet, büyük pistonda pamuk balyasını sıkıştıracak kadar büyük kuvvet oluşturur.' },
+        { s: 'Hidrolik frende pedala basınca fren yağına basınç uygulanır. Borulardaki yağ bu basıncı dört tekerleğe de aynı büyüklükte iletir.',
+          h: '<table class="an-tbl"><tr><th>Uygulama</th><th>Ne olur?</th></tr><tr><td>Hidrolik fren</td><td>basınç dört tekerleğe eşit ulaşır</td></tr><tr><td>Su cenderesi</td><td>küçük kuvvetle büyük sıkıştırma</td></tr><tr><td>Kriko, berber koltuğu</td><td>ağır yük az kuvvetle kalkar</td></tr><tr><td>Kepçe, damperli kamyon</td><td>sıvı büyük pistonu iter</td></tr></table>' },
+        { s: 'Bir tuzak: kapalı, su dolu bir kabın kapağına kuvvet uygulanınca farklı derinlikteki tıpaların hepsi fırlar. Bunu derinlik değil, Pascal prensibi açıklar.',
+          h: '<div class="an-trap"><span class="an-bad-t">Tıpalar fırladı, çünkü sıvı basıncı derinlikle artar.</span><br><span class="an-ok-t">Kapağa uygulanan basınç sıvı tarafından her yöne aynen iletildi (Pascal).</span></div>' }
+      ] },
+
+    { t: 'Ele: Pascal ile çalışmayanlar',
+      steps: [{ s: 'Her örneğin arkasında başka bir ilke olabilir. Kapalı kaptaki sıvının basıncı iletmesiyle çalışmayanları ele.' }],
+      ia: { tip: 'eleme', q: '<p>Kapalı kaptaki sıvının basıncı iletmesiyle (<b>Pascal prensibi</b>) <b>çalışmayanları</b> ele.</p>',
+        ogeler: ['Su cenderesi', 'Vantuz', 'Hidrolik kriko', 'Dalgıç kıyafeti', 'Berber koltuğu', 'Şırıngaya ilaç çekmek', 'İş makinesi kepçesi', 'Kar ayakkabısı'], ele: [1, 3, 5, 7],
+        hint: 'Her örnekte işi kim yapıyor: kapalı kapta itilen sıvı mı, dışarıdaki hava mı, derinlik mi, yoksa bir katının yüzey alanı mı?',
+        why: 'Cendere, kriko, berber koltuğu ve kepçede kapalı kaptaki sıvı basıncı iletir. Vantuz ve şırıngaya ilaç çekmek açık hava basıncıyla, dalgıç kıyafeti derinlikle, kar ayakkabısı geniş alanla ilgilidir.' } },
     { t: 'Eşleştir: hangi ilke çalışıyor?',
       steps: [{ s: 'Toparlama zamanı. Her örneği, arkasındaki basınç ilkesiyle eşleştir.' }],
       ia: { tip: 'eslestir', q: '<p>Her örneği arkasındaki ilkeyle eşleştir.</p>', solBaslik: 'Örnek', sagBaslik: 'İlke',

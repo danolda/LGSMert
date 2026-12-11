@@ -5,6 +5,7 @@
   ozet: [
     'a = b · c ise b ve c, a’nın çarpanı; a da b’nin ve c’nin katıdır. Çarpanlar sınırlı, katlar sonsuzdur.',
     'Yalnızca tam kare sayıların çarpan sayısı tektir (36’nın 9 çarpanı var).',
+    'Bölünebilme: 2, 5, 10 → son rakam; 4 → son iki basamak; 3, 9 → rakamlar toplamı; 6 → hem 2’ye hem 3’e. Rakam bulurken önce son basamağı belirleyen kurala bak.',
     'Asal sayı: tam 2 pozitif çarpanı olan sayı. 1 asal değil, 2 tek çift asal. 51 = 3 · 17 ve 91 = 7 · 13 asal değildir.',
     'Asal çarpanlara ayırma tek biçimlidir: 360 = 2<sup>3</sup> · 3<sup>2</sup> · 5. Çarpan sayısı: üslere 1 ekle, çarp → 4 · 3 · 2 = 24.',
     'EBOB: ortak asal çarpanların en küçük üslüleri. EKOK: bütün asal çarpanların en büyük üslüleri.',
@@ -49,6 +50,50 @@
     { t: 'Dokun: çarpan sayısı tek olanlar',
       steps: [{ s: 'Çarpanları çift çift yazdığını düşün. Çarpan sayısı tek olan sayıları bul ve hepsine dokun.' }],
       ia: { tip: 'gorselsec', q: '<p>Pozitif çarpan sayısı <b>tek</b> olan sayıların hepsine dokun, sonra Kontrol et’e bas.</p>', svg: '<svg class="an-svg" viewBox="0 0 340 102" role="img" aria-label="12, 16, 18, 25, 32, 49, 50 ve 100 sayıları"><g data-b="a" aria-label="12"><rect x="8" y="6" width="75" height="40" rx="9" class="box"/><text x="46" y="32" text-anchor="middle" font-size="17">12</text></g><g data-b="b" aria-label="16"><rect x="91" y="6" width="75" height="40" rx="9" class="box"/><text x="128" y="32" text-anchor="middle" font-size="17">16</text></g><g data-b="c" aria-label="18"><rect x="174" y="6" width="75" height="40" rx="9" class="box"/><text x="212" y="32" text-anchor="middle" font-size="17">18</text></g><g data-b="d" aria-label="25"><rect x="257" y="6" width="75" height="40" rx="9" class="box"/><text x="294" y="32" text-anchor="middle" font-size="17">25</text></g><g data-b="e" aria-label="32"><rect x="8" y="54" width="75" height="40" rx="9" class="box"/><text x="46" y="80" text-anchor="middle" font-size="17">32</text></g><g data-b="f" aria-label="49"><rect x="91" y="54" width="75" height="40" rx="9" class="box"/><text x="128" y="80" text-anchor="middle" font-size="17">49</text></g><g data-b="g" aria-label="50"><rect x="174" y="54" width="75" height="40" rx="9" class="box"/><text x="212" y="80" text-anchor="middle" font-size="17">50</text></g><g data-b="h" aria-label="100"><rect x="257" y="54" width="75" height="40" rx="9" class="box"/><text x="294" y="80" text-anchor="middle" font-size="17">100</text></g></svg>', dogru: ['b', 'd', 'f', 'h'], hint: 'Çarpanları çift çift yaz. Bir çiftin iki sayısı aynı çıkıyorsa, yani sayı tam kareyse, o sayı eşsiz kalır.', why: '16, 25, 49 ve 100 tam kare: 4 · 4, 5 · 5, 7 · 7, 10 · 10. Ortadaki çarpan eşsiz kalır, çarpan sayısı tek olur. 32 ile 50 tam kare değil, ikisinin de 6 çarpanı var.', whyV: '16, 25, 49 ve 100 tam karedir: 4 çarpı 4, 5 çarpı 5, 7 çarpı 7, 10 çarpı 10. Ortadaki çarpan eşsiz kalır, bu yüzden çarpan sayısı tek olur. 32 ile 50 tam kare değil; ikisinin de 6 çarpanı var.' } },
+
+    { t: 'Bölünebilme kuralları',
+      base: '<svg class="an-svg" viewBox="0 0 340 190" role="img" aria-label="7524 sayısının 2, 3, 4, 5, 6, 9 ve 10 ile bölünebilmesi">' +
+        '<text x="95" y="58" font-size="40" text-anchor="middle" font-weight="700">7</text><text x="145" y="58" font-size="40" text-anchor="middle" font-weight="700">5</text>' +
+        '<text x="195" y="58" font-size="40" text-anchor="middle" font-weight="700">2</text><text x="245" y="58" font-size="40" text-anchor="middle" font-weight="700">4</text>' +
+        '<ellipse cx="245" cy="45" rx="21" ry="27" class="st dr g1"/>' +
+        '<rect x="170" y="12" width="100" height="58" rx="12" class="st2 dr g2"/>' +
+        '<path class="st dr g3" d="M80 76H260"/>' +
+        '<text x="170" y="100" font-size="14" text-anchor="middle" class="rv g1">Son rakam 4 → 2’ye ✓ · 5’e ✗ · 10’a ✗</text>' +
+        '<text x="170" y="125" font-size="14" text-anchor="middle" class="rv g2">Son iki basamak 24 → 4’e ✓</text>' +
+        '<text x="170" y="150" font-size="14" text-anchor="middle" class="rv g3">7 + 5 + 2 + 4 = 18 → 3’e ✓ · 9’a ✓</text>' +
+        '<text x="170" y="176" font-size="15" text-anchor="middle" font-weight="700" class="acc rv g4">2’ye ve 3’e bölünüyor → 6’ya ✓</text></svg>',
+      steps: [
+        { s: 'Bir sayıyı bölmeden “kalansız bölünür mü?” diye anlamanın kısa yolları var. 7524 sayısıyla deneyelim.', v: 'Bir sayıyı bölmeden, kalansız bölünür mü diye anlamanın kısa yolları var. Yedi bin beş yüz yirmi dört sayısıyla deneyelim.' },
+        { s: '2, 5 ve 10 için yalnızca birler basamağına bakılır. Son rakam 4: sayı 2’ye bölünür, 5’e ve 10’a bölünmez.', v: 'İki, beş ve on için yalnızca birler basamağına bakılır. Son rakam dört: sayı ikiye bölünür, beşe ve on sayısına bölünmez.', on: '.g1' },
+        { s: '4 için son iki basamağa bak: 24, 4’ün katı. O hâlde 7524 de 4’e bölünür.', v: 'Dört için son iki basamağa bak: yirmi dört, dördün katı. O hâlde yedi bin beş yüz yirmi dört de dörde bölünür.', on: '.g2' },
+        { s: '3 ve 9 için rakamları topla: 7 + 5 + 2 + 4 = 18. 18 hem 3’ün hem 9’un katı.', v: 'Üç ve dokuz için rakamları topla: yedi artı beş artı iki artı dört, on sekiz. On sekiz, hem üçün hem dokuzun katı.', on: '.g3' },
+        { s: '6 için iki şart birden gerekir: hem 2’ye hem 3’e bölünmeli. İkisi de tuttu, 7524 6’ya da bölünür.', v: 'Altı için iki şart birden gerekir: hem ikiye hem üçe bölünmeli. İkisi de tuttu; yedi bin beş yüz yirmi dört, altıya da bölünür.', on: '.g4', mk: '.g4' },
+        { s: 'Kuralların hepsi bu tabloda. Karıştırılan ikisi: 4’te son iki basamak, 9’da rakamlar toplamı.', v: 'Kuralların hepsi bu tabloda. Karıştırılan ikisi: dörtte son iki basamak, dokuzda rakamlar toplamı.',
+          h: '<table class="an-tbl"><tr><th>Bölen</th><th>Neye bakılır?</th></tr><tr><td>2 · 5 · 10</td><td>birler basamağı (2: çift · 5: 0 ya da 5 · 10: 0)</td></tr><tr><td>4</td><td>son iki basamak 4’ün katı</td></tr><tr><td>3 · 9</td><td>rakamlar toplamı 3’ün · 9’un katı</td></tr><tr><td>6</td><td>hem 2’ye hem 3’e bölünür</td></tr></table>' },
+        { s: 'Tuzak: 1035’in rakamları toplamı 9, yani 3’e bölünür; ama sayı tek olduğu için 6’ya bölünmez.', v: 'Tuzak: bin otuz beşin rakamları toplamı dokuz, yani üçe bölünür; ama sayı tek olduğu için altıya bölünmez.',
+          h: '<div class="an-trap">6 için tek şart yetmez: 1035 → 3’e ✓, 2’ye ✗ → 6’ya <b>✗</b>. 9’a bölünen sayı 3’e de bölünür, tersi her zaman doğru değil (12).</div>' }
+      ] },
+
+    { t: 'Çözümlü örnek: rakamı bul',
+      steps: [
+        { s: 'LGS tipi soru: Dört basamaklı 4a5b sayısı 5 ile ve 9 ile kalansız bölünüyor. Bu koşula uyan kaç farklı sayı vardır?', v: 'LGS tipi soru: Dört basamaklı dört a beş b sayısı, beş ile ve dokuz ile kalansız bölünüyor. Bu koşula uyan kaç farklı sayı vardır?',
+          h: '<div class="an-ex"><span class="an-l"><b>4a5b</b> · 5’e ve 9’a bölünüyor</span><span class="an-l rv p1">5 → b = 0 ya da b = 5</span><span class="an-l rv p2">b = 0: 4 + a + 5 + 0 = 9 + a → a = 0 ya da a = 9</span><span class="an-l rv p3">b = 5: 4 + a + 5 + 5 = 14 + a → a = 4</span><span class="an-l rv p4">4050 · 4950 · 4455 → <b>3 sayı</b></span></div>' },
+        { s: 'Önce son basamağı belirleyen kurala bak. 5’e bölünmesi için b ya 0 ya 5 olmalı.', v: 'Önce son basamağı belirleyen kurala bak. Beşe bölünmesi için b, ya sıfır ya beş olmalı.', on: '.p1' },
+        { s: 'b = 0 ise rakamlar toplamı 9 + a. Bunun 9’un katı olması için a = 0 ya da a = 9.', v: 'b sıfır ise, rakamlar toplamı dokuz artı a. Bunun dokuzun katı olması için a, sıfır ya da dokuz.', on: '.p2' },
+        { s: 'b = 5 ise toplam 14 + a. 18 için a = 4. 27 için a = 13 gerekirdi, ama a bir rakam.', v: 'b beş ise toplam, on dört artı a. On sekiz için a dört. Yirmi yedi için a on üç gerekirdi, ama a bir rakam.', on: '.p3' },
+        { s: 'Sayılar 4050, 4950 ve 4455: tam 3 tane. a = 0 olabilir, çünkü a baştaki rakam değil.', v: 'Sayılar dört bin elli, dört bin dokuz yüz elli ve dört bin dört yüz elli beş: tam üç tane. a sıfır olabilir, çünkü a baştaki rakam değil.', on: '.p4', mk: '.p4' },
+        { s: 'a = 0’ı atlayan ya da b = 5 durumunu hiç denemeyen 2 bulur. Her durumu ayrı ayrı yaz.', v: 'a sıfırı atlayan, ya da b beş durumunu hiç denemeyen, iki bulur. Her durumu ayrı ayrı yaz.',
+          h: '<div class="an-tip">Rakam bulma sırası: önce <b>son basamağı</b> belirleyen kural (2, 5, 10, 4), sonra <b>rakamlar toplamı</b> (3, 9). Rakamlar 0’dan 9’a kadardır.</div>' }
+      ] },
+
+    { t: 'Ele: 6’ya bölünemeyenler',
+      steps: [{ s: 'Şimdi sıra sende. Sayı 6 ile bölünüyor. Kurallara göre olamayacak sayıların üstünü çiz.', v: 'Şimdi sıra sende. Sayı altı ile bölünüyor. Kurallara göre olamayacak sayıların üstünü çiz.' }],
+      ia: { tip: 'eleme', q: '<p>Dört basamaklı <b>4a5b</b> sayısı <b>6 ile</b> kalansız bölünüyor. Bu sayı <b>olamayacak</b> olanları ele.</p>',
+        ogeler: ['4152', '4755', '4350', '4252', '4458', '4659', '4554'], ele: [1, 3, 5],
+        hint: '6’ya bölünmek için iki şart birden gerekir. Her kartta iki şartı ayrı ayrı denetle.',
+        hintV: 'Altıya bölünmek için iki şart birden gerekir. Her kartta iki şartı ayrı ayrı denetle.',
+        why: '4755 ile 4659’un rakamları toplamı 3’ün katı ama sayılar tek, 2’ye bölünmez. 4252 çift ama rakamları toplamı 13. Tek şarta bakmak en sık tuzaktır.',
+        whyV: 'Dört bin yedi yüz elli beş ile dört bin altı yüz elli dokuzun rakamları toplamı üçün katı, ama sayılar tek; ikiye bölünmez. Dört bin iki yüz elli iki çift, ama rakamları toplamı on üç. Tek şarta bakmak en sık tuzaktır.' } },
 
     { t: 'Asal sayılar',
       steps: [

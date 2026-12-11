@@ -1,5 +1,5 @@
 window.LGS = {
-  version: 129,
+  version: 130,
   xpMax: 809660,          // tüm sorular 4 kez doğru çözülünce toplanan EXP (100. seviye)
   examDate: '2027-06-13', // LGS 2027 resmi tarih: 13 Haziran 2027 Pazar (MEB, 30.10.2026) https://www.meb.gov.tr/lgs-kapsamindaki-merkezi-sinavin-tarihi-belli-oldu/haber/42348/tr
   topics: {},
@@ -50,9 +50,9 @@ window.LGS = {
       desc: '8. sınıf matematik müfredatının tüm üniteleri.',
       topics: [
         { id: 'mat-carpan', title: 'Çarpanlar ve Katlar', n: 316 },
-        { id: 'mat-uslu', title: 'Üslü İfadeler', n: 326 },
-        { id: 'mat-karekok', title: 'Kareköklü İfadeler', n: 349 },
-        { id: 'mat-veri', title: 'Veri Analizi', n: 181 },
+        { id: 'mat-uslu', title: 'Üslü İfadeler', n: 327 },
+        { id: 'mat-karekok', title: 'Kareköklü İfadeler', n: 350 },
+        { id: 'mat-veri', title: 'Veri Analizi', n: 179 },
         { id: 'mat-olasilik', title: 'Basit Olayların Olma Olasılığı', n: 193 },
         { id: 'mat-cebir', title: 'Cebirsel İfadeler ve Özdeşlikler', n: 209 },
         { id: 'mat-denklem', title: 'Doğrusal Denklemler', n: 202 },
