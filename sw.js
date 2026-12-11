@@ -2,7 +2,7 @@
    Anlatım sesleri (audio/…mp3?h=…) içerik özetli adreslerdir: istendikçe ayrı önbelleğe alınır, sonra önbellekten çalar
    (Safari'nin Range isteklerine 206 parça yanıtı verilir). Toplu ön yükleme yok.
    Ses önbelleği ders bazında LRU: en fazla ~1500 dosya / ~80 MB; aşılınca en uzun süredir açılmayan dersin tüm sesleri silinir. */
-var C = 'kisla-v134';
+var C = 'kisla-v135';
 var AU = 'kisla-ses-v1';
 var AUL = 'kisla-ses-lru';            // ders → { t: son kullanım, b: bayt } (JSON)
 var LIM_N = 1500, LIM_B = 80 * 1024 * 1024, AVG_B = 46000;
@@ -93,6 +93,6 @@ self.addEventListener('fetch', function (e) {
     if (res && res.ok) { var cp = res.clone(); caches.open(C).then(function (c) { c.put(r, cp); }); }
     return res;
   }).catch(function () {
-    return caches.match(r, { ignoreSearch: false }).then(function (m) { return m || caches.match(r, { ignoreSearch: true }) || caches.match('./index.html'); });
+    return caches.match(r, { ignoreSearch: false }).then(function (m) { return m || caches.match(r, { ignoreSearch: true }).then(function (m2) { return m2 || (r.mode === 'navigate' || r.destination === 'document' ? caches.match('./index.html', { ignoreSearch: true }) : undefined); }); });
   }));
 });

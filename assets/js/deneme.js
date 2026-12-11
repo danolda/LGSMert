@@ -21,7 +21,11 @@
     shuffle(Array.apply(null, Array(k)).map(function (_, j) { return j; })).slice(0, n - b * k).forEach(function (j) { out[j]++; });
     return out;
   }
-  function net(ok, bad) { return Math.round((ok - bad / 4) * 100) / 100; }
+  function net(ok, bad) { return Math.round((ok - bad / 3) * 100) / 100; } // LGS: 3 yanlış 1 doğruyu götürür
+  function fixNet(S) { // eski kayıtlar ÷4 ile hesaplanmıştı; neti her zaman doğru/yanlıştan yeniden hesapla
+    if (S && typeof S.ok === 'number') { S.net = net(S.ok, S.bad || 0); if (S.by) for (var k in S.by) if (S.by.hasOwnProperty(k) && S.by[k]) S.by[k].net = net(S.by[k].ok || 0, S.by[k].bad || 0); }
+    return S;
+  }
   function fnet(x) { return String(x).replace('.', ','); }
   function mmss(ms) { ms = Math.max(0, Math.round(ms / 1000)); var h = Math.floor(ms / 3600), m = Math.floor(ms % 3600 / 60), s = ms % 60; return (h ? h + ':' + ('0' + m).slice(-2) : m) + ':' + ('0' + s).slice(-2); }
   function dkSn(ms) { var s = Math.round(ms / 1000); return s < 60 ? s + ' sn' : Math.floor(s / 60) + ' dk ' + (s % 60 ? s % 60 + ' sn' : ''); }
@@ -32,7 +36,7 @@
     tids.forEach(function (tid) { var m = A.subjOf(tid); if (!m) { if (!--left) cb(); return; } A.loadTopic(m.s.id, tid, function () { if (!--left) cb(); }); });
   }
   function qOf(it) { var t = LGS.topics[it.tid]; if (!t) return null; return A.buildList(t).filter(function (q) { return q.key === it.key; })[0] || null; }
-  function hist() { return A.jget(HIST, []); }
+  function hist() { var h = A.jget(HIST, []); h.forEach(function (x) { fixNet(x.summary); }); return h; }
   /* Resmî deneme serileri (gerçek LGS düzeni, iki oturum): MEBİ Denemeleri 2025-26 ve MEB Örnek Soru Kitapçıkları 2025-26 ve 2024-25 (bk: kitapçık).
      Kayıtta cur.mebi / summary.mebi = { n, parts, v, s } (s yoksa 'mebi': eski kayıtlarla uyumlu) */
   var MS = { soz: { n: 'Sözel', min: 75, subs: ['tr', 'ink', 'din', 'ing'], q: 50 }, say: { n: 'Sayısal', min: 80, subs: ['mat', 'fen'], q: 40 } };
@@ -65,6 +69,7 @@
     app.innerHTML = '<div class="page-dn"><div class="dn-hero"><div class="dn-hero-ic">📝</div><h1>Deneme Sınavı</h1>' +
       '<p>Dersleri, konuları, soru sayısını ve süreyi sen seç. Sorular kolay, orta ve zor olarak dengeli dağıtılır. Sonuçlar sınav bitince açıklanır.</p>' +
       '<a class="btn dn-new" href="#/deneme/yeni">＋ Yeni Deneme Oluştur</a></div>' +
+      (window.LGSPlan ? '<div class="card dn-gun"><span class="dn-gun-ic">⚔️</span><span class="dn-gun-b"><b>Günün Denemesi</b><small>En zayıf alt konularından her gün yenilenen 25 soru: 5 ders × 5 soru. Doğru yaptığın alt konu güçlenir, yarın yerine başkası gelir.</small></span><button class="btn primary" id="dnGun">' + (cur && cur.gun ? 'Devam et' : 'Başla') + '</button></div>' : '') +
       (cur ? '<a class="card dn-resume" href="#/deneme/coz"><b>⏱ Yarım kalan denemen var</b><span>' + cur.items.length + ' soru · kalan süre ' + mmss(cur.end - Date.now()) + '</span><em>Devam et →</em></a>' : '') +
       '<h2 class="dn-h2">🏛️ MEBİ Denemeleri 2025-26</h2><p class="small dn-mb-note">MEB\'in 12 LGS denemesi, gerçek sınav düzeninde: Sözel oturum 50 soru / 75 dk, Sayısal oturum 40 soru / 80 dk. Bir oturumu ya da ikisini birden seç.</p>' +
       '<div class="dn-mb-g" id="dnMebi">' + mebiCards({}) + '</div>' +
@@ -73,13 +78,14 @@
       '<h2 class="dn-h2">📘 MEB Örnek Sorular 2024-25</h2><p class="small dn-mb-note">MEB\'in 2024-25 örnek soru kitapçıkları (Kasım, Şubat, Nisan), her biri 45 soru. Süreler gerçek LGS hızıyla orantılı: Sözel oturum 25 soru / 38 dk, Sayısal oturum 20 soru / 40 dk. Bir oturumu ya da ikisini birden seç.</p>' +
       '<div class="dn-mb-g" id="dnOrnek">' + mebiCards({}, 'ornek') + '</div>' +
       '<h2 class="dn-h2">Geçmiş Denemelerim</h2><div id="dnList"><p class="loading">Yükleniyor…</p></div></div>';
+    var gb = document.getElementById('dnGun'); if (gb) gb.addEventListener('click', function () { window.LGSPlan.startDaily(gb); });
     var loc = hist();
     draw(loc.map(function (h) { return { lid: h.lid, id: h.id, at: h.at, summary: h.summary }; }));
     cloud('deneme_list', { p_token: window.LGSCloud ? window.LGSCloud.token() : '' }, function (err, rows) {
       if (err || !Array.isArray(rows)) return;
       var seen = {}, all = [];
       loc.forEach(function (h) { if (h.id) seen[h.id] = 1; all.push({ lid: h.lid, id: h.id, at: h.at, summary: h.summary }); });
-      rows.forEach(function (r) { if (r.summary && r.summary.kind === 'yazili') return; if (!seen[r.id]) all.push({ id: r.id, at: new Date(r.at).getTime(), summary: r.summary }); });
+      rows.forEach(function (r) { if (r.summary && r.summary.kind === 'yazili') return; if (!seen[r.id]) all.push({ id: r.id, at: new Date(r.at).getTime(), summary: fixNet(r.summary) }); });
       all.sort(function (a, b) { return b.at - a.at; });
       if (location.hash.indexOf('#/deneme') === 0 && document.getElementById('dnList')) draw(all);
     });
@@ -94,7 +100,7 @@
         '<div class="dn-hlist">' + rows.map(function (r) {
           var s = r.summary || {}, p = s.n ? Math.max(0, Math.round(s.net * 100 / s.n)) : 0;
           return '<a class="dn-hi" href="#/deneme/r/' + encodeURIComponent(r.lid || r.id) + '">' + ringSvg(p, p >= 70 ? '#22c55e' : p >= 40 ? '#f59e0b' : '#f43f5e', 46) +
-            '<span class="dn-hi-m">' + (s.mebi ? '<em class="dn-hi-tt">' + esc(mebiTitle(s.mebi)) + '</em>' : '') + '<b>' + fnet(s.net) + ' net</b><small>' + (s.subs || []).map(function (x) { return '<i style="background:' + HEX[x] + '"></i>'; }).join('') +
+            '<span class="dn-hi-m">' + (s.mebi ? '<em class="dn-hi-tt">' + esc(mebiTitle(s.mebi)) + '</em>' : s.gun ? '<em class="dn-hi-tt">⚔️ Günün Denemesi</em>' : '') + '<b>' + fnet(s.net) + ' net</b><small>' + (s.subs || []).map(function (x) { return '<i style="background:' + HEX[x] + '"></i>'; }).join('') +
             ' ' + s.n + ' soru · ' + s.ok + 'D ' + s.bad + 'Y ' + s.empty + 'B</small><small>' + fdate(r.at) + '</small></span>' +
             (s.xp ? '<span class="dn-hi-xp">+' + A.nf(s.xp) + '<small>EXP</small></span>' : '') + '</a>';
         }).join('') + '</div>';
@@ -139,7 +145,7 @@
     if (!(n >= 1 && n <= SR.n)) { location.hash = '#/deneme'; return; }
     var pick = { soz: 1, say: 0 };
     var lead = SER[sk].bk ? 'MEB\'in ' + SR.may[n - 1] + ' LGS örnek soru kitapçığı (45 soru), resmî cevap anahtarıyla. Süreler gerçek LGS hızıyla orantılı.' : '2025-26 MEBİ LGS denemesi, resmî cevap anahtarıyla.';
-    app.innerHTML = '<div class="page-dn"><div class="dn-hero"><div class="dn-hero-ic">' + SR.icon + '</div><h1>' + esc(nm) + '</h1><p>' + lead + ' Çözerken doğru/yanlış gösterilmez; net = doğru − yanlış ÷ 4.</p></div>' +
+    app.innerHTML = '<div class="page-dn"><div class="dn-hero"><div class="dn-hero-ic">' + SR.icon + '</div><h1>' + esc(nm) + '</h1><p>' + lead + ' Çözerken doğru/yanlış gösterilmez; net = doğru − yanlış ÷ 3.</p></div>' +
       '<div class="card dn-kap" id="dnKap"></div>' +
       '<div class="dn-mb-pick" id="dnPick">' + ['soz', 'say'].map(function (k) {
         var m = M[k]; return '<button class="card dn-mb-o" data-k="' + k + '"><span class="dn-sw"><i></i></span><b>' + m.n + ' Oturum</b><small>' +
@@ -178,7 +184,7 @@
     cloud('deneme_list', { p_token: window.LGSCloud ? window.LGSCloud.token() : '' }, function (err, rows) {
       if (err || !Array.isArray(rows)) return;
       var seen = {}, all = loc.slice(); loc.forEach(function (h) { if (h.id) seen[h.id] = 1; });
-      rows.forEach(function (r) { if (!seen[r.id]) all.push({ id: r.id, summary: r.summary }); });
+      rows.forEach(function (r) { if (!seen[r.id]) all.push({ id: r.id, summary: fixNet(r.summary) }); });
       if (location.hash === '#/deneme/' + sk + '/' + n) cb(mebiBest(all, sk)[n]);
     });
   }
@@ -424,7 +430,9 @@
   function finalize(cur, qs, timeUp) {
     var items = cur.items.map(function (it, i) {
       var q = qs[i], c = cur.ans[i] || null;
-      return { tid: it.tid, key: it.key, sid: it.sid, lv: it.lv, c: c, a: q ? q.a : null, r: !c ? 'e' : q && c === q.a ? 'ok' : 'bad', t: Math.round(cur.tm[i] || 0) };
+      var o = { tid: it.tid, key: it.key, sid: it.sid, lv: it.lv, c: c, a: q ? q.a : null, r: !c ? 'e' : q && c === q.a ? 'ok' : 'bad', t: Math.round(cur.tm[i] || 0) };
+      if (it.ak) o.ak = it.ak;
+      return o;
     });
     // EXP (7 gün kuralı) ve istatistik — hatırlatıcıya eklenmez
     var xp = 0, cool = 0, before = null, after = null;
@@ -445,6 +453,7 @@
     for (var k in S.by) if (S.by.hasOwnProperty(k)) S.by[k].net = net(S.by[k].ok, S.by[k].bad);
     S.net = net(S.ok, S.bad);
     if (cur.mebi) { S.mebi = { n: cur.mebi.n, parts: cur.mebi.parts.slice(), v: SER[skOf(cur.mebi)].v }; if (cur.mebi.s) S.mebi.s = cur.mebi.s; }
+    if (cur.gun) { S.gun = cur.gun; if (window.LGSPlan) window.LGSPlan.dailyDone(cur.gun, items, S); }
     var rec = { lid: 'L' + Date.now(), id: null, at: Date.now(), summary: S, data: { items: items } };
     var h = hist(); h.unshift(rec); while (h.length > 40) h.pop(); A.jset(HIST, h);
     localStorage.removeItem(CUR);
@@ -453,7 +462,9 @@
       var h2 = hist(); h2.forEach(function (x) { if (x.lid === rec.lid) x.id = id; }); A.jset(HIST, h2);
     });
     location.hash = '#/deneme/r/' + rec.lid;
-    if (xp) setTimeout(function () { A.gainFx({ xp: xp, before: before, after: after }, null); }, 1400);
+    var fx = function () { if (xp) A.gainFx({ xp: xp, before: before, after: after }, null); };
+    if (cur.gun && window.LGSPlan) setTimeout(function () { window.LGSPlan.missionFx({ kick: 'GÜNÜN DENEMESİ', title: 'GÖREV TAMAMLANDI', sub: S.ok + ' doğru · ' + S.bad + ' yanlış · ' + fnet(S.net) + ' net', icon: '⚔️', xp: xp }, fx); }, 700);
+    else if (xp) setTimeout(fx, 1400);
   }
 
   /* ================= RAPOR ================= */
@@ -464,7 +475,7 @@
     app.innerHTML = '<p class="loading">Rapor yükleniyor…</p>';
     cloud('deneme_get', { p_token: window.LGSCloud ? window.LGSCloud.token() : '', p_id: id }, function (err, d) {
       if (err || !d || !d.data) { app.innerHTML = '<p class="empty">Bu deneme bulunamadı. <a href="#/deneme">Denemelere dön</a></p>'; return; }
-      render({ id: d.id, at: new Date(d.at).getTime(), summary: d.summary, data: d.data });
+      render({ id: d.id, at: new Date(d.at).getTime(), summary: fixNet(d.summary), data: d.data });
     });
   }
   function render(rec) {
@@ -474,7 +485,7 @@
     loadTopics(tids, function () {
       var p = S.n ? Math.max(0, Math.round(S.net * 100 / S.n)) : 0, rc = p >= 70 ? '#22c55e' : p >= 40 ? '#f59e0b' : '#f43f5e';
       var verdict = p >= 85 ? 'Muhteşem! Kışlanın yıldızısın.' : p >= 70 ? 'Çok iyi! Böyle devam.' : p >= 50 ? 'İyi gidiyorsun, yanlışlarına odaklan.' : p >= 30 ? 'Temelini güçlendir, konu özetlerine dön.' : 'Zorlu bir deneme oldu. Pes etmek yok!';
-      var html = '<div class="page-dn dn-rep">' + (S.mebi ? '<div class="dn-rep-tt">' + SER[skOf(S.mebi)].icon + ' ' + esc(mebiTitle(S.mebi)) + '</div>' : '') +
+      var html = '<div class="page-dn dn-rep">' + (S.mebi ? '<div class="dn-rep-tt">' + SER[skOf(S.mebi)].icon + ' ' + esc(mebiTitle(S.mebi)) + '</div>' : S.gun ? '<div class="dn-rep-tt">⚔️ Günün Denemesi</div>' : '') +
         '<div class="dn-score" style="--rc:' + rc + '"><div class="dn-score-ring">' + ringSvg(p, rc, 150, true) + '<div class="dn-score-c"><b>' + fnet(S.net) + '</b><small>NET</small></div></div>' +
         '<div class="dn-score-m"><div class="dn-verdict">' + verdict + '</div><div class="dn-kpis">' +
         kpi('✓', S.ok, 'Doğru', 'ok') + kpi('✗', S.bad, 'Yanlış', 'bad') + kpi('○', S.empty, 'Boş', 'e') + '</div>' +
@@ -483,7 +494,8 @@
         (S.xp ? 'Daha önce çözmediğin ya da 7 günden uzun süredir çözmediğin doğrular için kazandın.' : 'Bu denemeden EXP kazanılmadı.') +
         (S.cool ? ' ' + S.cool + ' doğru soruyu son 7 gün içinde çözdüğün için EXP vermedi.' : '') + '</span></div>' +
         (S.mebi ? '<div class="dn-subs dn-mb-pn">' + S.mebi.parts.map(function (k) { var v = partNet(S, k); var SR = SER[skOf(S.mebi)]; return '<div class="card dn-sr"><div class="dn-sr-h"><span>' + SR.icon + ' ' + SR.ms[k].n + ' oturum</span><b>' + fnet(v) + ' <small>/ ' + SR.ms[k].q + ' net</small></b></div></div>'; }).join('') + '</div>' : '') +
-        '<div class="small dn-netnote">Net = doğru − yanlış ÷ 4 (4 yanlış 1 doğruyu götürür).</div>';
+        '<div class="small dn-netnote">Net = doğru − yanlış ÷ 3 (3 yanlış 1 doğruyu götürür).</div>' +
+        (S.gun && window.LGSPlan ? window.LGSPlan.dailyReport(S.gun) : '');
       // ders kartları
       html += '<h2 class="dn-h2">Ders Ders Sonuç</h2><div class="dn-subs">' + ORDER.filter(function (s) { return S.by[s]; }).map(function (sid) {
         var b = S.by[sid], s = subj(sid);
@@ -602,6 +614,12 @@
 
   window.LGSDeneme = {
     stop: stop,
+    start: function (items, min, ex) {   // hazır soru listesiyle deneme (Günün Denemesi)
+      var now = Date.now(), c = { v: 1, start: now, end: now + min * 60000, min: min, items: items, ans: {}, tm: {}, i: 0 };
+      if (ex && ex.gun) c.gun = ex.gun;
+      A.jset(CUR, c);
+      if (location.hash === '#/deneme/coz') { if (A.route) A.route(); } else location.hash = '#/deneme/coz';
+    },
     page: function (a, b) {
       stop();
       if (a === 'yeni') builderPage();

@@ -266,6 +266,7 @@
     if (!same(st, A.jget(SK, null))) { A.jset(SK, st); ch.stats = 1; }
     var tc = mergeAns(b.ans, mode); for (var t1 in tc) { ch.topics = tc; break; }
     if (mergeRem(b.rem, b.remGone, mode)) ch.rem = 1;
+    if (window.LGSPlan) { var pm = window.LGSPlan.merge(b.plan, mode); if (pm.ch) ch.plan = 1; if (pm.ahead) ahead = true; }
     ch.ahead = ahead;
     return ch;
   }
@@ -354,6 +355,7 @@
         x.dvs = xpDevs(x); delete x.dv;                 // yedekte her cihazın payı (bu cihazınki dahil)
         s.dvs = stDevs(s); delete s.dv;
         var body = { v: 2, at: Date.now(), xp: x, stats: s, name: A.getProfile().name, ans: localAns(), rem: A.jget(A.RKEY, []), remGone: A.jget(A.KEY + 'remGone', {}) };
+        if (window.LGSPlan) body.plan = window.LGSPlan.data();   // günün denemesi, hedefler, kitap görevleri
         authReq('POST', '/rest/v1/rpc/account_backup', { p_backup: body }, function () { cb(); });
       };
       if (quick && Date.now() - lastPull < 120000) send();

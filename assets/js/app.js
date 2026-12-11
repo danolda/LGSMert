@@ -214,9 +214,11 @@
       '<section class="hero"><h1>LGS 2027 Hazırlık</h1>' +
       '<p>Konu özetleri, çıkmış LGS soruları ve kolaydan zora yeni nesil sorular. Her sorunun adım adım çözümü var.</p>' +
       '<div class="count"><div><b>' + LGS.subjects.length + '</b>ders</div><div><b>' + tTopics + '</b>konu</div><div><b>' + tQ + '</b>soru</div><div><b>' + tDone + '</b>çözdüğün</div></div></section>' +
+      (window.LGSPlan ? window.LGSPlan.homeHtml() : '') +
       mebiHtml() +
       '<div class="grid">' + cards + '</div>' +
-      '<p class="small" style="margin-top:18px">İpucu: Bir şıkka dokunduğunda cevabın kaydedilir ve çözüm açılır. Konu sayfasındaki <b>Temizle</b> düğmesi o konudaki tüm işaretlemeleri siler.</p>';
+      '<p class="small" style="margin-top:18px">İpucu: Şıkkı seçip <b>İşaretle</b>’ye dokunduğunda cevabın kaydedilir ve çözüm açılır. Konu sayfasındaki <b>Temizle</b> düğmesi o konudaki tüm işaretlemeleri siler.</p>';
+    if (window.LGSPlan) window.LGSPlan.bindHome(app);
   }
 
   /* ---------- ders sayfası ---------- */
@@ -569,6 +571,7 @@
     var dv = s.dv || (s.dv = { t: {}, days: {} }), pt = dv.t[tid] || (dv.t[tid] = [0, 0]), pg = dv.days[d] || (dv.days[d] = [0, 0]);
     pt[ok ? 0 : 1]++; pg[ok ? 0 : 1]++;
     jset(SKEY, s);
+    if (window.LGSPlan) window.LGSPlan.count(tid);
     if (g.ok + g.bad === DAILY_N) setTimeout(function () { toast('🎯 Günün 100 sorusu tamam! Görevler’den ' + BONUS + ' EXP ödülünü al.'); updateBadge(); }, 900);
     if (g.ok + g.bad === 1) setTimeout(updateBadge, 300);
     if (window.LGSCloud) window.LGSCloud.push();
@@ -672,22 +675,38 @@
       });
       if (!items.length) { box.innerHTML = '<p class="empty">Bugün tekrar edilecek soru yok.</p>'; return; }
       box.innerHTML = items.map(function (it, i) {
-        var h = qHtml(it.q, 9000 + i, false, it.r.tid);
+        var h = qHtml(it.q, 9000 + i, true, it.r.tid);
         h = h.replace('<span class="num">' + (9001 + i) + '.</span>', '<span class="num">' + (i + 1) + '.</span>');
         var tag = '<a class="tag topic" style="--c:' + it.m.s.color + '" href="#/k/' + it.r.tid + '">' + it.m.s.icon + ' ' + esc(it.m.t.title) + '</a>' +
           (it.r.n ? '<span class="tag again">' + (it.r.n + 1) + '. tekrar</span>' : '');
         return '<div style="--c:' + it.m.s.color + '">' + h.replace('</div>', tag + '</div>') + '</div>';
       }).join('');
+      var picked = {};   // konu sayfasındaki gibi: şık seçilir, İşaretle ile cevap verilir (yanlışlıkla dokunma cevap sayılmaz)
       box.addEventListener('click', function (e) {
-        var b = e.target.closest('button[data-ch]');
-        if (b) {
-          var i = +b.getAttribute('data-q') - 9000, it = items[i];
-          if (!it || it.done) return;
+        var cb = e.target.closest('button[data-ch]');
+        if (cb) {
+          var ci = +cb.getAttribute('data-q') - 9000, cit = items[ci];
+          if (!cit || cit.done) return;
+          picked[ci] = cb.getAttribute('data-ch');
+          var cart = document.getElementById('q' + (9000 + ci));
+          [].forEach.call(cart.querySelectorAll('button[data-ch]'), function (x) {
+            var on = x === cb; x.classList.toggle('sel', on); x.setAttribute('aria-pressed', on ? 'true' : 'false');
+          });
+          var cmk = cart.querySelector('button[data-mark]'); cmk.disabled = false; cmk.textContent = 'İşaretle (' + picked[ci] + ')';
+          return;
+        }
+        var mb = e.target.closest('button[data-mark]');
+        if (mb) {
+          var i = +mb.getAttribute('data-mark') - 9000, it = items[i];
+          if (!it || it.done || !picked[i]) return;
           it.done = true;
-          var pick = b.getAttribute('data-ch'), ok = pick === it.q.a;
+          var pick = picked[i]; delete picked[i];
+          var ok = pick === it.q.a;
           var art = document.getElementById('q' + (9000 + i));
+          var b = art.querySelector('button[data-ch="' + pick + '"]');
+          mb.hidden = true;
           [].forEach.call(art.querySelectorAll('button[data-ch]'), function (x) {
-            var L = x.getAttribute('data-ch'); x.disabled = true;
+            var L = x.getAttribute('data-ch'); x.disabled = true; x.classList.remove('sel');
             if (L === it.q.a) x.classList.add('ok'); else if (L === pick) x.classList.add('bad');
           });
           var res = document.getElementById('res' + (9000 + i));
@@ -994,19 +1013,22 @@
       skOk: sk.today && sk.n >= STREAK_N, skCl: claimed('sk:' + d)
     };
   }
-  function questReady() { var q = questState(); return (q.dailyOk && !q.dailyCl ? 1 : 0) + (q.skOk && !q.skCl ? 1 : 0); }
-  function claimBonus(tag, el) {
+  function questReady() { var q = questState(), g = 0; try { g = window.LGSPlan ? window.LGSPlan.ready() : 0; } catch (e) {} return (q.dailyOk && !q.dailyCl ? 1 : 0) + (q.skOk && !q.skCl ? 1 : 0) + g; }
+  function claimBonus(tag, el, amt, fx) {   // amt: ödül (varsayılan BONUS); fx: görev tamamlama animasyonu yazıları
     var x = xpGet(); x.cl = x.cl || {};
     if (x.cl[tag]) return;
+    amt = amt || BONUS;
     var before = x.total, d = istDay();
-    x.cl[tag] = Date.now(); x.total += BONUS; x.days[d] = (x.days[d] || 0) + BONUS;
-    xpPend(x, BONUS, d);
+    x.cl[tag] = Date.now(); x.total += amt; x.days[d] = (x.days[d] || 0) + amt;
+    xpPend(x, amt, d);
     // eski ödül kayıtlarını temizle (30 günden eski)
     var lim = ymd(new Date(Date.now() - 30 * 864e5));
     for (var k in x.cl) if (k.split(':')[1] < lim) delete x.cl[k];
     jset(XKEY, x);
     if (window.LGSCloud) window.LGSCloud.push();
-    gainFx({ xp: BONUS, before: before, after: x.total }, el);
+    var after = x.total, go = function () { gainFx({ xp: amt, before: before, after: after }, null); };
+    if (window.LGSPlan) { var o = { xp: amt }; for (var f in fx || {}) o[f] = fx[f]; window.LGSPlan.missionFx(o, go); }
+    else gainFx({ xp: amt, before: before, after: after }, el);
   }
   function questPage() {
     setCrumbs([{ text: 'Görevler' }]);
@@ -1021,10 +1043,13 @@
       '<div class="qs-bar"><i style="width:' + p.toFixed(1) + '%"></i></div></div>' + btn(q.dailyOk, q.dailyCl, 'd100:' + q.d) + '</div>' +
       '<div class="card qs' + (q.skOk ? ' ok' : '') + '"><div class="qs-ic">🔥</div><div class="qs-b"><b>' + q.sk.n + ' günlük seri</b><small>' +
       (q.sk.n >= STREAK_N ? (q.sk.today ? 'Seri sürüyor! Her gün en az 1 soru çöz, ödülü her gün al.' : 'Seriyi korumak ve ödülü almak için bugün en az 1 soru çöz.') : 'Her gün en az 1 soru çöz. ' + STREAK_N + '. günden itibaren her gün ödül alırsın.' + (q.sk.today ? '' : ' Bugün henüz soru çözmedin.')) + '</small>' +
-      '<div class="qs-fl">' + flames + '</div><div class="qs-bar"><i style="width:' + sp.toFixed(1) + '%"></i></div></div>' + btn(q.skOk, q.skCl, 'sk:' + q.d) + '</div></div>';
+      '<div class="qs-fl">' + flames + '</div><div class="qs-bar"><i style="width:' + sp.toFixed(1) + '%"></i></div></div>' + btn(q.skOk, q.skCl, 'sk:' + q.d) + '</div>' +
+      (window.LGSPlan ? '<div id="plQ">' + window.LGSPlan.questHtml() + '</div>' : '') + '</div>';
+    if (window.LGSPlan) window.LGSPlan.bindQuest(document.getElementById('plQ'));
     app.querySelector('.page-quest').addEventListener('click', function (e) {
       var b = e.target.closest('[data-tag]'); if (!b) return;
-      claimBonus(b.getAttribute('data-tag'), b);
+      var tg = b.getAttribute('data-tag');
+      claimBonus(tg, b, BONUS, tg.indexOf('sk:') === 0 ? { kick: 'SERİ GÖREVİ', sub: q.sk.n + ' gündür her gün çözdün.', icon: '🔥' } : { kick: 'GÜNLÜK GÖREV', sub: 'Günün 100 sorusunu bitirdin.', icon: '📚' });
       b.outerHTML = '<button class="btn qs-btn done" disabled>✓ Alındı</button>';
       updateBadge();
     });
@@ -1246,14 +1271,15 @@
   var A_ = window.LGSApp;
   A_.buildList = buildList; A_.loadTopic = loadTopic; A_.loadScript = loadScript; A_.subjOf = subjOf; A_.fmt = fmt; A_.esc = esc; A_.avatarHtml = avatarHtml;
   A_.topicIds = function () { var o = []; LGS.subjects.forEach(function (s) { s.topics.forEach(function (t) { o.push(t.id); }); }); return o; };
-  A_.loadAns = load; A_.saveAns = save; A_.RKEY = RKEY;
+  A_.loadAns = load; A_.saveAns = save; A_.RKEY = RKEY; A_.remAdd = remAdd; A_.remDue = remDue; A_.updateBadge = updateBadge; A_.claimBonus = claimBonus;
   // bulut eşitlemesinden sonra: açık sayfayı kaydırmadan güncelle (soru çözerken sayfa yenilenmez)
   A_.onCloudMerge = function (ch) {
     ch = ch || {};
     xpBarSet(xpGet().total); updateBadge(); drawNavUser();
     var h = location.hash.replace(/^#\/?/, '').split('/')[0];
     if (h === 'k') { if (curTopic && ch.topics && ch.topics[curTopic.tid]) refreshTopic(); }
-    else if (h === '' || h === 'd') { if (ch.topics || ch.stats) { var y = window.scrollY; if (h === 'd') subjectPage(location.hash.split('/')[2]); else home(); window.scrollTo(0, y); } }
+    else if (h === 'gorevler') { if (ch.plan || ch.xp) { var y2 = window.scrollY; questPage(); window.scrollTo(0, y2); } }
+    else if (h === '' || h === 'd') { if (ch.topics || ch.stats || ch.plan) { var y = window.scrollY; if (h === 'd') subjectPage(location.hash.split('/')[2]); else home(); window.scrollTo(0, y); } }
   };
   A_.levelOf = levelOf; A_.rankOf = rankOf; A_.rankTag = rankTag; A_.setCrumbs = setCrumbs; A_.fitSvgs = fitSvgs; A_.toast = toast; A_.nf = nf; A_.awardXP = awardXP; A_.gainFx = gainFx; A_.logAnswer = logAnswer; A_.xpBarSet = xpBarSet;
   setTimeout(route, 0);
