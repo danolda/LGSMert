@@ -9,6 +9,7 @@
     'Silindir açınımı: 2 daire + kenarları 2πr ve h olan dikdörtgen. Rulo 1 turda 2πr yol alır.',
     'Kapalı silindir 2πr<sup>2</sup> + 2πrh, üstü açık kap πr<sup>2</sup> + 2πrh, boru yalnız 2πrh.',
     'Silindirin hacmi πr<sup>2</sup>h. Yarıçap 2 katına çıkarsa hacim 4 katına çıkar. Su aktarmada hacim korunur.',
+    'Üst üste ortalanmış silindirler: yüzey alanı = alttakinin bütün yüzey alanı + üsttekinin yanal alanı (üst taban, kapanan daireyi karşılar). Eşit hacimde h 4 kat küçülürse r 2 kat büyür.',
     'Piramitte yükseklik < yan yüz yüksekliği < yan ayrıt. Konide ℓ<sup>2</sup> = r<sup>2</sup> + h<sup>2</sup>, açınım bir daire + bir daire dilimi.',
     'Çap verildiyse önce ikiye böl; 1 dm³ = 1 L = 1000 cm³.'
   ],
@@ -157,6 +158,39 @@
         why: 'r → 2r ise r<sup>2</sup> 4 katı; h yarıya inince 4 · {{1|2}} = 2. Hacim 2 katına çıkar.',
         whyV: 'R iki katı olunca r kare dört katı olur. H yarıya inince, dört çarpı yarım, iki. Hacim iki katına çıkar.' },
       steps: [{ s: 'Sıra sende! Karesini almayı unutma.' }] },
+
+    { t: 'Üst üste silindirler',
+      base: '<svg class="an-svg" viewBox="0 0 340 205" role="img" aria-label="Yarıçapı 10 cm, yüksekliği 4 cm olan silindirin üstüne ortalanmış, yarıçapı 5 cm, yüksekliği 6 cm olan silindir">' +
+        '<path d="M60 128V168A110 22 0 0 0 280 168V128" class="box"/><ellipse cx="170" cy="128" rx="110" ry="22" class="box"/>' +
+        '<path d="M115 56V128A55 11 0 0 0 225 128V56" class="box"/><ellipse cx="170" cy="56" rx="55" ry="11" class="box"/>' +
+        '<ellipse cx="170" cy="56" rx="55" ry="11" class="boxa rv c1"/>' +
+        '<ellipse cx="170" cy="128" rx="55" ry="11" class="st2 dr c2"/>' +
+        '<text x="234" y="96" font-size="14" class="rv lb">r = 5, h = 6</text>' +
+        '<text x="170" y="200" font-size="14" text-anchor="middle" class="rv lb">r = 10, h = 4 (cm) · π = 3</text>' +
+        '<text x="170" y="28" font-size="13" text-anchor="middle" class="acc rv c1">üst taban: 3 · 5² = 75</text>' +
+        '<text x="292" y="150" font-size="13" text-anchor="end" class="mut rv c2">kapanan: 75</text></svg>',
+      steps: [
+        { s: 'Son yıllarda LGS silindirleri birleştiriyor: tabure, pasta, sunum tabağı. Böyle bir cismin yüzey alanını bulalım.', v: 'Son yıllarda LGS silindirleri birleştiriyor: tabure, pasta, sunum tabağı. Böyle bir cismin yüzey alanını bulalım.' },
+        { s: 'Alttaki silindirde r = 10 cm, h = 4 cm. Üstüne ortalanan silindirde r = 5 cm, h = 6 cm. π = 3 alalım.', v: 'Alttaki silindirde yarıçap 10 santimetre, yükseklik 4 santimetre. Üstüne ortalanan silindirde yarıçap 5, yükseklik 6 santimetre. Pi’yi 3 alalım.', on: '.lb' },
+        { s: 'Yapışınca iki daire görünmez olur: üsttekinin alt tabanı ve alttakinin üst yüzünde kapanan daire.', on: '.c2', w: 600 },
+        { s: 'Ama üsttekinin üst tabanı, kapanan daireyle aynı büyüklükte. Yukarıdan bakınca yine yarıçapı 10 cm olan tam bir daire görürsün.', v: 'Ama üsttekinin üst tabanı, kapanan daireyle aynı büyüklükte. Yukarıdan bakınca yine yarıçapı 10 santimetre olan tam bir daire görürsün.', on: '.c1', mk: '.c1' },
+        { s: 'Kısa yol: alttakinin bütün yüzey alanına, üsttekinin yalnızca yanal alanını ekle.',
+          h: '<div class="an-ex"><span class="an-l rv k1">Alttaki: 2 · 3 · 10<sup>2</sup> + 2 · 3 · 10 · 4 = 600 + 240 = 840</span><span class="an-l rv k2">Üsttekinin yanal alanı: 2 · 3 · 5 · 6 = 180</span><span class="an-l rv k3">Toplam: 840 + 180 = <b>1020 cm<sup>2</sup></b></span></div>' },
+        { s: 'Alttakinin iki tabanı ve yanal yüzü 840 cm². Üsttekinin yanal yüzü 180 cm².', v: 'Alttakinin iki tabanı ve yanal yüzü 840 santimetrekare. Üsttekinin yanal yüzü 180 santimetrekare.', on: '.k1,.k2' },
+        { s: 'Toplam 1020 cm². İki silindirin yüzey alanlarını olduğu gibi toplayıp 1170 demek en sık tuzaktır.', v: 'Toplam 1020 santimetrekare. İki silindirin yüzey alanlarını olduğu gibi toplayıp 1170 demek en sık tuzaktır.', on: '.k3' },
+        { s: 'Hacim de sorulur: hacimler eşitse r² ile h ters orantılıdır. Yüksekliği 4 kat az olanın yarıçapı 2 kat fazladır.', v: 'Hacim de sorulur: hacimler eşitse, r kare ile h ters orantılıdır. Yüksekliği 4 kat az olanın yarıçapı 2 kat fazladır.',
+          h: '<div class="an-tip">Eşit hacim: πr<sup>2</sup>h aynı → h 4 kat küçülürse r<sup>2</sup> 4 kat, r <b>2 kat</b> büyür. Birleşik cismin hacmi ise parçaların hacimleri toplamıdır.</div>' }
+      ] },
+
+    { t: 'Boşluk doldur: birleşik cisim',
+      steps: [{ s: 'Şimdi sıra sende. Ölçüler değişti. Önce alttaki silindiri, sonra üsttekini düşün ve boşluklara doğru kartları koy.' }],
+      ia: { tip: 'bosluk', q: '<p>Yarıçapı 6 cm, yüksekliği 5 cm olan silindirin üstüne yarıçapı 3 cm, yüksekliği 4 cm olan silindir ortalanarak yapıştırılıyor. π = 3.</p>',
+        metin: 'Alttakinin yüzey alanı: 216 + [_] = 396<br>Üsttekinin yanal alanı: [_]<br>Cismin yüzey alanı: [_] cm<sup>2</sup>',
+        secenek: ['180', '90', '72', '126', '468', '522', '441'], cevap: ['180', '72', '468'],
+        hint: 'Yanal alan 2 · π · r · h. Yapışan iki daireden biri kaybolurken yukarıdan bakınca ne görünüyor, onu düşün.',
+        hintV: 'Yanal alan, 2 çarpı pi çarpı r çarpı h. Yapışan iki daireden biri kaybolurken yukarıdan bakınca ne görünüyor, onu düşün.',
+        why: 'Alttaki 216 + 2 · 3 · 6 · 5 = 396; üsttekinin yanal alanı 2 · 3 · 3 · 4 = 72; toplam 468 cm<sup>2</sup>. Üsttekinin tabanlarını da ekleyip 522 demek ya da üst tabanını çıkarıp 441 demek tuzaktır.',
+        whyV: 'Alttaki, 216 artı 2 çarpı 3 çarpı 6 çarpı 5, yani 396. Üsttekinin yanal alanı 2 çarpı 3 çarpı 3 çarpı 4, yani 72. Toplam 468 santimetrekare. Üsttekinin tabanlarını da ekleyip 522 demek ya da üst tabanını çıkarıp 441 demek tuzaktır.' } },
 
     { t: 'Dik piramit',
       base: '<svg class="an-svg" viewBox="0 0 330 165" role="img" aria-label="Kare dik piramit: tepe noktası, yükseklik, yan yüz yüksekliği ve yan ayrıt"><path class="box" d="M40 150L180 150L230 118L135 24Z" style="stroke-width:0;opacity:.9"/><path class="ln" d="M40 150H180L230 118 M40 150L135 24L180 150 M135 24L230 118" style="stroke-width:2.2"/><path class="ln" d="M40 150L90 118H230 M135 24L90 118" style="stroke-width:1.5;stroke-dasharray:5 4"/><circle cx="135" cy="24" r="4.5" style="fill:var(--bad)"/><text x="145" y="20" font-size="12.5" font-weight="700" style="fill:var(--bad)">tepe noktası</text><path class="dr p1" d="M135 24V134" style="stroke:var(--ok);stroke-width:2.5;stroke-dasharray:5 3"/><text x="138" y="100" font-size="12" font-weight="700" class="rv p1" style="fill:var(--ok)">h</text><path class="dr p2" d="M135 24L110 150" style="stroke:var(--noteline);stroke-width:3"/><text x="58" y="96" font-size="12" font-weight="700" class="rv p2" style="fill:var(--noteline)">yan yüz</text><text x="58" y="110" font-size="12" font-weight="700" class="rv p2" style="fill:var(--noteline)">yüksekliği</text><path class="dr p3" d="M135 24L180 150" style="stroke:var(--c);stroke-width:3.5"/><text x="196" y="80" font-size="12" font-weight="700" class="acc rv p3">yan ayrıt</text><text x="250" y="140" font-size="12" class="mut">taban: kare</text></svg>',

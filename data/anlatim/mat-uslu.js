@@ -10,6 +10,7 @@
     'Toplamada üsler toplanmaz, kaç tane olduğu sayılır: 4<sup>7</sup> + 4<sup>7</sup> + 4<sup>7</sup> + 4<sup>7</sup> = 4 · 4<sup>7</sup> = 4<sup>8</sup>.',
     'Farklı tabanlar önce asal tabana çevrilir: 8 = 2<sup>3</sup>, 9 = 3<sup>2</sup>, 0,25 = 2<sup>−2</sup>.',
     'Çözümleme: birler basamağı 10<sup>0</sup>, onda birler 10<sup>−1</sup>.',
+    'Çözümlemede yazılmayan basamak 0’dır: 3 · 10<sup>2</sup> + 6 · 10<sup>−3</sup> = 300,006. Aynı sayı farklı kuvvetlerle yazılır: 0,0035 = 35 · 10<sup>−4</sup> = 3,5 · 10<sup>−3</sup>; katsayı küçülürse üs artar. Üsleri farklı terimleri önce düz sayıya çevir, sonra topla.',
     'Bilimsel gösterim a · 10<sup>n</sup>, 1 ≤ a < 10. Virgül sola kayarsa üs artar, sağa kayarsa üs azalır. İşlem sonunda katsayıyı düzeltmeyi unutma.'
   ],
   scenes: [
@@ -211,6 +212,45 @@
         { s: 'Terimler karışık verilirse boş basamaklara 0 yaz: 5 · 10<sup>−3</sup> + 2 · 10<sup>1</sup> + 7 · 10<sup>−1</sup> = 20,705.', v: 'Terimler karışık verilirse boş basamaklara sıfır yaz: 5 çarpı 10 üssü eksi 3, artı 2 çarpı 10 üssü 1, artı 7 çarpı 10 üssü eksi 1; sonuç 20 virgül 705.',
           h: '<div class="an-tip">5 · 10<sup>−3</sup> + 2 · 10<sup>1</sup> + 7 · 10<sup>−1</sup> = <b>20,705</b></div>' }
       ] },
+
+    { t: 'Eşleştir: eksik basamaklı çözümleme',
+      steps: [{ s: 'Çözümleme soruları çoğu zaman bazı basamakları hiç yazmaz. Her çözümlemeyi gösterdiği sayıyla eşleştir.' }],
+      ia: { tip: 'eslestir', q: '<p>Her çözümlemeyi gösterdiği sayıyla eşleştir. Yazılmayan basamakları unutma.</p>', solBaslik: 'Çözümleme', sagBaslik: 'Sayı',
+        sol: ['3·10<sup>2</sup> + 4·10<sup>−1</sup> + 6·10<sup>−3</sup>', '3·10<sup>2</sup> + 4·10<sup>0</sup> + 6·10<sup>−2</sup>', '3·10<sup>2</sup> + 4·10<sup>−1</sup> + 6·10<sup>−2</sup>', '3·10<sup>3</sup> + 4·10<sup>0</sup> + 6·10<sup>−3</sup>'],
+        sag: ['300,406', '304,06', '300,46', '3004,006'],
+        hint: 'Her terimin basamağını bul: 10<sup>0</sup> birler, 10<sup>−1</sup> onda birler, 10<sup>−2</sup> yüzde birler. Hiç yazılmayan basamağa 0 koy.',
+        hintV: 'Her terimin basamağını bul: 10 üssü sıfır birler, 10 üssü eksi 1 onda birler, 10 üssü eksi 2 yüzde birler. Hiç yazılmayan basamağa sıfır koy.',
+        why: '10<sup>−3</sup> binde birler basamağıdır: 300,406’da yüzde birler yazılmadığı için 0. 4 · 10<sup>0</sup> ise 4 birlik demek, 304 yapar. Yazılmayan basamak 0’dır.',
+        whyV: '10 üssü eksi 3, binde birler basamağıdır: 300 virgül 406’da yüzde birler yazılmadığı için sıfır. 4 çarpı 10 üssü sıfır ise 4 birlik demek, sayıyı 304 yapar. Yazılmayan basamak sıfırdır.' } },
+
+    { t: 'Aynı sayı, farklı kuvvetler',
+      base: '<svg class="an-svg" viewBox="0 0 340 196" role="img" aria-label="0,0035 sayısının 10’un farklı kuvvetleriyle yazılışları">' +
+        '<text x="170" y="34" font-size="28" text-anchor="middle" font-weight="700">0,0035</text>' +
+        '<path class="ln" d="M40 48H300"/>' +
+        '<text x="30" y="78" font-size="20" font-weight="700" class="rv f1">= 35 · 10⁻⁴</text><text x="318" y="78" font-size="13" text-anchor="end" class="mut rv f1">virgül 4 sağa</text>' +
+        '<text x="30" y="112" font-size="20" font-weight="700" class="acc rv f2">= 3,5 · 10⁻³</text><text x="318" y="112" font-size="13" text-anchor="end" class="acc rv f2">bilimsel gösterim</text>' +
+        '<text x="30" y="146" font-size="20" font-weight="700" class="rv f3">= 0,35 · 10⁻²</text><text x="318" y="146" font-size="13" text-anchor="end" class="mut rv f3">katsayı ÷ 10, üs + 1</text>' +
+        '<text x="30" y="180" font-size="20" font-weight="700" class="rv f4">= 350 · 10⁻⁵</text><text x="318" y="180" font-size="13" text-anchor="end" class="mut rv f4">katsayı × 10, üs − 1</text></svg>',
+      steps: [
+        { s: 'Aynı sayı 10’un farklı kuvvetleriyle birçok biçimde yazılabilir. 0,0035 sayısına bakalım.', v: 'Aynı sayı, on sayısının farklı kuvvetleriyle birçok biçimde yazılabilir. Sıfır virgül sıfır sıfır otuz beş sayısına bakalım.' },
+        { s: 'Virgülü 4 basamak sağa alırsak katsayı 35 olur. Değer değişmesin diye üs −4 olur: 35 · 10<sup>−4</sup>.', v: 'Virgülü 4 basamak sağa alırsak katsayı 35 olur. Değer değişmesin diye üs eksi 4 olur: 35 çarpı 10 üssü eksi 4.', on: '.f1' },
+        { s: '3 basamak sağa alırsak 3,5 · 10<sup>−3</sup>. Katsayı 1 ile 10 arasında: bu, bilimsel gösterim.', v: '3 basamak sağa alırsak 3 virgül 5 çarpı 10 üssü eksi 3. Katsayı 1 ile 10 arasında: bu, bilimsel gösterim.', on: '.f2', mk: '.f2' },
+        { s: 'Katsayı 10 kat küçülürse üs 1 artar: 0,35 · 10<sup>−2</sup>. Katsayı 10 kat büyürse üs 1 azalır: 350 · 10<sup>−5</sup>.', v: 'Katsayı 10 kat küçülürse üs 1 artar: sıfır virgül 35 çarpı 10 üssü eksi 2. Katsayı 10 kat büyürse üs 1 azalır: 350 çarpı 10 üssü eksi 5.', on: '.f3,.f4',
+          h: '<div class="an-rule">Katsayıda virgül <b>sola</b> → üs <b>artar</b> · virgül <b>sağa</b> → üs <b>azalır</b><br><small>Değer aynı kalır: 35 · 10<sup>−4</sup> = 3,5 · 10<sup>−3</sup> = 0,35 · 10<sup>−2</sup></small></div>' },
+        { s: 'LGS bunu toplamayla sorar: 0,046 · 10<sup>4</sup> + 0,32 · 10<sup>3</sup> + 0,0012 · 10<sup>5</sup> toplamı kaçtır?', v: 'LGS bunu toplamayla sorar: sıfır virgül sıfır 46 çarpı 10 üssü 4, artı sıfır virgül 32 çarpı 10 küp, artı sıfır virgül sıfır sıfır 12 çarpı 10 üssü 5. Toplam kaçtır?',
+          h: '<div class="an-ex"><span class="an-l">0,046 · 10<sup>4</sup> + 0,32 · 10<sup>3</sup> + 0,0012 · 10<sup>5</sup></span><span class="an-l rv e1">= 460 + 320 + 120</span><span class="an-l rv e2">= 900 = <b>9 · 10<sup>2</sup></b></span></div>' },
+        { s: 'Üsleri farklı terimler doğrudan toplanmaz. Önce her birini düz sayıya çevir: 460, 320 ve 120.', v: 'Üsleri farklı terimler doğrudan toplanmaz. Önce her birini düz sayıya çevir: 460, 320 ve 120.', on: '.e1' },
+        { s: 'Toplam 900, bilimsel gösterimle 9 · 10<sup>2</sup>. Katsayıları toplayıp üslerden birini seçmek büyük tuzaktır.', v: 'Toplam 900, bilimsel gösterimle 9 çarpı 10 kare. Katsayıları toplayıp üslerden birini seçmek büyük tuzaktır.', on: '.e2' }
+      ] },
+
+    { t: 'Grupla: hangi sayıya eşit?',
+      steps: [{ s: 'Kartların hepsinde 4 ile 5 var ama değerleri aynı değil. Her ifadeyi eşit olduğu sayının kutusuna koy.' }],
+      ia: { tip: 'grup', q: '<p>Her ifadeyi <b>eşit olduğu</b> sayının kutusuna yerleştir.</p>', gruplar: ['0,0045', '0,00045', '0,045'],
+        ogeler: [{ m: '45 · 10<sup>−4</sup>', g: 0 }, { m: '4,5 · 10<sup>−4</sup>', g: 1 }, { m: '0,45 · 10<sup>−1</sup>', g: 2 }, { m: '0,45 · 10<sup>−2</sup>', g: 0 },
+          { m: '450 · 10<sup>−6</sup>', g: 1 }, { m: '45 · 10<sup>−3</sup>', g: 2 }, { m: '4500 · 10<sup>−6</sup>', g: 0 }, { m: '0,045 · 10<sup>−2</sup>', g: 1 }],
+        hint: 'Üs eksiyse katsayıdaki virgülü üs kadar sola kaydır. İstersen hepsini önce bilimsel gösterime çevir.',
+        why: 'Bilimsel gösterimle 0,0045 = 4,5 · 10<sup>−3</sup>, 0,00045 = 4,5 · 10<sup>−4</sup>, 0,045 = 4,5 · 10<sup>−2</sup>. Yalnız katsayıya bakmak tuzaktır: 45 · 10<sup>−4</sup> ile 45 · 10<sup>−3</sup> farklı sayılar.',
+        whyV: 'Bilimsel gösterimle sıfır virgül sıfır sıfır 45, 4 virgül 5 çarpı 10 üssü eksi 3; sıfır virgül sıfır sıfır sıfır 45, 4 virgül 5 çarpı 10 üssü eksi 4; sıfır virgül sıfır 45 de 4 virgül 5 çarpı 10 üssü eksi 2. Yalnız katsayıya bakmak tuzaktır: 45 çarpı 10 üssü eksi 4 ile 45 çarpı 10 üssü eksi 3 farklı sayılar.' } },
 
     { t: 'Bilimsel gösterim',
       base: '<svg class="an-svg" viewBox="0 0 330 120" role="img" aria-label="5 120 000 sayısında virgül 6 basamak sola kayar">' +

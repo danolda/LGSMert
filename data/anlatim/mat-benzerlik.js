@@ -10,6 +10,7 @@
     'Benzerlikte kenarlar aynı sayıyla çarpılır; aynı sayı eklemek benzerliği bozar.',
     'Benzerlik oranı k: bütün uzunluklar ve çevre k katı, açılar aynı, alan k · k katı.',
     'Hangi kenarın karşılık geldiği söylenmemişse iki durumu da dene.',
+    'Benzer dik üçgenlerde önce Pisagor ile üç kenarı bul; dik açı dik açıya, hipotenüs hipotenüse karşılık gelir. Kenarlar 3k, 4k, 5k ya da 5k, 12k, 13k gibi yazılır.',
     'Gizli benzer üçgenler: paralel iki kenar arasında “kelebek”, kenara paralel doğru, gölge ve ışık. Oranı aynı sırayla kur.'
   ],
   scenes: [
@@ -159,6 +160,34 @@
     { t: 'Kaydır: kelebekte kesişim',
       steps: [{ s: 'Kelebek kalıbını kullan: paralel kenarların oranı, kesişim noktasının çapraz doğru parçalarını hangi oranda böldüğünü de verir.' }],
       ia: { tip: 'kaydir', q: '<p>[AB] ∥ [CD], |AB| = 3 cm, |CD| = 6 cm. [AD] ile [BC], P noktasında kesişiyor ve |AD| = 12 cm. <b>|AP|</b> kaç cm’dir?</p>', min: 0, max: 12, adim: 0.5, cevap: 4, birim: 'cm', etiket: [0, 2, 4, 6, 8, 10, 12], hint: 'PAB ile PDC benzer üçgenler. Benzerlik oranı {{3|6}} ise AP ile PD hangi oranda?', hintV: 'P A B ile P D C benzer üçgenler. Benzerlik oranı altıda üç ise A P ile P D hangi oranda?', why: 'Oran {{3|6}} = {{1|2}}: AP ile PD 1’e 2 oranında. 12 cm 3 parçaya bölünür, her parça 4 cm: |AP| = 4 cm, |PD| = 8 cm. 6 cm demek P’yi orta nokta sanmaktır.', whyV: 'Oran yarım, yani A P ile P D, 1’e 2 oranında. 12 santimetre 3 eş parçaya bölünür, her parça 4 santimetre: A P 4, P D 8 santimetre. 6 demek P’yi orta nokta sanmaktır.' } },
+
+    { t: 'Benzer dik üçgenler ve Pisagor',
+      base: '<svg class="an-svg" viewBox="0 0 340 160" role="img" aria-label="Dik kenarları 3 ve 4 olan üçgen ile ona benzer, bir dik kenarı 12 olan iki farklı üçgen">' +
+        '<path d="M14 135V111L46 135Z" class="boxa rv t1"/><path d="M14 127h8v8" class="ln rv t1"/>' +
+        '<text x="8" y="127" font-size="12" text-anchor="end" class="rv t1">3</text><text x="30" y="150" font-size="12" text-anchor="middle" class="rv t1">4</text>' +
+        '<text x="40" y="114" font-size="12" class="acc rv t1h">5</text>' +
+        '<path class="st dr t2" d="M150 135V39"/><path d="M150 127h8v8" class="ln rv t2"/><text x="142" y="92" font-size="14" text-anchor="end" font-weight="700" class="rv t2">12</text>' +
+        '<path class="st dr t3" d="M150 135H222M150 39L222 135"/><text x="186" y="152" font-size="14" text-anchor="middle" class="rv t3">9</text><text x="176" y="112" font-size="14" font-weight="700" class="acc rv t3">15</text>' +
+        '<path class="st2 dr t4" d="M222 135H278M150 39L278 135"/><text x="250" y="152" font-size="14" text-anchor="middle" class="rv t4">16</text><text x="228" y="80" font-size="14" font-weight="700" class="rv t4">20</text></svg>',
+      steps: [
+        { s: 'Son yıllarda benzerlik soruları Pisagor’la birlikte geliyor. Dik kenarları 3 cm ve 4 cm olan bir dik üçgenle başlayalım.', on: '.t1' },
+        { s: 'Önce Pisagor: 3² + 4² = 25, hipotenüs 5 cm. Üç kenarı bilmeden oran kuramayız.', v: 'Önce Pisagor: 3 kare artı 4 kare, 25. Hipotenüs 5 santimetre. Üç kenarı bilmeden oran kuramayız.', on: '.t1h', mk: '.t1h' },
+        { s: 'Buna benzer bir dik üçgenin bir dik kenarı 12 cm. Ama 12, 3’e mi karşılık geliyor, 4’e mi? Söylenmemiş!', v: 'Buna benzer bir dik üçgenin bir dik kenarı 12 santimetre. Ama 12, üçe mi karşılık geliyor, dörde mi? Söylenmemiş!', on: '.t2' },
+        { s: '12, 4’e karşılık gelirse oran 3 olur. Kenarlar 9, 12 ve 15 cm.', v: '12, dörde karşılık gelirse oran 3 olur. Kenarlar 9, 12 ve 15 santimetre.', on: '.t3', w: 500 },
+        { s: '12, 3’e karşılık gelirse oran 4 olur. Kenarlar 12, 16 ve 20 cm. İki farklı üçgen çıktı!', v: '12, üçe karşılık gelirse oran 4 olur. Kenarlar 12, 16 ve 20 santimetre. İki farklı üçgen çıktı!', on: '.t4', w: 500 },
+        { s: 'Eşleme kuralı: dik açı dik açıya, hipotenüs hipotenüse karşılık gelir. Kısa dik kenar da kısa dik kenara.',
+          h: '<div class="an-rule">Benzer dik üçgenlerde: <b>dik açı ↔ dik açı</b>, <b>hipotenüs ↔ hipotenüs</b>, kısa dik kenar ↔ kısa dik kenar.<br><small>Eşleme verilmemişse iki durumu da dene: “en az / en çok” sorusunun cevabı ikisinden biridir.</small></div>' },
+        { s: 'Örneğin çevre en az kaç olabilir? 9 + 12 + 15 = 36 cm. Öbür durumda 48 cm. İki durumu denemeyen yanlış şıkka düşer.', v: 'Örneğin çevre en az kaç olabilir? 9 artı 12 artı 15, 36 santimetre. Öbür durumda 48 santimetre. İki durumu denemeyen yanlış şıkka düşer.',
+          h: '<div class="an-ex"><span class="an-l">12 ↔ 4: k = 3 → 9 + 12 + 15 = <b>36 cm</b></span><span class="an-l">12 ↔ 3: k = 4 → 12 + 16 + 20 = 48 cm</span></div>' }
+      ] },
+
+    { t: 'Ele: benzer olmayan dik üçgenler',
+      steps: [{ s: 'Sıra sende. Kartlarda dik üçgenlerin iki kenarı yazıyor; h harfi hipotenüs demek. Benzer olamayacakların üstünü çiz.' }],
+      ia: { tip: 'eleme', q: '<p>Dik kenarları <b>5 cm ve 12 cm</b> olan dik üçgene <b>benzer olamayacak</b> dik üçgenleri ele. Kartlarda iki kenar yazılı; <b>h</b> = hipotenüs, diğerleri dik kenar.</p>',
+        ogeler: ['10 ve 24', '12 ve 13', '24 ve h = 26', '7 ve 14', '15 ve h = 39', '10 ve h = 24', '2,5 ve 6'], ele: [1, 3, 5],
+        hint: 'Önce her üçgenin iki dik kenarını bul; hipotenüs verilmişse eksik dik kenarı Pisagor’la hesapla. Sonra dik kenarların oranına bak.',
+        why: 'Benzerlerde dik kenarlar 5 : 12 oranında: 24 ve h = 26’nın öbür dik kenarı 10, 15 ve h = 39’unki 36. 12 ve 13 tuzak: 13 hipotenüstür, dik kenar değil. 10 ve h = 24’ün öbür kenarı tam sayı bile değil.',
+        whyV: 'Benzerlerde dik kenarlar, 5’e 12 oranında. 24 ve hipotenüs 26 olan üçgenin öbür dik kenarı 10; 15 ve hipotenüs 39 olanınki 36. 12 ve 13 tuzak: 13 hipotenüstür, dik kenar değil. 10 ve hipotenüs 24 olan üçgenin öbür kenarı tam sayı bile değil.' } },
 
     { t: 'Gölge ve ışık',
       base: '<svg class="an-svg" viewBox="0 0 330 150" role="img" aria-label="Güneş ışınları paralel: Ali ile gölgesi ve ağaç ile gölgesi benzer dik üçgenler oluşturur"><path class="ln" d="M8 130H322" style="stroke-width:2"/><path d="M40 130V98" style="stroke:var(--c);stroke-width:5;stroke-linecap:round"/><circle cx="40" cy="94" r="5" style="fill:var(--c)"/><path class="st2 dr s1" d="M40 92L80 130" style="stroke-dasharray:5 4"/><path class="rv s1" d="M40 130H80" style="stroke:var(--muted);stroke-width:5;opacity:.6"/><text x="34" y="116" font-size="12" text-anchor="end" class="acc">1,6</text><text x="60" y="145" font-size="12" text-anchor="middle" class="rv s1">2</text><path d="M170 130V40" style="stroke:var(--ok);stroke-width:6;stroke-linecap:round"/><circle cx="170" cy="40" r="20" style="fill:var(--ok);fill-opacity:.6"/><path class="st2 dr s2" d="M170 34L290 130" style="stroke-dasharray:5 4"/><path class="rv s2" d="M170 130H290" style="stroke:var(--muted);stroke-width:5;opacity:.6"/><text x="160" y="96" font-size="13" text-anchor="end" font-weight="700" style="fill:var(--ok)">h = ?</text><text x="230" y="145" font-size="12" text-anchor="middle" class="rv s2">15</text><text x="320" y="24" font-size="12" text-anchor="end" class="rv s3" style="fill:var(--noteline)">paralel ışınlar</text></svg>',

@@ -10,7 +10,8 @@
     'Elektroskobun yaprakları açılırsa cisim yüklüdür; yaprakların açılması yükün cinsini tek başına göstermez.',
     'Topraklamada (−) cisimden toprağa elektron akar, (+) cisme topraktan elektron gelir. Yolda yalıtkan varsa topraklama olmaz. Paratoner, tanker zinciri, topraklı priz.',
     'Elektrik enerjisi ısıya (ütü), ışığa (lamba), harekete (motor) dönüşür. Jeneratör hareketi elektriğe çevirir. Sigorta aşırı akımda devreyi keser.',
-    'Harcanan enerji (kWh) = güç (kW) × süre (h); fatura = kWh × birim fiyat. Gücü W’tan kW’a çevirmeyi unutma.'
+    'Harcanan enerji (kWh) = güç (kW) × süre (h); fatura = kWh × birim fiyat. Gücü W’tan kW’a çevirmeyi unutma.',
+    'Gücü büyük cihaz her zaman daha çok harcamaz: sürekli çalışan buzdolabı kısa çalışan ütüden çok harcayabilir. Santrallerde kaynak türbini, türbin jeneratörü döndürür; güneş paneli türbinsizdir. Nükleer sera gazı salmaz ama yenilenemez.'
   ],
   scenes: [
     { t: 'Yük nedir? Nötr, pozitif, negatif',
@@ -276,6 +277,54 @@
           h: '<table class="an-tbl"><tr><th>Santral</th><th>Avantaj</th><th>Dezavantaj</th></tr><tr><td>Hidroelektrik</td><td>yenilenebilir, hava kirliliği yok</td><td>baraj gölü tarım alanlarını, yerleşimleri basar</td></tr><tr><td>Termik</td><td>sürekli, yüksek üretim</td><td>CO₂, asit yağmuru, kül</td></tr><tr><td>Rüzgâr, güneş</td><td>yenilenebilir, temiz</td><td>kesintili üretim, geniş alan</td></tr><tr><td>Jeotermal</td><td>yenilenebilir, sürekli</td><td>yalnız kaynak olan bölgede</td></tr><tr><td>Nükleer</td><td>az yakıtla çok enerji, sera gazı yok</td><td>radyoaktif atık, kaza riski; yenilenemez</td></tr></table>' }
       ] },
 
+    { t: 'Hangi cihaz daha çok harcar?',
+      base: '<svg class="an-svg" viewBox="0 0 340 196" role="img" aria-label="Ütünün gücü en büyük ama günlük enerjide buzdolabı önde: ütü 1, buzdolabı 3,6, televizyon 0,5, LED lamba 0,06 kilovatsaat">' +
+        '<rect x="96" y="5" width="10" height="10" class="mut" opacity="0.5"/><text x="110" y="14" font-size="11">güç (W)</text><rect x="172" y="5" width="10" height="10" class="acc" opacity="0.85"/><text x="186" y="14" font-size="11">günlük enerji (kWh)</text>' +
+        '<text x="4" y="48" font-size="12" font-weight="700">Ütü</text><text x="4" y="90" font-size="12" font-weight="700">Buzdolabı</text><text x="4" y="132" font-size="12" font-weight="700">Televizyon</text><text x="4" y="174" font-size="12" font-weight="700">LED lamba</text>' +
+        '<g class="rv g2"><text x="4" y="63" font-size="11" class="mut">günde 0,5 saat</text><text x="4" y="105" font-size="11" class="mut">günde 24 saat</text><text x="4" y="147" font-size="11" class="mut">günde 5 saat</text><text x="4" y="189" font-size="11" class="mut">günde 6 saat</text></g>' +
+        '<g class="rv g1"><rect x="96" y="36" width="170" height="10" class="mut" opacity="0.5"/><text x="270" y="45" font-size="11">2000 W</text><rect x="96" y="78" width="12.8" height="10" class="mut" opacity="0.5"/><text x="112" y="87" font-size="11">150 W</text><rect x="96" y="120" width="8.5" height="10" class="mut" opacity="0.5"/><text x="108" y="129" font-size="11">100 W</text><rect x="96" y="162" width="2" height="10" class="mut" opacity="0.5"/><text x="102" y="171" font-size="11">10 W</text></g>' +
+        '<g class="rv g3"><rect x="96" y="50" width="47.2" height="12" class="acc" opacity="0.85"/><text x="147" y="60" font-size="11" font-weight="700">1 kWh</text><rect x="96" y="92" width="170" height="12" class="acc" opacity="0.85"/><text x="270" y="102" font-size="11" font-weight="700">3,6 kWh</text><rect x="96" y="134" width="23.6" height="12" class="acc" opacity="0.85"/><text x="123" y="144" font-size="11" font-weight="700">0,5 kWh</text><rect x="96" y="176" width="2.8" height="12" class="acc" opacity="0.85"/><text x="103" y="186" font-size="11" font-weight="700">0,06 kWh</text></g></svg>',
+      steps: [
+        { s: 'Gücü en büyük cihaz en çok enerjiyi mi harcar? Dört cihazın gücüne bakalım. Ütü 2000 vatla açık ara önde.', v: 'Gücü en büyük cihaz en çok enerjiyi mi harcar? Dört cihazın gücüne bakalım. Ütü iki bin vatla açık ara önde.', on: '.g1' },
+        { s: 'Ama ütü günde yalnızca yarım saat çalışıyor. Buzdolabının gücü 150 vat, fakat günün 24 saati açık.', v: 'Ama ütü günde yalnızca yarım saat çalışıyor. Buzdolabının gücü yüz elli vat, fakat günün yirmi dört saati açık.', on: '.g2' },
+        { s: 'Gücü süreyle çarpınca tablo değişiyor: ütü 1, buzdolabı 3,6 kilovatsaat harcıyor. Gücü küçük buzdolabı en çok harcayan oldu!', v: 'Gücü süreyle çarpınca tablo değişiyor: ütü bir, buzdolabı üç virgül altı kilovatsaat harcıyor. Gücü küçük buzdolabı en çok harcayan oldu!', on: '.g3' },
+        { s: 'Hesabı yazalım. Her cihazda önce gücü kilovata çevir, sonra günlük çalışma süresiyle çarp.',
+          h: '<div class="an-ex"><span class="an-l">Ütü: 2 kW × 0,5 h = <b>1 kWh</b></span><span class="an-l">Buzdolabı: 0,15 kW × 24 h = <b>3,6 kWh</b></span><span class="an-l">Televizyon: 0,1 kW × 5 h = 0,5 kWh</span><span class="an-l">LED lamba: 0,01 kW × 6 h = 0,06 kWh</span></div>' },
+        { s: 'Tuzak: gücü büyük olan cihaz her zaman daha çok enerji harcar demek yanlış. Karşılaştırırken güç ile süreyi birlikte düşün.',
+          h: '<div class="an-trap"><span class="an-bad-t">Gücü büyük olan her zaman daha çok harcar.</span><br>Harcanan enerji = <b>güç × süre</b>. Uzun çalışan az güçlü cihaz öne geçebilir.</div>' },
+        { s: 'En çok tasarruf, uzun süre çalışan cihazda verimli model seçmekle sağlanır. Verimlilik sınıfı yüksek bir buzdolabı aynı işi daha az enerjiyle yapar.' }
+      ] },
+    { t: 'Sırala: günlük enerji tüketimi',
+      steps: [{ s: 'Dört cihazın gücü ve günlük çalışma süresi verildi. Her birinin günde harcadığı enerjiyi bul ve en azdan en çoğa sırala.' }],
+      ia: { tip: 'sirala', q: '<p>Cihazları <b>günde harcadıkları elektrik enerjisine</b> göre en azdan en çoğa sırala.</p>', ust: 'en az enerji', alt: 'en çok enerji',
+        ogeler: ['Saç kurutma: 2000 W, 6 dk', 'Bilgisayar: 60 W, 10 saat', 'Soba: 2000 W, 1 saat', 'Buzdolabı: 125 W, 24 saat'],
+        hint: 'Önce dakikayı saate çevir; 60 dakika 1 saattir. Sonra her cihazın gücünü kilovat alıp günlük süreyle çarp.',
+        hintV: 'Önce dakikayı saate çevir; altmış dakika bir saattir. Sonra her cihazın gücünü kilovat alıp günlük süreyle çarp.',
+        why: 'Saç kurutma 2 × 0,1 = 0,2; bilgisayar 0,06 × 10 = 0,6; soba 2 × 1 = 2; buzdolabı 0,125 × 24 = 3 kWh. Gücü en büyük saç kurutma makinesi en az harcadı; süre de güç kadar önemli.',
+        whyV: 'Saç kurutma makinesi iki çarpı sıfır virgül bir, sıfır virgül iki; bilgisayar sıfır virgül sıfır altı çarpı on, sıfır virgül altı; soba iki çarpı bir, iki; buzdolabı sıfır virgül yüz yirmi beş çarpı yirmi dört, üç kilovatsaat. Gücü en büyük saç kurutma makinesi en az harcadı; süre de güç kadar önemli.' } },
+    { t: 'Santral nasıl elektrik üretir?',
+      base: '<svg class="an-svg" viewBox="0 0 340 150" role="img" aria-label="Enerji kaynağı türbini, türbin jeneratörü döndürür, jeneratör elektrik üretir; güneş paneli ışığı doğrudan elektriğe çevirir"><defs><marker id="fenElektrikOk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" class="acc"/></marker></defs>' +
+        '<g class="rv c1"><rect x="2" y="14" width="68" height="40" rx="7" class="box"/><text x="36" y="31" font-size="12" text-anchor="middle">Enerji</text><text x="36" y="46" font-size="12" text-anchor="middle">kaynağı</text><text x="4" y="70" font-size="11" class="mut">su, rüzgâr, buhar</text><rect x="91" y="14" width="68" height="40" rx="7" class="box"/><text x="125" y="31" font-size="12" text-anchor="middle">Türbin</text><text x="125" y="46" font-size="12" text-anchor="middle">döner</text></g>' +
+        '<path d="M70 34 L89 34" class="st dr c1" stroke-width="2.5" marker-end="url(#fenElektrikOk)"/>' +
+        '<g class="rv c2"><rect x="180" y="14" width="68" height="40" rx="7" class="box"/><text x="214" y="31" font-size="12" text-anchor="middle">Jeneratör</text><text x="214" y="46" font-size="12" text-anchor="middle">(üreteç)</text><text x="214" y="70" font-size="11" text-anchor="middle" class="mut">hareket → elektrik</text><rect x="269" y="14" width="68" height="40" rx="7" class="boxa"/><text x="303" y="31" font-size="12" text-anchor="middle">Elektrik</text><text x="303" y="46" font-size="12" text-anchor="middle">şebekeye</text></g>' +
+        '<path d="M159 34 L178 34" class="st dr c2" stroke-width="2.5" marker-end="url(#fenElektrikOk)"/><path d="M248 34 L267 34" class="st dr c2" stroke-width="2.5" marker-end="url(#fenElektrikOk)"/>' +
+        '<g class="rv c3"><rect x="2" y="98" width="100" height="36" rx="7" class="boxa"/><text x="52" y="121" font-size="12" text-anchor="middle">Güneş paneli</text><text x="200" y="146" font-size="12" text-anchor="middle" class="acc">türbin ve jeneratör yok</text></g>' +
+        '<path d="M102 116 C 200 116, 303 112, 303 60" fill="none" class="st dr c3" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#fenElektrikOk)"/></svg>',
+      steps: [
+        { s: 'Santrallerin çoğu aynı yolu izler. Önce bir enerji kaynağı, yani akan su, rüzgâr ya da buhar, türbini döndürür.', on: '.c1', w: 500 },
+        { s: 'Türbine bağlı jeneratör hareket enerjisini elektrik enerjisine çevirir. Elektrik iletim hatlarıyla evlere ulaşır.', on: '.c2', w: 500 },
+        { s: 'Türbini neyin döndürdüğü santrale göre değişir. Kaynağın yenilenip yenilenmediğine de dikkat et.',
+          h: '<table class="an-tbl"><tr><th>Santral</th><th>Türbini döndüren</th><th>Kaynak</th></tr><tr><td>Hidroelektrik</td><td>barajdan akan su</td><td>yenilenebilir</td></tr><tr><td>Rüzgâr</td><td>rüzgâr</td><td>yenilenebilir</td></tr><tr><td>Jeotermal</td><td>yer altından gelen sıcak su ve buhar</td><td>yenilenebilir</td></tr><tr><td>Termik</td><td>kömür ya da doğal gaz yakılınca oluşan buhar</td><td>yenilenemez</td></tr><tr><td>Nükleer</td><td>uranyum çekirdeklerinin parçalanmasıyla ısınan sudan çıkan buhar</td><td>yenilenemez</td></tr></table>' },
+        { s: 'Güneş paneli ise bu yolun dışında kalır: ışığı doğrudan elektriğe çevirir, türbin ve jeneratör kullanmaz. Ortak özellik sorularında bunu unutma.', on: '.c3', w: 600 },
+        { s: 'Tuzak: yenilenebilir, zararsız demek değil. Baraj gölü tarım alanlarını basar ama hidroelektrik yenilenebilir. Nükleer sera gazı salmaz ama yenilenemez.',
+          h: '<div class="an-trap"><span class="an-bad-t">Sera gazı salmayan santral yenilenebilir kaynak kullanır.</span><br>Nükleer santralin yakıtı uranyum harcandıkça azalır: <b>yenilenemez</b>.</div>' }
+      ] },
+    { t: 'Grupla: kaynak yenilenebilir mi?',
+      steps: [{ s: 'Santralleri kullandıkları kaynağa göre ayır. Çevreye ne kadar zarar verdiğini değil, kaynağın tükenip tükenmediğini düşün.' }],
+      ia: { tip: 'grup', q: '<p>Santralleri kullandıkları <b>kaynağa göre</b> grupla.</p>', gruplar: ['Yenilenebilir', 'Yenilenemez'],
+        ogeler: [{ m: 'Hidroelektrik', g: 0 }, { m: 'Nükleer', g: 1 }, { m: 'Rüzgâr', g: 0 }, { m: 'Kömürle çalışan termik', g: 1 }, { m: 'Jeotermal', g: 0 }, { m: 'Doğal gaz santrali', g: 1 }, { m: 'Güneş paneli', g: 0 }],
+        hint: 'Her santral için sor: kullandığı kaynak doğada kendiliğinden yenileniyor mu, yoksa harcandıkça azalıyor mu?',
+        why: 'Akan su, rüzgâr, yer ısısı ve güneş ışığı tükenmez. Kömür, doğal gaz ve uranyum harcandıkça azalır. Tuzak: nükleer sera gazı salmaz ama yenilenemez; hidroelektrik doğaya zarar verebilir ama yenilenebilir.' } },
     { t: 'Ara soru', cp: {
         q: '<p>Gücü <b>1500 W</b> olan bir ısıtıcı her gün <b>2 saat</b> çalıştırılıyor. <b>1 kWh</b> elektriğin fiyatı <b>2 TL</b> ise ısıtıcının <b>30 günlük</b> elektrik bedeli kaç TL’dir?</p>',
         c: ['90 TL', '180 TL', '6 000 TL', '180 000 TL'], a: 'B',

@@ -10,6 +10,7 @@
     '21 Haziran: ışınlar Yengeç’e dik, Kuzey’de en uzun gündüz. 21 Aralık: Oğlak’a dik, Kuzey’de en uzun gece. 21 Mart ve 23 Eylül: Ekvator’a dik, her yerde gece = gündüz.',
     'Gündüzün uzaması ile gündüzün geceden uzun olması farklıdır (21 Aralık → 21 Mart arası Kuzey’de gündüz uzar ama gece hâlâ uzundur).',
     'Yarım küreyi sıcaklığın yıl içindeki değişim yönü gösterir: ocak soğuk, temmuz sıcak → Kuzey. Tek bir sıcaklık değeri mevsim ya da yarım küre söylemez.',
+    'Isınan hava yükselir: yerde alçak basınç, bulut ve yağış. Soğuyan hava alçalır: yüksek basınç, açık ve kuru hava. Rüzgâr yerde yüksek basınçtan alçak basınca eser; basınç farkı büyüdükçe hızlanır.',
     'Hava olayı kısa süreli ve dar alanlı (meteoroloji, meteorolog); iklim geniş alanda uzun yılların ortalaması (klimatoloji, klimatolog).'
   ],
   scenes: [
@@ -271,6 +272,55 @@
         whyV: 'Ocak sıcak, temmuz soğuk; demek ki X şehri Güney Yarım Küre’de. Temmuzda orada kış yaşanır. Ekvator’da bu kadar büyük bir mevsim farkı olmaz. Işınların dik gelip gelmediği ise bu bilgiyle kesin söylenemez.' },
       steps: [{ s: 'Tablodan yarım küre bulma sırası sende. Değişimin yönüne odaklan.' }] },
 
+    { t: 'Basınç farkı ve rüzgâr',
+      base: '<svg class="an-svg" viewBox="0 0 340 192" role="img" aria-label="Gündüz kıyı: kara üstünde ısınan hava yükselir, alçak basınç; deniz üstünde serin hava alçalır, yüksek basınç; rüzgâr yerde denizden karaya eser">' +
+        '<circle cx="312" cy="22" r="12" fill="#f5b301"/>' +
+        '<rect x="10" y="150" width="155" height="20" fill="#3b82f6" fill-opacity=".45"/><rect x="175" y="150" width="155" height="20" fill="#d6b46a" fill-opacity=".6"/>' +
+        '<text x="87" y="186" font-size="12" text-anchor="middle" class="mut">deniz: serin</text><text x="252" y="186" font-size="12" text-anchor="middle" class="mut">kara: sıcak</text>' +
+        '<path d="M235 128 L235 66 M228 75 L235 64 L242 75 M275 128 L275 66 M268 75 L275 64 L282 75" class="st dr a1"/><text x="255" y="104" font-size="16" text-anchor="middle" font-weight="700" class="acc rv a1">AB</text>' +
+        '<path d="M65 66 L65 128 M58 119 L65 130 L72 119 M105 66 L105 128 M98 119 L105 130 L112 119" class="st2 dr y1"/><text x="85" y="104" font-size="16" text-anchor="middle" font-weight="700" class="rv y1">YB</text>' +
+        '<path d="M100 141 L238 141 M228 134 L240 141 L228 148" class="st dr r1" stroke-width="3.5"/><text x="170" y="134" font-size="12" text-anchor="middle" font-weight="700" class="acc rv r1">rüzgâr</text>' +
+        '<path d="M240 52 L102 52 M112 45 L100 52 L112 59" class="st2 dr r2"/><text x="170" y="44" font-size="11" text-anchor="middle" class="mut rv r2">yukarıda ters yönde</text></svg>',
+      steps: [
+        { s: 'Hava olayları nasıl oluşur? Çoğunun arkasında basınç farkı vardır. Güneş yeryüzünü her yerde eşit ısıtmaz; gündüz kara denizden daha çabuk ısınır.' },
+        { s: 'Kara üstünde ısınan hava genleşir, yoğunluğu azalır ve yükselir. Yerde basınç düşer: burası alçak basınç alanıdır.', on: '.a1', w: 600 },
+        { s: 'Deniz üstünde serin kalan hava daha yoğundur ve alçalır. Yerde basınç yükselir: burası yüksek basınç alanıdır.', on: '.y1', w: 600 },
+        { s: 'Yere yakın seviyede hava yüksek basınçtan alçak basınca doğru akar. Bu yatay hava hareketine rüzgâr denir.', on: '.r1', w: 700 },
+        { s: 'Yukarıda ise hava ters yönde akar ve döngü tamamlanır. Basınç farkı ne kadar büyükse rüzgâr o kadar hızlı eser.', on: '.r2', w: 600 },
+        { s: 'Burada çok dikkat et, ses benzerliğine kanma: yüksek basınçta hava alçalır, alçak basınçta hava yükselir.',
+          h: '<div class="an-trap"><span class="an-bad-t">Yüksek basınç alanında hava yükselir.</span><br><span class="an-ok-t">Yüksek basınçta hava alçalır, alçak basınçta yükselir. Rüzgâr yerde yüksek basınçtan alçak basınca eser.</span></div>' },
+        { s: 'Şimdi LGS tarzı bir örnek çözelim. Önce hangi tarafın daha sıcak olduğuna bak.',
+          h: '<div class="an-ex"><div class="an-l"><b>Soru:</b> Gündüz K bölgesinin yüzeyi, yanındaki L bölgesinden çok daha fazla ısınıyor. Rüzgâr yerde hangi yönde eser?</div>' +
+            '<div class="an-l rv z1">K’de hava ısınıp yükselir → alçak basınç.</div><div class="an-l rv z1">L’de hava serin ve yoğun, alçalır → yüksek basınç.</div><div class="an-l rv z2"><b>Rüzgâr yerde L’den K’ye eser.</b></div></div>' },
+        { s: 'K’de hava ısınıp yükselir, orada alçak basınç oluşur. Serin kalan L’de ise yüksek basınç vardır.', v: 'Ke bölgesinde hava ısınıp yükselir, orada alçak basınç oluşur. Serin kalan le bölgesinde ise yüksek basınç vardır.', on: '.z1' },
+        { s: 'Rüzgâr yerde yüksek basınçtan alçak basınca, yani L’den K’ye eser.', v: 'Rüzgâr yerde yüksek basınçtan alçak basınca, yani le bölgesinden ke bölgesine eser.', on: '.z2' }
+      ] },
+
+    { t: 'Nem, bulut ve yağış',
+      base: '<svg class="an-svg" viewBox="0 0 340 192" role="img" aria-label="Alçak basınçta yükselen nemli hava soğur, bulut ve yağmur oluşur; yüksek basınçta alçalan hava ısınır, hava açık">' +
+        '<line x1="10" y1="165" x2="330" y2="165" class="ln" stroke-width="2"/><line x1="170" y1="15" x2="170" y2="160" class="ln" stroke-dasharray="4 5"/>' +
+        '<text x="85" y="184" font-size="14" text-anchor="middle" font-weight="700" class="acc">alçak basınç</text><text x="255" y="184" font-size="14" text-anchor="middle" font-weight="700">yüksek basınç</text>' +
+        '<path d="M85 158 L85 96 M78 105 L85 94 L92 105" class="st"/><text x="100" y="114" font-size="11" class="mut">yükseldikçe</text><text x="100" y="128" font-size="11" class="mut">soğur</text><text x="100" y="146" font-size="11" class="mut">nemli hava</text>' +
+        '<g class="rv b1"><circle cx="62" cy="58" r="17" fill="#94a3b8"/><circle cx="85" cy="47" r="22" fill="#94a3b8"/><circle cx="110" cy="58" r="17" fill="#94a3b8"/><rect x="62" y="56" width="48" height="19" fill="#94a3b8"/><text x="85" y="18" font-size="11" text-anchor="middle" class="acc">yoğuşma → bulut</text></g>' +
+        '<path d="M64 80 L59 93 M85 82 L80 95 M106 80 L101 93 M74 98 L69 111 M96 98 L91 111" class="st dr b2"/>' +
+        '<g class="rv b3"><circle cx="255" cy="55" r="16" fill="#f5b301"/><text x="255" y="25" font-size="11" text-anchor="middle" class="mut">açık, kuru hava</text>' +
+        '<path d="M255 92 L255 154 M248 145 L255 156 L262 145" class="st2"/><text x="267" y="118" font-size="11" class="mut">alçalır,</text><text x="267" y="132" font-size="11" class="mut">ısınır</text></g></svg>',
+      steps: [
+        { s: 'Havadaki su buharı miktarına nem denir. Bulut ve yağış için nemli havanın yükselip soğuması gerekir.' },
+        { s: 'Alçak basınç alanında nemli hava yükselir ve yükseldikçe soğur. Su buharı yoğuşarak küçük damlacıklara dönüşür: bulut oluşur.', on: '.b1' },
+        { s: 'Damlacıklar birleşip büyür, ağırlaşınca yağmur olarak düşer. Hava çok soğuksa kar yağar; güçlü yükselici akımlarda dolu oluşur.', on: '.b2', w: 600 },
+        { s: 'Yüksek basınç alanında ise hava alçalır ve ısınır; bulut oluşmaz. Bu yüzden yüksek basınç çoğu zaman açık ve kuru hava demektir.', on: '.b3' },
+        { s: 'Su buharı yere yakın yerde de yoğuşur. Çiy, kırağı ve sis de birer hava olayıdır.',
+          h: '<table class="an-tbl"><tr><th>Hava olayı</th><th>Nasıl oluşur?</th></tr><tr><td>Çiy</td><td>serin gecede su buharı yaprakta, toprakta su damlası olur</td></tr><tr><td>Kırağı</td><td>sıfırın altında su buharı sıvı olmadan buz kristaline döner</td></tr><tr><td>Sis</td><td>yere yakın havada asılı kalan küçük damlacıklar</td></tr></table>' }
+      ] },
+
+    { t: 'Grupla: alçak mı, yüksek mi?',
+      steps: [{ s: 'Sıra sende. Her özelliği, görüldüğü basınç alanına yerleştir. Ses benzerliğine dikkat!' }],
+      ia: { tip: 'grup', q: '<p>Her özellik hangi basınç alanına ait?</p>', gruplar: ['Alçak basınç alanı', 'Yüksek basınç alanı'],
+        ogeler: [{ m: 'Hava yükselir', g: 0 }, { m: 'Hava alçalır', g: 1 }, { m: 'Bulutlu, yağışlı hava', g: 0 }, { m: 'Açık, kuru hava', g: 1 },
+          { m: 'Gece çabuk soğuyan kara', g: 1 }, { m: 'Gece ılık kalan deniz', g: 0 }, { m: 'Yerde hava merkeze akar', g: 0 }, { m: 'Yerde hava dışarı akar', g: 1 }],
+        hint: 'Önce sıcak mı, soğuk mu diye düşün: ısınan hava yükselir mi, alçalır mı? Yükselen havanın boşalttığı yere hava nereden gelir?',
+        why: 'Isınan hava yükselir, yerde alçak basınç oluşur; yükselen nemli hava bulut ve yağış yapar, çevreden hava buraya akar. Soğuyan hava alçalır: yüksek basınç, açık hava, dışarı akış. Gece kara çabuk soğur, yüksek basınç olur.' } },
     { t: 'Hava olayı mı, iklim mi?',
       base: '<table class="an-tbl"><tr><th></th><th>Hava olayı</th><th>İklim</th></tr>' +
         '<tr class="rv h1"><td>Süre</td><td>kısa (saat, gün, hafta)</td><td>uzun yılların ortalaması</td></tr>' +
@@ -287,6 +337,15 @@
           h: '<div class="an-trap">Tek günlük olay = hava olayı, iklim değişikliği değil.<br>Kısa süreli tahmin = <b>meteorolog</b>; uzun yıllık ortalama = <b>klimatolog</b>.</div>' }
       ] },
 
+    { t: 'Ele: klimatoloğun işi değil',
+      steps: [{ s: 'Meteorolog ile klimatoloğu ayırabiliyor musun? Bir iklim bilimcinin yapmayacağı işleri ele.' }],
+      ia: { tip: 'eleme', q: '<p>Hangileri bir <b>klimatoloğun (iklim bilimci)</b> işi <b>değildir</b>? Onları ele.</p>',
+        ogeler: ['30 yıllık yağış ortalamasını hesaplamak', 'Yarın için fırtına uyarısı yapmak', 'Türkiye’nin iklim haritasını hazırlamak', 'Hafta sonu hava tahmini yapmak',
+          'Son 50 yılın sıcaklık değişimini incelemek', 'Dünkü sağanağın yağış miktarını duyurmak', 'Pilota bugünkü rüzgâr bilgisini vermek', 'Bölgenin iklimi değişiyor mu, araştırmak'],
+        ele: [1, 3, 5, 6],
+        hint: 'Çalışma kısa bir süreyi mi (dün, bugün, yarın) yoksa uzun yılların ortalamasını mı ilgilendiriyor?',
+        why: 'Klimatolog uzun yıllık verilerle çalışır: ortalamalar, iklim haritaları, uzun dönemli değişim. Yarın, hafta sonu, dün ve bugünle ilgili işler meteoroloğun işidir; tek bir günün verisi hava olayıdır.',
+        whyV: 'Klimatolog uzun yıllık verilerle çalışır: ortalamalar, iklim haritaları, uzun dönemli değişim. Yarın, hafta sonu, dün ve bugünle ilgili işler meteoroloğun işidir; tek bir günün verisi hava olayıdır.' } },
     { t: 'Ara soru', cp: {
         q: '<p>Aşağıdaki ifadelerden hangisi <b>iklim</b> ile ilgilidir?</p>',
         c: ['Yarın İzmir’de öğleden sonra sağanak bekleniyor.', 'Bu hafta sıcaklıklar mevsim normallerinin üzerinde seyredecek.', 'Karadeniz kıyılarında her mevsim yağış görülür.', 'Dün akşam Erzurum’a kar yağdı.'], a: 'C',

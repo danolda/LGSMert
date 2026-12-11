@@ -10,6 +10,7 @@
     'Asit: H⁺, pH < 7, mavi turnusolü kırmızı yapar. Baz: OH⁻, pH > 7, kırmızı turnusolü mavi yapar. pH 7 nötr. Asit + baz → tuz + su (nötrleşme).',
     'Ayraç rengi asit mi baz mı olduğunu söyler; aynı türden iki çözeltinin pH sırasını söylemez.',
     'Isı, sıcaklık farkıyla aktarılan enerjidir; hep sıcaktan soğuğa akar. Alınan ısı kütleye, sıcaklık değişimine ve maddenin cinsine bağlıdır.',
+    'Eşit kütleye eşit ısı verilince sıcaklığı az artanın öz ısısı büyüktür. Grafikte son sıcaklığa değil sıcaklık değişimine bak; kütleler bilinmiyorsa öz ısı eğimden karşılaştırılamaz.',
     'Saf madde hâl değiştirirken sıcaklığı sabit kalır ama ısı almaya devam eder. Kütle artınca hâl değişimi daha geç başlar ve uzun sürer; hâl değiştirme sıcaklığı değişmez.'
   ],
   scenes: [
@@ -205,6 +206,57 @@
         hint: 'Özdeş ısıtıcıda süre, verilen ısının ölçüsüdür. Kütle iki katına çıkınca aynı sıcaklık artışı için gereken ısı ne olur?',
         why: 'Aynı madde ve aynı sıcaklık artışında gereken ısı kütleyle orantılıdır. Kütle iki katı, ısı iki katı; özdeş ısıtıcıyla süre de iki katı, yani 8 dakika.',
         whyV: 'Aynı madde ve aynı sıcaklık artışında gereken ısı kütleyle orantılıdır. Kütle iki katı olunca ısı da iki katı olur; özdeş ısıtıcıyla süre de iki katına, yani sekiz dakikaya çıkar.' } },
+    { t: 'Öz ısı: aynı ısı, farklı artış',
+      base: '<svg class="an-svg" viewBox="0 0 340 190" role="img" aria-label="Eşit kütlede su ve zeytinyağı özdeş ısıtıcılarla ısıtılıyor: 5 dakikada su 20 dereceden 30 dereceye, zeytinyağı yaklaşık 40 dereceye çıkıyor">' +
+        '<line x1="44" y1="64" x2="312" y2="64" class="ln" stroke-dasharray="3 4" opacity="0.6"/><line x1="44" y1="96" x2="312" y2="96" class="ln" stroke-dasharray="3 4" opacity="0.6"/><line x1="44" y1="128" x2="312" y2="128" class="ln" stroke-dasharray="3 4" opacity="0.6"/>' +
+        '<line x1="44" y1="160" x2="316" y2="160" class="ln" stroke-width="2"/><line x1="44" y1="22" x2="44" y2="160" class="ln" stroke-width="2"/>' +
+        '<text x="38" y="68" font-size="11" text-anchor="end" class="mut">40</text><text x="38" y="100" font-size="11" text-anchor="end" class="mut">30</text><text x="38" y="132" font-size="11" text-anchor="end" class="mut">20</text><text x="48" y="18" font-size="11" class="mut">sıcaklık (°C)</text>' +
+        '<text x="44" y="176" font-size="11" text-anchor="middle" class="mut">0</text><text x="96" y="176" font-size="11" text-anchor="middle" class="mut">1</text><text x="148" y="176" font-size="11" text-anchor="middle" class="mut">2</text><text x="200" y="176" font-size="11" text-anchor="middle" class="mut">3</text><text x="252" y="176" font-size="11" text-anchor="middle" class="mut">4</text><text x="304" y="176" font-size="11" text-anchor="middle" class="mut">5</text><text x="334" y="176" font-size="11" text-anchor="end" class="mut">dk</text>' +
+        '<circle cx="44" cy="128" r="4.5" class="acc rv z1"/>' +
+        '<path d="M44 128 L304 96" class="st2 dr z2" stroke-width="3.5"/><text x="300" y="88" font-size="12" font-weight="700" text-anchor="end" class="rv z2">su</text>' +
+        '<path d="M44 128 L304 64" class="st dr z3" stroke-width="3.5"/><text x="250" y="62" font-size="12" font-weight="700" text-anchor="end" class="rv z3">zeytinyağı</text>' +
+        '<g class="rv z4"><circle cx="174" cy="96" r="4.5" class="acc"/><line x1="174" y1="100" x2="174" y2="160" class="ln" stroke-dasharray="4 3"/><text x="180" y="144" font-size="11" class="acc">yağ: 2,5 dk</text><circle cx="304" cy="96" r="4.5" class="acc"/><text x="300" y="116" font-size="11" text-anchor="end" class="acc">su: 5 dk</text></g></svg>',
+      steps: [
+        { s: 'Isınma ısısını yani öz ısıyı bir deneyle görelim. Eşit kütlede su ve zeytinyağı, özdeş ısıtıcılarla ısıtılıyor. İkisi de 20 derecede başlıyor.', on: '.z1' },
+        { s: '5 dakikada su 20 dereceden 30 dereceye çıkıyor.', v: 'Beş dakikada su yirmi dereceden otuz dereceye çıkıyor.', on: '.z2', w: 700 },
+        { s: 'Zeytinyağı aynı 5 dakikada yaklaşık 40 dereceye çıkıyor. Sıcaklığı, suyunkinin yaklaşık 2 katı arttı.', v: 'Zeytinyağı aynı beş dakikada yaklaşık kırk dereceye çıkıyor. Sıcaklığı, suyunkinin yaklaşık iki katı arttı.', on: '.z3', w: 700 },
+        { s: 'İkisi eşit ısı aldı, çünkü ısıtıcılar özdeş ve süre aynı. Eşit kütleye eşit ısı verilince sıcaklığı az artan maddenin öz ısısı büyüktür.',
+          h: '<div class="an-rule"><b>Eşit kütle + eşit ısı:</b> sıcaklığı <b>az</b> artanın öz ısısı <b>büyük</b>. Grafikte eğimi az olan doğru, öz ısısı büyük maddedir.</div>' },
+        { s: 'Tersinden bakalım: ikisini de 30 dereceye çıkarmak için zeytinyağına 2,5, suya 5 dakika gerekir. Öz ısısı büyük su, aynı artış için daha çok ısı alır.',
+          v: 'Tersinden bakalım: ikisini de otuz dereceye çıkarmak için zeytinyağına iki buçuk, suya beş dakika gerekir. Öz ısısı büyük su, aynı artış için daha çok ısı alır.', on: '.z4' },
+        { s: 'Su geç ısınır, geç soğur. Bu yüzden kıyıda gece ile gündüz arasındaki sıcaklık farkı azdır; soğuk gecede seraya konan su kapları da çevresine ısı verir.' }
+      ] },
+    { t: 'Grafik sorusunda üç tuzak',
+      steps: [
+        { s: 'LGS tarzı bir örnek: eşit kütleli K ve L sıvıları özdeş ısıtıcılarla 6 dakika ısıtılıyor. K 20 °C’tan 50 °C’a, L 40 °C’tan 55 °C’a çıkıyor.',
+          v: 'LGS tarzı bir örnek: eşit kütleli K ve L sıvıları özdeş ısıtıcılarla altı dakika ısıtılıyor. K yirmi dereceden elli dereceye, L kırk dereceden elli beş dereceye çıkıyor.',
+          h: '<div class="an-ex"><span class="an-l rv y1">Isı: özdeş ısıtıcı, aynı süre → K ve L <b>eşit ısı</b> aldı</span><span class="an-l rv y2">Sıcaklık değişimi: K: 50 − 20 = 30 °C · L: 55 − 40 = 15 °C</span><span class="an-l rv y3">L yarı kadar ısındı → <b>L’nin öz ısısı büyük</b> (K’ninkinin 2 katı)</span></div>' },
+        { s: 'Önce ısıya bak: ısıtıcılar özdeş ve ikisi de 6 dakika çalıştı. Demek ki iki sıvı eşit ısı aldı.', v: 'Önce ısıya bak: ısıtıcılar özdeş ve ikisi de altı dakika çalıştı. Demek ki iki sıvı eşit ısı aldı.', on: '.y1' },
+        { s: 'Sonra son sıcaklığa değil, sıcaklık değişimine bak. K 30 derece, L 15 derece ısındı.', v: 'Sonra son sıcaklığa değil, sıcaklık değişimine bak. K otuz derece, L on beş derece ısındı.', on: '.y2' },
+        { s: 'Eşit kütle, eşit ısı ve yarı kadar artış: L’nin öz ısısı büyüktür. Son sıcaklığı yüksek diye L’nin kolay ısındığını sanma!', on: '.y3' },
+        { s: 'Grafik sorularındaki üç tuzağı tabloda topladık.',
+          h: '<table class="an-tbl"><tr><th>Tuzak</th><th>Doğrusu</th></tr><tr><td>Son sıcaklığı yüksek olan kolay ısınır.</td><td>Sıcaklık <b>değişimine</b> bak.</td></tr><tr><td>Sıcaklığı az artan az ısı almıştır.</td><td>Özdeş ısıtıcı ve aynı süre: ısılar <b>eşit</b>.</td></tr><tr><td>Kütleler verilmese de öz ısılar karşılaştırılır.</td><td>Kütle bilinmiyorsa eğimden <b>karar verilemez</b>.</td></tr></table>' },
+        { s: 'Son tuzağa örnek: aynı sudan 100 gram ile 200 gramı aynı ısıtıcıyla ısıtırsan 200 gram yavaş ısınır. Öz ısıları aynıdır; fark kütleden gelir.',
+          v: 'Son tuzağa örnek: aynı sudan yüz gram ile iki yüz gramı aynı ısıtıcıyla ısıtırsan iki yüz gram yavaş ısınır. Öz ısıları aynıdır; fark kütleden gelir.' }
+      ] },
+    { t: 'Doğru mu, yanlış mı: ısınma grafiği',
+      steps: [{ s: 'Şimdi sıra sende. Grafikteki üç sıvının sıcaklık değişimlerini bul ve her ifadeye karar ver.' }],
+      ia: { tip: 'dogruyanlis', q: '<p>Eşit kütleli K, L ve M sıvıları özdeş ısıtıcılarla aynı anda ısıtılıyor; hiçbiri hâl değiştirmiyor.</p>' +
+          '<svg class="an-svg" viewBox="0 0 310 172" role="img" aria-label="6 dakikada K 10 dereceden 40 dereceye, L 20 dereceden 35 dereceye, M 35 dereceden 45 dereceye çıkıyor">' +
+          '<line x1="40" y1="25" x2="282" y2="25" class="ln" stroke-dasharray="3 4" opacity="0.6"/><line x1="40" y1="50" x2="282" y2="50" class="ln" stroke-dasharray="3 4" opacity="0.6"/><line x1="40" y1="75" x2="282" y2="75" class="ln" stroke-dasharray="3 4" opacity="0.6"/><line x1="40" y1="100" x2="282" y2="100" class="ln" stroke-dasharray="3 4" opacity="0.6"/><line x1="40" y1="125" x2="282" y2="125" class="ln" stroke-dasharray="3 4" opacity="0.6"/>' +
+          '<line x1="40" y1="150" x2="290" y2="150" class="ln" stroke-width="2"/><line x1="40" y1="12" x2="40" y2="150" class="ln" stroke-width="2"/>' +
+          '<text x="34" y="29" font-size="11" text-anchor="end" class="mut">50</text><text x="34" y="54" font-size="11" text-anchor="end" class="mut">40</text><text x="34" y="79" font-size="11" text-anchor="end" class="mut">30</text><text x="34" y="104" font-size="11" text-anchor="end" class="mut">20</text><text x="34" y="129" font-size="11" text-anchor="end" class="mut">10</text><text x="44" y="10" font-size="11" class="mut">°C</text>' +
+          '<text x="40" y="166" font-size="11" text-anchor="middle" class="mut">0</text><text x="120" y="166" font-size="11" text-anchor="middle" class="mut">2</text><text x="200" y="166" font-size="11" text-anchor="middle" class="mut">4</text><text x="280" y="166" font-size="11" text-anchor="middle" class="mut">6</text><text x="306" y="166" font-size="11" text-anchor="end" class="mut">dk</text>' +
+          '<path d="M40 125 L280 50" class="st" stroke-width="3"/><path d="M40 100 L280 62.5" class="st2" stroke-width="3"/><path d="M40 62.5 L280 37.5" class="st" stroke-width="3" stroke-dasharray="7 4"/>' +
+          '<text x="288" y="54" font-size="13" font-weight="700">K</text><text x="288" y="68" font-size="13" font-weight="700">L</text><text x="288" y="40" font-size="13" font-weight="700">M</text></svg>',
+        ifadeler: [
+          { m: 'Son sıcaklığı en yüksek olan M’nin öz ısısı en küçüktür.', d: false, a: 'M yalnızca 10 °C ısındı; eşit ısıda en az ısınan M’nin öz ısısı en büyüktür.' },
+          { m: 'L’nin öz ısısı K’ninkinin 2 katıdır.', d: true, a: 'K 30 °C, L 15 °C ısındı. Eşit kütle ve eşit ısıda yarı kadar ısınanın öz ısısı 2 katıdır.' },
+          { m: 'Sıcaklığı en az artan M, en az ısıyı almıştır.', d: false, a: 'Özdeş ısıtıcılar aynı sürede çalıştı; üç sıvı eşit ısı aldı.' },
+          { m: 'Öz ısısı en küçük olan sıvı K’dir.', d: true, a: 'En çok K ısındı (30 °C); eşit ısıda en çok ısınanın öz ısısı en küçüktür.' }],
+        hint: 'Her sıvı için son sıcaklıktan ilk sıcaklığı çıkar. Isıtıcılar özdeş ve süre aynıysa sıvıların aldığı ısılar nasıldır?',
+        why: 'K 30, L 15, M 10 °C ısındı ve üçü eşit ısı aldı. Öz ısı sırası M > L > K. Tuzak: son sıcaklığa bakmak ya da az ısınanın az ısı aldığını sanmak.',
+        whyV: 'K otuz, L on beş, M on derece ısındı ve üçü eşit ısı aldı. Öz ısı sırası: M, L’den; L de K’den büyük. Tuzak: son sıcaklığa bakmak ya da az ısınanın az ısı aldığını sanmak.' } },
     { t: 'Hâl değişimi grafiği',
       base: '<svg class="an-svg" viewBox="0 0 340 190" role="img" aria-label="Isınma grafiği: hâl değişirken sıcaklık sabit kalır">' +
         '<line x1="30" y1="165" x2="330" y2="165" class="ln" stroke-width="2"/><line x1="30" y1="15" x2="30" y2="165" class="ln" stroke-width="2"/>' +
