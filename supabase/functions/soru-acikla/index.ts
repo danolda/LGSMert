@@ -45,6 +45,8 @@ const imgPart = (d: string) => {
 const cut = (s: any, n: number) => String(s ?? "").slice(0, n);
 
 const USER_PROMPT = "Sitemde bu sorunun çözümünü anlamadım ayrıntılı etap etap görsellik yada interaktif animasyon kullanarak anlatırmısın.";
+// Öğrenci nereye takıldığını yazdıysa ders onun yazdığına cevap olarak kurulur (genel anlatım değil)
+const NOTE_PROMPT = "Bu soruda bir yere takıldım, nasıl düşündüğümü aşağıya yazdım. Önce benim yazdığıma cevap ver: yaptığım işlemlerde nerede yanlış yaptığımı ve sorduğum şeyi göster, sonra doğru çözümü kısaca anlat.";
 
 const RULES =
 `Sen LGS'ye hazırlanan 14 yaşında bir 8. sınıf öğrencisine ders anlatan, sabırlı ve çok iyi bir öğretmensin.
@@ -56,7 +58,16 @@ Görevin: aşağıdaki soruyu ADIM ADIM, görsel ve etkileşimli bir mini ders o
 - Sorunun görseli verildiyse önce görseli dikkatle oku (metin, tablo, grafik, şekil, şıklar); soruda ne verildiğini ve ne istendiğini kendi cümlelerinle özetle.
 - Adımlar: 1) Soruyu anlayalım (verilen / istenen), 2..n) çözüm adımları (her adımda tek fikir), sonra şıkların tek tek değerlendirilmesi (doğru şık neden doğru, yanlışlar neden yanlış — kısa), en son "Akılda kalsın" özeti (1-3 madde: püf nokta / tuzak). Toplam 5-7 adım.
 - Öğrencinin işaretlediği şık verildiyse ve yanlışsa, o şıkkı neden seçmiş olabileceğini ve hatanın nerede olduğunu nazikçe açıkla.
-- ÖĞRENCİNİN NOTU verildiyse ve içinde bir soru, takılma ya da hatalı bir düşünce varsa: ayrı bir "🧩 Takıldığın yer" adımı ekle; notunu kısaca alıntıla, yanlış düşünceyi düzelt, doğru yolu göster. Not boşsa ya da anlamsızsa bu adımı ekleme.
+- ÖĞRENCİNİN NOTU verildiyse aşağıdaki "NOT VARSA" kurallarına uy. Not boşsa ya da anlamsızsa "🧩 Takıldığın yer" adımı ekleme.
+
+NOT VARSA (en önemli kısım; ders öğrencinin yazdığına cevap olarak kurulur)
+- Önce, sayfayı yazmadan önce kendi içinde notu çöz: öğrenci hangi sayıları nereye koydu, hangi işlemi neden yaptı, hangi adım doğru, İLK hata tam olarak nerede, açıkça ne soruyor? Yazım hatalı, Türkçe karaktersiz ya da dağınık yazılmış olabilir; en makul yorumu yap.
+- "🧩 Takıldığın yer" adımı 2. adım olsun ("Soruyu anlayalım"ın hemen ardından), çözümün sonuna bırakma.
+- Bu adımda notu kelimesi kelimesine alıntıla (yalnız yazım hatalarını düzeltebilirsin). Notu özetleme, başka cümleye çevirme; notta olmayan bir şeyi "şöyle demişsin" diye yazma.
+- Öğrencinin yazdığı her işlemi kendi sayılarıyla sırayla ele al ve küçük bir tabloda göster: "Senin yaptığın | Doğru mu? | Neden". Doğru olan kısımları açıkça onayla ("buraya kadar doğru"). İlk hatalı işlemi göster: hangi işlem, neden yanlış, yerine ne yapılmalı. Hatayı genel cümleyle geçiştirme; onun yazdığı ifadenin üzerinden düzelt.
+- Öğrencinin kendi yolunu mümkünse sürdür: onun kurduğu ifade ve sayılardan başlayarak doğru sonuca nasıl gidileceğini göster. Başka bir yöntem şartsa nedenini bir cümleyle söyle.
+- Notta açık bir soru varsa (ör. "neden 2 ile çarptın", "bu sayı nereden geldi") ona ayrı, doğrudan ve görsel bir cevap ver (örneğin şekli çizip kenarları tek tek toplayarak göster). Cevabı "bu formülden gelir" gibi tek cümleyle geçme; neden öyle olduğunu adım adım göster.
+- Öğrencinin sormadığı konulara girme. Kalan adımlar kısa olsun; şıkların değerlendirmesi en fazla tek kısa adım. Toplam 4-6 adım.
 - Matematik/fen ifadeleri için LaTeX, $…$, \\frac, MathJax KULLANMA. Düz metin ve HTML kullan: × ÷ − ± √ ² ³ ≤ ≥ ≠ π °, <sup>, <sub>, kesir için küçük bir CSS kesir kutusu (pay üstte, çizgi, payda altta).
 - Uydurma bilgi verme; soruda olmayan sayı uydurma.
 
@@ -125,7 +136,7 @@ Deno.serve(async (req) => {
   const L = ["A", "B", "C", "D", "E"];
 
   const parts: any[] = [];
-  parts.push({ text: `${RULES}\n\nÖĞRENCİNİN İSTEĞİ: "${USER_PROMPT}"` });
+  parts.push({ text: `${RULES}\n\nÖĞRENCİNİN İSTEĞİ: "${note ? NOTE_PROMPT : USER_PROMPT}"` });
   parts.push({ text:
 `\n=== SORU ===
 Ders: ${cut(b.subject, 60)}${b.topic ? `\nKonu: ${cut(b.topic, 120)}` : ""}${b.label ? `\nKaynak: ${cut(b.label, 120)}` : ""}
@@ -137,7 +148,7 @@ ${images.length ? `\n(Sorunun ${images.length > 1 ? images.length + " görseli" 
 `\nRESMÎ DOĞRU CEVAP: ${ans}
 ${b.solution ? `\nSitedeki mevcut çözüm (öğrenci bunu okudu ama anlamadı; doğru kabul et, daha iyi anlat):\n${cut(b.solution, 9000)}` : ""}
 ${pick ? `\nÖğrencinin işaretlediği şık: ${pick}${pick === ans ? " (doğru)" : " (yanlış)"}` : ""}
-${note ? `\nÖĞRENCİNİN NOTU (nereye takıldığı): "${note}"\nBu notta bir takılma/sorun/hatalı düşünce varsa çözümde ayrı bir "🧩 Takıldığın yer" adımıyla ele al ve açıkla.` : ""}
+${note ? `\nÖĞRENCİNİN NOTU (kendi yazdığı, aynen):\n"""\n${note}\n"""\nBu not dersin merkezinde. "NOT VARSA" kurallarına uy: 2. adım "🧩 Takıldığın yer" olsun, notu aynen alıntıla, öğrencinin her işlemini kendi sayılarıyla tek tek değerlendir, ilk hatayı ve sorduğu şeyi açıkça göster, sormadığı konulara girme.` : ""}
 \nŞimdi HTML'yi yaz.` });
   const contents: any[] = [{ role: "user", parts }];
 
