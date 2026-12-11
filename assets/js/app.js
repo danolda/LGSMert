@@ -151,12 +151,14 @@
     }).join(' › ');
   }
 
-  /* ---------- MEBİ LGS deneme takvimi 2026-2027 ---------- */
+  /* ---------- MEBİ LGS deneme takvimi 2026-2027 ----------
+     MEBİ'nin güncel takvimi (mebi.eba.gov.tr/files/mebi-lgs-deneme-takvimi.pdf). Eylül 2026'daki ilk
+     MEB takviminde 1., 7. ve 9. dışındaki denemeler ayın 2-8'i görünüyordu; MEBİ bu tarihleri değiştirdi. */
   var MEBI = [
-    ['2026-11-02', '2026-11-08'], ['2026-12-02', '2026-12-08'], ['2027-01-02', '2027-01-08'],
-    ['2027-02-02', '2027-02-08'], ['2027-03-02', '2027-03-08'], ['2027-04-02', '2027-04-08'],
-    ['2027-04-19', '2027-04-25'], ['2027-05-02', '2027-05-08'], ['2027-05-24', '2027-05-30'],
-    ['2027-06-02', '2027-06-08']
+    ['2026-11-02', '2026-11-08'], ['2026-12-07', '2026-12-13'], ['2027-01-11', '2027-01-17'],
+    ['2027-02-15', '2027-02-21'], ['2027-03-01', '2027-03-07'], ['2027-03-22', '2027-03-28'],
+    ['2027-04-19', '2027-04-25'], ['2027-05-10', '2027-05-16'], ['2027-05-24', '2027-05-30'],
+    ['2027-05-31', '2027-06-06']
   ];
   var AYLAR = ['Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık'];
   function dt(s) { var p = s.split('-'); return new Date(+p[0], +p[1] - 1, +p[2]); }
@@ -187,7 +189,7 @@
       '<ol>' + rows + '</ol>' +
       '<p class="small">10 ücretsiz Türkiye geneli deneme; her biri sözel ve sayısal oturumdan oluşur. ' +
       '<a href="https://mebi.eba.gov.tr" target="_blank" rel="noopener">mebi.eba.gov.tr</a> → Denemeler/Taramalar · ' +
-      '<a href="https://www.meb.gov.tr/mebi-2026-2027-yks-ve-lgs-deneme-takvimi-belli-oldu/haber/41943/tr" target="_blank" rel="noopener">Kaynak: MEB</a></p></details>';
+      '<a href="https://mebi.eba.gov.tr/files/mebi-lgs-deneme-takvimi.pdf" target="_blank" rel="noopener">Kaynak: MEBİ takvimi</a></p></details>';
   }
 
   /* ---------- ana sayfa ---------- */
