@@ -246,6 +246,25 @@
     pool.sort(function (a, b) { return a.sc - b.sc || b.n - a.n || a.ti - b.ti || a.i - b.i; });
     return pool;
   }
+  // Aynı soru iki kaynakta olabilir (data/ayni.js: kopya → asıl). Bir günün setinde tek kopya; birinin cevabı ötekine de sayılır.
+  function same(k) { return (LGS.ayni && LGS.ayni[k]) || k; }
+  function uid(tid, k) { var c = same(k); return /^[mp]:/.test(c) ? c : tid + '|' + c; }   // m:/p: kimlikleri tüm sitede tek; ko:/or:/zr: konuya özel
+  var TW = null;
+  function twinsOf(k) {
+    if (!TW) { TW = {}; var m = LGS.ayni || {}; for (var x in m) if (m.hasOwnProperty(x)) (TW[m[x]] = TW[m[x]] || [m[x]]).push(x); }
+    return TW[same(k)] || [k];
+  }
+  function ansOf(tid, k, a) {
+    if (a[k] && a[k].c) return a[k];
+    var tw = twinsOf(k);
+    for (var i = 0; i < tw.length; i++) {
+      if (tw[i] === k) continue;
+      var id = tw[i].slice(2), o = (tw[i].charAt(0) === 'p' ? LGS.past : LGS.meb)[id], t = o && o.t; if (!t) continue;
+      var b = t === tid ? a : A.loadAns(t) || {};
+      if (b[tw[i]] && b[tw[i]].c) return b[tw[i]];
+    }
+    return a[k];
+  }
   function lvOf(k) { var g = { p: 'zor', m: 'zor', ko: 'kolay', or: 'orta', zr: 'zor', o: 'orta' }[String(k).split(':')[0]]; return g || 'orta'; }
   function buildDaily(cb) {
     var d = today(), p = get();
@@ -265,19 +284,24 @@
       var tids = []; use.forEach(function (sid) { per[sid].slice(0, 6).forEach(function (c) { if (tids.indexOf(c.tid) < 0) tids.push(c.tid); }); });
       var left = tids.length;
       function go() {
-        var items = [], cats = [];
+        var items = [], cats = [], taken = {};             // taken: günün setine giren sorular (kopyalar tek soru sayılır)
         use.forEach(function (sid) {
-          var want = 5, got = [], taken = {}, list = per[sid];
+          var want = 5, got = [], list = per[sid];
           for (var ci = 0; ci < list.length && got.length < want; ci++) {
             var c = list[ci], t = LGS.topics[c.tid]; if (!t) continue;
             var AL = LGS.alt[c.tid], a = A.loadAns(c.tid), ch = String(c.i);
-            var qs = A.buildList(t).filter(function (q) { var v = AL.q[q.key]; return v && v.indexOf(ch) >= 0 && !taken[c.tid + q.key]; });
-            var fresh = shuffle(qs.filter(function (q) { return !(a[q.key] && a[q.key].c); }), R);
-            var wrong = shuffle(qs.filter(function (q) { return a[q.key] && a[q.key].c && !a[q.key].ok; }), R);
-            var old = qs.filter(function (q) { return a[q.key] && a[q.key].ok; }).sort(function (x, z) { return (+a[x.key].t || 0) - (+a[z.key].t || 0); });
-            var order = fresh.concat(wrong, old), n = Math.min(want - got.length, ci === 0 ? 3 : 2, order.length);
-            if (ci > 1) n = Math.min(want - got.length, order.length);
-            for (var j = 0; j < n; j++) { var q = order[j]; taken[c.tid + q.key] = 1; got.push({ tid: c.tid, key: q.key, sid: sid, lv: lvOf(q.key), ak: c.id }); }
+            var qs = A.buildList(t).filter(function (q) { var v = AL.q[q.key]; return v && v.indexOf(ch) >= 0 && !taken[uid(c.tid, q.key)]; });
+            var st = {}; qs.forEach(function (q) { st[q.key] = ansOf(c.tid, q.key, a); });
+            var fresh = shuffle(qs.filter(function (q) { return !(st[q.key] && st[q.key].c); }), R);
+            var wrong = shuffle(qs.filter(function (q) { return st[q.key] && st[q.key].c && !st[q.key].ok; }), R);
+            var old = qs.filter(function (q) { return st[q.key] && st[q.key].ok; }).sort(function (x, z) { return (+st[x.key].t || 0) - (+st[z.key].t || 0); });
+            var order = fresh.concat(wrong, old), n = Math.min(want - got.length, ci === 0 ? 3 : 2), k0 = got.length;
+            if (ci > 1) n = want - got.length;
+            for (var j = 0; j < order.length && got.length - k0 < n; j++) {
+              var q = order[j], qid = uid(c.tid, q.key); if (taken[qid]) continue;   // aynı sorunun öteki kopyası zaten seçildiyse atla
+              taken[qid] = 1; got.push({ tid: c.tid, key: q.key, sid: sid, lv: lvOf(q.key), ak: c.id });
+            }
+            n = got.length - k0;
             if (n) cats.push({ id: c.id, sid: sid, name: c.name, n: n });
           }
           items = items.concat(got);
