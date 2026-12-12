@@ -9,6 +9,7 @@
     '<b>Yer tamlayıcısı</b> mutlaka -e, -de, -den ekini alır ve yer, yön bildirir: nereye, nerede, nereden, kime, neye?',
     '<b>Zarf tamlayıcısı</b>: nasıl, ne zaman, ne kadar, niçin, ne ile, kiminle? -e/-de/-den ekli olsa da zaman, durum, sebep bildiriyorsa zarf tamlayıcısıdır: ilkbaharda, yürekten, susuzluktan, saatte.',
     '<b>Bölünmez</b>: tamlamalar, deyimler, birleşik fiiller, ikilemeler, unvan grupları ve fiilimsi grupları tek ögedir. Fiilimsi grubunun içindeki -de ekli sözcük ayrı yer tamlayıcısı olmaz.',
+    '-ı ekli yer adı “nereyi?” sorusuna cevap verir ve belirtili nesnedir: Ankara’yı gezdik. Zarf-fiil grubu (şehirden ayrılırken) tek öge, zarf tamlayıcısıdır.',
     'Ek almamış yön sözcükleri (içeri, dışarı, ileri) zarf tamlayıcısıdır; -e, -de, -den alınca (içeriye, dışarıda) yer tamlayıcısı olur.',
     'Ara söz açıkladığı ögenin içindedir. Ünlem, hitap, bağlaç ve ara cümle hiçbir soruya cevap vermez: cümle dışı unsur.'
   ],
@@ -77,7 +78,7 @@
           v: 'Bulmak çok kolay: yükleme, an kim, ya da an ne, diye sorarsın. İçen ne? Küçük kedi. İşte özne bu.', on: '.z1' },
         { s: 'Bazen özne cümlede yazılmaz, yüklemin kişi ekinden anlaşılır. “Gideceğiz” diyorsa gizli özne “biz”dir.',
           v: 'Bazen özne cümlede yazılmaz, yüklemin kişi ekinden anlaşılır. Gideceğiz diyorsa, gizli özne biz’dir.', on: '.z2' },
-        { s: 'Gizli özne cümlede yazılı olmadığı için öge sayısına ve sıralamaya katılmaz. Bunu aklının bir köşesine yaz.', v: 'Gizli özne cümlede yazılı olmadığı için öge sayısına ve sıralamaya katılmaz. Bunu aklının bir köşesine yaz.' },
+        { s: 'Gizli özne cümlede yazılı olmadığı için öge sayısına ve sıralamaya katılmaz. Bunu aklının bir köşesine yaz.', v: 'Gizli özne cümlede yazılı olmadığı için öge sayısına ve sıralamaya katılmaz. Bunu aklının bir köşesine yaz.', mk: '.z2' },
         { s: 'Son olarak sözde özne. “Temizlendi” dediğimizde temizleyen belli değil. İşten etkilenen “sınıflar”, öznenin yerine geçmiş.',
           v: 'Son olarak sözde özne. Temizlendi dediğimizde temizleyen belli değil. İşten etkilenen sınıflar, öznenin yerine geçmiş.', on: '.z3' }
       ] },
@@ -100,13 +101,14 @@
           h: '<div class="an-grid" style="grid-template-columns:repeat(2,1fr)"><div><b>Belirtili nesne</b>-ı, -i ekli · neyi? kimi?</div><div><b>Belirtisiz nesne</b>ek yok · ne?</div></div>' },
         { s: '“Kırılan vazoyu çöpe attı.” Neyi attı? Kırılan vazoyu. Sonunda -yu eki var, yani belirtili nesne.',
           v: 'Kırılan vazoyu çöpe attı. Neyi attı? Kırılan vazoyu. Sonunda yu eki var, yani belirtili nesne.',
-          h: '<div class="an-ex"><span class="an-l"><span class="an-w">Kırılan vazoyu</span> çöpe attı. → neyi? belirtili nesne</span><span class="an-l">Babam bana <span class="an-w">saat</span> aldı. → ne? belirtisiz nesne</span></div>' },
+          h: '<div class="an-ex"><span class="an-l"><span class="an-w">Kırılan vazoyu</span> çöpe attı. → neyi? belirtili nesne</span><span class="an-l n2">Babam bana <span class="an-w">saat</span> aldı. → ne? belirtisiz nesne</span></div>' },
         { s: '“Babam bana saat aldı.” Ne aldı? Saat. Hiç ek almamış, yalın duruyor. Bu da belirtisiz nesne.',
-          v: 'Babam bana saat aldı. Ne aldı? Saat. Hiç ek almamış, yalın duruyor. Bu da belirtisiz nesne.' },
+          v: 'Babam bana saat aldı. Ne aldı? Saat. Hiç ek almamış, yalın duruyor. Bu da belirtisiz nesne.', mk: '.n2' },
         { s: 'Burada çok dikkat et: hem özneye hem belirtisiz nesneye “ne?” diye sorulur. O yüzden önce özneyi bul, sonra nesneye geç.',
           v: 'Burada çok dikkat et: hem özneye hem belirtisiz nesneye ne diye sorulur. O yüzden önce özneyi bul, sonra nesneye geç.',
           h: '<div class="an-trap"><b>Altın kural:</b> Önce özne, sonra belirtisiz nesne. Sırayı bozarsan ikisini karıştırırsın.</div>' },
-        { s: 'Bir de şu: isim cümlesinde nesne olmaz. Nesne yalnızca nesne alabilen fiillerle kurulan cümlelerde bulunur.' }
+        { s: 'Bir de şu: isim cümlesinde nesne olmaz. Nesne yalnızca nesne alabilen fiillerle kurulan cümlelerde bulunur.',
+          h: '<div class="an-tip">Bugün hava çok <span class="an-w">güzel</span>. → isim cümlesi, nesne yok · Kitabı <span class="an-w">okudu</span>. → fiil cümlesi, nesne var</div>' }
       ] },
 
     { t: 'Özne mi, nesne mi?',
@@ -148,14 +150,21 @@
       steps: [{ s: 'Hadi bakalım, sıra sende. Uzun öbekler seni korkutmasın, soruyu yükleme sor.' }] },
 
     { t: 'Yer tamlayıcısı: -e, -de, -den',
-      base: '<div class="an-grid"><div class="rv y1"><b>-e</b>nereye? kime?</div><div class="rv y2"><b>-de</b>nerede? kimde?</div><div class="rv y3"><b>-den</b>nereden? kimden?</div></div>',
+      base: '<svg class="an-svg" viewBox="0 0 340 140" role="img" aria-label="Yer tamlayıcısı: -e yönelme, -de bulunma, -den ayrılma">' +
+        '<rect x="50" y="18" width="54" height="46" rx="9" class="box rv y1"/><path class="st dr y1" d="M8 41 H46"/><path class="st dr y1" d="M39 34 L46 41 L39 48"/>' +
+        '<text x="56" y="90" font-size="20" text-anchor="middle" font-weight="700" class="acc rv y1">-e</text><text x="56" y="110" font-size="11" text-anchor="middle" class="mut rv y1">nereye? kime?</text><text x="56" y="130" font-size="12" text-anchor="middle" class="rv y1">çantasına</text>' +
+        '<rect x="143" y="18" width="54" height="46" rx="9" class="box rv y2"/><circle cx="170" cy="41" r="8" class="acc rv y2"/>' +
+        '<text x="170" y="90" font-size="20" text-anchor="middle" font-weight="700" class="acc rv y2">-de</text><text x="170" y="110" font-size="11" text-anchor="middle" class="mut rv y2">nerede? kimde?</text><text x="170" y="130" font-size="12" text-anchor="middle" class="rv y2">evde</text>' +
+        '<rect x="236" y="18" width="54" height="46" rx="9" class="box rv y3"/><path class="st dr y3" d="M294 41 H332"/><path class="st dr y3" d="M325 34 L332 41 L325 48"/>' +
+        '<text x="284" y="90" font-size="20" text-anchor="middle" font-weight="700" class="acc rv y3">-den</text><text x="284" y="110" font-size="11" text-anchor="middle" class="mut rv y3">nereden? kimden?</text><text x="284" y="130" font-size="12" text-anchor="middle" class="rv y3">Samsun’dan</text></svg>',
       steps: [
         { s: 'Gelelim tümleçlere. Yer tamlayıcısı, yüklemin yöneldiği, bulunduğu ya da çıktığı yeri söyler.' },
         { s: 'Mutlaka bu üç ekten birini alır. Birincisi -e: “Kitaplarını çantasına koydu.” Nereye? Çantasına.',
           v: 'Mutlaka bu üç ekten birini alır. Birincisi e eki: Kitaplarını çantasına koydu. Nereye? Çantasına.', on: '.y1' },
         { s: 'İkincisi -de: “Evde kimse kalmamıştı.” Nerede? Evde.', v: 'İkincisi de eki: Evde kimse kalmamıştı. Nerede? Evde.', on: '.y2' },
         { s: 'Üçüncüsü -den: “Samsun’dan dün döndük.” Nereden? Samsun’dan.', v: 'Üçüncüsü den eki: Samsun’dan dün döndük. Nereden? Samsun’dan.', on: '.y3' },
-        { s: 'Ama dikkat, bu ekleri gördün diye hemen yer tamlayıcısı deme. Önce sorunun cevabına bak. Bir sonraki sahnede neden böyle dediğimi göreceksin.' }
+        { s: 'Ama dikkat, bu ekleri gördün diye hemen yer tamlayıcısı deme. Önce sorunun cevabına bak. Bir sonraki sahnede neden böyle dediğimi göreceksin.',
+          h: '<div class="an-trap">Ek gördün diye hemen karar verme: <b>önce sorunun cevabına bak.</b> Yer mi, yön mü bildiriyor?</div>' }
       ] },
 
     { t: 'Zarf tamlayıcısı ve büyük tuzak',
@@ -163,9 +172,11 @@
         { s: 'Zarf tamlayıcısı yüklemi durum, zaman, miktar, sebep ya da araç yönünden tamamlar.',
           h: '<div class="an-rule"><b>Zarf tamlayıcısı:</b> nasıl? ne zaman? ne kadar? niçin? ne ile? kiminle?</div>' },
         { s: '“Koşarak içeri girdi.” Nasıl? Koşarak. “Okula otobüsle gitti.” Ne ile? Otobüsle. İkisi de zarf tamlayıcısı.',
-          v: 'Koşarak içeri girdi. Nasıl? Koşarak. Okula otobüsle gitti. Ne ile? Otobüsle. İkisi de zarf tamlayıcısı.' },
+          v: 'Koşarak içeri girdi. Nasıl? Koşarak. Okula otobüsle gitti. Ne ile? Otobüsle. İkisi de zarf tamlayıcısı.',
+          h: '<div class="an-ex"><span class="an-l"><span class="an-w">Koşarak</span> içeri girdi. → nasıl?</span><span class="an-l">Okula <span class="an-w">otobüsle</span> gitti. → ne ile?</span></div>' },
         { s: '“ile, için, gibi, kadar, sonra” ile kurulan öbekler de zarf tamlayıcısıdır: “Yağmurdan sonra gökkuşağı çıktı.”',
-          v: 'İle, için, gibi, kadar, sonra ile kurulan öbekler de zarf tamlayıcısıdır: Yağmurdan sonra gökkuşağı çıktı.' },
+          v: 'İle, için, gibi, kadar, sonra ile kurulan öbekler de zarf tamlayıcısıdır: Yağmurdan sonra gökkuşağı çıktı.',
+          h: '<div class="an-tip"><span class="an-w">Yağmurdan sonra</span> gökkuşağı çıktı. → edat grubu, ne zaman? → zarf tamlayıcısı</div>' },
         { s: 'Ve işte büyük tuzak. Sözcük -e, -de, -den eki alsa bile “ne zaman, nasıl, niçin” sorusuna cevap veriyorsa zarf tamlayıcısıdır!',
           v: 'Ve işte büyük tuzak. Sözcük e, de, den eki alsa bile ne zaman, nasıl, niçin sorusuna cevap veriyorsa zarf tamlayıcısıdır!',
           h: '<table class="an-tbl"><tr class="rv t1"><td><span class="an-w">İlkbaharda</span> ağaçlar çiçek açar.</td><td>Ne zaman?</td></tr>' +
@@ -186,6 +197,22 @@
         hintV: 'Her birini ana yükleme sor: cevap nereye, nerede, nereden, kime mi; yoksa niçin, ne zaman, ne kadar mı?',
         why: 'Korkudan (niçin?), sonbaharda (ne zaman?), dakikada (ne kadar?) zarf tamlayıcısıdır. Mutfaktan, dedeme, evde yer ve yön bildirir: yer tamlayıcısı.',
         whyV: 'Korkudan niçin sorusuna, sonbaharda ne zaman sorusuna, dakikada ne kadar sorusuna cevap verir: üçü de zarf tamlayıcısı. Mutfaktan, dedeme ve evde ise yer ve yön bildirir: yer tamlayıcısı.' } },
+    { t: 'Nereyi? Nesne mi, yer mi?',
+      base: '<div class="an-big rv r0" style="font-size:18px">Tatilde Ankara’yı gezdik.</div>' +
+        '<svg class="an-svg" viewBox="0 0 340 138" role="img" aria-label="Ankara’yı gezdik: belirtili nesne; Ankara’da gezdik: yer tamlayıcısı">' +
+        '<g class="rv r1"><rect x="4" y="8" width="120" height="44" rx="10" class="boxa"/><text x="64" y="36" font-size="16" text-anchor="middle" font-weight="700">Ankara’<tspan class="acc">yı</tspan></text>' +
+        '<text x="134" y="28" font-size="13">gezdik. → Nereyi?</text><text x="134" y="46" font-size="13" font-weight="700" class="acc">belirtili nesne</text></g>' +
+        '<g class="rv r2"><rect x="4" y="66" width="120" height="44" rx="10" class="box"/><text x="64" y="94" font-size="16" text-anchor="middle" font-weight="700">Ankara’<tspan class="acc">da</tspan></text>' +
+        '<text x="134" y="86" font-size="13">gezdik. → Nerede?</text><text x="134" y="104" font-size="13" font-weight="700" class="acc">yer tamlayıcısı</text></g>' +
+        '<text x="170" y="132" font-size="12" text-anchor="middle" font-weight="700" class="rv r3">Yer tamlayıcısı için -e, -de, -den şart!</text></svg>',
+      steps: [
+        { s: 'Bir tuzak daha: Cümlede bir yer adı gördün diye hemen yer tamlayıcısı deme. Önce ekine bak.', on: '.r0' },
+        { s: '“Ankara’yı gezdik.” Nereyi gezdik? Sözcük -yı belirtme hâli ekini almış. Yer adı ama görevi belirtili nesne.', v: 'Ankara’yı gezdik. Nereyi gezdik? Sözcük yı belirtme hâli ekini almış. Yer adı ama görevi belirtili nesne.', on: '.r1' },
+        { s: '“Ankara’da gezdik” deseydik soru “Nerede?” olurdu. -da eki yeri bildirir: yer tamlayıcısı.', v: 'Ankara’da gezdik deseydik, soru nerede olurdu. Da eki yeri bildirir: yer tamlayıcısı.', on: '.r2' },
+        { s: 'Kural: Yer tamlayıcısı -e, -de, -den eklerinden birini mutlaka alır. “Nereyi?” sorusu ise nesneyi buldurur.', v: 'Kural: Yer tamlayıcısı e, de, den eklerinden birini mutlaka alır. Nereyi sorusu ise nesneyi buldurur.', on: '.r3',
+          h: '<div class="an-trap">“Nereyi?” → <b>belirtili nesne</b>: okulu gezdik, denizi seyrettik, İstanbul’u sevdim.</div>' }
+      ] },
+
     { t: 'İçeri mi, içeriye mi?',
       base: '<table class="an-tbl"><tr><th>Ek yok → zarf tamlayıcısı</th><th>Ek var → yer tamlayıcısı</th></tr>' +
         '<tr class="rv i1"><td>Çocuk hızla <span class="an-w">içeri</span> girdi.</td><td>Çocuk hızla <span class="an-w">içeriye</span> girdi.</td></tr>' +
@@ -194,7 +221,8 @@
         { s: 'Bir de yön sözcükleri var: içeri, dışarı, aşağı, yukarı, ileri, geri. Bunlar küçük bir ayrıntıyla tür değiştirir.' },
         { s: 'Hiç ek almamışlarsa zarf tamlayıcısıdır. “İçeri girdi” dediğimizde “içeri” yalın duruyor.', v: 'Hiç ek almamışlarsa zarf tamlayıcısıdır. İçeri girdi dediğimizde, içeri yalın duruyor.', on: '.i1' },
         { s: 'Ama “içeriye” dersen -e eki geldi. Artık yer tamlayıcısı. “Aşağıdan” da aynı şekilde.', v: 'Ama içeriye dersen, e eki geldi. Artık yer tamlayıcısı. Aşağıdan da aynı şekilde.', on: '.i2' },
-        { s: 'Kısacası yön sözcüğünde karar veren şey ek: ek yoksa zarf, ek varsa yer.' }
+        { s: 'Kısacası yön sözcüğünde karar veren şey ek: ek yoksa zarf, ek varsa yer.',
+          h: '<div class="an-rule">içeri, dışarı, ileri → <b>zarf tamlayıcısı</b> · içeri<span class="an-ek">ye</span>, dışarı<span class="an-ek">da</span>, ileri<span class="an-ek">den</span> → <b>yer tamlayıcısı</b></div>' }
       ] },
 
     { t: 'Bölünmeyen söz öbekleri',
@@ -210,7 +238,7 @@
         { s: 'Burada “masada” -de eki taşıyor ama ayrı bir yer tamlayıcısı değil. Çünkü “duran” sözcüğüne bağlı, grubun içinde kalıyor.',
           v: 'Burada masada, de eki taşıyor ama ayrı bir yer tamlayıcısı değil. Çünkü duran sözcüğüne bağlı, grubun içinde kalıyor.',
           h: '<div class="an-trap">Fiilimsi grubunun içindeki -e, -de, -den ekli sözcük <b>ayrı öge değildir</b>. Soruyu ana yükleme sor!</div>' },
-        { s: 'LGS’de yer tamlayıcısı soruları tam olarak bu noktadan geldi. Soruyu hep ana yükleme sor, fiilimsiye değil.', v: 'LGS’de yer tamlayıcısı soruları tam olarak bu noktadan geldi. Soruyu hep ana yükleme sor, fiilimsiye değil.' }
+        { s: 'LGS’de yer tamlayıcısı soruları tam olarak bu noktadan geldi. Soruyu hep ana yükleme sor, fiilimsiye değil.', v: 'LGS’de yer tamlayıcısı soruları tam olarak bu noktadan geldi. Soruyu hep ana yükleme sor, fiilimsiye değil.', mk: '.an-trap' }
       ] },
 
     { t: 'Öbekleri görevleriyle eşleştir',
@@ -222,6 +250,36 @@
         hintV: 'Soruları ana yükleme sor: gösteren kim, neyi gösterdi, kime gösterdi, ne zaman gösterdi? Köyde sözcüğü hangi sözcüğe bağlı?',
         why: '“köyde” -de eki alsa da “yaşayan”a bağlı; grubun içinde kalır. Gösteren kim? Köyde yaşayan dedem: özne. Kime? Bize: yer tamlayıcısı.',
         whyV: 'Köyde, de eki alsa da yaşayan sözcüğüne bağlı; grubun içinde kalır. Gösteren kim? Köyde yaşayan dedem: özne. Kime? Bize: yer tamlayıcısı.' } },
+    { t: 'Zarf-fiil grubu tek öge',
+      base: '<div class="an-big rv s0" style="font-size:17px">Şehirden ayrılırken otobüsün penceresi bir tabloya dönüşmüştü.</div>' +
+        '<svg class="an-svg" viewBox="0 0 340 150" role="img" aria-label="Şehirden ayrılırken zarf tamlayıcısı, otobüsün penceresi özne, bir tabloya yer tamlayıcısı, dönüşmüştü yüklem">' +
+        '<rect x="4" y="6" width="166" height="40" rx="9" class="box rv s3"/><text x="87" y="31" font-size="14" text-anchor="middle" font-weight="700" class="rv s3">Şehirden ayrılırken</text>' +
+        '<text x="87" y="64" font-size="11" text-anchor="middle" class="acc rv s3">zarf tamlayıcısı</text>' +
+        '<rect x="176" y="6" width="160" height="40" rx="9" class="box rv s2"/><text x="256" y="31" font-size="14" text-anchor="middle" font-weight="700" class="rv s2">otobüsün penceresi</text>' +
+        '<text x="256" y="64" font-size="11" text-anchor="middle" class="acc rv s2">özne (dönüşen ne?)</text>' +
+        '<rect x="4" y="82" width="150" height="40" rx="9" class="box rv s4"/><text x="79" y="107" font-size="14" text-anchor="middle" font-weight="700" class="rv s4">bir tabloya</text>' +
+        '<text x="79" y="140" font-size="11" text-anchor="middle" class="acc rv s4">yer tamlayıcısı (neye?)</text>' +
+        '<rect x="176" y="82" width="160" height="40" rx="9" class="boxa rv s1"/><text x="256" y="107" font-size="14" text-anchor="middle" font-weight="700" class="rv s1">dönüşmüştü</text>' +
+        '<text x="256" y="140" font-size="11" text-anchor="middle" class="acc rv s1">yüklem</text></svg>',
+      steps: [
+        { s: 'Son LGS’de yer tamlayıcısı sorusunun cümlelerinde zarf-fiil grupları vardı. Şu cümleye birlikte bakalım.', v: 'Son LGS’de yer tamlayıcısı sorusunun cümlelerinde zarf fiil grupları vardı. Şu cümleye birlikte bakalım.', on: '.s0' },
+        { s: 'Önce yüklem: “dönüşmüştü”. Dönüşen ne? Otobüsün penceresi. Bu da özne.', v: 'Önce yüklem: dönüşmüştü. Dönüşen ne? Otobüsün penceresi. Bu da özne.', on: '.s1,.s2' },
+        { s: 'Ne zaman dönüşmüştü? Şehirden ayrılırken. “Şehirden” -den eki taşısa da “ayrılırken”e bağlı; grup bütünüyle zarf tamlayıcısı.', v: 'Ne zaman dönüşmüştü? Şehirden ayrılırken. Şehirden, den eki taşısa da ayrılırken sözcüğüne bağlı; grup bütünüyle zarf tamlayıcısı.', on: '.s3' },
+        { s: 'Neye dönüşmüştü? Bir tabloya. Cümlenin asıl yer tamlayıcısı işte bu.', on: '.s4' },
+        { s: 'Kural: Fiilimsi grubunun içindeki ekli sözcük ayrı öge olmaz. Grup zaman ya da durum bildiriyorsa zarf tamlayıcısıdır.',
+          h: '<div class="an-rule"><b>Zarf-fiil grubu = tek öge:</b> “Şehirden ayrılırken”, “Eve gelince”, “Okuldan dönerken” → ne zaman? <b>zarf tamlayıcısı</b></div>' }
+      ] },
+
+    { t: 'Öbeklerin görevini yaz',
+      steps: [{ s: 'Her öbeğin görevini boşluğa yerleştir. Fiilimsi gruplarını bölme, soruları ana yükleme sor.' }],
+      ia: { tip: 'bosluk', q: '<p>“Bahçede oynayan çocuklar akşam olunca evlerine döndü.” Öbeklerin görevlerini yerleştir.</p>',
+        metin: 'Bahçede oynayan çocuklar → [_]<br>akşam olunca → [_]<br>evlerine → [_]',
+        secenek: ['özne', 'yer tamlayıcısı', 'zarf tamlayıcısı', 'belirtili nesne', 'yüklem'],
+        cevap: ['özne', 'zarf tamlayıcısı', 'yer tamlayıcısı'],
+        hint: '“bahçede” hangi sözcüğe bağlı? Dönen kim, ne zaman döndü, nereye döndü? Soruları “döndü” yüklemine sor.',
+        hintV: 'Bahçede sözcüğü hangi sözcüğe bağlı? Dönen kim, ne zaman döndü, nereye döndü? Soruları döndü yüklemine sor.',
+        why: 'Dönen kim? Bahçede oynayan çocuklar: özne, “bahçede” grubun içinde kalır. Ne zaman? Akşam olunca: zarf-fiil grubu, zarf tamlayıcısı. Nereye? Evlerine: yer tamlayıcısı.',
+        whyV: 'Dönen kim? Bahçede oynayan çocuklar: özne. Bahçede sözcüğü grubun içinde kalır. Ne zaman? Akşam olunca: zarf fiil grubu, yani zarf tamlayıcısı. Nereye? Evlerine: yer tamlayıcısı.' } },
     { t: 'Ara soru', cp: {
         q: '<p>Aşağıdaki cümlelerin hangisinde <b>yer tamlayıcısı vardır</b>?</p>',
         c: ['Kütüphanede çalışan öğrenciler sessizce kitap okuyordu.', 'Tren saatte yüz kilometre hızla ilerliyordu.', 'Denizden esen serin rüzgâr yüzümüzü okşuyordu.', 'Kardeşim yeni aldığı kitabı çantasına koydu.'], a: 'D',
@@ -234,13 +292,22 @@
     { t: 'Vurgu nerede?',
       steps: [
         { s: 'Vurgu, cümlede en çok önem verilen ögedir. Kurallı bir fiil cümlesinde genellikle yüklemin hemen önündedir.',
-          h: '<table class="an-tbl"><tr class="rv v1"><td>Annem dün <span class="an-w">kütüphaneye</span> gitti.</td><td>vurgu: yer tamlayıcısı</td></tr>' +
-             '<tr class="rv v2"><td>Kütüphaneye dün <span class="an-w">annem</span> gitti.</td><td>vurgu: özne</td></tr></table>', on: '.v1' },
+          h: '<svg class="an-svg" viewBox="0 0 340 150" role="img" aria-label="Vurgu yüklemin hemen önündeki ögededir">' +
+             '<g class="rv v1"><rect x="4" y="6" width="66" height="36" rx="8" class="box"/><text x="37" y="29" font-size="14" text-anchor="middle">Annem</text>' +
+             '<rect x="74" y="6" width="44" height="36" rx="8" class="box"/><text x="96" y="29" font-size="14" text-anchor="middle">dün</text>' +
+             '<rect x="122" y="6" width="118" height="36" rx="8" class="boxa"/><text x="181" y="29" font-size="14" text-anchor="middle" font-weight="700">kütüphaneye</text>' +
+             '<rect x="244" y="6" width="62" height="36" rx="8" class="box"/><text x="275" y="29" font-size="14" text-anchor="middle">gitti.</text>' +
+             '<text x="181" y="60" font-size="11" text-anchor="middle" font-weight="700" class="acc">vurgu: yer tamlayıcısı</text></g>' +
+             '<g class="rv v2"><rect x="4" y="80" width="118" height="36" rx="8" class="box"/><text x="63" y="103" font-size="14" text-anchor="middle">Kütüphaneye</text>' +
+             '<rect x="126" y="80" width="44" height="36" rx="8" class="box"/><text x="148" y="103" font-size="14" text-anchor="middle">dün</text>' +
+             '<rect x="174" y="80" width="66" height="36" rx="8" class="boxa"/><text x="207" y="103" font-size="14" text-anchor="middle" font-weight="700">annem</text>' +
+             '<rect x="244" y="80" width="62" height="36" rx="8" class="box"/><text x="275" y="103" font-size="14" text-anchor="middle">gitti.</text>' +
+             '<text x="207" y="134" font-size="11" text-anchor="middle" font-weight="700" class="acc">vurgu: özne</text></g></svg>', on: '.v1' },
         { s: 'Ögelerin yerini değiştirince vurgu da değişir. Şimdi yüklemin önünde “annem” var, vurgu özneye geçti.', v: 'Ögelerin yerini değiştirince vurgu da değişir. Şimdi yüklemin önünde annem var, vurgu özneye geçti.', on: '.v2' },
         { s: 'Soru cümlesinde ise soru sözcüğüne bak. “Bu kitabı kim okudu?” Vurgu öznede.',
           v: 'Soru cümlesinde ise soru sözcüğüne bak. Bu kitabı kim okudu? Vurgu öznede.',
           h: '<div class="an-tip">Bu kitabı <b>kim</b> okudu? → özne · Dün <b>sinemaya mı</b> gittiniz? → yer tamlayıcısı</div>' },
-        { s: '“mi” eki de hangi ögenin hemen arkasındaysa vurguyu oraya taşır.', v: 'Mi eki de hangi ögenin hemen arkasındaysa vurguyu oraya taşır.' }
+        { s: '“mi” eki de hangi ögenin hemen arkasındaysa vurguyu oraya taşır.', v: 'Mi eki de hangi ögenin hemen arkasındaysa vurguyu oraya taşır.', mk: '.an-tip b' }
       ] },
 
     { t: 'Ara söz ve cümle dışı unsur',
@@ -248,11 +315,11 @@
         { s: 'Son bir konu kaldı. Ara söz, bir ögeyi açıklamak için iki virgül ya da iki kısa çizgi arasına yazılan sözdür.',
           h: '<div class="an-ex"><span class="an-l">Memleketime, <span class="an-w">Samsun’a</span>, yarın gidiyorum.</span></div>' },
         { s: '“Samsun’a” sözü “memleketime”yi açıklıyor. O yüzden ayrı öge sayılmaz, açıkladığı yer tamlayıcısının içinde kalır.',
-          v: 'Samsun’a sözü, memleketime sözcüğünü açıklıyor. O yüzden ayrı öge sayılmaz, açıkladığı yer tamlayıcısının içinde kalır.' },
+          v: 'Samsun’a sözü, memleketime sözcüğünü açıklıyor. O yüzden ayrı öge sayılmaz, açıkladığı yer tamlayıcısının içinde kalır.', mk: '.an-ex .an-w' },
         { s: 'Bir de hiçbir soruya cevap vermeyen parçalar var: hitaplar, ünlemler, “ama, çünkü” gibi bağlaçlar ve ara cümleler.',
           v: 'Bir de hiçbir soruya cevap vermeyen parçalar var: hitaplar, ünlemler, ama, çünkü gibi bağlaçlar ve ara cümleler.',
           h: '<div class="an-rule"><b>Cümle dışı unsur:</b> <span class="an-w">Arkadaşlar</span>, yarın erken toplanıyoruz. · Ali, <span class="an-w">eminim</span>, yarın gelir.</div>' },
-        { s: 'Bunlara cümle dışı unsur deriz. Öge sayarken bunları hesaba katmazsın.' }
+        { s: 'Bunlara cümle dışı unsur deriz. Öge sayarken bunları hesaba katmazsın.', mk: '.an-rule .an-w' }
       ] },
 
     { t: 'Kaç öge var?',

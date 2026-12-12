@@ -3,16 +3,18 @@
 (function () {
   var L = {
   title: 'Tourism: Tatil, Konaklama ve Deneyimler',
-  desc: 'Tatil türleri, konaklama ve pansiyon tipleri, havalimanı sözcükleri, gezilecek yerler, dolaylı yorumlar, Have you ever…? ve been / gone, tercih kalıpları, soru kelimeleri ve gün–gece hesabı.',
+  desc: 'Tatil türleri, konaklama ve pansiyon tipleri, otelde rezervasyon ve şikâyet, havalimanı ve ulaşım tablosu, gezilecek yerler, dolaylı yorumlar, Have you ever…? ve been / gone, tercih kalıpları, soru kelimeleri, afiş okuma, gün–gece ve harita hesabı.',
   ozet: [
     'Konaklama: hotel, resort, hostel (ucuz, oda paylaşılır), guesthouse / B&amp;B, campsite. book (rezervasyon) · fully booked (dolu) · check in / check out.',
     'B&amp;B = sadece kahvaltı · <b>half board</b> = kahvaltı + akşam yemeği · <b>full board</b> = üç öğün · all-inclusive = her şey dâhil.',
-    'Havalimanı: boarding pass, gate, departure ↔ arrival, delayed (rötarlı), cancelled (iptal), aisle / window seat.',
+    'Otelde: I’d like to book a double room · <b>I’m afraid</b> (= maalesef) we’re fully booked · Is breakfast included?',
+    'Havalimanı: boarding pass, gate, departure ↔ arrival, delayed (rötarlı), cancelled (iptal), aisle / window seat. Tablo: önce bütçe, sonra süre.',
     'Gezi: sightseeing, landmark, must-see, souvenir (hatıra eşyası), itinerary (gezi programı), entrance fee, guided tour.',
     'Dolaylı yorum: It didn’t live up to my expectations (hayal kırıklığı) · I’d move there tomorrow (çok sevdi) · but’tan sonrası şikâyettir.',
     'Have you ever been to …? — Yes, I have. I <b>went</b> there two years ago. Zaman belliyse Past Simple. has <b>been</b> to (gidip döndü) ≠ has <b>gone</b> to (hâlâ orada).',
     'I’d rather <b>stay</b> (rather to / staying ✗) · prefer … <b>to</b> … (prefer … than ✗).',
-    'How long → For three days · How many times → Twice · How far → About 5 km · How often → Every summer. 4 günlük tur = 3 gece.'
+    'How long → For three days · How many times → Twice · How far → About 5 km · How often → Every summer. 4 günlük tur = 3 gece.',
+    'Afiş: “every spring” tarih değildir. Harita: km’leri topla, kamp sayısı = gece sayısı.'
   ],
   scenes: [
     { t: 'Tatil türleri',
@@ -32,12 +34,14 @@
         '<tr class="rv b3"><td><b>Full board</b></td><td>✓</td><td>✓</td><td>✓</td></tr>' +
         '<tr class="rv b4"><td><b>All-inclusive</b></td><td colspan="3">3 meals + snacks + drinks</td></tr></table>',
       steps: [
-        { s: 'Konaklama yerleri: [[hotel]], [[resort]] yani tatil köyü, [[hostel]] yani gençlerin odayı paylaştığı ucuz yer, ve [[campsite]] kamp alanı.' },
+        { s: 'Konaklama yerleri: [[hotel]], [[resort]] yani tatil köyü, [[hostel]] yani gençlerin odayı paylaştığı ucuz yer, ve [[campsite]] kamp alanı.',
+          h: '<div class="an-grid"><div><b>hotel</b>otel</div><div><b>resort</b>tatil köyü</div><div><b>hostel</b>ucuz, oda paylaşılır</div><div><b>guesthouse</b>pansiyon</div><div><b>campsite</b>kamp alanı</div><div><b>caravan</b>karavan</div></div>' },
         { s: 'Fiyata hangi yemekler dâhil? [[Bed and breakfast]]: sadece kahvaltı.', on: '.b1' },
         { s: '[[Half board]]: kahvaltı ve akşam yemeği. Öğle yemeği yok.', on: '.b2', mk: '.b2 td' },
         { s: '[[Full board]]: üç öğün de dâhil.', on: '.b3' },
         { s: '[[All-inclusive]]: üç öğün, atıştırmalıklar ve içecekler; her şey dâhil.', on: '.b4' },
-        { s: 'Ve rezervasyon kelimeleri: [[book a room]], [[fully booked]] yani tamamen dolu, [[check in]] ve [[check out]].' }
+        { s: 'Ve rezervasyon kelimeleri: [[book a room]], [[fully booked]] yani tamamen dolu, [[check in]] ve [[check out]].',
+          h: '<div class="an-ex"><span class="an-l"><b>book</b> a room = rezervasyon yap · <b>fully booked</b> = boş oda yok</span><span class="an-l"><b>check in</b> = otele giriş · <b>check out</b> = otelden çıkış</span></div>' }
       ] },
 
     { t: 'Konaklama kelimelerini eşleştir',
@@ -47,6 +51,21 @@
         sag: ['yalnız kahvaltı', 'kahvaltı + akşam', 'üç öğün', 'her şey dâhil', 'ucuz, oda paylaşılır', 'boş oda yok'],
         hint: '[[Half board]] ile [[full board]] karışmasın: biri iki öğün, öteki üç öğün. [[Fully booked]] bir otel durumu.',
         why: '[[Bed and breakfast]] yalnız kahvaltı, [[half board]] kahvaltı ve akşam yemeği, [[full board]] üç öğün, [[all-inclusive]] her şey dâhil. [[Hostel]] ucuz ve paylaşımlı, [[fully booked]] tamamen dolu.' } },
+
+    { t: 'Otelde: rezervasyon ve şikâyet',
+      base: '<svg class="an-svg" viewBox="0 0 340 200" role="img" aria-label="Otelde misafir ile görevlinin konuşması">' +
+        '<g class="rv ho1"><rect x="6" y="4" width="244" height="44" rx="10" class="box"/><path d="M20 47 L32 47 L16 56 Z" class="box"/><text x="16" y="22" font-size="12"><tspan font-weight="700" class="acc">Guest:</tspan> I’d like to book a double</text><text x="16" y="39" font-size="12">room for three nights.</text></g>' +
+        '<g class="rv ho2"><rect x="90" y="62" width="244" height="30" rx="10" class="boxa"/><path d="M318 91 L306 91 L324 100 Z" class="boxa"/><text x="100" y="82" font-size="12"><tspan font-weight="700" class="acc">Hotel:</tspan> I’m afraid we’re fully booked.</text></g>' +
+        '<g class="rv ho3"><rect x="6" y="106" width="290" height="30" rx="10" class="box"/><path d="M20 135 L32 135 L16 144 Z" class="box"/><text x="16" y="126" font-size="12"><tspan font-weight="700" class="acc">Guest:</tspan> The air conditioner isn’t working.</text></g>' +
+        '<g class="rv ho4"><rect x="90" y="150" width="244" height="44" rx="10" class="boxa"/><path d="M318 193 L306 193 L324 200 Z" class="boxa"/><text x="100" y="168" font-size="12"><tspan font-weight="700" class="acc">Hotel:</tspan> I’m terribly sorry. I’ll</text><text x="100" y="185" font-size="12">send someone right away.</text></g></svg>',
+      steps: [
+        { s: 'Otelde oda ayırtmak için: [[I’d like to book a double room for three nights.]] [[Double room]] çift kişilik, [[single room]] tek kişilik oda.', on: '.ho1' },
+        { s: 'Otel doluysa görevli şöyle der: [[I’m afraid we’re fully booked.]] Buradaki [[I’m afraid]] korkuyorum değil, maalesef demek.', on: '.ho2' },
+        { s: 'Bir sorun varsa misafir şikâyet eder: [[The air conditioner isn’t working.]] Klima çalışmıyor.', on: '.ho3' },
+        { s: 'Görevli özür diler ve çözüm sunar: [[I’m terribly sorry. I’ll send someone right away.]]', on: '.ho4' },
+        { s: 'Bilgi sormak için de şu kalıplar var: [[Is breakfast included?]] [[What time is check-out?]] [[How much is the entrance fee?]]',
+          h: '<div class="an-ex"><span class="an-l">Is breakfast <b>included</b>? → Kahvaltı dâhil mi?</span><span class="an-l">What time is <b>check-out</b>? · How much is the <b>entrance fee</b>?</span></div>' }
+      ] },
 
     { t: 'Havalimanı ve ulaşım',
       steps: [
@@ -71,6 +90,22 @@
           '<g data-b="f4" aria-label="Berlin"><rect x="10" y="146" width="320" height="40" rx="9" class="box"/><text x="22" y="171" font-size="14">11:20  Berlin</text><text x="318" y="171" font-size="14" text-anchor="end">On time</text></g></svg>',
         hint: '[[Boarding]] yolcular uçağa biniyor, [[on time]] zamanında demek. Rötarlı ya da iptal olan uçuşlar hangileri?',
         why: 'Paris uçuşu rötarlı, on bir buçukta kalkacak. Londra uçuşu iptal. Roma ve Berlin uçuşları zamanında.' } },
+
+    { t: 'Ulaşım tablosu: bütçe ve süre',
+      base: '<svg class="an-svg" viewBox="0 0 340 170" role="img" aria-label="Ulaşım tablosu: otobüs 450 TL 6 saat, uçak 900 TL 1 saat, tren 300 TL 9 saat, araba 600 TL 5 saat">' +
+        '<text x="14" y="16" font-size="11" class="mut">by …</text><text x="180" y="16" font-size="11" text-anchor="middle" class="mut">price</text><text x="276" y="16" font-size="11" text-anchor="middle" class="mut">time</text>' +
+        '<g class="rv tr0"><rect x="4" y="24" width="332" height="30" rx="7" class="box tb"/><text x="14" y="44" font-size="13" font-weight="700">🚌 bus</text><text x="180" y="44" font-size="13" text-anchor="middle">450 TL</text><text x="276" y="44" font-size="13" text-anchor="middle">6 hours</text>' +
+        '<rect x="4" y="60" width="332" height="30" rx="7" class="box"/><text x="14" y="80" font-size="13" font-weight="700">✈ plane</text><text x="180" y="80" font-size="13" text-anchor="middle">900 TL</text><text x="276" y="80" font-size="13" text-anchor="middle">1 hour</text>' +
+        '<rect x="4" y="96" width="332" height="30" rx="7" class="box"/><text x="14" y="116" font-size="13" font-weight="700">🚆 train</text><text x="180" y="116" font-size="13" text-anchor="middle">300 TL</text><text x="276" y="116" font-size="13" text-anchor="middle">9 hours</text>' +
+        '<rect x="4" y="132" width="332" height="30" rx="7" class="box"/><text x="14" y="152" font-size="13" font-weight="700">🚗 car</text><text x="180" y="152" font-size="13" text-anchor="middle">600 TL</text><text x="276" y="152" font-size="13" text-anchor="middle">5 hours</text></g>' +
+        '<path class="st2 dr x1" d="M10 75 L330 75"/><path class="st2 dr x1" d="M10 147 L330 147"/></svg>',
+      steps: [
+        { s: 'Tablo sorularında şartlar verilir. Ali’nin beş yüz lirası var ve gideceği yere en kısa sürede varmak istiyor.', on: '.tr0' },
+        { s: 'Önce bütçeyle ele: uçak dokuz yüz, araba altı yüz lira. İkisi de beş yüzü aşıyor.', on: '.x1' },
+        { s: 'Kalan iki araçtan süresi en kısa olanı seç: otobüs altı saat, tren dokuz saat. Cevap otobüs, yani [[by bus]].', mk: '.tb' },
+        { s: 'En hızlısı uçak ama bütçeyi aşıyor. En ucuzu tren ama en yavaşı. Şartları sırayla uygula!',
+          h: '<div class="an-trap">En hızlı ≠ cevap · en ucuz ≠ cevap → önce <b>bütçe</b>, sonra <b>süre</b>.</div>' }
+      ] },
 
     { t: 'Gezilecek yerler',
       base: '<div class="an-grid"><div class="rv s1"><b>sightseeing</b>gezip görmek</div><div class="rv s1"><b>landmark</b>simge yapı</div><div class="rv s1"><b>must-see</b>mutlaka görülmeli</div>' +
@@ -101,12 +136,15 @@
     { t: 'Yerleri betimlemek ve dolaylı yorum',
       steps: [
         { s: 'Olumlu sıfatlar: [[breathtaking]] nefes kesici, [[magnificent]] görkemli, [[peaceful]] huzurlu, [[well worth visiting]] görmeye değer.',
-          h: '<table class="an-tbl"><tr><th>👍</th><th>👎</th></tr><tr><td>breathtaking · stunning · magnificent · peaceful · mouth-watering · well worth visiting</td><td>crowded · noisy · overpriced · disappointing · dirty</td></tr></table>' },
-        { s: 'Olumsuzlar: [[crowded]] kalabalık, [[noisy]] gürültülü, [[overpriced]] fiyatına göre pahalı, [[disappointing]] hayal kırıklığı.' },
+          h: '<table class="an-tbl"><tr><th>👍</th><th>👎</th></tr><tr><td>breathtaking · stunning · magnificent · peaceful · mouth-watering · well worth visiting</td><td class="ng">crowded · noisy · overpriced · disappointing · dirty</td></tr></table>' },
+        { s: 'Olumsuzlar: [[crowded]] kalabalık, [[noisy]] gürültülü, [[overpriced]] fiyatına göre pahalı, [[disappointing]] hayal kırıklığı.', mk: '.ng' },
         { s: 'Şimdi dikkat. Yorumlar çoğu zaman duyguyu doğrudan söylemez. [[It didn’t live up to my expectations.]] Beklentimi karşılamadı, yani hayal kırıklığı.',
-          h: '<div class="an-trap">“It didn’t live up to my expectations.” → <b>disappointed</b> 👎<br>“I’d move there tomorrow if I could.” → <b>loved it</b> 👍</div>' },
-        { s: '[[I’d move there tomorrow if I could.]] Elimde olsa yarın oraya taşınırdım. Yani çok sevmiş.' },
-        { s: 'Ve [[but]] kelimesine dikkat: [[The view was breathtaking, but the walls were thin.]] [[But]] sonrası şikâyettir.' }
+          h: '<div class="an-trap">“It didn’t live up to my expectations.” → <b>disappointed</b> 👎<br><span class="mv">“I’d move there tomorrow if I could.” → <b>loved it</b> 👍</span></div>' },
+        { s: '[[I’d move there tomorrow if I could.]] Elimde olsa yarın oraya taşınırdım. Yani çok sevmiş.', mk: '.mv' },
+        { s: 'Ve [[but]] kelimesine dikkat: [[The view was breathtaking, but the walls were thin.]] [[But]] sonrası şikâyettir.',
+          h: '<div class="an-ex"><span class="an-l">The view was breathtaking 👍, <b>but</b> <span class="an-w">the walls were thin</span> 👎</span></div>' },
+        { s: '[[It was the greatest tour in my life]] ile [[It was the best tour I have ever had]] aynı anlamdadır. 2026 LGS’de bu eşleştirme soruldu.',
+          h: '<div class="an-rule">the <b>greatest</b> tour <b>in my life</b> = the <b>best</b> tour I have <b>ever</b> had 👍<br>I wouldn’t want to live in another city. → çok seviyor 👍</div>' }
       ] },
 
     { t: 'Ara soru', cp: {
@@ -126,7 +164,8 @@
              '<tr class="rv p3"><td>How many times have you visited İzmir?</td><td>Once. / Twice. / Many times.</td></tr></table>', on: '.p1' },
         { s: 'Cevap: [[Yes, I have. I’ve been there twice.]] Ya da olumsuz: [[No, she hasn’t. She’s never tried it.]]', on: '.p2' },
         { s: 'Kaç kez gittiğini sormak için: [[How many times have you visited İzmir?]] Cevap [[Twice]].', on: '.p3' },
-        { s: 'Sık kullanılan üçüncü hâller: [[be, been]], [[go, gone]], [[see, seen]], [[eat, eaten]], [[fly, flown]].' }
+        { s: 'Sık kullanılan üçüncü hâller: [[be, been]], [[go, gone]], [[see, seen]], [[eat, eaten]], [[fly, flown]].',
+          h: '<div class="an-grid"><div><b>been</b>be</div><div><b>gone</b>go</div><div><b>seen</b>see</div><div><b>eaten</b>eat</div><div><b>flown</b>fly</div><div><b>visited</b>visit</div></div>' }
       ] },
 
     { t: 'Deneyim diyaloğunu tamamla',
@@ -157,8 +196,8 @@
     { t: 'Tuzak: zaman belliyse geçmiş zaman',
       steps: [
         { s: 'Şimdi çok dikkat. Zaman belliyse, yani [[last summer]], [[two years ago]], [[in 2023]] gibi bir ifade varsa, geçmiş zaman kullanılır.',
-          h: '<div class="an-ex"><span class="an-l"><span class="an-ok-t">I went there last spring.</span> ✓</span><span class="an-l"><span class="an-bad-t">I have been there last spring.</span> ✗</span></div>' },
-        { s: '[[I went there last spring]] doğru. Ama [[I have been there last spring]] yanlış.' },
+          h: '<div class="an-ex"><span class="an-l zt1"><span class="an-ok-t">I went there last spring.</span> ✓</span><span class="an-l zt2"><span class="an-bad-t">I have been there last spring.</span> ✗</span></div>' },
+        { s: '[[I went there last spring]] doğru. Ama [[I have been there last spring]] yanlış.', mk: '.zt1,.zt2' },
         { s: 'Tipik diyalog şöyledir: [[Have you ever been to Kars? Yes, I have. I went there two years ago.]]',
           h: '<div class="an-rule">Soru → <b>Have you ever…?</b> · Cevap → <b>Yes, I have.</b> · Ayrıntı → <b>Past Simple</b> (went, stayed, saw)</div>' },
         { s: 'Ve tercih kalıplarında fiil biçimine dikkat: [[I’d rather stay]] doğru; [[prefer]] ile de [[to]] gelir, [[than]] gelmez.',
@@ -195,13 +234,61 @@
         hint: 'Diyalog [[Have you ever]] sorusuyla başlar. [[By train]] hangi sorunun cevabı? [[A whole day]] diye şaşıran kişi neye şaşırıyor?',
         why: 'Önce deneyim sorulur, cevapta zaman belli olduğu için geçmiş zaman gelir. Sonra ulaşım sorulur: [[By train]]. En sonda da yolculuğun süresine şaşırılır.' } },
 
-    { t: 'Gün–gece hesabı ve tablo soruları',
+    { t: 'İlan ve afiş okuma',
+      base: '<svg class="an-svg" viewBox="0 0 340 188" role="img" aria-label="Uçurtma festivali afişi">' +
+        '<rect x="10" y="4" width="320" height="178" rx="14" class="boxa rv af0"/><text x="170" y="36" font-size="18" font-weight="700" text-anchor="middle" class="acc rv af0">KITE FESTIVAL</text>' +
+        '<text x="170" y="64" font-size="12" text-anchor="middle" class="rv af1"><tspan class="afs" font-weight="700">Every spring</tspan>, thousands of people</text>' +
+        '<text x="170" y="82" font-size="12" text-anchor="middle" class="rv af1">come to Çeşme to fly colourful kites.</text>' +
+        '<text x="170" y="110" font-size="12" text-anchor="middle" class="rv af2">Entrance: free · Food stalls · Live music</text>' +
+        '<text x="170" y="146" font-size="13" font-weight="700" text-anchor="middle" class="rv af3">Join us for a great family day!</text>' +
+        '<text x="170" y="168" font-size="11" text-anchor="middle" class="mut rv af3">Bring your own kite or buy one here.</text></svg>',
       steps: [
-        { s: 'Şimdi hesap tuzağı. Çarşamba sabah başlayıp cumartesi biten bir tur dört gün sürer, ama konaklama üç gecedir.',
+        { s: 'İlan ve afiş sorularında genelde şu sorulur: Hangi bilgi verilmemiştir? Bu afişi birlikte tarayalım.', on: '.af0' },
+        { s: 'Yer var: Çeşme. Festivalin türü de belli: uçurtma festivali. Giriş ücretsiz; yemek ve müzik de var.', on: '.af1,.af2' },
+        { s: 'Peki tarih? [[Every spring]] sadece ne sıklıkla olduğunu söyler. Gün ya da ay yok; yani tarih verilmemiş!', mk: '.afs' },
+        { s: '[[Family day]] ifadesi aileyle gidilebileceğini gösterir. Afişte cevabı olmayan soru, doğru şıktır.', on: '.af3',
+          h: '<div class="an-trap"><b>Every year / every spring</b> bir tarih değildir. Tarih için gün, ay ya da yıl gerekir.</div>' }
+      ] },
+
+    { t: 'Ara soru', cp: {
+        q: '<p><b>Summer Camp at Lake Abant</b><br>Join us for a week of canoeing, trekking and camping! The camp is for <b>children aged 10–14</b>. The price includes <b>all meals</b> and a tent. Bring your own sleeping bag.</p><p>Which question can <b>NOT</b> be answered according to the poster?</p>',
+        c: ['When does the camp start?', 'Who can join the camp?', 'Is food included in the price?', 'What activities are there?'], a: 'A',
+        hint: 'Her soruyu afişte tek tek ara: yaş, yemek, etkinlikler. Hangisinin cevabı afişte yazmıyor?',
+        why: 'Yaş aralığı, yemeklerin dâhil olduğu ve etkinlikler afişte var. [[A week]] sadece süreyi söyler; kampın ne zaman başladığı yazmıyor.' },
+      steps: [{ s: 'Her soruyu afişte ara.' }] },
+
+    { t: 'Gün–gece hesabı ve tablo soruları',
+      base: '<svg class="an-svg" viewBox="0 0 340 86" role="img" aria-label="Çarşamba, perşembe, cuma, cumartesi: dört gün, üç gece">' +
+        '<g class="rv dn1"><rect x="14" y="6" width="66" height="30" rx="7" class="box"/><text x="47" y="26" font-size="13" text-anchor="middle">☀ Çar</text>' +
+        '<rect x="96" y="6" width="66" height="30" rx="7" class="box"/><text x="129" y="26" font-size="13" text-anchor="middle">☀ Per</text>' +
+        '<rect x="178" y="6" width="66" height="30" rx="7" class="box"/><text x="211" y="26" font-size="13" text-anchor="middle">☀ Cum</text>' +
+        '<rect x="260" y="6" width="66" height="30" rx="7" class="box"/><text x="293" y="26" font-size="13" text-anchor="middle">☀ Cmt</text></g>' +
+        '<g class="rv dn2"><rect x="62" y="46" width="52" height="28" rx="7" class="boxa"/><text x="88" y="65" font-size="12" text-anchor="middle">🌙 1</text>' +
+        '<rect x="144" y="46" width="52" height="28" rx="7" class="boxa"/><text x="170" y="65" font-size="12" text-anchor="middle">🌙 2</text>' +
+        '<rect x="226" y="46" width="52" height="28" rx="7" class="boxa"/><text x="252" y="65" font-size="12" text-anchor="middle">🌙 3</text></g></svg>',
+      steps: [
+        { s: 'Şimdi hesap tuzağı. Çarşamba sabah başlayıp cumartesi biten bir tur dört gün sürer, ama konaklama üç gecedir.', on: '.dn1,.dn2',
           h: '<div class="an-trap"><b>Çar → Cmt:</b> 4 gün · konaklama <b>3 gece</b> (Çar, Per, Cum geceleri). “3 nights” ≠ “3 days”</div>' },
         { s: 'Tablo sorularında da şartları sırayla uygula. Önce bütçeyle ele, sonra süreye bak.',
           h: '<div class="an-tip">“70 TL’si var, en kısa sürede varmak istiyor” → önce fiyatı 70 TL’yi aşanları ele, kalanlardan en kısa süreyi seç.</div>' },
         { s: 'İlan ve afiş sorularında da “hangi soru cevaplanamaz” diye sorulur. Metinde olmayan bilgi doğru cevaptır.' }
+      ] },
+
+    { t: 'Harita soruları: kilometre ve gece',
+      base: '<svg class="an-svg" viewBox="0 0 340 156" role="img" aria-label="Yürüyüş rotası: başlangıç, kamp 1, kamp 2, bitiş; 12, 18 ve 10 kilometre">' +
+        '<path class="st dr mp1" d="M24 118 L110 46 L220 110 L316 40"/>' +
+        '<g class="rv mp1"><circle cx="24" cy="118" r="7" class="boxa"/><text x="8" y="146" font-size="11">Start: Fri, 8 a.m.</text>' +
+        '<circle cx="110" cy="46" r="7" class="boxa mc"/><text x="110" y="30" font-size="12" font-weight="700" text-anchor="middle">⛺ Camp 1</text>' +
+        '<circle cx="220" cy="110" r="7" class="boxa mc"/><text x="220" y="136" font-size="12" font-weight="700" text-anchor="middle">⛺ Camp 2</text>' +
+        '<circle cx="316" cy="40" r="7" class="boxa"/><text x="332" y="22" font-size="11" text-anchor="end">Finish: Sun</text></g>' +
+        '<g class="rv mp2"><text x="56" y="76" font-size="12" font-weight="700" text-anchor="middle" class="acc">12 km</text><text x="176" y="68" font-size="12" font-weight="700" text-anchor="middle" class="acc">18 km</text><text x="284" y="92" font-size="12" font-weight="700" text-anchor="middle" class="acc">10 km</text></g></svg>',
+      steps: [
+        { s: 'Harita sorularında bir yürüyüş rotası verilir. Bölümleri ve kamp alanlarını tek tek oku.', on: '.mp1' },
+        { s: 'Toplam mesafe için bölümleri topla: on iki, on sekiz ve on. Toplam kırk kilometre.', on: '.mp2',
+          h: '<div class="an-ex"><span class="an-l">12 + 18 + 10 = <b>40 km</b></span></div>' },
+        { s: 'Her kamp alanında bir gece kalınır: iki kamp, iki gece. Cuma başlayıp pazar biten yürüyüş de üç gün, iki gece eder.', mk: '.mc' },
+        { s: 'Şıklardaki [[always]], [[never]], [[less than]] gibi kelimeleri sayıyla kontrol et. 2025 LGS’de böyle bir harita soruldu.',
+          h: '<div class="an-trap">“The route is <b>less than</b> 50 km.” → 40 km ✓ · “You stay at a campsite for <b>three</b> nights.” → 2 gece ✗</div>' }
       ] },
 
     { t: 'Kaç gece?',

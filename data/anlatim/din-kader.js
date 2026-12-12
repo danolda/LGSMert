@@ -1,12 +1,14 @@
 /* Adım Adım Anlatım · Din Kültürü · Kader İnancı (biçim: tools/ANLATIM.md) */
 (window.LGS_AN = window.LGS_AN || {})['din-kader'] = {
   title: 'Kader İnancı',
-  desc: 'Kader ve kaza, Allah’ın ilim, irade, kudret ve tekvin sıfatları, evrendeki yasalar, insanın iradesi ve sorumluluğu, tevekkül; Hz. Musa ve Âyetel Kürsî. Ayet-yasa eşleştirme tuzaklarıyla.',
+  yazimOk: ['küllî', 'Küllî'],
+  desc: 'Kader ve kaza, Allah’ın ilim, irade, kudret ve tekvin sıfatları, evrendeki yasalar ve doğadaki denge, insanın iradesi ve sorumluluğu, tevekkül; Hz. Musa ve Âyetel Kürsî. Ayet-yasa eşleştirme tuzaklarıyla.',
   ozet: [
     'Kader: Allah’ın her şeyi önceden bilip bir ölçü ve plana göre takdir etmesi. Kaza: takdir edilenin yeri ve zamanı gelince gerçekleşmesi.',
     'Henüz olmamış genel kural ya da plan → kader; yaşanmış, gerçekleşmiş olay → kaza.',
     'İlim (her şeyi bilmesi, En’âm 59), İrade (dilemesi, Yâsîn 82), Kudret (gücünün her şeye yetmesi), Tekvin (yaratması, Furkan 2).',
     'Sünnetullah: fiziksel (madde, gök cisimleri), biyolojik (canlılar), toplumsal (insan ve toplum: Ra’d 11) yasalar. Yağmur + bitkinin büyümesi = fiziksel ve biyolojik birlikte.',
+    'Yasaları Allah koymuştur, insan keşfeder; değişmezler, aynı türden bütün olaylarda geçerlidirler. İnsan düzeni bozarsa zarar ona döner (Rûm, 41); görevimiz dengeyi korumaktır.',
     'Küllî irade Allah’ındır; cüz’î irade insanın seçme özgürlüğüdür. İnsan seçtiklerinden sorumludur, seçemediklerinden (doğum yeri, göz rengi) sorumlu değildir. Bakara 286: kimseye gücünün üstünde yük yüklenmez.',
     'Ömrü iyi kullanmak, rızık için helal yoldan çalışmak, hastalıkta tedavi olmak kadere imanın gereğidir. Hz. Ömer: “Allah’ın kaderinden yine Allah’ın kaderine kaçıyorum.”',
     'Tevekkül: bütün tedbirleri alıp çalıştıktan sonra sonucu Allah’a bırakmak. Çalışmadan “ne olacaksa olur” demek tembelliktir.',
@@ -24,11 +26,12 @@
       '<text x="264" y="46" font-size="17" text-anchor="middle" font-weight="700" class="rv k3">KAZA</text>' +
       '<text x="264" y="66" font-size="11.5" text-anchor="middle" class="mut rv k3">planın yeri ve</text><text x="264" y="81" font-size="11.5" text-anchor="middle" class="mut rv k3">zamanı gelince olması</text>' +
       '<text x="170" y="122" font-size="11.5" text-anchor="middle" class="rv k4">“Biz her şeyi bir ölçüye (kadere) göre yarattık.”</text>' +
-      '<text x="170" y="139" font-size="10.5" text-anchor="middle" class="mut rv k4">Kamer suresi, 49. ayet</text></svg>',
+      '<text x="170" y="140" font-size="11" text-anchor="middle" class="mut rv k4">Kamer suresi, 49. ayet</text></svg>',
       steps: [
         { s: 'Merhaba! Bugün imanın altı şartından biri olan kadere iman konusunu konuşacağız. Önce iki kavramı netleştirelim.' },
         { s: 'Kader, Allah’ın evrende olmuş ve olacak her şeyi önceden bilmesi, bir ölçü ve plana göre takdir etmesidir.', on: '.k1' },
-        { s: 'Kelime olarak kader ölçü, miktar, plan demektir. Yani her şeyin bir ölçüsü ve düzeni var.' },
+        { s: 'Kelime olarak kader ölçü, miktar, plan demektir. Yani her şeyin bir ölçüsü ve düzeni var.',
+          h: '<div class="an-rule"><b>Kader</b> (kelime) = ölçü · miktar · plan · düzen</div>' },
         { s: 'Kaza ise o planın yeri ve zamanı geldiğinde gerçekleşmesidir. Kelime anlamı hükmetmek, yerine getirmektir.', on: '.k2,.k3' },
         { s: 'Kur’an bunu şöyle anlatır: “Biz her şeyi bir ölçüye göre yarattık.” Kamer suresi, 49. ayet.', v: 'Kur’an bunu şöyle anlatır: Biz her şeyi bir ölçüye göre yarattık. Kamer suresi, kırk dokuzuncu ayet.', on: '.k4' }
       ] },
@@ -36,9 +39,9 @@
     { t: 'Tuzak: kader cümlesi mi, kaza cümlesi mi?',
       steps: [
         { s: 'Şimdi şuna bir bakalım, sorularda bazen cümleleri kader ve kaza diye ayırmanı isterler.',
-          h: '<table class="an-tbl"><tr><th>Kader (plan, kural)</th><th>Kaza (gerçekleşme)</th></tr><tr class="rv c1"><td>Su 100 °C’de kaynar.</td><td>Ocaktaki su 100 °C’ye ulaşınca kaynadı.</td></tr><tr class="rv c2"><td>Yarın öğleden sonra yağmur yağacak.</td><td>Bugün Samsun’da sağanak yağdı.</td></tr></table>' },
-        { s: 'Henüz gerçekleşmemiş bir genel kural ya da plan anlatılıyorsa bu kaderdir: “Su yüz derecede kaynar.”', v: 'Henüz gerçekleşmemiş bir genel kural ya da plan anlatılıyorsa bu kaderdir: su yüz derecede kaynar.', on: '.c1' },
-        { s: 'Zamanı gelip yaşanmış bir olay anlatılıyorsa bu kazadır: “Ocaktaki su kaynadı.”', v: 'Zamanı gelip yaşanmış bir olay anlatılıyorsa bu kazadır: ocaktaki su kaynadı.', on: '.c2' },
+          h: '<table class="an-tbl"><tr><th>Kader (plan, kural)</th><th>Kaza (gerçekleşme)</th></tr><tr class="rv c1"><td class="kd">Su 100 °C’de kaynar.</td><td class="kz">Ocaktaki su 100 °C’ye ulaşınca kaynadı.</td></tr><tr class="rv c1"><td class="kd">Yarın öğleden sonra yağmur yağacak.</td><td class="kz">Bugün Samsun’da sağanak yağdı.</td></tr></table>' },
+        { s: 'Henüz gerçekleşmemiş bir genel kural ya da plan anlatılıyorsa bu kaderdir: “Su yüz derecede kaynar.”', v: 'Henüz gerçekleşmemiş bir genel kural ya da plan anlatılıyorsa bu kaderdir: su yüz derecede kaynar.', on: '.c1', mk: '.kd' },
+        { s: 'Zamanı gelip yaşanmış bir olay anlatılıyorsa bu kazadır: “Ocaktaki su kaynadı.”', v: 'Zamanı gelip yaşanmış bir olay anlatılıyorsa bu kazadır: ocaktaki su kaynadı.', mk: '.kz' },
         { s: 'Kısa yol: fiilin zamanına bak. Gelecek ya da genel kural kader; geçmiş, gerçekleşmiş olay kaza.',
           h: '<div class="an-tip"><b>Kısa yol:</b> genel kural / gelecek → <b>kader</b> · yaşanmış olay → <b>kaza</b></div>' }
       ] },
@@ -57,25 +60,34 @@
         hint: 'Fiilin zamanına bak. Genel kural ya da gelecek plan kaderdir; yaşanıp bitmiş olay kazadır.',
         why: 'Kapının paslanması, dünkü dolunay ve elmanın düşmesi gerçekleşmiş olaylardır: kaza. Demirin paslanması, mevsimlerin düzeni ve yarın doğacak güneş ise genel kural ve plandır: kader.' } },
     { t: 'Allah’ın kaderle ilgili sıfatları',
-      base: '<table class="an-tbl"><tr><th>Sıfat</th><th>Anlamı</th><th>Ayet</th></tr>' +
-        '<tr class="rv f1"><td><b>İlim</b></td><td>her şeyi, geçmişi ve geleceği bilmesi</td><td>“O’nun ilmi dışında bir yaprak bile düşmez.” En’âm, 59</td></tr>' +
-        '<tr class="rv f2"><td><b>İrade</b></td><td>dilemesi, seçmesi</td><td>“Bir şeyi dilediğinde ‘Ol!’ der, o da olur.” Yâsîn, 82</td></tr>' +
-        '<tr class="rv f3"><td><b>Kudret</b></td><td>gücünün her şeye yetmesi</td><td>“Allah’ın gücü her şeye yeter.” Bakara, 20</td></tr>' +
-        '<tr class="rv f4"><td><b>Tekvin</b></td><td>yoktan var etmesi, yaratması</td><td>“Her şeyi yaratmış ve ona bir ölçü vermiştir.” Furkan, 2</td></tr></table>',
+      base: '<svg class="an-svg" viewBox="0 0 340 170" role="img" aria-label="Kader ilim ve irade, kaza kudret ve tekvin sıfatlarıyla ilgilidir">' +
+      '<g class="rv f0"><rect x="4" y="4" width="160" height="30" rx="10" class="boxa hk"/><text x="84" y="24" font-size="13.5" font-weight="700" text-anchor="middle">KADER · plan</text>' +
+      '<rect x="176" y="4" width="160" height="30" rx="10" class="boxa hk"/><text x="256" y="24" font-size="13.5" font-weight="700" text-anchor="middle">KAZA · gerçekleşme</text></g>' +
+      '<path class="st dr f1" d="M84 34 L84 46"/><path class="st dr f2" d="M84 100 L84 110"/><path class="st dr f3" d="M256 34 L256 46"/><path class="st dr f4" d="M256 100 L256 110"/>' +
+      '<g class="rv f1"><rect x="4" y="46" width="160" height="54" rx="9" class="box"/><text x="14" y="64" font-size="13"><tspan font-weight="700">İlim</tspan><tspan class="acc"> · bilmek</tspan></text>' +
+      '<text x="14" y="80" font-size="11.5">Bir yaprak bile düşmez</text><text x="14" y="94" font-size="11" class="mut">En’âm, 59</text></g>' +
+      '<g class="rv f2"><rect x="4" y="110" width="160" height="54" rx="9" class="box"/><text x="14" y="128" font-size="13"><tspan font-weight="700">İrade</tspan><tspan class="acc"> · dilemek</tspan></text>' +
+      '<text x="14" y="144" font-size="11.5">“Ol!” der, o da olur</text><text x="14" y="158" font-size="11" class="mut">Yâsîn, 82</text></g>' +
+      '<g class="rv f3"><rect x="176" y="46" width="160" height="54" rx="9" class="box"/><text x="186" y="64" font-size="13"><tspan font-weight="700">Kudret</tspan><tspan class="acc"> · güç</tspan></text>' +
+      '<text x="186" y="80" font-size="11.5">Gücü her şeye yeter</text><text x="186" y="94" font-size="11" class="mut">Bakara, 20</text></g>' +
+      '<g class="rv f4"><rect x="176" y="110" width="160" height="54" rx="9" class="box"/><text x="186" y="128" font-size="13"><tspan font-weight="700">Tekvin</tspan><tspan class="acc"> · yaratmak</tspan></text>' +
+      '<text x="186" y="144" font-size="11.5">Yaratır, ölçü verir</text><text x="186" y="158" font-size="11" class="mut">Furkan, 2</text></g></svg>',
       steps: [
-        { s: 'Kader inancını Allah’ın dört sıfatıyla birlikte düşünürüz.' },
+        { s: 'Kader inancını Allah’ın dört sıfatıyla birlikte düşünürüz.', on: '.f0' },
         { s: 'İlim: Allah her şeyi bilir. En’âm suresinde O’nun ilmi dışında bir yaprak bile düşmez, denir.', on: '.f1' },
         { s: 'İrade: Allah dilediğini yapar. Bir şeyin olmasını dilediğinde “Ol!” der ve o şey olur.', v: 'İrade: Allah dilediğini yapar. Bir şeyin olmasını dilediğinde, ol, der ve o şey olur.', on: '.f2' },
         { s: 'Kudret: Allah’ın gücü her şeye yeter. Tekvin ise yoktan var etmesi, yaratmasıdır.', on: '.f3,.f4' },
-        { s: 'Soruda ayet verilip sıfat soruluyorsa anahtar kelimeyi yakala: bilmek ilim, dilemek irade, güç kudret, yaratmak tekvin.' }
+        { s: 'Şemaya bak: kader daha çok Allah’ın bilmesi ve dilemesiyle, kaza ise gücü ve yaratmasıyla ilgilidir.', mk: '.hk' },
+        { s: 'Soruda ayet verilip sıfat soruluyorsa anahtar kelimeyi yakala: bilmek ilim, dilemek irade, güç kudret, yaratmak tekvin.',
+          h: '<div class="an-tip"><b>Anahtar:</b> bilmek → <b>ilim</b> · dilemek → <b>irade</b> · güç → <b>kudret</b> · yaratmak → <b>tekvin</b></div>' }
       ] },
 
     { t: 'Sıfat ve anahtar kelime',
-      steps: [{ s: 'Her sıfatı, ayetlerdeki anahtar anlamıyla eşleştir. Bilmek, dilemek, güç ve yaratmak kelimelerini hatırla.' }],
+      steps: [{ s: 'Bu kez ayetlerden farklı ifadeler var. Her ifadeyi ilgili olduğu sıfatla eşleştir.' }],
       ia: { tip: 'eslestir', q: '<p>Her sıfatı <b>anlamıyla</b> eşleştir.</p>', solBaslik: 'Sıfat', sagBaslik: 'Anlamı',
-        sol: ['İlim', 'İrade', 'Kudret', 'Tekvin'], sag: ['Düşen yaprağı bilir', '“Ol!” der, o da olur', 'Gücü her şeye yeter', 'Yoktan var eder'],
-        hint: 'Bilmek ilim, dilemek irade, güç kudret, yaratmak tekvin.',
-        why: 'En’âm suresinin 59. ayeti ilmi, Yâsîn suresinin 82. ayeti iradeyi anlatır. Gücün her şeye yetmesi kudret, yoktan var etmek tekvindir.' } },
+        sol: ['İlim', 'İrade', 'Kudret', 'Tekvin'], sag: ['Gizliyi, açığı bilir', 'Dilediğini seçer', 'Gücü yetmeyen şey yok', 'Gökleri ve yeri yaratan'],
+        hint: 'Her cümledeki anahtar fiili bul: bilmek mi, dilemek mi, güç mü, yaratmak mı?',
+        why: 'Gizliyi ve açığı bilmek ilim, dilediğini seçmek irade, gücünün yetmediği hiçbir şeyin olmaması kudret, gökleri ve yeri yaratmak tekvindir.' } },
     { t: 'Ara soru', cp: {
         q: '<p>Aşağıdakilerin hangisinde <b>kaza</b> kavramına örnek verilmiştir?</p>',
         c: ['Dünya kendi ekseni etrafında dönerek gece ve gündüzü oluşturur.', 'Meteoroloji yarın kar yağışı beklendiğini açıkladı.', 'Dün gece şehrimize mevsimin ilk karı yağdı.', 'Isıtılan metaller genleşir.'], a: 'C',
@@ -85,13 +97,31 @@
       steps: [{ s: 'Sıra sende. Cümlelerin zamanına dikkat et.' }] },
 
     { t: 'Evrendeki yasalar: Sünnetullah',
-      base: '<div class="an-grid"><div class="rv y1"><b>Fiziksel</b>madde, enerji, gök cisimleri: gece-gündüz, yer çekimi, kaldırma kuvveti</div><div class="rv y2"><b>Biyolojik</b>canlılar: doğum, büyüme, fotosentez, kalıtım</div><div class="rv y3"><b>Toplumsal</b>insan ve toplum: adalet, göç, toplumların yükselişi ve çöküşü</div></div>',
+      base: '<svg class="an-svg" viewBox="0 0 340 178" role="img" aria-label="Sünnetullah: fiziksel, biyolojik ve toplumsal yasalar şeması">' +
+      '<g class="rv y0"><rect x="70" y="4" width="200" height="38" rx="11" class="boxa"/><text x="170" y="21" font-size="14" font-weight="700" text-anchor="middle">SÜNNETULLAH</text>' +
+      '<text x="170" y="36" font-size="11" text-anchor="middle" class="mut">Allah’ın koyduğu yasalar</text></g>' +
+      '<path class="st dr y1" d="M120 42 L57 56"/><path class="st dr y2" d="M170 42 L170 56"/><path class="st dr y3" d="M220 42 L283 56"/>' +
+      '<g class="rv y1"><rect x="4" y="56" width="106" height="84" rx="9" class="box"/><text x="57" y="73" font-size="13" font-weight="700" text-anchor="middle" class="acc">Fiziksel</text>' +
+      '<text x="57" y="88" font-size="11" text-anchor="middle" class="mut">madde · enerji</text><text x="57" y="104" font-size="11" text-anchor="middle">gece-gündüz</text>' +
+      '<text x="57" y="118" font-size="11" text-anchor="middle">yer çekimi</text><text x="57" y="132" font-size="11" text-anchor="middle">kaldırma kuvveti</text></g>' +
+      '<g class="rv y2"><rect x="117" y="56" width="106" height="84" rx="9" class="box"/><text x="170" y="73" font-size="13" font-weight="700" text-anchor="middle" class="acc">Biyolojik</text>' +
+      '<text x="170" y="88" font-size="11" text-anchor="middle" class="mut">canlılar</text><text x="170" y="104" font-size="11" text-anchor="middle">doğum, büyüme</text>' +
+      '<text x="170" y="118" font-size="11" text-anchor="middle">fotosentez</text><text x="170" y="132" font-size="11" text-anchor="middle">kalıtım</text></g>' +
+      '<g class="rv y3"><rect x="230" y="56" width="106" height="84" rx="9" class="box"/><text x="283" y="73" font-size="13" font-weight="700" text-anchor="middle" class="acc">Toplumsal</text>' +
+      '<text x="283" y="88" font-size="11" text-anchor="middle" class="mut">insan · toplum</text><text x="283" y="104" font-size="11" text-anchor="middle">adalet → huzur</text>' +
+      '<text x="283" y="118" font-size="11" text-anchor="middle">haksızlık → çöküş</text><text x="283" y="132" font-size="11" text-anchor="middle">göç</text></g>' +
+      '<g class="rv y4"><rect x="4" y="148" width="219" height="26" rx="8" class="boxa"/><text x="113" y="165" font-size="11.5" text-anchor="middle">deney ve gözlemle anlaşılır</text>' +
+      '<rect x="230" y="148" width="106" height="26" rx="8" class="boxa"/><text x="283" y="165" font-size="11.5" text-anchor="middle">sebep-sonuçla</text></g></svg>',
       steps: [
-        { s: 'Allah evrendeki düzeni sağlamak için değişmeyen yasalar koymuştur. Kur’an buna Sünnetullah ya da Âdetullah der.', v: 'Allah evrendeki düzeni sağlamak için değişmeyen yasalar koymuştur. Kur’an buna Sünnetullah, ya da Âdetullah der.' },
+        { s: 'Allah evrendeki düzeni sağlamak için değişmeyen yasalar koymuştur. Bu yasalara Sünnetullah ya da Âdetullah denir.', v: 'Allah evrendeki düzeni sağlamak için değişmeyen yasalar koymuştur. Bu yasalara Sünnetullah, ya da Âdetullah denir.', on: '.y0' },
         { s: 'Fiziksel yasalar madde ve enerjiyle ilgilidir. Gece ile gündüzün oluşumu, gezegenlerin yörüngesi, suyun kaldırma kuvveti.', on: '.y1' },
         { s: 'Biyolojik yasalar canlılarla ilgilidir: doğum, büyüme, üreme, bitkinin topraktan çıkması.', on: '.y2' },
         { s: 'Toplumsal yasalar ise insanla ve toplumla ilgilidir. Adaletin huzur, haksızlığın çöküş getirmesi gibi.', on: '.y3' },
-        { s: 'Bir fark daha var: fiziksel ve biyolojik yasaları deneyle gözlemleyebiliriz; toplumsal yasalar ise sebep sonuç ilişkisiyle anlaşılır.' }
+        { s: 'Bir fark daha var: fiziksel ve biyolojik yasaları deneyle gözlemleyebiliriz; toplumsal yasalar ise sebep sonuç ilişkisiyle anlaşılır.', on: '.y4' },
+        { s: 'Bu yasaları Allah koymuştur; insan onları yalnızca keşfeder. Zamana ve yere göre değişmezler, aynı türden bütün olaylarda geçerlidirler.',
+          h: '<div class="an-rule"><b>Yasaların özellikleri:</b> Allah koymuştur, insan keşfeder · zamana ve yere göre <b>değişmez</b> · aynı türden bütün olaylar için geçerlidir</div>' },
+        { s: 'Peygamberimizin oğlu İbrahim vefat ettiğinde Güneş tutuldu. Peygamberimiz: Güneş ve Ay kimsenin ölümü ya da doğumu için tutulmaz, dedi.',
+          h: '<div class="an-tip"><b>Ders:</b> Güneş ve Ay belli bir hesaba göre hareket eder. Doğa olaylarını insanların başına gelenlere bağlamak batıl inançtır.</div>' }
       ] },
 
     { t: 'Ayet ile yasayı eşleştirmek',
@@ -119,16 +149,43 @@
         why: 'Ayet geçmiş toplumların başına gelenlerden ve yalanlayanların akıbetinden söz eder. Toplumların yükselişi ve çöküşü toplumsal yasalarla ilgilidir.' },
       steps: [{ s: 'Şimdi bir ayet eşleştirmesi. Ayetin konusu ne?' }] },
 
-    { t: 'İnsanın iradesi ve sorumluluğu',
-      base: '<table class="an-tbl"><tr><th></th><th>Küllî irade</th><th>Cüz’î irade</th></tr>' +
-        '<tr class="rv r1"><td><b>Kimin?</b></td><td>Allah’ın sınırsız iradesi</td><td>insanın sınırlı seçme özgürlüğü</td></tr>' +
-        '<tr class="rv r2"><td><b>Örnek</b></td><td>doğduğu yer, anne-babası, göz rengi, kalp atışı</td><td>inancı, ibadeti, ders çalışması, meslek seçimi</td></tr>' +
-        '<tr class="rv r3"><td><b>Sorumluluk</b></td><td>insan sorumlu <b>değil</b></td><td>insan sorumlu</td></tr></table>',
+    { t: 'İnsan ve doğadaki denge',
+      base: '<svg class="an-svg" viewBox="0 0 340 166" role="img" aria-label="İnsanın hatası doğadaki dengeyi bozar, zarar yine insana döner: neden sonuç şeması">' +
+      '<g class="rv d1"><rect x="4" y="10" width="100" height="48" rx="9" class="box"/><text x="54" y="30" font-size="12" font-weight="700" text-anchor="middle">İnsanın hatası</text><text x="54" y="47" font-size="11" text-anchor="middle" class="mut">kirlilik, israf</text></g>' +
+      '<path class="st dr d2" d="M104 34 L118 34"/><path class="st dr d2" d="M112 28 L119 34 L112 40"/>' +
+      '<g class="rv d2"><rect x="120" y="10" width="100" height="48" rx="9" class="box"/><text x="170" y="30" font-size="12" font-weight="700" text-anchor="middle">Denge bozulur</text><text x="170" y="47" font-size="11" text-anchor="middle" class="mut">karada, denizde</text></g>' +
+      '<path class="st dr d3" d="M220 34 L234 34"/><path class="st dr d3" d="M228 28 L235 34 L228 40"/>' +
+      '<g class="rv d3"><rect x="236" y="10" width="100" height="48" rx="9" class="boxa"/><text x="286" y="30" font-size="12" font-weight="700" text-anchor="middle">Zarar insana</text><text x="286" y="47" font-size="11" text-anchor="middle" class="mut">sel, kuraklık</text></g>' +
+      '<path class="st2 dr d3" d="M286 58 C286 104 54 104 54 62"/><path class="st2 dr d3" d="M48 70 L54 60 L60 70"/>' +
+      '<text x="170" y="80" font-size="11.5" text-anchor="middle" class="acc rv d3">yaptığının sonucunu tadar</text>' +
+      '<g class="rv d4"><rect x="40" y="114" width="260" height="46" rx="11" class="boxa"/><text x="170" y="134" font-size="13" font-weight="700" text-anchor="middle">Görevimiz: düzeni korumak</text><text x="170" y="151" font-size="11" text-anchor="middle" class="mut">Rûm, 41</text></g></svg>',
       steps: [
-        { s: 'İnsanın akıl ve irade sahibi olduğunu biliyoruz. Peki irade nedir? İkiye ayrılır: küllî irade ve cüz’î irade.', v: 'İnsanın akıl ve irade sahibi olduğunu biliyoruz. Peki irade nedir? İkiye ayrılır: küllî irade ve cüzî irade.', on: '.r1' },
-        { s: 'Doğduğumuz yer, anne babamız, göz rengimiz bizim seçimimiz değildir. Bunlar küllî iradeye bağlıdır.', on: '.r2' },
-        { s: 'Ama ders çalışmak, iyilik yapmak, meslek seçmek bizim seçimimizdir. Bunlar cüz’î irademizle olur.', v: 'Ama ders çalışmak, iyilik yapmak, meslek seçmek bizim seçimimizdir. Bunlar cüzî irademizle olur.' },
-        { s: 'İşte kritik nokta: insan yalnızca kendi seçtiklerinden sorumludur. Seçemediği şeylerden hesaba çekilmez.', on: '.r3', mk: '.r3 td' }
+        { s: 'Evrendeki düzen insanın hizmetine sunulmuştur. Peki insan bu düzeni hiçe sayarsa ne olur?', on: '.d1' },
+        { s: 'Doğadaki denge bozulur. Örneğin plastik poşetlerle tıkanan kanalizasyonlar büyük sellere yol açabilir.', on: '.d2' },
+        { s: 'Sonunda zarar yine insana döner. Kur’an bunu şöyle anlatır.', on: '.d3', w: 500,
+          h: '<div class="an-big" style="font-size:16px">“İnsanların kendi elleriyle işledikleri yüzünden karada ve denizde düzen bozuldu…”<br><small>Rûm, 41</small></div>' },
+        { s: 'Evrende hiçbir varlık insanın düşmanı değildir. Doğaya zarar veren aslında kendine zarar verir. Görevimiz bu düzeni korumaktır.', on: '.d4' }
+      ] },
+
+    { t: 'İnsanın iradesi ve sorumluluğu',
+      base: '<svg class="an-svg" viewBox="0 0 340 196" role="img" aria-label="Küllî irade içinde insanın cüz’î iradesi: seçtiklerimizden sorumluyuz">' +
+      '<g class="rv i0"><ellipse cx="170" cy="100" rx="164" ry="92" class="box"/><text x="170" y="26" font-size="14" font-weight="700" text-anchor="middle">Küllî irade</text>' +
+      '<text x="170" y="40" font-size="11" text-anchor="middle" class="mut">Allah’ın sınırsız iradesi</text></g>' +
+      '<g class="rv i1"><text x="82" y="78" font-size="11.5" text-anchor="middle">doğduğu yer</text><text x="82" y="94" font-size="11.5" text-anchor="middle">anne-baba</text>' +
+      '<text x="82" y="110" font-size="11.5" text-anchor="middle">göz rengi</text><text x="82" y="126" font-size="11.5" text-anchor="middle">kalp atışı</text></g>' +
+      '<g class="rv i2"><circle cx="230" cy="108" r="64" class="boxa"/><text x="230" y="78" font-size="13.5" font-weight="700" text-anchor="middle">Cüz’î irade</text>' +
+      '<text x="230" y="93" font-size="11" text-anchor="middle" class="mut">insanın seçimi</text><text x="230" y="113" font-size="11.5" text-anchor="middle">inanç · ibadet</text>' +
+      '<text x="230" y="129" font-size="11.5" text-anchor="middle">ders · meslek</text></g>' +
+      '<g class="rv i3"><text x="230" y="153" font-size="12.5" font-weight="700" text-anchor="middle" class="acc">→ sorumlu</text>' +
+      '<text x="82" y="150" font-size="12" font-weight="700" text-anchor="middle" class="mut">sorumlu değil</text></g></svg>',
+      steps: [
+        { s: 'İnsanın akıl ve irade sahibi olduğunu biliyoruz. Peki irade nedir? İkiye ayrılır: küllî irade ve cüz’î irade.', v: 'İnsanın akıl ve irade sahibi olduğunu biliyoruz. Peki irade nedir? İkiye ayrılır: küllî irade ve cüzî irade.', on: '.i0' },
+        { s: 'Doğduğumuz yer, anne babamız, göz rengimiz bizim seçimimiz değildir. Bunlar küllî iradeye bağlıdır.', on: '.i1' },
+        { s: 'Ama ders çalışmak, iyilik yapmak, meslek seçmek bizim seçimimizdir. Bunlar cüz’î irademizle olur.', v: 'Ama ders çalışmak, iyilik yapmak, meslek seçmek bizim seçimimizdir. Bunlar cüzî irademizle olur.', on: '.i2' },
+        { s: 'İşte kritik nokta: insan yalnızca kendi seçtiklerinden sorumludur. Seçemediği şeylerden hesaba çekilmez.', on: '.i3',
+          h: '<div class="an-rule"><b>Seçebildiğin</b> şeyden sorumlusun; seçemediğin şeyden hesaba çekilmezsin.</div>' },
+        { s: 'Bir yazar düşün: Yazma yeteneği Allah’ın ona bir hediyesidir. Yazmayı seçmesi cüz’î iradesi, saatlerce çalışması ise emeğidir.', v: 'Bir yazar düşün: Yazma yeteneği Allah’ın ona bir hediyesidir. Yazmayı seçmesi cüzî iradesi, saatlerce çalışması ise emeğidir.',
+          h: '<div class="an-ex"><span class="an-l">Yetenek → Allah’ın takdiri</span><span class="an-l">Yazmayı seçmek → <span class="an-ek">cüz’î irade</span></span><span class="an-l">Saatlerce çalışmak → <span class="an-ek">emek</span></span></div>' }
       ] },
 
     { t: 'İrade tuzakları',
@@ -143,30 +200,34 @@
     { t: 'İrade ve sorumluluk ayetleri',
       steps: [
         { s: 'Kur’an insana seçme özgürlüğü verildiğini açıkça söyler.',
-          h: '<div class="an-ex"><span class="an-l">“Biz ona doğru yolu gösterdik; ister şükredici olsun ister nankör.” <small>İnsan, 3 → seçme özgürlüğü</small></span><span class="an-l">“Dileyen iman etsin, dileyen inkâr etsin.” <small>Kehf, 29 → irade özgürlüğü</small></span><span class="an-l">“İnsan için ancak çalıştığının karşılığı vardır.” <small>Necm, 39 → emek</small></span><span class="an-l">“Allah hiç kimseye gücünün yetmeyeceği bir yük yüklemez.” <small>Bakara, 286 → sorumluluk sınırı</small></span></div>' },
-        { s: 'İnsan suresinde, doğru yolun gösterildiği, isteyenin şükredici, isteyenin nankör olabileceği söylenir.' },
-        { s: 'Necm suresi 39. ayet çok sorulur: İnsan için ancak çalıştığının karşılığı vardır. Bu, emeğe ve çabaya vurgudur.', v: 'Necm suresi otuz dokuzuncu ayet çok sorulur: İnsan için ancak çalıştığının karşılığı vardır. Bu, emeğe ve çabaya vurgudur.' },
-        { s: 'Bakara suresi 286. ayet de sorumluluğun insanın gücüyle sınırlı olduğunu söyler.', v: 'Bakara suresi iki yüz seksen altıncı ayet de sorumluluğun insanın gücüyle sınırlı olduğunu söyler.' }
+          h: '<div class="an-ex"><span class="an-l rv q1">“Dileyen iman etsin, dileyen inkâr etsin.” <small>Kehf, 29 → irade özgürlüğü</small></span><span class="an-l rv q2">“Biz ona doğru yolu gösterdik; ister şükredici olsun ister nankör.” <small>İnsan, 3 → seçme özgürlüğü</small></span><span class="an-l rv q3">“İnsan için ancak çalıştığının karşılığı vardır.” <small>Necm, 39 → emek</small></span><span class="an-l rv q4">“Allah hiç kimseye gücünün yetmeyeceği bir yük yüklemez.” <small>Bakara, 286 → sorumluluk sınırı</small></span></div>', on: '.q1' },
+        { s: 'İnsan suresinde, doğru yolun gösterildiği, isteyenin şükredici, isteyenin nankör olabileceği söylenir.', on: '.q2' },
+        { s: 'Necm suresi 39. ayet çok sorulur: İnsan için ancak çalıştığının karşılığı vardır. Bu, emeğe ve çabaya vurgudur.', v: 'Necm suresi otuz dokuzuncu ayet çok sorulur: İnsan için ancak çalıştığının karşılığı vardır. Bu, emeğe ve çabaya vurgudur.', on: '.q3' },
+        { s: 'Bakara suresi 286. ayet de sorumluluğun insanın gücüyle sınırlı olduğunu söyler.', v: 'Bakara suresi iki yüz seksen altıncı ayet de sorumluluğun insanın gücüyle sınırlı olduğunu söyler.', on: '.q4' }
       ] },
 
     { t: 'Ömür, rızık ve sağlık',
       steps: [
         { s: 'Kader inancı bizi tembelliğe değil, sorumluluğa çağırır. Üç örnekle bakalım.',
-          h: '<div class="an-grid"><div><b>Ömür ve ecel</b>ömrü faydalı işlerle geçirmek, emniyet kemeri, iş güvenliği</div><div><b>Rızık ve emek</b>rızkı veren Allah, ama helal yoldan çalışmak şart</div><div><b>Sağlık</b>korunmak ve hastalanınca tedavi olmak</div></div>' },
-        { s: 'Ömür, doğumdan ölüme geçen süredir; ecel ise ömrün sona erdiği an. Biz ömrümüzü iyi kullanmaktan ve canımızı korumaktan sorumluyuz.' },
-        { s: 'Rızkı veren Allah’tır, ama insan rızkı için helal yoldan çalışmalıdır.' },
+          h: '<div class="an-grid"><div class="o1"><b>Ömür ve ecel</b>ömrü faydalı işlerle geçirmek, emniyet kemeri, iş güvenliği</div><div class="o2"><b>Rızık ve emek</b>rızkı veren Allah, ama helal yoldan çalışmak şart</div><div class="o3"><b>Sağlık</b>korunmak ve hastalanınca tedavi olmak</div></div>' },
+        { s: 'Ömür, doğumdan ölüme geçen süredir; ecel ise ömrün sona erdiği an. Biz ömrümüzü iyi kullanmaktan ve canımızı korumaktan sorumluyuz.', mk: '.o1' },
+        { s: 'Rızkı veren Allah’tır, ama insan rızkı için helal yoldan çalışmalıdır.', mk: '.o2' },
+        { s: 'Sağlık da öyle. Peygamberimiz buyurur: Ey Allah’ın kulları, tedavi olunuz! Allah yarattığı her hastalığın şifasını da yaratmıştır.', mk: '.o3' },
         { s: 'Hazreti Ömer, Şam’da veba olduğunu öğrenince şehre girmedi. “Allah’ın kaderinden mi kaçıyorsun?” diyenlere şöyle cevap verdi.', v: 'Hazreti Ömer, Şam’da veba olduğunu öğrenince şehre girmedi. Allah’ın kaderinden mi kaçıyorsun diyenlere şöyle cevap verdi.',
           h: '<div class="an-big" style="font-size:17px">“Evet, Allah’ın kaderinden yine Allah’ın kaderine kaçıyorum.”</div>' },
-        { s: 'Yani tedbir almak kadere karşı gelmek değil, kadere imanın gereğidir.' }
+        { s: 'Yani tedbir almak kadere karşı gelmek değil, kadere imanın gereğidir.',
+          h: '<div class="an-rule"><b>Tedbir almak</b> kadere karşı gelmek değil, <b>kadere imanın gereğidir</b>.</div>' }
       ] },
 
-    { t: 'Tevekkül mü, tembellik mi?',
+    { t: 'Tevekkül nedir?',
       steps: [
         { s: 'Tevekkül şudur: bir amaç için gereken bütün tedbirleri alıp elinden geleni yaptıktan sonra sonucu Allah’a bırakmak.',
-          h: '<div class="an-rule"><b>Tevekkül</b> = tedbir + çaba + dua → sonucu Allah’a bırakmak<br><small>“Önce deveni bağla, sonra Allah’a tevekkül et.” (hadis)</small></div>' },
-        { s: 'Peygamberimizin güzel bir sözü var: “Önce deveni bağla, sonra tevekkül et.”', v: 'Peygamberimizin güzel bir sözü var: Önce deveni bağla, sonra tevekkül et.' },
+          h: '<div class="an-rule"><b>Tevekkül</b> = tedbir + çaba + dua → sonucu Allah’a bırakmak<br><small class="dv">“Önce deveni bağla, sonra Allah’a tevekkül et.” (hadis)</small></div>' },
+        { s: 'Peygamberimizin güzel bir sözü var: “Önce deveni bağla, sonra tevekkül et.”', v: 'Peygamberimizin güzel bir sözü var: Önce deveni bağla, sonra tevekkül et.', mk: '.dv' },
         { s: 'Burada çok dikkat et: hiç çalışmadan “Kaderimde ne varsa o olur” demek tevekkül değildir, tembelliktir.', v: 'Burada çok dikkat et: hiç çalışmadan, kaderimde ne varsa o olur demek tevekkül değildir, tembelliktir.',
-          h: '<div class="an-trap">Sınava çalışmadan “nasılsa kaderimde ne yazıyorsa o” demek → <span class="an-bad-t">tevekkül değil</span></div>' }
+          h: '<div class="an-trap">Sınava çalışmadan “nasılsa kaderimde ne yazıyorsa o” demek → <span class="an-bad-t">tevekkül değil</span></div>' },
+        { s: 'Başarı da emek ve sebat ister. İbn-i Sina, kuyu ipinin taşı aşındırdığını görünce düzenli çalışmanın gücünü anlamıştı.', v: 'Başarı da emek ve sebat ister. İbni Sina, kuyu ipinin taşı aşındırdığını görünce düzenli çalışmanın gücünü anlamıştı.',
+          h: '<div class="an-ex"><span class="an-l">Yumuşak ip + sürekli gidip gelme → sert taş aşınır</span><span class="an-l">Düzenli çalışma + sebat → <span class="an-ek">başarı</span></span></div>' }
       ] },
 
     { t: 'Tevekkül mü, tembellik mi?',
@@ -213,7 +274,9 @@
         { s: 'Mısır’dan ayrılıp Medyen’e gitti ve Hazreti Şuayb’ın yanında kaldı.', on: '.u2' },
         { s: 'Dönüşte Tûr Dağı yakınında ona peygamberlik verildi. Allah ile konuştuğu için ona Kelîmullah denir.', on: '.u3' },
         { s: 'Kardeşi Hazreti Harun ile Firavun’a gitti. Asa ve yed-i beyza mucizelerini gören sihirbazlar iman etti.', on: '.u4' },
-        { s: 'Sonunda deniz yarıldı, inananlar kurtuldu, Firavun boğuldu. Hazreti Musa’ya Tevrat indirildi.', on: '.u5' }
+        { s: 'Sonunda deniz yarıldı, inananlar kurtuldu, Firavun boğuldu. Hazreti Musa’ya Tevrat indirildi.', on: '.u5' },
+        { s: 'Firavun’un ordusu yetişince halkı “Yakalandık!” diye korktu. Hazreti Musa ise “Hayır! Rabb’im benimledir, bana yol gösterecek.” dedi.', v: 'Firavun’un ordusu yetişince halkı, yakalandık, diye korktu. Hazreti Musa ise, hayır, Rabb’im benimledir, bana yol gösterecek, dedi.',
+          h: '<div class="an-tip"><b>Şuarâ, 61–62:</b> zor anda Allah’a güven ve teslimiyet → <b>tevekkül</b></div>' }
       ] },
 
     { t: 'Hazreti Musa’nın hayatı',
@@ -230,7 +293,8 @@
         '<tr class="rv s4"><td>“Önlerindekini ve arkalarındakini bilir.”</td><td>sonsuz <b>ilim</b></td></tr>' +
         '<tr class="rv s5"><td>“Kürsüsü gökleri ve yeri kaplamıştır.”</td><td>hükümranlık ve <b>kudret</b></td></tr></table>',
       steps: [
-        { s: 'Âyetel Kürsî, Bakara suresinin 255. ayetidir. Adını ayetteki “kürsî” kelimesinden alır.', v: 'Âyetel Kürsî, Bakara suresinin iki yüz elli beşinci ayetidir. Adını ayetteki kürsî kelimesinden alır.' },
+        { s: 'Âyetel Kürsî, Bakara suresinin 255. ayetidir. Adını ayetteki “kürsî” kelimesinden alır.', v: 'Âyetel Kürsî, Bakara suresinin iki yüz elli beşinci ayetidir. Adını ayetteki kürsî kelimesinden alır.',
+          h: '<div class="an-rule"><b>Âyetel Kürsî</b> · Bakara suresi · Allah’ın birliğini ve sıfatlarını anlatır · namazlardan sonra okunması gelenektir</div>' },
         { s: 'İlk cümle tevhidi vurgular: Allah’tan başka ilah yoktur.', on: '.s1' },
         { s: 'el-Hayy diri, hayatın kaynağı demek; el-Kayyûm ise her şeyi ayakta tutan, yöneten.', v: 'El Hayy diri, hayatın kaynağı demek; el Kayyûm ise her şeyi ayakta tutan, yöneten.', on: '.s2' },
         { s: 'Allah’ı ne uyuklama ne uyku tutar; O, her an evreni gözetir.', on: '.s3' },
