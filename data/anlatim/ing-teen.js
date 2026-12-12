@@ -10,6 +10,8 @@
     '<b>prefer</b> A <b>to</b> B (V-ing / isim) · <b>would rather</b> A <b>than</b> B (yalın fiil). İlk söylenen tercih edilendir.',
     'Olumlu: terrific, awesome, fantastic, impressive, exciting. Olumsuz: terrible, awful, unbearable, ridiculous, boring, noisy. <b>terrific</b> = harika (terrible değil!).',
     'Sıklık: always › usually › often › sometimes › rarely = seldom = hardly ever › never. once/twice/three times a week; on weekdays (5 gün), at weekends (2 gün).',
+    'Dolaylı görüş: I can’t say that I like it. · I don’t think I’ll listen again. = beğenmedi; It makes me feel happy. = beğendi. Görüş sormak: What do you think about / How do you feel about…?',
+    'Çizelge: two days after (iki gün sonra) · the day before (bir gün önce) · on the same day (aynı gün).',
     'Koşullu seçim sorularında her koşulu (gün, saat, ücret, ilgi) tek tek ✓/✗ ile işaretle.'
   ],
   scenes: [
@@ -67,16 +69,26 @@
         why: 'Üçünde de fiil ing takısı alır: [[fond of taking]], [[don’t mind doing]], [[enjoy listening]]. Yalın fiil ya da [[to]] burada yanlış.' } },
 
     { t: 'Tercih: prefer ve would rather',
-      base: '<table class="an-tbl"><tr><th>Yapı</th><th>Örnek</th></tr>' +
-        '<tr class="rv p1"><td><b>prefer</b> A <b>to</b> B<br><small>fiil-ing / isim</small></td><td>I prefer <span class="an-w">reading</span> to <span class="an-w">watching</span> films.</td></tr>' +
-        '<tr class="rv p2"><td><b>would rather</b> A <b>than</b> B<br><small>yalın fiil</small></td><td>I’d rather <span class="an-w">stay</span> at home than <span class="an-w">go</span> out.</td></tr></table>',
+      base: '<svg class="an-svg" viewBox="0 0 340 206" role="img" aria-label="prefer to ve would rather than kalıpları">' +
+        '<text x="4" y="14" font-size="12" class="mut rv p1">prefer A to B · fiil-ing ya da isim</text>' +
+        '<rect x="4" y="22" width="138" height="38" rx="10" class="boxa rv p1"/><text x="73" y="46" font-size="13.5" text-anchor="middle" font-weight="700" class="rv p1">reading ✓</text>' +
+        '<text x="170" y="46" font-size="15" text-anchor="middle" font-weight="700" class="acc rv p1">to</text>' +
+        '<rect x="198" y="22" width="138" height="38" rx="10" class="box rv p1"/><text x="267" y="46" font-size="13.5" text-anchor="middle" class="rv p1">watching films ✗</text>' +
+        '<text x="170" y="80" font-size="12.5" text-anchor="middle" class="rv p1">I prefer reading to watching films.</text>' +
+        '<text x="4" y="104" font-size="12" class="mut rv p2">would rather A than B · yalın fiil</text>' +
+        '<rect x="4" y="112" width="138" height="38" rx="10" class="boxa rv p2"/><text x="73" y="136" font-size="13.5" text-anchor="middle" font-weight="700" class="rv p2">stay at home ✓</text>' +
+        '<text x="170" y="136" font-size="15" text-anchor="middle" font-weight="700" class="acc rv p2">than</text>' +
+        '<rect x="198" y="112" width="138" height="38" rx="10" class="box rv p2"/><text x="267" y="136" font-size="13.5" text-anchor="middle" class="rv p2">go out ✗</text>' +
+        '<text x="170" y="170" font-size="12.5" text-anchor="middle" class="rv p2">I’d rather stay at home than go out.</text>' +
+        '<text x="73" y="202" font-size="11.5" text-anchor="middle" class="acc rv p3">↑ ilk söylenen: tercih</text>' +
+        '<text x="267" y="202" font-size="11.5" text-anchor="middle" class="mut rv p3">↑ tercih edilmeyen</text></svg>',
       steps: [
         { s: 'Şimdi iki şeyden birini seçmeye geldik. İlk kalıp: [[I prefer reading to watching films.]]', on: '.p1' },
         { s: '[[Prefer]] ile birlikte [[to]] kullanılır ve fiiller ing takısı alır. Ya da direkt isim gelir: [[She prefers pop to jazz.]]' },
         { s: 'İkinci kalıp: [[I’d rather stay at home than go out.]] Dışarı çıkmaktansa evde kalmayı tercih ederim.', on: '.p2' },
         { s: '[[Would rather]] ile [[than]] kullanılır ve fiiller yalın kalır. [[Stay]] ve [[go]] yalın.' },
         { s: 'Ve en önemli tuzak: iki kalıpta da ilk söylenen şey sevilen, sonra söylenen ise tercih edilmeyendir.',
-          h: '<div class="an-trap"><span class="an-ok-t">İLK söylenen</span> = tercih edilen &nbsp;·&nbsp; <b>to / than’dan sonraki</b> = tercih edilmeyen</div>' }
+          h: '<div class="an-trap"><span class="an-ok-t">İLK söylenen</span> = tercih edilen &nbsp;·&nbsp; <b>to / than’dan sonraki</b> = tercih edilmeyen</div>', on: '.p3' }
       ] },
 
     { t: 'Kim neyi tercih ediyor?',
@@ -117,6 +129,25 @@
         { s: '[[The concert was terrific!]] Konser muhteşemdi demek. Korkunç değil!' },
         { s: 'Bir de [[unbearable]] kelimesi, [[I can’t stand it]] ile aynı anlama gelir: katlanılmaz.',
           h: '<div class="an-tip"><b>unbearable</b> = I can’t stand it &nbsp;·&nbsp; <b>ridiculous</b> = silly, nonsense</div>' }
+      ] },
+
+    { t: 'Sıfatsız görüş: dolaylı cümleler',
+      base: '<svg class="an-svg" viewBox="0 0 340 250" role="img" aria-label="Rap müzik hakkındaki görüşler: beğendi ya da beğenmedi">' +
+        '<rect x="4" y="4" width="332" height="30" rx="10" class="boxa rv d0"/>' +
+        '<text x="170" y="24" font-size="12.5" text-anchor="middle" class="rv d0"><tspan class="acc" font-weight="700">Teacher:</tspan> What do you think about rap music?</text>' +
+        '<text x="4" y="64" font-size="11.5" class="mut rv d1">Ted</text><rect x="40" y="44" width="256" height="32" rx="10" class="box rv d1"/><text x="50" y="65" font-size="12" class="rv d1">I think it is the best music ever.</text><text x="318" y="66" font-size="18" text-anchor="middle" class="rv d1">👍</text>' +
+        '<text x="4" y="104" font-size="11.5" class="mut rv d2">Betty</text><rect x="40" y="84" width="256" height="32" rx="10" class="box rv d2"/><text x="50" y="105" font-size="12" class="rv d2 d2m">I can’t say that I like it.</text><text x="318" y="106" font-size="18" text-anchor="middle" class="rv d2">👎</text>' +
+        '<text x="4" y="144" font-size="11.5" class="mut rv d3">Lily</text><rect x="40" y="124" width="256" height="32" rx="10" class="box rv d3"/><text x="50" y="145" font-size="12" class="rv d3">It makes me feel happy.</text><text x="318" y="146" font-size="18" text-anchor="middle" class="rv d3">👍</text>' +
+        '<text x="4" y="184" font-size="11.5" class="mut rv d4">Joe</text><rect x="40" y="164" width="256" height="32" rx="10" class="box rv d4"/><text x="50" y="185" font-size="12" class="rv d4">I don’t think I’ll listen to it again.</text><text x="318" y="186" font-size="18" text-anchor="middle" class="rv d4">👎</text>' +
+        '<text x="4" y="224" font-size="11.5" class="mut rv d4">Ada</text><rect x="40" y="204" width="256" height="32" rx="10" class="box rv d4"/><text x="50" y="225" font-size="12" class="rv d4">They should improve their music.</text><text x="318" y="226" font-size="18" text-anchor="middle" class="rv d4">👎</text></svg>',
+      steps: [
+        { s: 'LGS bazen görüşü sıfatla değil, dolaylı bir cümleyle verir. Öğretmen soruyor: [[What do you think about rap music?]]', on: '.d0' },
+        { s: 'Ted diyor ki: [[I think it is the best music ever.]] Bu çok açık, seviyor.', on: '.d1' },
+        { s: 'Betty: [[I can’t say that I like it.]] “Sevdiğimi söyleyemem”, yani sevmiyor. Kibar ama olumsuz.', on: '.d2', mk: '.d2m' },
+        { s: 'Lily: [[It makes me feel happy.]] Onu mutlu ediyor, demek ki seviyor.', on: '.d3' },
+        { s: 'Joe bir daha dinlemeyi düşünmüyor; Ada da müziğin gelişmesi gerektiğini söylüyor. İkisi de beğenmemiş.', on: '.d4' },
+        { s: 'Görüş sormanın kalıpları da şunlar: [[What do you think about it?]] [[How do you feel about it?]] [[What’s your opinion of it?]]',
+          h: '<div class="an-rule"><b>Görüş sormak:</b> What do you think about…? · How do you feel about…? · What’s your opinion of…? · How do you find…?</div>' }
       ] },
 
     { t: 'Beğendi mi, beğenmedi mi?',
@@ -167,6 +198,29 @@
           h: '<div class="an-rule">She <b>usually</b> listens to pop. · He <b>is</b> <b>never</b> late.</div>' }
       ] },
 
+    { t: 'Haftalık çizelge: before ve after',
+      base: '<svg class="an-svg" viewBox="0 0 340 214" role="img" aria-label="Ece’nin haftalık programı">' +
+        '<text x="34" y="18" font-size="12" text-anchor="middle" class="mut rv w0">Mon</text><text x="102" y="18" font-size="12" text-anchor="middle" class="mut rv w0">Tue</text><text x="170" y="18" font-size="12" text-anchor="middle" class="mut rv w0">Wed</text><text x="238" y="18" font-size="12" text-anchor="middle" class="mut rv w0">Thu</text><text x="306" y="18" font-size="12" text-anchor="middle" class="mut rv w0">Fri</text>' +
+        '<rect x="4" y="26" width="60" height="96" rx="8" class="box rv w0"/><rect x="72" y="26" width="60" height="96" rx="8" class="box rv w0"/><rect x="140" y="26" width="60" height="96" rx="8" class="box rv w0"/><rect x="208" y="26" width="60" height="96" rx="8" class="box rv w0"/><rect x="276" y="26" width="60" height="96" rx="8" class="box rv w0"/>' +
+        '<rect x="9" y="34" width="50" height="28" rx="6" class="boxa rv w0"/><text x="34" y="53" font-size="12" text-anchor="middle" class="rv w0">Chess</text>' +
+        '<rect x="145" y="34" width="50" height="28" rx="6" class="boxa rv w0"/><text x="170" y="53" font-size="12" text-anchor="middle" class="rv w0 w5">Guitar</text>' +
+        '<rect x="281" y="34" width="50" height="28" rx="6" class="boxa rv w0"/><text x="306" y="53" font-size="12" text-anchor="middle" class="rv w0">Swim</text>' +
+        '<rect x="281" y="70" width="50" height="28" rx="6" class="boxa rv w0"/><text x="306" y="89" font-size="12" text-anchor="middle" class="rv w0">Cinema</text>' +
+        '<path class="st dr w2" d="M34 128 Q102 170 170 128"/><path class="st dr w2" d="M170 128 l-9 2 m9 -2 l-3 9"/>' +
+        '<text x="102" y="174" font-size="12" text-anchor="middle" font-weight="700" class="acc rv w2">two days after</text>' +
+        '<rect x="278" y="30" width="56" height="72" rx="8" fill="none" class="st2 dr w3"/>' +
+        '<text x="306" y="116" font-size="11" text-anchor="middle" class="acc rv w3">same day</text>' +
+        '<path class="st2 dr w4" d="M306 128 Q272 162 238 128"/><path class="st2 dr w4" d="M238 128 l2 9 m-2 -9 l9 2"/>' +
+        '<text x="272" y="174" font-size="12" text-anchor="middle" font-weight="700" class="rv w4">the day before</text>' +
+        '<text x="170" y="204" font-size="12" text-anchor="middle" class="mut rv w4">Mon → Tue → Wed → Thu → Fri (on weekdays)</text></svg>',
+      steps: [
+        { s: 'Rutin sorularında bazen bir haftalık çizelge verilir. Ece pazartesi satranç kulübüne, çarşamba gitar dersine gidiyor.', on: '.w0' },
+        { s: '[[Two days after]] iki gün sonra demek. Gitar dersi, satrançtan iki gün sonra: pazartesiden çarşambaya.', on: '.w2' },
+        { s: 'Cuma günü iki etkinlik var: yüzme ve sinema. Bunlar [[on the same day]], yani aynı gün.', on: '.w3' },
+        { s: '[[The day before]] bir gün önce demek. Sinemadan bir gün önce, yani perşembe, Ece’nin hiç etkinliği yok.', on: '.w4' },
+        { s: 'Çizelgeden sıklık da çıkar. Ece gitar dersine haftada bir kez gidiyor: [[once a week]].', mk: '.w5' }
+      ] },
+
     { t: 'Haftada kaç kez?',
       steps: [{ s: 'Küçük bir hesap. Can’ın haftada kaç kez spor yaptığını bul ve kaydırıcıyla işaretle.' }],
       ia: { tip: 'kaydir', q: '<p><b>Can:</b> I play football <b>twice a week</b>, and I go swimming <b>on weekdays</b>.</p><p>How many times does Can do sports in a week?</p>',
@@ -190,6 +244,25 @@
         sag: ['polisiye', 'hayat hikâyesi', 'halk müziği', 'çadır kurmak', 'el feneri', 'hep ders çalışan'],
         hint: '[[Torch]] meşale gibi görünür ama bu ünitede kampta kullanılan bir alet. [[Folk]] ise bir müzik türü.',
         why: '[[Detective]] polisiye, [[biography]] hayat hikâyesi, [[folk]] halk müziği, [[pitch a tent]] çadır kurmak, [[torch]] el feneri, [[nerd]] hep ders çalışan kişi.' } },
+
+    { t: 'Koşullu seçim: işaret tablosu',
+      base: '<svg class="an-svg" viewBox="0 0 340 214" role="img" aria-label="Gitar kursları ve Arda’nın koşulları">' +
+        '<text x="4" y="16" font-size="12" class="acc rv k0">Arda: at weekends · after 1 p.m. · max 2000 TL</text>' +
+        '<text x="8" y="42" font-size="12" font-weight="700" class="mut rv k0">Course</text><text x="80" y="42" font-size="12" font-weight="700" class="mut rv k0">Days</text><text x="160" y="42" font-size="12" font-weight="700" class="mut rv k0">Time</text><text x="252" y="42" font-size="12" font-weight="700" class="mut rv k0">Fee</text>' +
+        '<rect x="4" y="50" width="332" height="34" rx="8" class="box rv k0"/><text x="10" y="72" font-size="12.5" class="rv k0">Course 1</text><text x="80" y="72" font-size="12.5" class="rv k0">Sat–Sun</text><text x="160" y="72" font-size="12.5" class="rv k0">9–11 a.m.</text><text x="252" y="72" font-size="12.5" class="rv k0">1800 TL</text>' +
+        '<rect x="4" y="90" width="332" height="34" rx="8" class="box rv k0"/><text x="10" y="112" font-size="12.5" class="rv k0">Course 2</text><text x="80" y="112" font-size="12.5" class="rv k0">Tue–Thu</text><text x="160" y="112" font-size="12.5" class="rv k0">2–4 p.m.</text><text x="252" y="112" font-size="12.5" class="rv k0">1500 TL</text>' +
+        '<rect x="4" y="130" width="332" height="34" rx="8" class="box rv k0"/><text x="10" y="152" font-size="12.5" class="rv k0">Course 3</text><text x="80" y="152" font-size="12.5" class="rv k0">Sat–Sun</text><text x="160" y="152" font-size="12.5" class="rv k0">3–5 p.m.</text><text x="252" y="152" font-size="12.5" class="rv k0">2400 TL</text>' +
+        '<rect x="4" y="170" width="332" height="34" rx="8" class="box rv k0"/><rect x="4" y="170" width="332" height="34" rx="8" class="boxa rv k4"/><text x="10" y="192" font-size="12.5" class="rv k0">Course 4</text><text x="80" y="192" font-size="12.5" class="rv k0">Sat–Sun</text><text x="160" y="192" font-size="12.5" class="rv k0">2–4 p.m.</text><text x="252" y="192" font-size="12.5" class="rv k0">1900 TL</text>' +
+        '<text x="138" y="72" font-size="13" class="acc rv k1">✓</text><text x="138" y="112" font-size="13" class="rv k1">✗</text><text x="138" y="152" font-size="13" class="acc rv k1">✓</text><text x="138" y="192" font-size="13" class="acc rv k1">✓</text>' +
+        '<text x="228" y="72" font-size="13" class="rv k2">✗</text><text x="228" y="112" font-size="13" class="acc rv k2">✓</text><text x="228" y="152" font-size="13" class="acc rv k2">✓</text><text x="228" y="192" font-size="13" class="acc rv k2">✓</text>' +
+        '<text x="318" y="72" font-size="13" class="acc rv k3">✓</text><text x="318" y="112" font-size="13" class="acc rv k3">✓</text><text x="318" y="152" font-size="13" class="rv k3">✗</text><text x="318" y="192" font-size="13" class="acc rv k3">✓</text></svg>',
+      steps: [
+        { s: 'Koşullu seçim sorularını en güvenli çözme yolu bir işaret tablosu. Arda hafta sonu, öğleden sonra ve en fazla iki bin liraya bir gitar kursu arıyor.', on: '.k0' },
+        { s: 'Birinci koşul gün: [[at weekends]], yani cumartesi ve pazar. Salı ile perşembe günleri olan ikinci kurs elenir.', on: '.k1' },
+        { s: 'İkinci koşul saat: öğleden sonra bir. Sabah dokuzda başlayan birinci kurs da elenir.', on: '.k2' },
+        { s: 'Üçüncü koşul ücret: iki bin lirayı geçmemeli. Üçüncü kurs iki bin dört yüz lira, o da elenir.', on: '.k3' },
+        { s: 'Üç koşulu da sağlayan tek kurs dördüncüsü. Bir şıkkı seçmeden önce bütün koşulları işaretle; tek koşula bakıp atlama.', on: '.k4' }
+      ] },
 
     { t: 'Ara soru', cp: {
         q: '<p>Deniz wants to join a club. It must meet <b>at weekends</b>, it must be <b>free</b>, and it must be about <b>books</b>.</p>' +

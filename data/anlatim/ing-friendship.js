@@ -6,9 +6,10 @@
   title: 'Friendship: Davet, Kabul, Ret ve Kişilik',
   desc: 'Davet etme, kabul ve ret kalıpları, mazeret bildirme, iyi ve kötü arkadaş sıfatları, davetiye kartı okuma ve LGS’nin “Why not?” tuzağı.',
   ozet: [
-    'Davet: <b>Would you like to / Do you want to / Let’s / Why don’t we / Shall we</b> + yalın fiil; <b>How about / What about</b> + V-ing (ya da isim).',
+    'Davet: <b>Would you like to / Do you want to / Let’s / Why don’t we / Shall we</b> + yalın fiil; <b>How about / What about / Do you fancy</b> + V-ing (ya da isim).',
     'Kabul: Sure! · Count me in! · That sounds great! · I’d love to. · <b>Yeah, why not?</b> · <b>I can’t refuse this offer!</b> (olumsuz görünür ama kabuldür).',
-    'Ret: Sorry, I can’t. · I’m afraid I can’t. · <b>I’d love to, but…</b> (ret + mazeret). Mazeret: I have to… / I’m going to… / My parents won’t let me.',
+    'Ret: Sorry, I can’t. · I’m afraid I can’t. · <b>I’d love to / It would be great / I wish I could, but…</b> → karar <b>but</b>’tan sonra. Mazeret: I have to… / I’m going to… / My parents won’t let me. Teklife ret: No, thanks. I’m full. · I’m stuffed.',
+    'Kabulden sonra ayrıntı: <b>Where</b> shall we meet? (yer) · <b>What time</b>? (saat) · <b>When</b>? (gün).',
     'Olumlu: trustworthy, reliable, supportive, honest, generous, laid-back, tactful, determined, understanding. Olumsuz: selfish, stubborn, arrogant, two-faced, bad-tempered, jealous, mean, unreliable.',
     '“never tells my secrets”, “doesn’t forget my birthday”, “never gives up” olumsuz yapılı ama <b>olumlu</b> anlamlıdır.',
     'back up = support · count on = rely on = trust · get on well with = get along with · have a lot in common = share interests.',
@@ -49,7 +50,9 @@
         { s: '[[How about]] ve [[What about]] ise fiile ing takısı ister. Ya da arkasından direkt bir isim gelir.',
           h: '<div class="an-rule"><b>How about · What about</b> + <b>fiil-ing</b> ya da <b>isim</b><br><small>How about <span class="an-w">going</span> to the cinema? · What about <span class="an-w">a pizza</span>?</small></div>' },
         { s: 'Yani [[How about going to the cinema?]] doğru; ama [[how about go]] yanlış olur.',
-          h: '<div class="an-ex"><span class="an-l"><span class="an-ok-t">How about going to the cinema?</span> ✓</span><span class="an-l"><span class="an-bad-t">How about go to the cinema?</span> ✗</span></div>' }
+          h: '<div class="an-ex"><span class="an-l"><span class="an-ok-t">How about going to the cinema?</span> ✓</span><span class="an-l"><span class="an-bad-t">How about go to the cinema?</span> ✗</span></div>' },
+        { s: 'Bir kalıp daha: [[Do you fancy joining us?]] Yani “bize katılmaya ne dersin?” [[Fancy]] da tıpkı [[How about]] gibi ing takısı ister.',
+          h: '<div class="an-tip"><b>Do you fancy</b> + fiil-ing? · Do you fancy <span class="an-w">joining</span> us? · Do you fancy <span class="an-w">going</span> skating?</div>' }
       ] },
 
     { t: 'Kalıbı tamamla: yalın mı, -ing mi?',
@@ -83,6 +86,39 @@
           h: '<div class="an-trap"><b>I’d love to, but…</b> = RET + mazeret<br><b>Yeah, why not?</b> · <b>I can’t refuse!</b> = KABUL</div>' }
       ] },
 
+    { t: 'Ret cümlesinin yapısı',
+      base: '<svg class="an-svg" viewBox="0 0 340 236" role="img" aria-label="Ret cümlesi: nazik giriş, but, mazeret">' +
+        '<rect x="4" y="8" width="118" height="70" rx="10" class="boxa rv r1"/>' +
+        '<text x="63" y="30" font-size="12" text-anchor="middle" class="rv r1">I’d love to,</text>' +
+        '<text x="63" y="48" font-size="12" text-anchor="middle" class="rv r1">It would be great,</text>' +
+        '<text x="63" y="66" font-size="12" text-anchor="middle" class="rv r1">I wish I could,</text>' +
+        '<text x="63" y="94" font-size="11" text-anchor="middle" class="mut rv r1">nazik giriş</text>' +
+        '<text x="129" y="49" font-size="16" text-anchor="middle" class="mut rv r2">+</text>' +
+        '<rect x="136" y="24" width="48" height="38" rx="10" class="boxa rv r2"/>' +
+        '<text x="160" y="49" font-size="16" text-anchor="middle" font-weight="700" class="acc rv r2">but</text>' +
+        '<text x="160" y="94" font-size="11" text-anchor="middle" class="acc rv r2">asıl karar</text>' +
+        '<text x="192" y="49" font-size="16" text-anchor="middle" class="mut rv r3">+</text>' +
+        '<rect x="200" y="8" width="136" height="70" rx="10" class="box rv r3"/>' +
+        '<text x="268" y="30" font-size="12" text-anchor="middle" class="rv r3">I have to study.</text>' +
+        '<text x="268" y="48" font-size="12" text-anchor="middle" class="rv r3">my cousin is coming.</text>' +
+        '<text x="268" y="66" font-size="12" text-anchor="middle" class="rv r3">I’m busy.</text>' +
+        '<text x="268" y="94" font-size="11" text-anchor="middle" class="mut rv r3">mazeret (sebep)</text>' +
+        '<rect x="4" y="110" width="332" height="50" rx="10" class="box rv r4"/>' +
+        '<text x="14" y="131" font-size="12.5" class="rv r4">I’d love to come, but I have to study.</text>' +
+        '<text x="14" y="150" font-size="11.5" class="acc rv r4">→ ret + mazeret var</text>' +
+        '<rect x="4" y="170" width="332" height="50" rx="10" class="box rv r5"/>' +
+        '<text x="14" y="191" font-size="12" class="rv r5">I love rock music, but I can’t join you tonight.</text>' +
+        '<text x="14" y="210" font-size="11.5" class="acc rv r5 r5m">→ ret var ama mazeret YOK!</text></svg>',
+      steps: [
+        { s: 'LGS’nin sevdiği ret cümleleri hep aynı yapıda kurulur. Önce nazik bir giriş: [[I’d love to]], [[It would be great]] ya da [[I wish I could]].', on: '.r1' },
+        { s: 'Sonra [[but]] gelir. Cümlenin asıl kararı her zaman [[but]] kelimesinden sonradır.', on: '.r2' },
+        { s: 'En sonda da mazeret, yani sebep: [[I have to study]], [[my cousin is coming]], [[I’m busy]].', on: '.r3' },
+        { s: '[[I’d love to come, but I have to study.]] Bu cümle hem daveti reddediyor hem de bir sebep veriyor.', on: '.r4' },
+        { s: 'Ama şuna dikkat: [[I love rock music, but I can’t join you tonight.]] Ret var, sebep yok. LGS tam olarak bunu sordu.', on: '.r5', mk: '.r5m' },
+        { s: 'Yemek teklifine ret de var: [[No, thanks. I’m full.]] ya da [[I’m stuffed.]] İkisi de “tokum” demek.',
+          h: '<div class="an-tip"><b>No, thanks. I’m full.</b> = <b>I’m stuffed.</b> → teklifi kibarca reddetmek (tokum)</div>' }
+      ] },
+
     { t: 'Kabul mü, ret mi?',
       steps: [{ s: 'Sekiz cevabı iki kutuya ayır: daveti kabul edenler ve reddedenler. Önce cevaba, sonra kutusuna dokun.' }],
       ia: { tip: 'grup', q: '<p>“Would you like to come to my party?” sorusuna verilen cevapları ayır.</p>',
@@ -91,6 +127,28 @@
           { m: 'I’d love to, but…', g: 1 }, { m: 'I’m afraid I can’t.', g: 1 }, { m: 'Maybe another time.', g: 1 }, { m: 'My parents won’t let me.', g: 1 }],
         hint: 'İçinde [[not]] ya da [[can’t]] geçiyor diye hemen ret deme. Arkasından [[but]] gelen cevaba da dikkat et.',
         why: '[[Why not?]], [[I can’t refuse]] ve [[nothing better to do]] olumsuz görünür ama kabuldür. [[I’d love to, but]] ise mazeretli bir ret.' } },
+
+    { t: 'Kabulden sonra: ayrıntı sormak',
+      base: '<svg class="an-svg" viewBox="0 0 340 232" role="img" aria-label="Mark ile Sarah arasında davet diyaloğu">' +
+        '<rect x="4" y="6" width="252" height="46" rx="12" class="box rv b1"/><polygon points="16,52 30,52 14,62" class="box rv b1"/>' +
+        '<text x="14" y="25" font-size="12.5" class="rv b1"><tspan class="acc" font-weight="700">Mark:</tspan> I’m going to the cinema with</text>' +
+        '<text x="14" y="43" font-size="12.5" class="rv b1">my sister. Would you like to come?</text>' +
+        '<rect x="84" y="68" width="252" height="30" rx="12" class="boxa rv b2"/><polygon points="310,98 324,98 326,108" class="boxa rv b2"/>' +
+        '<text x="94" y="88" font-size="12" class="rv b2"><tspan class="acc" font-weight="700">Sarah:</tspan> Why not? Where shall we meet?</text>' +
+        '<rect x="4" y="114" width="212" height="30" rx="12" class="box rv b3"/><polygon points="16,144 30,144 14,154" class="box rv b3"/>' +
+        '<text x="14" y="134" font-size="12.5" class="rv b3"><tspan class="acc" font-weight="700">Mark:</tspan> In front of the cinema.</text>' +
+        '<rect x="124" y="158" width="212" height="30" rx="12" class="boxa rv b4"/><polygon points="310,188 324,188 326,198" class="boxa rv b4"/>' +
+        '<text x="134" y="178" font-size="12.5" class="rv b4"><tspan class="acc" font-weight="700">Sarah:</tspan> Great! What time?</text>' +
+        '<rect x="4" y="198" width="212" height="30" rx="12" class="box rv b4"/>' +
+        '<text x="14" y="218" font-size="12.5" class="rv b4"><tspan class="acc" font-weight="700">Mark:</tspan> At three. See you!</text></svg>',
+      steps: [
+        { s: 'Daveti kabul eden kişi genelde hemen ayrıntı sorar. Mark, Sarah’yı kız kardeşiyle birlikte sinemaya çağırıyor.', on: '.b1' },
+        { s: 'Sarah kabul ediyor ve soruyor: [[Why not? Where shall we meet?]] Yani “neden olmasın, nerede buluşalım?”', on: '.b2' },
+        { s: 'Mark’ın cevabı bir yer: [[In front of the cinema.]] Sinemanın önünde.', on: '.b3' },
+        { s: 'Saati sormak için [[What time?]] denir. Cevap da bir saat: [[At three.]]', on: '.b4' },
+        { s: 'LGS soruyu boş bırakıp cevabı verir. Cevap bir yer ise soru [[Where]], bir saat ise [[What time]], bir gün ise [[When]] ile kurulur.',
+          h: '<table class="an-tbl"><tr><th>Cevap</th><th>Soru</th></tr><tr><td>In front of the cinema.</td><td><b>Where</b> shall we meet?</td></tr><tr><td>At 3 p.m.</td><td><b>What time</b> shall we meet?</td></tr><tr><td>On Saturday.</td><td><b>When</b> is the party?</td></tr></table>' }
+      ] },
 
     { t: 'Ara soru', cp: {
         q: '<p><b>Ece:</b> Would you like to come to my birthday party on Saturday?</p>' +
@@ -146,13 +204,14 @@
       steps: [
         { s: 'Şimdi burada çok dikkat et. LGS’de en sık düşülen tuzaklardan biri bu.' },
         { s: '[[She never tells my secrets to anyone.]] Cümlede [[never]] var ama anlam çok olumlu. Bu kişi güvenilir.',
-          h: '<table class="an-tbl"><tr class="rv t1"><td>She <span class="an-w">never</span> tells my secrets.</td><td>→ <b>trustworthy</b> 👍</td></tr>' +
-             '<tr class="rv t2"><td>He <span class="an-w">doesn’t</span> forget my birthday.</td><td>→ <b>caring</b> 👍</td></tr>' +
-             '<tr class="rv t3"><td>She <span class="an-w">never</span> gives up.</td><td>→ <b>determined</b> 👍</td></tr>' +
-             '<tr class="rv t4"><td>He <span class="an-w">never</span> keeps his promises.</td><td>→ <b>unreliable</b> 👎</td></tr></table>', on: '.t1' },
+          h: '<svg class="an-svg" viewBox="0 0 340 180" role="img" aria-label="Olumsuz yapılı cümleler ve anlamları">' +
+             '<rect x="4" y="4" width="200" height="36" rx="9" class="box rv t1"/><text x="12" y="27" font-size="12" class="rv t1">She <tspan class="acc" font-weight="700">never</tspan> tells my secrets.</text><path class="st dr t1" d="M208 22 h14 m-6 -5 l6 5 l-6 5"/><text x="228" y="27" font-size="12.5" font-weight="700" class="rv t1">trustworthy 👍</text>' +
+             '<rect x="4" y="48" width="200" height="36" rx="9" class="box rv t2"/><text x="12" y="71" font-size="12" class="rv t2">He <tspan class="acc" font-weight="700">doesn’t</tspan> forget my birthday.</text><path class="st dr t2" d="M208 66 h14 m-6 -5 l6 5 l-6 5"/><text x="228" y="71" font-size="12.5" font-weight="700" class="rv t2">caring 👍</text>' +
+             '<rect x="4" y="92" width="200" height="36" rx="9" class="box rv t3"/><text x="12" y="115" font-size="12" class="rv t3">She <tspan class="acc" font-weight="700">never</tspan> gives up.</text><path class="st dr t3" d="M208 110 h14 m-6 -5 l6 5 l-6 5"/><text x="228" y="115" font-size="12.5" font-weight="700" class="rv t3">determined 👍</text>' +
+             '<rect x="4" y="136" width="200" height="36" rx="9" class="box rv t4"/><text x="12" y="159" font-size="12" class="rv t4">He <tspan class="acc" font-weight="700">never</tspan> keeps his promises.</text><path class="st dr t4" d="M208 154 h14 m-6 -5 l6 5 l-6 5"/><text x="228" y="159" font-size="12.5" font-weight="700" class="rv t4 t4m">unreliable 👎</text>' + '</svg>', on: '.t1' },
         { s: '[[He doesn’t forget my birthday.]] Doğum günümü unutmuyor. Yine olumlu.', on: '.t2' },
         { s: '[[She never gives up.]] Asla pes etmiyor. Bu da kararlı, yani [[determined]].', on: '.t3' },
-        { s: 'Ama [[He never keeps his promises.]] Sözünü hiç tutmuyor. İşte bu olumsuz. Kelimeye değil, anlamın tamamına bak.', on: '.t4', mk: '.t4 td' }
+        { s: 'Ama [[He never keeps his promises.]] Sözünü hiç tutmuyor. İşte bu olumsuz. Kelimeye değil, anlamın tamamına bak.', on: '.t4', mk: '.t4m' }
       ] },
 
     { t: 'Olumsuz cümle tuzağı',
@@ -168,11 +227,12 @@
     { t: 'Eş anlamlı ifadeler',
       steps: [
         { s: 'Şıklar genelde aynı şeyi farklı kelimelerle söyler. Bu eşleşmeleri bilirsen soru çok kolaylaşır.',
-          h: '<table class="an-tbl"><tr class="rv e1"><td><b>back up</b></td><td>= support = help</td></tr>' +
-             '<tr class="rv e2"><td><b>count on</b></td><td>= rely on = depend on = trust</td></tr>' +
-             '<tr class="rv e3"><td><b>get on well with</b></td><td>= get along with</td></tr>' +
-             '<tr class="rv e4"><td><b>have a lot in common</b></td><td>= share similar interests</td></tr>' +
-             '<tr class="rv e5"><td><b>buddy · mate · pal</b></td><td>= close friend</td></tr></table>' },
+          h: '<svg class="an-svg" viewBox="0 0 340 222" role="img" aria-label="Eş anlamlı ifadeler">' +
+             '<rect x="4" y="4" width="150" height="36" rx="9" class="boxa rv e1"/><text x="79" y="27" font-size="12.5" text-anchor="middle" font-weight="700" class="rv e1">back up</text><path class="st dr e1" d="M160 22 h18 m-6 -5 l6 5 l-6 5"/><text x="186" y="27" font-size="12.5" class="rv e1">= support · help</text>' +
+             '<rect x="4" y="48" width="150" height="36" rx="9" class="boxa rv e2"/><text x="79" y="71" font-size="12.5" text-anchor="middle" font-weight="700" class="rv e2">count on</text><path class="st dr e2" d="M160 66 h18 m-6 -5 l6 5 l-6 5"/><text x="186" y="63" font-size="12.5" class="rv e2">= rely on · depend on</text><text x="186" y="79" font-size="12.5" class="rv e2">= trust</text>' +
+             '<rect x="4" y="92" width="150" height="36" rx="9" class="boxa rv e3"/><text x="79" y="115" font-size="12.5" text-anchor="middle" font-weight="700" class="rv e3">get on well with</text><path class="st dr e3" d="M160 110 h18 m-6 -5 l6 5 l-6 5"/><text x="186" y="115" font-size="12.5" class="rv e3">= get along with</text>' +
+             '<rect x="4" y="136" width="150" height="36" rx="9" class="boxa rv e4"/><text x="79" y="159" font-size="12" text-anchor="middle" font-weight="700" class="rv e4">have a lot in common</text><path class="st dr e4" d="M160 154 h18 m-6 -5 l6 5 l-6 5"/><text x="186" y="151" font-size="12.5" class="rv e4">= share similar</text><text x="198" y="167" font-size="12.5" class="rv e4">interests</text>' +
+             '<rect x="4" y="180" width="150" height="36" rx="9" class="boxa rv e5"/><text x="79" y="203" font-size="12.5" text-anchor="middle" font-weight="700" class="rv e5">buddy · mate · pal</text><path class="st dr e5" d="M160 198 h18 m-6 -5 l6 5 l-6 5"/><text x="186" y="203" font-size="12.5" class="rv e5">= close friend</text>' + '</svg>' },
         { s: '[[Back up]], arka çıkmak demek. Yani [[support]] ile aynı.', on: '.e1' },
         { s: '[[Count on]], [[rely on]] ve [[depend on]]: üçü de “güvenmek”.', on: '.e2' },
         { s: '[[Get on well with]] ve [[get along with]]: biriyle iyi geçinmek.', on: '.e3' },

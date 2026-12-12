@@ -20,8 +20,23 @@
         { s: 'Genel nedenler tanıdık geliyor olmalı: Sanayi İnkılabı’nın doğurduğu ham madde ve pazar yarışı, milliyetçilik, silahlanma ve bloklaşma.', on: '.n1' },
         { s: 'Özel nedenler daha somut: Almanya ile Fransa arasındaki Alsas-Loren sorunu, Rusya’nın Panslavizmi ve Balkanlar’daki rekabet.', on: '.n2' },
         { s: 'Savaşı başlatan kıvılcım ise 28 Haziran 1914’te Avusturya-Macaristan veliahdının Saraybosna’da bir Sırp milliyetçisi tarafından öldürülmesiydi.', v: 'Savaşı başlatan kıvılcım ise yirmi sekiz Haziran bin dokuz yüz on dörtte Avusturya Macaristan veliahdının Saraybosna’da bir Sırp milliyetçisi tarafından öldürülmesiydi.', on: '.n3' },
-        { s: 'İki blok karşı karşıya geldi: İttifak’ta Almanya ve Avusturya-Macaristan; İtilaf’ta İngiltere, Fransa ve Rusya.',
-          h: '<div class="an-tip"><b>İtalya’ya dikkat:</b> önce İttifak’taydı; 1915’te Anadolu’dan toprak vaat edilince İtilaf’a geçti.</div>' }
+        { s: 'İki blok karşı karşıya geldi: İttifak’ta Almanya ve Avusturya-Macaristan; İtilaf’ta İngiltere, Fransa ve Rusya.', on: '.bl1',
+          h: '<svg class="an-svg" viewBox="0 0 340 132" role="img" aria-label="Birinci Dünya Savaşı öncesi bloklar: İttifak ve İtilaf; İtalyanın taraf değiştirmesi">' +
+          '<rect x="6" y="6" width="150" height="98" rx="12" class="box"/>' +
+          '<text x="81" y="26" font-size="13" text-anchor="middle" font-weight="700" class="acc">İTTİFAK</text>' +
+          '<text x="81" y="50" font-size="13" text-anchor="middle">Almanya</text>' +
+          '<text x="81" y="70" font-size="12" text-anchor="middle">Avusturya-Macaristan</text>' +
+          '<text x="81" y="92" font-size="13" text-anchor="middle" class="rv bl1">İtalya</text>' +
+          '<path class="st2 dr bl2" d="M58 88 L104 88"/>' +
+          '<rect x="184" y="6" width="150" height="98" rx="12" class="box"/>' +
+          '<text x="259" y="26" font-size="13" text-anchor="middle" font-weight="700" class="acc">İTİLAF</text>' +
+          '<text x="259" y="50" font-size="13" text-anchor="middle">İngiltere</text>' +
+          '<text x="259" y="70" font-size="13" text-anchor="middle">Fransa</text>' +
+          '<text x="259" y="92" font-size="13" text-anchor="middle">Rusya</text>' +
+          '<path class="st2 dr bl2" d="M108 96 Q150 126 196 120 M188 114 L196 120 L188 126"/>' +
+          '<text x="259" y="124" font-size="13" text-anchor="middle" font-weight="700" class="acc rv bl2">+ İtalya (1915)</text>' +
+          '</svg>' },
+        { s: 'Ama İtalya’ya dikkat: önce İttifak’taydı. 1915’te Antalya çevresinden toprak vaat edilince taraf değiştirip İtilaf’a geçti.', on: '.bl2' }
       ] },
 
     { t: 'Hangi blokta savaştı?',
@@ -176,7 +191,7 @@
       '<circle cx="164" cy="106" r="5" class="boxa rv r5"/>' +
       '<text x="164" y="125" font-size="11.5" text-anchor="middle" font-weight="700" class="rv r5">Sivas · 4 Eyl</text>' +
       '<circle cx="48" cy="99" r="5" class="boxa rv r6"/>' +
-      '<text x="48" y="118" font-size="11.5" text-anchor="middle" font-weight="700" class="rv r6">Ankara · 27 Ara</text>' +
+      '<text x="56" y="118" font-size="11.5" text-anchor="middle" font-weight="700" class="rv r6">Ankara · 27 Ara</text>' +
       '<text x="335" y="146" font-size="10" text-anchor="end" class="mut">1919 · temsilî harita</text></svg>',
       steps: [
         { s: 'Şimdi Mustafa Kemal’in izini haritada sürelim. 19 Mayıs 1919’da geniş yetkilerle, 9. Ordu Müfettişi olarak Samsun’a çıktı.', v: 'Şimdi Mustafa Kemal’in izini haritada sürelim. On dokuz Mayıs bin dokuz yüz on dokuzda geniş yetkilerle, dokuzuncu Ordu Müfettişi olarak Samsun’a çıktı.', on: '.r1' },
@@ -258,18 +273,18 @@
       base: '<svg class="an-svg" viewBox="0 0 340 150" role="img" aria-label="1920 yılı İstanbul’un işgalinden Sevr’e zaman şeridi">' +
       '<path class="st dr i1" d="M118 12 L118 142"/>' +
       '<circle cx="118" cy="22" r="6" class="box rv i1"/>' +
-      '<text x="106" y="27" font-size="13" text-anchor="end" font-weight="700" class="mut rv i1">16 Mart 1920</text>' +
+      '<text x="106" y="27" font-size="12" text-anchor="end" font-weight="700" class="mut rv i1">16 Mart 1920</text>' +
       '<text x="132" y="21" font-size="13" class="rv i1">İstanbul resmen işgal edildi</text>' +
       '<text x="132" y="36" font-size="11" class="mut rv i1">Mebusan Meclisi dağıldı</text>' +
       '<circle cx="118" cy="56" r="6" class="boxa rv i2"/>' +
-      '<text x="106" y="61" font-size="13" text-anchor="end" font-weight="700" class="acc rv i2">23 Nisan 1920</text>' +
+      '<text x="106" y="61" font-size="12" text-anchor="end" font-weight="700" class="acc rv i2">23 Nisan 1920</text>' +
       '<text x="132" y="61" font-size="13" class="rv i2">TBMM Ankara’da açıldı</text>' +
       '<circle cx="118" cy="90" r="6" class="box rv i3"/>' +
-      '<text x="106" y="95" font-size="13" text-anchor="end" font-weight="700" class="mut rv i3">24 Nisan 1920</text>' +
+      '<text x="106" y="95" font-size="12" text-anchor="end" font-weight="700" class="mut rv i3">24 Nisan 1920</text>' +
       '<text x="132" y="89" font-size="13" class="rv i3">Mustafa Kemal’in önergesi</text>' +
       '<text x="132" y="104" font-size="11" class="mut rv i3">meclisin üstünde güç yok</text>' +
       '<circle cx="118" cy="124" r="6" class="box rv i4"/>' +
-      '<text x="106" y="129" font-size="13" text-anchor="end" font-weight="700" class="mut rv i4">10 Ağustos 1920</text>' +
+      '<text x="106" y="129" font-size="12" text-anchor="end" font-weight="700" class="mut rv i4">10 Ağustos 1920</text>' +
       '<text x="132" y="123" font-size="13" class="rv i4">Sevr imzalandı</text>' +
       '<text x="132" y="138" font-size="11" class="mut rv i4">hukuken geçersiz, “ölü doğdu”</text>' +
       '</svg>',

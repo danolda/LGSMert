@@ -3,14 +3,16 @@
 (function () {
   var L = {
   title: 'Adventures: Ekstrem Sporlar',
-  desc: 'Ekstrem spor adları ve karıştırılan ikililer, ekipman–spor eşleştirme, -ing / -ed sıfatlar, karşılaştırma, tercih kalıpları, dolaylı görüş ifadeleri, röportajda soru–cevap eşleştirme ve güvenlik uyarıları.',
+  desc: 'Ekstrem spor adları ve karıştırılan ikililer, ekipman–spor eşleştirme, -ing / -ed sıfatlar, karşılaştırma ve sıfat dereceleri, tercih kalıpları, sevme–sevmeme ifadeleri, dolaylı görüş, macera anlatma, röportajda soru–cevap eşleştirme ve güvenlik uyarıları.',
   ozet: [
     'Hava: skydiving, paragliding, bungee jumping · Su: rafting, canoeing / kayaking, scuba diving · Kara: rock climbing, caving, trekking · Kar: skiing, snowboarding.',
     'skiing (iki kayak + baton) ≠ snowboarding (tek tahta) · rafting (grup, şişme bot) ≠ canoeing (dar tekne) · scuba (tüplü) ≠ free diving (nefes tutarak).',
     'Ekipman: helmet · harness + rope (climbing, bungee) · life jacket + paddle (rafting, canoeing) · parachute (skydiving) · wetsuit, oxygen tank, fins (scuba) · headlamp (caving).',
     '-ing etkinliği anlatır (Skydiving is exciting), -ed kişinin duygusunu (I was excited). breathtaking = nefes kesecek kadar güzel.',
-    'more … than · the most … · not as … as (daha az) · as … as (eşit) · one of the most … + çoğul isim.',
+    'safe → safer → the safest · risky → riskier · big → bigger · more / the most dangerous · good → better → the best.',
+    'more … than · the most … · not as … as (daha az) · as … as (eşit) · less … than · one of the most … + <b>çoğul isim</b>.',
     'prefer A <b>to</b> B · would rather A <b>than</b> B (yalın fiil) · I’d rather not …',
+    'I’m into / keen on / fond of / interested in + V-ing 👍 · I can’t stand… · No way! 👎. Macera anlatırken Past Simple: I was nervous at first, but it turned out to be amazing.',
     'Dolaylı anlam: Nothing beats… (çok seviyor) · It’s not my cup of tea (sevmiyor) · Never again! (pişman) · once-in-a-lifetime (unutulmaz). Fact (bilgi) ≠ opinion (görüş).',
     'Röportaj: How often → sıklık · How long → süre · Why → Because… · What do you need? → ekipman · When did you start? → … ago. Eşleşmeyen soru cevaptır.'
   ],
@@ -81,11 +83,18 @@
       steps: [
         { s: 'Etkinlikleri anlatan sıfatlar: [[thrilling]], [[exciting]] heyecan verici; [[challenging]] zorlayıcı; [[breathtaking]] nefes kesici.',
           h: '<table class="an-tbl"><tr><th>👍</th><th>👎</th></tr><tr><td>thrilling · exciting · breathtaking · challenging · safe · fun</td><td>dangerous · risky · terrifying · boring · tiring · a waste of money</td></tr></table>' },
-        { s: 'Burada dikkat: [[breathtaking]], nefes almayı zorlaştıran değil, nefes kesecek kadar güzel demek.' },
+        { s: 'Burada dikkat: [[breathtaking]], nefes almayı zorlaştıran değil, nefes kesecek kadar güzel demek.',
+          h: '<div class="an-tip"><b>breathtaking</b> = <span class="an-ok-t">nefes kesecek kadar güzel</span> (= stunning, amazing) · <span class="an-bad-t">nefes almayı zorlaştıran</span></div>' },
         { s: 'Şimdi önemli kural: ing ile biten sıfat etkinliği anlatır. [[Skydiving is exciting.]]',
           h: '<div class="an-rule"><b>-ing</b> → şeyin kendisi: Skydiving is <span class="an-w">exciting</span>.<br><b>-ed</b> → kişinin duygusu: I was <span class="an-w">excited</span> before the jump.</div>' },
-        { s: 'ed ile biten sıfat ise kişinin duygusunu anlatır: [[I was excited before the jump.]]' },
-        { s: 'Kişi duyguları için şunlar da çok geçer: [[nervous]] gergin, [[scared]] korkmuş, [[brave]] cesur, [[proud]] gururlu.' }
+        { s: 'ed ile biten sıfat ise kişinin duygusunu anlatır: [[I was excited before the jump.]]',
+          h: '<svg class="an-svg" viewBox="0 0 340 112" role="img" aria-label="Etkinlik exciting, kişi excited">' +
+             '<rect x="6" y="20" width="124" height="50" rx="10" class="boxa"/><text x="68" y="40" font-size="12" font-weight="700" text-anchor="middle">Bungee jumping</text><text x="68" y="60" font-size="13" font-weight="700" text-anchor="middle" class="acc">is exciting</text>' +
+             '<path class="st dr ie1" d="M134 45 L204 45"/><path class="st dr ie1" d="M196 38 L205 45 L196 52"/><text x="170" y="34" font-size="11" text-anchor="middle" class="mut rv ie1">so</text>' +
+             '<rect x="210" y="20" width="124" height="50" rx="10" class="box rv ie1"/><text x="272" y="40" font-size="12" font-weight="700" text-anchor="middle" class="rv ie1">I was</text><text x="272" y="60" font-size="13" font-weight="700" text-anchor="middle" class="acc rv ie1">excited</text>' +
+             '<text x="68" y="92" font-size="11" text-anchor="middle" class="mut">-ing → etkinlik</text><text x="272" y="92" font-size="11" text-anchor="middle" class="mut rv ie1">-ed → kişinin duygusu</text></svg>', on: '.ie1' },
+        { s: 'Kişi duyguları için şunlar da çok geçer: [[nervous]] gergin, [[scared]] korkmuş, [[brave]] cesur, [[proud]] gururlu.',
+          h: '<div class="an-grid"><div><b>nervous</b>gergin</div><div><b>scared</b>korkmuş</div><div><b>brave</b>cesur</div><div><b>proud</b>gururlu</div><div><b>terrified</b>dehşete düşmüş</div><div><b>bored</b>sıkılmış</div></div>' }
       ] },
 
     { t: '-ing mi, -ed mi?',
@@ -105,10 +114,11 @@
       steps: [
         { s: 'Üç etkinliğin tehlike puanına bakalım: yürüyüş iki, [[rafting]] altı, [[skydiving]] dokuz.', on: '.k1' },
         { s: '[[Rafting is more dangerous than hiking.]] Uzun sıfatlarda [[more]] ve [[than]] kullanılır.',
-          h: '<div class="an-ex"><span class="an-l">Rafting is <b>more dangerous than</b> hiking.</span><span class="an-l">Skydiving is <b>the most dangerous</b> of the three.</span><span class="an-l">Hiking is <b>the safest</b>.</span><span class="an-l">Hiking is <b>not as dangerous as</b> rafting.</span></div>' },
-        { s: 'En tehlikelisi: [[Skydiving is the most dangerous.]] En güvenlisi: [[Hiking is the safest.]]' },
-        { s: 'Ve tuzaklı yapı: [[Hiking is not as dangerous as rafting.]] Bu, yürüyüş daha az tehlikeli demek.' },
-        { s: 'Eşitlik için [[as tiring as]], iki kat için [[twice as long as]]. Grafik sorularında [[twice]] ve [[the most]] kelimelerini sayıyla kontrol et.' }
+          h: '<div class="an-ex"><span class="an-l cm1">Rafting is <b>more dangerous than</b> hiking.</span><span class="an-l cm2">Skydiving is <b>the most dangerous</b> of the three.</span><span class="an-l cm3">Hiking is <b>the safest</b>.</span><span class="an-l cm4">Hiking is <b>not as dangerous as</b> rafting.</span></div>' },
+        { s: 'En tehlikelisi: [[Skydiving is the most dangerous.]] En güvenlisi: [[Hiking is the safest.]]', mk: '.cm2,.cm3' },
+        { s: 'Ve tuzaklı yapı: [[Hiking is not as dangerous as rafting.]] Bu, yürüyüş daha az tehlikeli demek.', mk: '.cm4' },
+        { s: 'Eşitlik için [[as tiring as]], iki kat için [[twice as long as]]. Grafik sorularında [[twice]] ve [[the most]] kelimelerini sayıyla kontrol et.',
+          h: '<div class="an-tip"><b>as tiring as</b> = eşit · <b>not as … as</b> = daha az · <b>twice as long as</b> = iki katı · <b>the most</b> = en çok</div>' }
       ] },
 
     { t: 'Puanlarla karşılaştırma',
@@ -121,13 +131,41 @@
         hint: '[[Not as dangerous as]] daha az tehlikeli demek, [[as dangerous as]] ise eşit derecede tehlikeli. [[Three times]] için puanları birbirine böl.',
         why: 'Yürüyüş [[rafting]] kadar tehlikeli değil; [[rafting]] ise yürüyüşün tam üç katı tehlikeli. En tehlikelisi [[skydiving]]; yürüyüşle eşit de değil.' } },
 
+    { t: 'Sıfatın dereceleri: -er, more, the most',
+      base: '<svg class="an-svg" viewBox="0 0 340 178" role="img" aria-label="Sıfat dereceleri tablosu">' +
+        '<text x="52" y="16" font-size="11" text-anchor="middle" class="mut">sıfat</text><text x="148" y="16" font-size="11" text-anchor="middle" class="mut">daha … (than)</text><text x="270" y="16" font-size="11" text-anchor="middle" class="mut">en …</text>' +
+        '<g class="rv d1"><rect x="2" y="24" width="336" height="26" rx="6" class="box"/><text x="52" y="42" font-size="12" text-anchor="middle">safe</text><text x="148" y="42" font-size="12" text-anchor="middle">safer</text><text x="270" y="42" font-size="12" font-weight="700" text-anchor="middle" class="acc">the safest</text></g>' +
+        '<g class="rv d2"><rect x="2" y="54" width="336" height="26" rx="6" class="box"/><text x="52" y="72" font-size="12" text-anchor="middle">risky</text><text x="148" y="72" font-size="12" text-anchor="middle">riskier</text><text x="270" y="72" font-size="12" font-weight="700" text-anchor="middle" class="acc">the riskiest</text></g>' +
+        '<g class="rv d3"><rect x="2" y="84" width="336" height="26" rx="6" class="box"/><text x="52" y="102" font-size="12" text-anchor="middle">big</text><text x="148" y="102" font-size="12" text-anchor="middle">bigger</text><text x="270" y="102" font-size="12" font-weight="700" text-anchor="middle" class="acc">the biggest</text></g>' +
+        '<g class="rv d4"><rect x="2" y="114" width="336" height="26" rx="6" class="boxa"/><text x="52" y="132" font-size="12" text-anchor="middle">dangerous</text><text x="148" y="132" font-size="12" text-anchor="middle">more dangerous</text><text x="270" y="132" font-size="12" font-weight="700" text-anchor="middle" class="acc">the most dangerous</text></g>' +
+        '<g class="rv d5"><rect x="2" y="144" width="336" height="26" rx="6" class="box"/><text x="52" y="162" font-size="12" text-anchor="middle">good / bad</text><text x="148" y="162" font-size="12" text-anchor="middle">better / worse</text><text x="270" y="162" font-size="12" font-weight="700" text-anchor="middle" class="acc">the best / the worst</text></g></svg>',
+      steps: [
+        { s: 'Karşılaştırmanın kuralı sıfatın uzunluğuna göre değişir. Kısa sıfat er ve est eki alır: [[safe, safer, the safest]].', on: '.d1' },
+        { s: 'y ile biten sıfatta y harfi i olur: [[risky, riskier, the riskiest]]. Tek heceli [[big]] gibi sıfatlarda son harf ikilenir: [[bigger, the biggest]].', on: '.d2,.d3' },
+        { s: 'Uzun sıfatlar [[more]] ve [[the most]] alır: [[dangerous, more dangerous, the most dangerous]].', on: '.d4' },
+        { s: 'Düzensizleri ezberle: [[good, better, the best]]; [[bad, worse, the worst]].', on: '.d5' },
+        { s: 'Bir kalıp daha: [[Base jumping is one of the most dangerous sports.]] [[One of the]] kalıbından sonra isim çoğul olur.',
+          h: '<div class="an-trap">one of the most dangerous <b>sports</b> ✓ · one of the most dangerous <span class="an-bad-t">sport</span> ✗</div>' },
+        { s: '[[Less]] ise daha az demek: [[Hiking is less expensive than scuba diving.]] Yani yürüyüş daha ucuz.',
+          h: '<div class="an-ex"><span class="an-l">Hiking is <b>less expensive than</b> scuba diving. = Scuba diving is <b>more expensive than</b> hiking.</span></div>' }
+      ] },
+
+    { t: 'Hatları sırala',
+      steps: [{ s: 'Dört [[zip line]] hattı var. Cümlelere göre hatları en kısadan en uzuna sırala. Her cümlede kıyaslanan iki hattı bul.' }],
+      ia: { tip: 'sirala', q: '<p>Zip A is <b>200 m</b> long. Zip B is <b>twice as long as</b> Zip A. Zip C is <b>not as long as</b> Zip A. Zip D is <b>longer than</b> Zip B.</p><p>En kısadan en uzuna sırala.</p>', ust: 'en kısa', alt: 'en uzun',
+        ogeler: ['Zip C', 'Zip A', 'Zip B', 'Zip D'],
+        hint: '[[Not as long as]] daha kısa, [[twice as long as]] iki katı uzun demek. Önce A hattını yerleştir, ötekileri ona göre diz.',
+        why: 'C hattı, A hattı kadar uzun değil; yani daha kısa. B hattı A’nın iki katı, dört yüz metre. D hattı ise B’den de uzun. Sıra: C, A, B, D.' } },
+
     { t: 'Tercih kalıpları',
       steps: [
         { s: 'Tercih bildirirken iki kalıp: [[I prefer rafting to caving.]] [[Prefer]] ile [[to]] gelir.',
-          h: '<div class="an-ex"><span class="an-l">I prefer caving <b>to</b> ice climbing. <span class="an-ok-t">✓</span></span><span class="an-l">I prefer caving <span class="an-bad-t">than</span> ice climbing. ✗</span><span class="an-l">I’d rather <b>climb than dive</b>. <span class="an-ok-t">✓</span> · I’d rather <span class="an-bad-t">climbing</span> ✗</span></div>' },
-        { s: '[[I’d rather climb than dive.]] [[Would rather]] ile [[than]] gelir ve fiil yalın kalır.' },
-        { s: 'Yapmak istemediğimizi de şöyle söyleriz: [[I’d rather not try bungee jumping.]]' },
-        { s: 'Ve unutma, her iki kalıpta da ilk söylenen tercih edilendir.' }
+          h: '<div class="an-ex"><span class="an-l tc1">I prefer caving <b>to</b> ice climbing. <span class="an-ok-t">✓</span></span><span class="an-l tc2">I prefer caving <span class="an-bad-t">than</span> ice climbing. ✗</span><span class="an-l tc3">I’d rather <b>climb than dive</b>. <span class="an-ok-t">✓</span> · I’d rather <span class="an-bad-t">climbing</span> ✗</span></div>' },
+        { s: '[[I’d rather climb than dive.]] [[Would rather]] ile [[than]] gelir ve fiil yalın kalır.', mk: '.tc3' },
+        { s: 'Yapmak istemediğimizi de şöyle söyleriz: [[I’d rather not try bungee jumping.]]',
+          h: '<div class="an-ex"><span class="an-l">I’d rather <b>not</b> try bungee jumping. → yapmamayı tercih ederim</span></div>' },
+        { s: 'Ve unutma, her iki kalıpta da ilk söylenen tercih edilendir.',
+          h: '<div class="an-rule">prefer <span class="an-w">A</span> to B · would rather <span class="an-w">A</span> than B → tercih edilen: <b>A</b> (ilk söylenen)</div>' }
       ] },
 
     { t: 'Hatalı tercih cümleleri',
@@ -136,6 +174,22 @@
         ogeler: ['I prefer rafting to caving.', 'I prefer caving than diving.', 'I’d rather climb than dive.', 'I’d rather climbing than diving.', 'I’d rather not try it.', 'She prefers skiing to skating.'], ele: [1, 3],
         hint: '[[Prefer]] yanında [[than]] kullanılmaz. Peki [[would rather]] kalıbından sonra fiil hangi biçimde kalıyordu?',
         why: '[[Prefer]] ile [[to]] gelir, [[than]] gelmez. [[Would rather]] ise [[than]] ister ve fiil yalın kalır: [[climb than dive]], ing takısı almaz.' } },
+
+    { t: 'Seviyor mu, sevmiyor mu?',
+      base: '<svg class="an-svg" viewBox="0 0 340 176" role="img" aria-label="Dört kişinin konuşma balonları">' +
+        '<g class="rv lk1"><rect x="6" y="4" width="236" height="30" rx="10" class="boxa"/><path d="M20 33 L32 33 L16 42 Z" class="boxa"/><text x="16" y="24" font-size="12"><tspan font-weight="700" class="acc">Ece:</tspan> I’m really into paragliding!</text></g>' +
+        '<g class="rv lk2"><rect x="98" y="48" width="236" height="30" rx="10" class="box"/><path d="M318 77 L306 77 L324 86 Z" class="box"/><text x="108" y="68" font-size="12"><tspan font-weight="700" class="acc">Jack:</tspan> I can’t stand heights. No way!</text></g>' +
+        '<g class="rv lk3"><rect x="6" y="92" width="236" height="30" rx="10" class="boxa"/><path d="M20 121 L32 121 L16 130 Z" class="boxa"/><text x="16" y="112" font-size="12"><tspan font-weight="700" class="acc">Selin:</tspan> I’m keen on rock climbing.</text></g>' +
+        '<g class="rv lk3"><rect x="98" y="136" width="236" height="30" rx="10" class="box"/><path d="M318 165 L306 165 L324 174 Z" class="box"/><text x="108" y="156" font-size="12"><tspan font-weight="700" class="acc">Tom:</tspan> I’d rather have a picnic.</text></g>' +
+        '<g class="rv lk4"><text x="262" y="25" font-size="16">👍</text><text x="60" y="69" font-size="16">👎</text><text x="262" y="113" font-size="16">👍</text><text x="60" y="157" font-size="16">👎</text></g></svg>',
+      steps: [
+        { s: 'Sevdiğini söylemenin birçok yolu var. [[I’m really into paragliding!]] Yani yamaç paraşütüne bayılıyor.', on: '.lk1' },
+        { s: '[[I can’t stand heights. No way!]] Yüksekliğe hiç dayanamıyor, asla yapmaz. Bu kişi ekstrem sporları sevmiyor.', on: '.lk2' },
+        { s: '[[I’m keen on rock climbing.]] Kaya tırmanışına meraklı. Son kişi ise sakin bir piknik tercih ediyor.', on: '.lk3' },
+        { s: 'Kim ekstrem sporlarla ilgileniyor? Ece ile Selin. 2026 LGS’de tam böyle bir soru geldi.', on: '.lk4' },
+        { s: '[[Into]], [[keen on]], [[fond of]], [[interested in]] kalıplarından sonra fiil ing takısı alır: [[I’m fond of skiing.]]',
+          h: '<div class="an-rule">I’m <b>into</b> / <b>keen on</b> / <b>fond of</b> / <b>interested in</b> + <span class="an-w">V-ing</span> / isim 👍<br>I <b>can’t stand</b> + <span class="an-w">V-ing</span> / isim · <b>No way!</b> 👎</div>' }
+      ] },
 
     { t: 'Dolaylı görüş ifadeleri',
       base: '<table class="an-tbl"><tr><th>İfade</th><th>Anlamı</th></tr>' +
@@ -160,6 +214,22 @@
         why: 'Cem [[Never again!]] ve [[a waste of money]] diyor; yani pişman ve önermiyor. Diğer üçü etkinliği çok sevmiş.' },
       steps: [{ s: 'Dolaylı ifadeleri çöz.' }] },
 
+    { t: 'Bir maceranı anlatmak',
+      base: '<svg class="an-svg" viewBox="0 0 340 108" role="img" aria-label="Önce gergin, sırasında heyecan verici, sonra gururlu">' +
+        '<path class="st dr ex1" d="M30 44 L310 44"/>' +
+        '<g class="rv ex1"><circle cx="60" cy="44" r="8" class="boxa"/><text x="60" y="24" font-size="12" font-weight="700" text-anchor="middle">before</text><text x="60" y="72" font-size="13" font-weight="700" text-anchor="middle" class="acc">nervous</text><text x="60" y="94" font-size="11" text-anchor="middle" class="mut">I was nervous.</text></g>' +
+        '<g class="rv ex2"><circle cx="170" cy="44" r="8" class="boxa"/><text x="170" y="24" font-size="12" font-weight="700" text-anchor="middle">during</text><text x="170" y="72" font-size="13" font-weight="700" text-anchor="middle" class="acc">thrilling</text><text x="170" y="94" font-size="11" text-anchor="middle" class="mut">It was thrilling!</text></g>' +
+        '<g class="rv ex3"><circle cx="280" cy="44" r="8" class="boxa"/><text x="280" y="24" font-size="12" font-weight="700" text-anchor="middle">after</text><text x="280" y="72" font-size="13" font-weight="700" text-anchor="middle" class="acc">proud</text><text x="280" y="94" font-size="11" text-anchor="middle" class="mut">I felt proud.</text></g></svg>',
+      steps: [
+        { s: 'Geçmişteki bir maceranı anlatırken geçmiş zaman kullanırsın. Önce duygun: [[I was nervous at first.]]', on: '.ex1' },
+        { s: 'Sonra o an: [[It was thrilling!]] Etkinliği anlattığın için ing ile biten sıfat geldi.', on: '.ex2' },
+        { s: 'En sonda: [[I felt proud.]] Hepsini şöyle bağlayabilirsin: [[I was nervous at first, but it turned out to be amazing.]]', on: '.ex3' },
+        { s: 'Biri sorabilir: [[Have you ever tried rafting?]] Cevap: [[Yes, I tried it last year.]] ya da [[No, this is my first time.]]',
+          h: '<div class="an-ex"><span class="an-l"><b>Have you ever tried</b> rafting?</span><span class="an-l">→ Yes, I <b>tried</b> it <b>last year</b>. · No, this is my first time.</span></div>' },
+        { s: 'Arkadaşının macera fotoğrafını övmek istersen: [[I think this is one of your greatest photos!]] 2022 LGS’de bu soruldu.',
+          h: '<div class="an-tip">“one of your <b>greatest</b> photos” → övgü 👍 · “You look scared in this photo.” → övgü değil</div>' }
+      ] },
+
     { t: 'Röportajda soru–cevap',
       base: '<table class="an-tbl"><tr><th>Soru</th><th>Cevap</th></tr>' +
         '<tr class="rv i1"><td>How often …?</td><td>Twice a week.</td></tr>' +
@@ -172,7 +242,8 @@
         { s: '[[Twice a week]] sıklık, soru [[How often]]. [[For two hours]] süre, soru [[How long]].', on: '.i1,.i2' },
         { s: '[[Because]] ile başlayan cevap [[Why]] sorusunun cevabıdır.', on: '.i3' },
         { s: 'Ekipman sayılıyorsa soru [[What do you need?]] [[Two years ago]] diyorsa soru [[When did you start?]]', on: '.i4,.i5' },
-        { s: 'Eşleşmeyen tek soru, cevabın ta kendisi.' }
+        { s: 'Eşleşmeyen tek soru, cevabın ta kendisi.',
+          h: '<div class="an-trap"><b>Which question is NOT answered?</b> → Her cevabı bir soruya bağla; cevabı olmayan soru doğru şıktır.</div>' }
       ] },
 
     { t: 'Hangi cevap “How long?”',
@@ -196,11 +267,11 @@
     { t: 'Güvenlik ve uyarı',
       steps: [
         { s: 'Ekstrem sporlarda kurallar çok önemli. [[You must wear a life jacket]]: zorunlu.',
-          h: '<div class="an-ex"><span class="an-l"><b>must / have to:</b> You must wear a life jacket.</span><span class="an-l"><b>mustn’t:</b> You mustn’t dive alone.</span><span class="an-l"><b>should:</b> Beginners should start with an instructor.</span></div>' },
-        { s: '[[You mustn’t dive alone]]: yasak. [[Beginners should start with an instructor]]: tavsiye.' },
+          h: '<div class="an-ex"><span class="an-l"><b>must / have to:</b> You must wear a life jacket.</span><span class="an-l gv2"><b>mustn’t:</b> You mustn’t dive alone.</span><span class="an-l gv2"><b>should:</b> Beginners should start with an instructor.</span></div>' },
+        { s: '[[You mustn’t dive alone]]: yasak. [[Beginners should start with an instructor]]: tavsiye.', mk: '.gv2' },
         { s: 'Uyarılar da dolaylı gelebilir. [[Did you check your harness twice?]] Bu bir soru gibi ama aslında bir uyarı.',
-          h: '<div class="an-trap">“Did you check your harness twice?” → <b>uyarı</b> · “I wish I could climb like you!” → <b>hayranlık</b></div>' },
-        { s: '[[I wish I could climb like you!]] ise hayranlık bildirir. Konuşmacının duygusunu cümlenin bütününden çıkar.' }
+          h: '<div class="an-trap">“Did you check your harness twice?” → <b>uyarı</b> · <span class="gv4">“I wish I could climb like you!” → <b>hayranlık</b></span></div>' },
+        { s: '[[I wish I could climb like you!]] ise hayranlık bildirir. Konuşmacının duygusunu cümlenin bütününden çıkar.', mk: '.gv4' }
       ] },
 
     { t: 'Akılda kalsın',

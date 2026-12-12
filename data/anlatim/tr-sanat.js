@@ -1,7 +1,7 @@
 /* Adım Adım Anlatım · Türkçe · Söz Sanatları (biçim: tools/ANLATIM.md) */
 (window.LGS_AN = window.LGS_AN || {})['tr-sanat'] = {
   title: 'Söz Sanatları',
-  desc: 'Benzetme, kişileştirme, konuşturma, abartma ve karşıtlık; edatsız benzetme, her “gibi”nin benzetme olmaması, kalıplaşmış kullanımlar, gerçekçi büyüklük ve şiirde duygu tuzakları.',
+  desc: 'Benzetme, kişileştirme, konuşturma, abartma ve karşıtlık; edatsız benzetme, her “gibi”nin benzetme olmaması, kalıplaşmış kullanımlar, gerçekçi büyüklük, şiirde duygu tuzakları ve paragraf kalıbındaki sanat soruları.',
   ozet: [
     'Altın kural: Önce “Bu gerçekte olabilir mi?” diye sor. Anlatılan şey gerçekten olabiliyorsa büyük olasılıkla söz sanatı yoktur.',
     'Benzetme: zayıf olanı ortak bir özellik bakımından güçlü olana benzetmek. Unsurları benzeyen, benzetilen, edat, yön. “Gibi” olmadan da olur: “Toprak bir çinidir.”',
@@ -10,27 +10,29 @@
     'Konuşturma: insan dışı varlığın söylediği söz aktarılır. Konuşan insansa, varlığa yalnızca seslenilmişse, söz aktarılmamışsa ya da “dercesine” varsa konuşturma yoktur.',
     'Abartma: olduğundan çok büyük ya da küçük gösterme. “Binlerce kitap”, “bir kibrit ormanı yakabilir” gerçekçidir, abartma değildir.',
     'Karşıtlık: anlamca ters iki uç (sabah–akşam, yakın–uzak). Sabah–öğle, sonbahar–kış yalnızca farklıdır.',
-    'Bir cümlede birden çok sanat olabilir. Şiirde duygu sorarken çağrışıma değil, dizedeki somut ifadeye dayan.'
+    'Bir cümlede birden çok sanat olabilir. Şiirde duygu sorarken çağrışıma değil, dizedeki somut ifadeye dayan.',
+    'Paragraf kalıbındaki sorularda iki ölçütü de denetle: dizede olması gereken sanat bulunmalı, olmaması gereken sanat bulunmamalı.'
   ],
   scenes: [
     { t: 'Söz sanatı nedir?',
       steps: [
         { s: 'Merhaba! Bugün şiirlerin ve güzel cümlelerin sırrına bakacağız: söz sanatları.' },
-        { s: 'Söz sanatı, anlatımı daha etkili ve canlı kılmak için sözcüklerin gerçek anlamının dışına çıkmaktır.' },
+        { s: 'Söz sanatı, anlatımı daha etkili ve canlı kılmak için sözcüklerin gerçek anlamının dışına çıkmaktır.',
+          h: '<div class="an-ex"><span class="an-l">Gerçek: Rüzgâr <span class="an-w">esti</span>. → sanat yok</span><span class="an-l">Sanatlı: Rüzgâr <span class="an-w">ağladı</span>. → gerçek anlamın dışına çıktı</span></div>' },
         { s: 'LGS’de beş temel sanat sorulur. Sorularda sanatın adı metinde geçmez, her cümleyi senin etiketlemen gerekir.', v: 'Bu sınavda beş temel sanat sorulur. Sorularda sanatın adı metinde geçmez, her cümleyi senin etiketlemen gerekir.',
           h: '<div class="an-grid"><div><b>Benzetme</b>gibi, tıpkı…</div><div><b>Kişileştirme</b>insan gibi davranış</div><div><b>Konuşturma</b>insan dışı konuşur</div><div><b>Abartma</b>çok büyük / küçük</div><div><b>Karşıtlık</b>zıt kavramlar</div><div><b>+ Duygu</b>şiirde hangi his?</div></div>' },
         { s: 'Sana bir altın kural vereyim. Önce cümleyi şu soruyla oku: Bu gerçekte olabilir mi?',
           h: '<div class="an-rule"><b>Altın kural:</b> “Bu gerçekte olabilir mi?” Olabiliyorsa (yağmur yağdı, tren köprüden geçti) büyük olasılıkla söz sanatı <b>yoktur</b>.</div>' },
-        { s: 'Yağmur yağdı, tren köprüden geçti… Bunlar gerçekten olabilir, yani sanat yok. Bu soru seni pek çok tuzaktan kurtaracak.', v: 'Yağmur yağdı, tren köprüden geçti. Bunlar gerçekten olabilir, yani sanat yok. Bu soru seni pek çok tuzaktan kurtaracak.' }
+        { s: 'Yağmur yağdı, tren köprüden geçti… Bunlar gerçekten olabilir, yani sanat yok. Bu soru seni pek çok tuzaktan kurtaracak.', v: 'Yağmur yağdı, tren köprüden geçti. Bunlar gerçekten olabilir, yani sanat yok. Bu soru seni pek çok tuzaktan kurtaracak.', mk: '.an-rule' }
       ] },
 
     { t: 'Benzetmenin dört unsuru',
       base: '<svg class="an-svg" viewBox="0 0 340 180" role="img" aria-label="Gölün suyu ayna gibi parlaktı: benzeyen, benzetilen, edat, yön">' +
         '<text x="170" y="34" font-size="19" text-anchor="middle" font-weight="700"><tspan class="rv b1">Gölün suyu</tspan> <tspan class="acc rv b2">ayna</tspan> <tspan class="rv b3">gibi</tspan> <tspan class="acc rv b4">parlaktı</tspan>.</text>' +
-        '<path class="st dr b1" d="M75 44 L48 92"/><rect x="4" y="94" width="80" height="44" rx="9" class="box rv b1"/><text x="44" y="114" font-size="12" text-anchor="middle" font-weight="700" class="rv b1">Benzeyen</text><text x="44" y="130" font-size="10" text-anchor="middle" class="mut rv b1">zayıf olan</text>' +
-        '<path class="st dr b2" d="M150 44 L128 92"/><rect x="88" y="94" width="80" height="44" rx="9" class="boxa rv b2"/><text x="128" y="114" font-size="12" text-anchor="middle" font-weight="700" class="rv b2">Benzetilen</text><text x="128" y="130" font-size="10" text-anchor="middle" class="mut rv b2">güçlü olan</text>' +
-        '<path class="st dr b3" d="M192 44 L212 92"/><rect x="172" y="94" width="80" height="44" rx="9" class="box rv b3"/><text x="212" y="114" font-size="12" text-anchor="middle" font-weight="700" class="rv b3">Edat</text><text x="212" y="130" font-size="10" text-anchor="middle" class="mut rv b3">gibi, kadar</text>' +
-        '<path class="st dr b4" d="M250 44 L296 92"/><rect x="256" y="94" width="80" height="44" rx="9" class="box rv b4"/><text x="296" y="114" font-size="12" text-anchor="middle" font-weight="700" class="rv b4">Yön</text><text x="296" y="130" font-size="10" text-anchor="middle" class="mut rv b4">ortak özellik</text>' +
+        '<path class="st dr b1" d="M75 44 L48 92"/><rect x="4" y="94" width="80" height="44" rx="9" class="box rv b1"/><text x="44" y="114" font-size="12" text-anchor="middle" font-weight="700" class="rv b1">Benzeyen</text><text x="44" y="130" font-size="11" text-anchor="middle" class="mut rv b1">zayıf olan</text>' +
+        '<path class="st dr b2" d="M150 44 L128 92"/><rect x="88" y="94" width="80" height="44" rx="9" class="boxa rv b2"/><text x="128" y="114" font-size="12" text-anchor="middle" font-weight="700" class="rv b2">Benzetilen</text><text x="128" y="130" font-size="11" text-anchor="middle" class="mut rv b2">güçlü olan</text>' +
+        '<path class="st dr b3" d="M192 44 L212 92"/><rect x="172" y="94" width="80" height="44" rx="9" class="box rv b3"/><text x="212" y="114" font-size="12" text-anchor="middle" font-weight="700" class="rv b3">Edat</text><text x="212" y="130" font-size="11" text-anchor="middle" class="mut rv b3">gibi, kadar</text>' +
+        '<path class="st dr b4" d="M250 44 L296 92"/><rect x="256" y="94" width="80" height="44" rx="9" class="box rv b4"/><text x="296" y="114" font-size="12" text-anchor="middle" font-weight="700" class="rv b4">Yön</text><text x="296" y="130" font-size="11" text-anchor="middle" class="mut rv b4">ortak özellik</text>' +
         '<text x="170" y="168" font-size="12" text-anchor="middle" class="acc rv b5">Benzeyen + benzetilen olmadan benzetme olmaz.</text></svg>',
       steps: [
         { s: 'İlk sanatımız benzetme. Ortak bir özelliği olan iki varlıktan zayıf olanı güçlü olana benzetmektir.' },
@@ -64,7 +66,8 @@
         { s: '“Sen bu bahçenin çınarısın” cümlesinde ne edat var ne yön. Sadece iki temel unsur kalmış. Bu, en güçlü benzetmedir.', on: '.e3' },
         { s: 'Burada çok dikkat et, LGS sınavında en sık düşülen tuzak bu: “Gibi yoksa benzetme yoktur” diye düşünmek.',
           h: '<div class="an-trap"><b>Edatsız benzetme:</b> “Toprak bir çinidir.” · “Portakallar dallarında birer güneştir.” → “gibi” yok ama <b>benzetme var</b>.</div>' },
-        { s: 'Bir varlık “-dır” ekiyle başka bir varlık olarak gösteriliyorsa hemen benzetmeyi düşün.' }
+        { s: 'Bir varlık “-dır” ekiyle başka bir varlık olarak gösteriliyorsa hemen benzetmeyi düşün.',
+          h: '<div class="an-rule"><b>X bir Y’<span class="an-ek">dir</span> / birer Y’<span class="an-ek">dir</span></b> → benzetmenin en tanıdık işareti: Toprak bir çini<span class="an-ek">dir</span>.</div>' }
       ] },
 
     { t: 'Tuzak: her “gibi” benzetme değildir',
@@ -100,22 +103,32 @@
       steps: [{ s: 'Şimdi sıra sende. İki tuzağı da hatırla ve İşaretle’ye bas.' }] },
 
     { t: 'Kişileştirme',
+      base: '<svg class="an-svg" viewBox="0 0 340 96" role="img" aria-label="İnsan dışı varlık artı insana özgü davranış eşittir kişileştirme">' +
+        '<rect x="4" y="8" width="100" height="78" rx="10" class="box rv k1"/><text x="54" y="32" font-size="12" text-anchor="middle" font-weight="700" class="rv k1">insan dışı</text><text x="54" y="48" font-size="12" text-anchor="middle" font-weight="700" class="rv k1">varlık</text><text x="54" y="72" font-size="11" text-anchor="middle" class="mut rv k1">pencere, tarla</text>' +
+        '<text x="114" y="52" font-size="18" text-anchor="middle" class="acc rv k1">+</text>' +
+        '<rect x="124" y="8" width="112" height="78" rx="10" class="box rv k1"/><text x="180" y="32" font-size="12" text-anchor="middle" font-weight="700" class="rv k1">insana özgü</text><text x="180" y="48" font-size="12" text-anchor="middle" font-weight="700" class="rv k1">davranış</text><text x="180" y="72" font-size="11" text-anchor="middle" class="mut rv k1">küsmek, beklemek</text>' +
+        '<text x="244" y="52" font-size="18" text-anchor="middle" class="acc rv k1">=</text>' +
+        '<rect x="252" y="20" width="84" height="54" rx="10" class="boxa rv k1"/><text x="294" y="52" font-size="12" text-anchor="middle" font-weight="700" class="rv k1">kişileştirme</text></svg>',
       steps: [
         { s: 'İkinci sanatımız kişileştirme. İnsan dışındaki varlıklara insana ait duygu ve davranışlar yüklemektir.',
-          h: '<div class="an-ex"><span class="an-l">Çınar, gelen geçene gölgesini <span class="an-w">cömertçe sunar</span>.</span><span class="an-l">Pencereler sokağa <span class="an-w">küskün küskün bakar</span>.</span><span class="an-l">Tarlalar ilk yağmurla <span class="an-w">derin bir nefes aldı</span>.</span></div>' },
-        { s: 'Pencereler küsebilir mi? Tarlalar nefes alabilir mi? Hayır. Bunlar insana özgü davranışlar, işte kişileştirme.' },
+          on: '.k1', h: '<div class="an-ex"><span class="an-l">Çınar, gelen geçene gölgesini <span class="an-w">cömertçe sunar</span>.</span><span class="an-l">Pencereler sokağa <span class="an-w">küskün küskün bakar</span>.</span><span class="an-l">Tarlalar ilk yağmurla <span class="an-w">derin bir nefes aldı</span>.</span></div>' },
+        { s: 'Pencereler küsebilir mi? Tarlalar nefes alabilir mi? Hayır. Bunlar insana özgü davranışlar, işte kişileştirme.', mk: '.an-w' },
         { s: 'İnsan dışı bir varlığa seslenip ondan bir şey istemek de kişileştirmedir.',
           h: '<div class="an-tip">“Ağlama ey dere, gürültüsüz ak.” → dereye seslenilip bir şey isteniyor: <b>kişileştirme</b></div>' },
         { s: 'Ama dikkat! Bazı kullanımlar kalıplaşmıştır ve kişileştirme sayılmaz.',
           h: '<div class="an-trap"><b>Kalıplaşmış kullanım:</b> Güneş doğdu. · Bahar geldi. · Saat durdu. · Yol ikiye ayrıldı. · Rüzgâr kapıyı çarptı. → kişileştirme <b>yok</b></div>' },
-        { s: '“Güneş doğdu” derken fiil güneş için gerçek anlamda. Kişileştirme için gülümsemek, sitem etmek, beklemek gibi insana özgü bir davranış gerekir.' }
+        { s: '“Güneş doğdu” derken fiil güneş için gerçek anlamda. Kişileştirme için gülümsemek, sitem etmek, beklemek gibi insana özgü bir davranış gerekir.',
+          h: '<table class="an-tbl"><tr><td>Güneş <b>doğdu</b>.</td><td class="an-bad-t">kişileştirme</td></tr><tr><td>Güneş bize <b>gülümsedi</b>.</td><td class="an-ok-t">kişileştirme ✓</td></tr></table>' }
       ] },
 
     { t: 'Konuşturma',
       steps: [
         { s: 'Üçüncü sanatımız konuşturma. İnsan dışındaki bir varlığın söylediği söz aktarılır.',
           h: '<div class="an-ex"><span class="an-l">Yaşlı çınar, “<b>Ben bu köyün bütün çocuklarını büyüttüm.</b>” dedi.</span><span class="an-l">→ insan dışı varlık + söylediği söz aktarılmış = <b>konuşturma</b></span></div>' },
-        { s: 'Söz genellikle tırnak içinde verilir ve “dedi, sordu” gibi bir fiille bağlanır. Konuşturma olan yerde kişileştirme de vardır.' },
+        { s: 'Söz genellikle tırnak içinde verilir ve “dedi, sordu” gibi bir fiille bağlanır. Konuşturma olan yerde kişileştirme de vardır.',
+          h: '<svg class="an-svg" viewBox="0 0 340 130" role="img" aria-label="Konuşturma, kişileştirmenin içinde yer alır">' +
+             '<ellipse cx="170" cy="66" rx="164" ry="60" class="box"/><text x="72" y="54" font-size="13" text-anchor="middle" font-weight="700">Kişileştirme</text><text x="72" y="72" font-size="11" text-anchor="middle" class="mut">insanca davranış</text>' +
+             '<ellipse cx="226" cy="70" rx="92" ry="38" class="boxa"/><text x="226" y="68" font-size="13" text-anchor="middle" font-weight="700">Konuşturma</text><text x="226" y="86" font-size="11" text-anchor="middle" class="mut">sözü aktarılır</text></svg>' },
         { s: 'Şimdi konuşturma sanılan ama olmayan dört yapıya bakalım.',
           h: '<table class="an-tbl"><tr class="rv c1"><td>Annem, “Çabuk dön.” dedi.</td><td>konuşan insan ✗</td></tr>' +
              '<tr class="rv c2"><td>Ey dağlar, selam götürün!</td><td>yalnızca seslenme ✗</td></tr>' +
@@ -145,14 +158,20 @@
       steps: [{ s: 'Dört tuzağı hatırla ve doğru cümleyi bul.' }] },
 
     { t: 'Abartma',
+      base: '<svg class="an-svg" viewBox="0 0 340 124" role="img" aria-label="Gerçekte olabilir: sanat yok. Gerçekte olamaz: abartma">' +
+        '<path class="st dr a0" d="M14 28 H326"/><text x="14" y="16" font-size="12" class="mut rv a0">← gerçekte olabilir</text><text x="326" y="16" font-size="12" text-anchor="end" class="acc rv a0">gerçekte olamaz →</text>' +
+        '<rect x="4" y="40" width="160" height="34" rx="8" class="box rv a2"/><text x="84" y="62" font-size="12" text-anchor="middle" class="rv a2">binlerce kitap</text>' +
+        '<rect x="4" y="80" width="160" height="34" rx="8" class="box rv a2"/><text x="84" y="102" font-size="12" text-anchor="middle" class="rv a2">kibrit ormanı yakar</text>' +
+        '<rect x="176" y="40" width="160" height="34" rx="8" class="boxa rv a1"/><text x="256" y="62" font-size="12" text-anchor="middle" class="rv a1">kuru çubuk meyve verir</text>' +
+        '<rect x="176" y="80" width="160" height="34" rx="8" class="boxa rv a1"/><text x="256" y="102" font-size="12" text-anchor="middle" class="rv a1">kahkaha vadiyi inletir</text></svg>',
       steps: [
-        { s: 'Dördüncü sanatımız abartma. Bir durumu olduğundan çok büyük ya da çok küçük göstermektir.',
+        { s: 'Dördüncü sanatımız abartma. Bir durumu olduğundan çok büyük ya da çok küçük göstermektir.', on: '.a0',
           h: '<div class="an-ex"><span class="an-l"><b>Büyütme:</b> Kahkahası bütün vadiyi inletirdi.</span><span class="an-l"><b>Büyütme:</b> Kuru çubuk diksen meyve verir.</span><span class="an-l"><b>Küçültme:</b> Odası öyle dardı ki bir kedi bile sığmazdı.</span><span class="an-l"><b>Zaman:</b> Bekleyişimiz bin yıl sürdü.</span></div>' },
-        { s: 'Kuru bir çubuk dikip meyve alabilir misin? Asla. Bu toprağın verimliliğini abartarak anlatıyor.' },
-        { s: 'Bu örneği doğa betimi sanıp kişileştirmeyle karıştırmak çok sık yapılan bir hata. Altın kuralı hatırla: Gerçekte olabilir mi?' },
+        { s: 'Kuru bir çubuk dikip meyve alabilir misin? Asla. Bu toprağın verimliliğini abartarak anlatıyor.', on: '.a1' },
+        { s: 'Bu örneği doğa betimi sanıp kişileştirmeyle karıştırmak çok sık yapılan bir hata. Altın kuralı hatırla: Gerçekte olabilir mi?', mk: '.a1' },
         { s: 'Asıl tuzak şu: Büyük bir sayı ya da güçlü bir ifade her zaman abartma değildir.',
           h: '<div class="an-trap"><b>Gerçekçi büyüklük abartma değildir:</b> Fuarda binlerce kitap var. · Bir kibrit bir ormanı yakabilir. · Bir ağacın büyümesi bir ömür sürer.</div>' },
-        { s: 'Bir fuarda binlerce kitap olabilir. Bir kibrit gerçekten bir ormanı yakabilir. Bunlar olabilecek şeyler, yani abartma yok.' }
+        { s: 'Bir fuarda binlerce kitap olabilir. Bir kibrit gerçekten bir ormanı yakabilir. Bunlar olabilecek şeyler, yani abartma yok.', on: '.a2' }
       ] },
 
     { t: 'Abartma olmayanları ele',
@@ -169,12 +188,18 @@
     { t: 'Karşıtlık',
       steps: [
         { s: 'Beşinci sanatımız karşıtlık. Anlamca zıt kavramları bir arada kullanarak anlatımı güçlendirmektir.',
-          h: '<div class="an-ex"><span class="an-l"><b>Açık zıtlar:</b> gece ve gündüz, gülmek ve ağlamak, yakın ve uzak</span><span class="an-l"><b>Örtük:</b> Kalabalıklar içinde yapayalnızdım.</span><span class="an-l"><b>İkileme:</b> Bacalar tütmekte yakından, uzaktan.</span></div>' },
-        { s: 'Zıtlık bazen gizlidir. “Kalabalıklar içinde yapayalnızdım” cümlesinde kalabalık ile yalnızlık karşı karşıya.' },
-        { s: 'Gündelik ikilemeler de karşıtlık kurabilir. “Sabah akşam”, “yakından uzaktan” gibi.' },
+          h: '<div class="an-ex"><span class="an-l"><b>Açık zıtlar:</b> gece ve gündüz, gülmek ve ağlamak, yakın ve uzak</span><span class="an-l t2"><b>Örtük:</b> <span class="an-w">Kalabalıklar</span> içinde <span class="an-w">yapayalnızdım</span>.</span><span class="an-l t3"><b>İkileme:</b> Bacalar tütmekte <span class="an-w">yakından, uzaktan</span>.</span></div>' },
+        { s: 'Zıtlık bazen gizlidir. “Kalabalıklar içinde yapayalnızdım” cümlesinde kalabalık ile yalnızlık karşı karşıya.', mk: '.t2 .an-w' },
+        { s: 'Gündelik ikilemeler de karşıtlık kurabilir. “Sabah akşam”, “yakından uzaktan” gibi.', mk: '.t3 .an-w',
+          h: '<div class="an-tip">Soru içinde gizli karşıtlık: “Daha mı <b>iyi</b> olur, daha mı <b>kötü</b>?”</div>' },
         { s: 'Ama dikkat: Farklı olan her ikili zıt değildir.',
           h: '<div class="an-trap"><b>Zıt değil, sadece farklı:</b> sabah ve öğle · sonbahar ve kış · elma ve armut<br><b>Gerçek zıt:</b> sabah ve akşam · yaz ve kış · siyah ve beyaz</div>' },
-        { s: 'Sonbahar ile kış farklıdır ama birbirinin tersi değildir. Karşıtlık için anlamca ters iki uç gerekir: yaz ile kış gibi.' }
+        { s: 'Sonbahar ile kış farklıdır ama birbirinin tersi değildir. Karşıtlık için anlamca ters iki uç gerekir: yaz ile kış gibi.',
+          h: '<svg class="an-svg" viewBox="0 0 340 104" role="img" aria-label="Yaz ve kış iki uç: karşıtlık. Sonbahar ortada: yalnızca farklı">' +
+             '<path class="st2 dr y1" d="M40 40 Q170 4 300 40"/><text x="170" y="14" font-size="12" text-anchor="middle" class="acc rv y1">karşıtlık ✓</text>' +
+             '<path class="st" d="M40 52 H300"/><circle cx="40" cy="52" r="7" class="boxa"/><circle cx="300" cy="52" r="7" class="boxa"/><circle cx="170" cy="52" r="6" class="box"/>' +
+             '<text x="40" y="78" font-size="14" text-anchor="middle" font-weight="700">yaz</text><text x="300" y="78" font-size="14" text-anchor="middle" font-weight="700">kış</text><text x="170" y="78" font-size="13" text-anchor="middle" class="mut">sonbahar</text>' +
+             '<text x="170" y="98" font-size="12" text-anchor="middle" class="mut rv y2">sonbahar – kış: yalnızca farklı ✗</text></svg>', on: '.y1,.y2' }
       ] },
 
     { t: 'Zıt eşini tamamla',
@@ -207,7 +232,7 @@
         { s: 'Ayrıca geceye “sarılmak” davranışı yüklenmiş. Gece sarılabilir mi? Hayır. Demek ki kişileştirme de var.', on: '.s2' },
         { s: 'Bir örnek daha: “Rüzgâr öyle hırçındı ki bütün şehri tek nefeste yerinden sökecekti.” Burada kişileştirme ile abartma birlikte.',
           h: '<div class="an-tip">“Rüzgâr <span class="an-w">hırçındı</span>… bütün şehri <span class="an-w">tek nefeste yerinden sökecekti</span>.” → <b>kişileştirme + abartma</b></div>' },
-        { s: 'Yani bir cümlede bir sanatı bulunca durma. Başka sanat var mı, ona da bak.' }
+        { s: 'Yani bir cümlede bir sanatı bulunca durma. Başka sanat var mı, ona da bak.', mk: '.s1,.s2' }
       ] },
 
     { t: 'İki sanatı birden bul',
@@ -222,22 +247,61 @@
       } },
 
     { t: 'Şiirde duygu',
-      base: '<table class="an-tbl"><tr><th>Duygu</th><th>Örnek ifade</th></tr>' +
+      base: '<table class="an-tbl"><tr class="rv h0"><th>Duygu</th><th>Örnek ifade</th></tr>' +
         '<tr class="rv h1"><td><b>Vatan sevgisi</b></td><td>Bin canım olsa veririm vatan uğruna.</td></tr>' +
         '<tr class="rv h1"><td><b>Cesaret</b></td><td>Gözlerimde göremezsiniz korkuyu.</td></tr>' +
         '<tr class="rv h2"><td><b>Merhamet</b></td><td>Yaralı serçeyi avuçlarıma aldım.</td></tr>' +
         '<tr class="rv h2"><td><b>Özlem</b></td><td>Gözlerim yollarda kaldı.</td></tr>' +
         '<tr class="rv h3"><td><b>Umut</b></td><td>Bu gecenin ardından güneş doğar.</td></tr>' +
-        '<tr class="rv h3"><td><b>Kararlılık</b></td><td>Düşsem de kalkarım.</td></tr></table>',
+        '<tr class="rv h3"><td><b>Kararlılık</b></td><td>Düşsem de kalkarım.</td></tr>' +
+        '<tr class="rv h4"><td><b>Kahramanlık</b></td><td>Cihan görmedi böyle bir yiğit.</td></tr>' +
+        '<tr class="rv h4"><td><b>Hüzün</b></td><td>Bir hüzün çöker akşamlarıma.</td></tr>' +
+        '<tr class="rv h4"><td><b>Pişmanlık</b></td><td>Keşke o gün gitmeseydim.</td></tr></table>',
       steps: [
-        { s: 'Söz sanatı soruları çoğu zaman şiirle gelir ve şiirdeki duygu da sorulabilir.' },
+        { s: 'Söz sanatı soruları çoğu zaman şiirle gelir ve şiirdeki duygu da sorulabilir.', on: '.h0' },
         { s: 'Vatan için fedakârlık vatan sevgisi, korkmamak cesarettir.', on: '.h1' },
         { s: 'Başkasının acısına şefkat merhamet, uzaktakine duyulan istek özlemdir.', on: '.h2' },
         { s: 'Geleceğin güzel olacağına inanmak umut, vazgeçmemek de kararlılıktır.', on: '.h3' },
+        { s: 'Olağanüstü yiğitlik kahramanlıktır. Derin ve sessiz üzüntü hüzün, “keşke” dedirten duygu da pişmanlıktır.', on: '.h4' },
         { s: 'Burada da bir tuzak var: Duyguyu çağrışımla değil, dizedeki somut ifadeyle bul.',
           h: '<div class="an-trap"><b>Çağrışımla duygu yükleme:</b> “Şehit” sözcüğü acıma çağrıştırabilir; ama dizede başkasına şefkat gösteren bir ifade yoksa <b>merhamet yoktur</b>.</div>' },
         { s: 'Bir çıkmış soruda “şehit” sözcüğü vardı ama dizelerde kimseye şefkat gösterilmiyordu. Cevap merhametti. Her duygu için dizede bir kanıt ara.' }
       ] },
+
+    { t: 'Dizedeki duyguyu bul',
+      steps: [{ s: 'Her dizeyi taşıdığı duyguyla eşleştir. Çağrışıma değil, dizedeki somut söze dayan.' }],
+      ia: {
+        tip: 'eslestir',
+        q: '<p>Her dizeyi, somut olarak dile getirdiği duyguyla eşleştir.</p>',
+        solBaslik: 'Dize',
+        sagBaslik: 'Duygu',
+        sol: ['Keşke o sözü hiç söylemeseydim.', 'Bu toprak için ölmek bile azdır.', 'Üşüyen yavru kediyi koynuma aldım.', 'Ne zamandır görmedim seni, ana kucağı.', 'Karanlık ne kadar sürse de sabah olacak.', 'Yolum dağ da olsa yürürüm, dönmem.'],
+        sag: ['Pişmanlık', 'Vatan sevgisi', 'Merhamet', 'Özlem', 'Umut', 'Kararlılık'],
+        hint: 'Her dizede duyguyu taşıyan sözü bul: “keşke” mi, bir başkasına şefkat mi, uzaktakine duyulan istek mi, vazgeçmemek mi?',
+        why: '“Keşke” pişmanlık, toprak için ölmek vatan sevgisi, üşüyen kediyi korumak merhamettir. Uzun süre görülmeyen ana kucağı özlem, sabahın geleceğine inanmak umut, “dönmem” de kararlılık bildirir.'
+      } },
+
+    { t: 'Paragraf kalıbında sanat soruları',
+      base: '<svg class="an-svg" viewBox="0 0 340 178" role="img" aria-label="Ölçüt tablosu: abartma olmalı, konuşturma olmamalı; üç dize denetleniyor">' +
+        '<rect x="4" y="4" width="332" height="34" rx="8" class="boxa rv p1"/><text x="170" y="26" font-size="11" text-anchor="middle" class="rv p1">Şair abartmayı sever ama varlıkları konuşturmaz.</text>' +
+        '<text x="236" y="58" font-size="11" text-anchor="middle" class="mut rv p2">abartma</text><text x="236" y="72" font-size="11" text-anchor="middle" class="mut rv p2">var mı?</text><text x="300" y="58" font-size="11" text-anchor="middle" class="mut rv p2">konuşturma</text><text x="300" y="72" font-size="11" text-anchor="middle" class="mut rv p2">yok mu?</text>' +
+        '<g class="rv p3"><rect x="4" y="80" width="332" height="28" rx="7" class="box"/><text x="12" y="99" font-size="12">Gözyaşlarım sel olup aktı.</text><text x="236" y="99" font-size="14" text-anchor="middle" class="acc">✓</text><text x="300" y="99" font-size="14" text-anchor="middle" class="acc">✓</text></g>' +
+        '<g class="rv p4"><rect x="4" y="112" width="332" height="28" rx="7" class="box"/><text x="12" y="131" font-size="12">Dağ dedi: “Bekle, bahar gelir.”</text><text x="236" y="131" font-size="14" text-anchor="middle">✗</text><text x="300" y="131" font-size="14" text-anchor="middle">✗</text></g>' +
+        '<g class="rv p4"><rect x="4" y="144" width="332" height="28" rx="7" class="box"/><text x="12" y="163" font-size="12">Rüzgâr esti, yaprak döküldü.</text><text x="236" y="163" font-size="14" text-anchor="middle">✗</text><text x="300" y="163" font-size="14" text-anchor="middle" class="acc">✓</text></g></svg>',
+      steps: [
+        { s: 'Bazen sanatlar bir paragrafta anlatılır: “Bu metinde sözü edilen şair, aşağıdaki dizelerden hangisini yazmış olabilir?”', on: '.p1' },
+        { s: 'Metinden iki tür ölçüt çıkar: Dizede olması gereken sanat ve olmaması gereken sanat. Burada abartma olmalı, konuşturma olmamalı.', on: '.p2' },
+        { s: 'Gözyaşlarının sel olması abartma, konuşan bir varlık da yok. İki ölçütü birden sağlıyor.', on: '.p3' },
+        { s: 'Konuşan dağ, olmaması gereken sanatı taşıyor. Esen rüzgâr ise gerçek bir anlatım; abartma yok. İkisi de elenir.', on: '.p4',
+          h: '<div class="an-trap">Şıkta <b>olması gereken</b> sanatı bulmak yetmez; <b>olmaması gereken</b> sanat da şıkta <b>yer almamalı</b>.</div>' }
+      ] },
+
+    { t: 'Ara soru', cp: {
+        q: '<p>Şair, doğadaki varlıklara sık sık insana özgü duygular yükler; ancak hiçbir varlığı başka bir varlığa benzetmez.</p><p>Bu metinde sözü edilen şair aşağıdaki dizelerden hangisini <b>yazmış olabilir</b>?</p>',
+        c: ['Bulutlar pamuk gibi, gökyüzü masmavi.', 'Rüzgâr bir çocuk gibi ağlar kapımda.', 'Dağlar sabırla bekler baharı yine.', 'Akşam olur, güneş batar dağların ardına.'], a: 'C',
+        hint: 'İki ölçüt var: Kişileştirme olmalı, benzetme olmamalı. Her dizede ikisini ayrı ayrı denetle; kalıplaşmış kullanımları da unutma.',
+        why: 'C’de dağlara sabırla beklemek gibi insanca bir davranış yüklenmiş ve benzetme yok. A’da benzetme var, kişileştirme yok. B’de kişileştirme var ama “çocuk gibi” benzetmesi de var. D’de güneşin batması gerçektir.' },
+      steps: [{ s: 'İki ölçütü de denetle ve İşaretle’ye bas.' }] },
 
     { t: 'Soru kökleri ve strateji',
       steps: [
@@ -250,7 +314,8 @@
         { s: 'Mesela “Gece demir köprülerden geçmiştir tren” dizesi çok şiirsel duruyor, değil mi? Ama tren gerçekten köprüden geçer. Sanat yok.',
           h: '<div class="an-trap">“Gece demir köprülerden geçmiştir tren.” → şiirsel görünüyor ama <b>gerçek anlatım</b>, söz sanatı yok.</div>' },
         { s: 'Duygu sorusunda da her duygu için dizeden bir kanıt göster. Kanıtı olmayan duygu cevaptır.', on: '.k3' },
-        { s: 'Harika! Artık sanatları etiketleyebilir, tuzakları görebilirsin. Hadi sorularla dene!' }
+        { s: 'Son bir kontrol: “Kullanılmamıştır, söylenemez” köklerinde şıktaki sözcüğün metinde geçmesi yetmez. Sözcüğü değil, sanatın karşılığını ara.', mk: '.k1,.k2,.k3' },
+        { s: 'Harika! Artık sanatları etiketleyebilir, tuzakları görebilirsin. Hadi sorularla dene!', mk: '.an-ex' }
       ] }
   ]
 };
