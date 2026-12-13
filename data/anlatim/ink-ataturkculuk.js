@@ -163,7 +163,7 @@
 
     { t: 'Ara soru', cp: {
         q: '<p>Aşağıdakilerin hangisinde Atatürk’ün sözü, vurguladığı esasla <b>doğru</b> eşleştirilmiştir?</p>',
-        c: ['“Ordular! İlk hedefiniz Akdeniz’dir.” → Barışçılık', '“Fikirlerin, inanışların başka başka olmasından şikâyet etmemek lazımdır.” → Hoşgörü', '“Artık duramayız, mutlaka ileri gideceğiz.” → Millî birlik', '“Yurtta sulh, cihanda sulh.” → Tam bağımsızlık'], a: 'B',
+        c: ['“Ordular! İlk hedefiniz Akdeniz’dir.” → Barışçılık', '“Yurtta sulh, cihanda sulh.” → Tam bağımsızlık', '“Artık duramayız, mutlaka ileri gideceğiz.” → Millî birlik', '“Fikirlerin, inanışların başka başka olmasından şikâyet etmemek lazımdır.” → Hoşgörü'], a: 'D',
         hint: 'Her sözün anahtar ifadesini bul. Farklı fikir ve inançlardan şikâyet etmemek neye işaret eder?',
         why: 'Farklı fikir ve inançlardan şikâyet etmemek hoşgörüdür. “Akdeniz’dir” bir taarruz emridir; “duramayız, ileri gideceğiz” dinamiklik, yani inkılapçılık; “Yurtta sulh” barışçılıktır.',
         whyV: 'Farklı fikir ve inançlardan şikâyet etmemek hoşgörüdür. İlk hedefiniz Akdeniz’dir sözü bir taarruz emridir; duramayız, ileri gideceğiz sözü dinamiklik, yani inkılapçılık; yurtta sulh ise barışçılıktır.' },
