@@ -64,15 +64,16 @@ LGS.add({
   },
   {
    "lv": "kolay",
-   "q": "<p>I. Bir çiftçi, 1987 yılında tarlasını sürerken toprak altında bir taş mühür buldu.<br>II. Mühür, o tarihten bu yana kentin arkeoloji müzesinde sergileniyor.<br>III. Son yapılan incelemelerde mührün yaklaşık 4 bin yıllık olduğu belirlendi.</p><p><b>Bu cümlelerin anlamca doğru bir biçimde birleştirilmiş hâli aşağıdakilerden hangisidir?</b></p>",
+   "q": "<p><b>Aşağıdaki cümlelerin hangisinde neden-sonuç ilişkisi <u>yoktur</u>?</b></p>",
    "c": [
-    "Bir çiftçinin 1987’de tarlasını sürerken toprak altında bulduğu ve o tarihten bu yana kentin arkeoloji müzesinde sergilenen taş mührün, son incelemelerde yaklaşık 4 bin yıllık olduğu belirlendi.",
-    "Bir çiftçinin 1987’de tarlasını sürerken toprak altında bulduğu yaklaşık 4 bin yıllık taş mühür, son incelemelerin ardından kentin arkeoloji müzesinde sergilenmeye başlandı.",
-    "Kentin arkeoloji müzesindeki uzmanların 1987’de toprak altında bulduğu taş mührün yaklaşık 4 bin yıllık olduğu, son yapılan incelemelerde belirlendi.",
-    "1987’den bu yana kentin arkeoloji müzesinde sergilenen ve bir çiftçinin tarlasında bulunan taş mühür, yaklaşık 4 bin yıllık olduğu için son incelemelere konu oldu."
+    "Yağmur günlerce aralıksız yağınca köyün deresi taştı.",
+    "Bilet kalmadığından konseri evden, televizyonda izledik.",
+    "Komşumuz, bahçesindeki genç ağaçları dondan korumak için örtüyle sardı.",
+    "Kitabın sonu çok beklenmedik olduğu için okurların çoğu şaşırdı."
    ],
-   "a": "A",
-   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b> <ul><li>I: Çiftçi mührü 1987'de tarlayı sürerken buldu.</li> <li>II: Mühür «o tarihten bu yana» müzede sergileniyor.</li> <li>III: «Son yapılan incelemelerde» 4 bin yıllık olduğu belirlendi.</li></ul><b>İstenen</b><p>Üç cümlenin anlamı bozulmadan birleştirilmiş hâli.</p></div><ol class=\"sv-s\"><li><b>Kuralı adlandır</b> <b>Cümle birleştirme</b>: Kim, ne zaman, ne oldu bilgileri aynen korunur; sıra ve neden-sonuç ilişkisi değişmez.</li> <li><b>Bilgileri sırala</b> Önce bulunma (1987), sonra sergilenme (1987'den beri), en son yaş tespiti (son incelemeler). <span class=\"sv-m\">bulan: çiftçi · sergilenme: 1987'den beri · yaş: son incelemelerde</span></li> <li><b>Şıklarda kontrol et</b> A'da «bulduğu ve … sergilenen taş mührün … belirlendi» yapısı üç bilgiyi de doğru sırayla korur.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>Üç bilgi de doğru ve sırası korunmuş → doğru</td></tr><tr><td>B</td><td>Sergilenme son incelemelerden sonraya kaymış; 4 bin yıl bilgisi önceden biliniyor gibi → bozuk</td></tr><tr><td>C</td><td>Mührü bulan kişi çiftçiden müze uzmanlarına dönüşmüş → bozuk</td></tr><tr><td>D</td><td>«4 bin yıllık olduğu için incelendi» → ters neden-sonuç; yaş incelemeyle öğrenildi → bozuk</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> Birleştirme sorularında her şıkta üç soruyu sor: Kim? Ne zaman? Hangi sırayla? Biri değişmişse şık elenir.</div><div class=\"sv-w\"><b>Tuzak:</b> D şıkkı tüm bilgileri içerir gibi görünür; ama sebep ile sonucun yerini değiştirmiştir.</div><div class=\"sv-a\">Cevap <b>A</b></div></div>"
+   "a": "C",
+   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b> <ul><li>Aranan: neden-sonuç ilişkisi <b>olmayan</b> cümle</li></ul><b>İstenen</b><p>Neden-sonuç bulunmayan cümle.</p></div><ol class=\"sv-s\"><li><b>Kuralı adlandır</b> <b>Neden-sonuç</b>: Eylem, zaten var olan bir sebepten doğar (-ınca, -dığından, -dığı için). <b>Amaç-sonuç</b>: Eylem bir hedefe ulaşmak için yapılır (-mek için, -mek amacıyla).</li> <li><b>Ekleri tara</b> Her şıkta bağlayan eki bul. <span class=\"sv-m\">A: «yağınca» → neden</span> <span class=\"sv-m\">B: «kalmadığından» → neden</span> <span class=\"sv-m\">C: «korumak için» → amaç</span> <span class=\"sv-m\">D: «olduğu için» → neden</span></li> <li><b>Kurala bağla</b> C'deki «-mak için» amaç bildirir; neden-sonuç yoktur.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>«yağınca» → neden-sonuç var</td></tr><tr><td>B</td><td>«kalmadığından» → neden-sonuç var</td></tr><tr class=\"ok\"><td>C</td><td>«korumak için» → amaç-sonuç; neden-sonuç yok</td></tr><tr><td>D</td><td>«beklenmedik olduğu için» → neden-sonuç var</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> «-mek/-mak için» → amaç; «-dığı/-diği için» → neden. «için»in önündeki eke bak.</div><div class=\"sv-w\"><b>Tuzak:</b> C ve D'nin ikisinde de «için» var; önündeki ek farklı olduğu için anlam ilişkisi de farklıdır.</div><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+   "r": 1
   },
   {
    "lv": "kolay",
@@ -916,15 +917,16 @@ LGS.add({
   },
   {
    "lv": "zor",
-   "q": "<p><b>Aşağıdaki cümlelerin hangisinde <u>varsayım</u> anlamı vardır?</b></p>",
+   "q": "<div class=\"box\"><p>(I) Kentimizdeki ağaç sayısı, yeni yapılaşma alanları açıldığı için son on yılda azaldı. (II) Geçen ayki fidan dikim şenliği, yüzlerce gönüllü katıldığı için çok eğlenceli geçti. (III) Bence kentin en güzel caddesi, iki yanı çınarlarla çevrili Lale Caddesi’dir. (IV) Uzmanlar, son beş yılda dikilen fidanların yaklaşık yarısının bakımsızlık yüzünden kuruduğunu açıkladı.</p></div><p><b>Bu metindeki numaralanmış cümlelerin hangisinde neden-sonuç ilişkisi ile öznel bir yargı <u>birlikte</u> bulunmaktadır?</b></p>",
    "c": [
-    "Hava bu gidişle akşama doğru yağmura dönebilir.",
-    "Diyelim ki yarın bütün internet bağlantıları kesildi; işlerimizi nasıl yürütürdük?",
-    "Erken çıkarsak trafiğe yakalanmadan şehre varırız.",
-    "Sanırım kardeşim bu sınavdan beklediğinden yüksek bir puan alacak."
+    "I",
+    "II",
+    "III",
+    "IV"
    ],
    "a": "B",
-   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b> <ul><li>Aranan: <b>varsayım</b> anlamı</li></ul><b>İstenen</b><p>Varsayım anlamı taşıyan cümle.</p></div><ol class=\"sv-s\"><li><b>Kuralı adlandır</b> <b>Varsayım</b>: Gerçekleşmemiş bir durumu olmuş gibi kabul edip sonucunu düşünmek. İpucu: «diyelim ki, farz edelim, tut ki».</li> <li><b>İpucu ifadeyi bul</b> B: «<b>Diyelim ki</b> yarın bütün internet bağlantıları kesildi» → olmuş gibi kabul + sonuç sorgulanıyor.</li> <li><b>Benzer kavramları ayır</b> Tahmin: «-ebilir, sanırım». Koşul: «-se/-sa». <span class=\"sv-m\">A: «dönebilir» → tahmin</span> <span class=\"sv-m\">C: «çıkarsak» → koşul</span> <span class=\"sv-m\">D: «Sanırım … alacak» → tahmin</span></li></ol><table class=\"sv-c\"><tr><td>A</td><td>«dönebilir» → tahmin</td></tr><tr class=\"ok\"><td>B</td><td>«Diyelim ki» → varsayım</td></tr><tr><td>C</td><td>«çıkarsak» → koşul</td></tr><tr><td>D</td><td>«Sanırım» → tahmin</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> Koşulda bir şart öne sürülür (çıkarsak); varsayımda olmamış bir durum olmuş gibi kabul edilir (diyelim ki oldu).</div><div class=\"sv-w\"><b>Tuzak:</b> C'deki «-sak» koşul ekidir; varsayım ile koşulu karıştırma.</div><div class=\"sv-a\">Cevap <b>B</b></div></div>"
+   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b> <ul><li>I: «yapılaşma alanları açıldığı için … azaldı»</li><li>II: «gönüllü katıldığı için çok eğlenceli geçti»</li><li>III: «<b>Bence</b> … en güzel caddesi …»</li><li>IV: «bakımsızlık yüzünden kuruduğunu açıkladı»</li></ul><b>İstenen</b><p>Neden-sonuç ilişkisi ile öznel yargının <b>birlikte</b> bulunduğu cümle.</p></div><ol class=\"sv-s\"><li><b>Kuralı adlandır</b> Her cümlede iki ayrı özelliği ara: (1) neden-sonuç ilişkisi (ipuçları: «-dığı için, yüzünden, -den dolayı»); (2) öznel yargı (kişiye göre değişen, kanıtlanamayan değerlendirme).</li> <li><b>Cümleleri iki ölçütle sına</b> <span class=\"sv-m\">I: «açıldığı için» → neden-sonuç ✓; ağaç sayısının azalması ölçülebilir → nesnel ✗</span> <span class=\"sv-m\">II: «katıldığı için» → neden-sonuç ✓; «çok eğlenceli geçti» kişiden kişiye değişir → öznel ✓</span> <span class=\"sv-m\">III: «Bence … en güzel» → öznel ✓; neden-sonuç yok ✗</span> <span class=\"sv-m\">IV: «bakımsızlık yüzünden» → neden-sonuç ✓; uzman açıklaması, ölçülebilir bilgi → nesnel ✗</span></li> <li><b>Sonuca bağla</b> İki özelliği birlikte taşıyan tek cümle II’dir.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Neden-sonuç var ama yargı nesnel (ölçülebilir azalma).</td></tr><tr class=\"ok\"><td>B</td><td>«katıldığı için» → neden-sonuç + «çok eğlenceli» → öznel. İkisi birlikte var.</td></tr><tr><td>C</td><td>«Bence … en güzel» öznel ama neden-sonuç yok.</td></tr><tr><td>D</td><td>«bakımsızlık yüzünden» neden-sonuç ama aktarılan bilgi nesnel.</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> «hem … hem …» isteyen sorularda her şıkkı iki ayrı ölçütle işaretle; yalnız birini sağlayanı hemen ele.</div><div class=\"sv-w\"><b>Tuzak:</b> I ve IV’te neden-sonuç ilişkisi açıkça görüldüğü için hemen işaretlenebilir; ama bu cümleler nesneldir. C ise «Bence» sözüyle öznelliği çok belirgin olduğu için çekicidir.</div><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+   "r": 1
   },
   {
    "lv": "zor",
@@ -988,15 +990,16 @@ LGS.add({
   },
   {
    "lv": "zor",
-   "q": "<p><b>Aşağıdaki cümlelerin hangisinde neden-sonuç ilişkisi <u>yoktur</u>?</b></p>",
+   "q": "<p>I. Bir çiftçi, 1987 yılında tarlasını sürerken toprak altında bir taş mühür buldu.<br>II. Mühür, o tarihten bu yana kentin arkeoloji müzesinde sergileniyor.<br>III. Son yapılan incelemelerde mührün yaklaşık 4 bin yıllık olduğu belirlendi.</p><p><b>Bu cümlelerin anlamca doğru bir biçimde birleştirilmiş hâli aşağıdakilerden hangisidir?</b></p>",
    "c": [
-    "Yağmur günlerce aralıksız yağınca köyün deresi taştı.",
-    "Bilet kalmadığından konseri evden, televizyonda izledik.",
-    "Komşumuz, bahçesindeki genç ağaçları dondan korumak için örtüyle sardı.",
-    "Kitabın sonu çok beklenmedik olduğu için okurların çoğu şaşırdı."
+    "Bir çiftçinin 1987’de tarlasını sürerken toprak altında bulduğu ve o tarihten bu yana kentin arkeoloji müzesinde sergilenen taş mührün, son incelemelerde yaklaşık 4 bin yıllık olduğu belirlendi.",
+    "Bir çiftçinin 1987’de tarlasını sürerken toprak altında bulduğu yaklaşık 4 bin yıllık taş mühür, son incelemelerin ardından kentin arkeoloji müzesinde sergilenmeye başlandı.",
+    "Kentin arkeoloji müzesindeki uzmanların 1987’de toprak altında bulduğu taş mührün yaklaşık 4 bin yıllık olduğu, son yapılan incelemelerde belirlendi.",
+    "1987’den bu yana kentin arkeoloji müzesinde sergilenen ve bir çiftçinin tarlasında bulunan taş mühür, yaklaşık 4 bin yıllık olduğu için son incelemelere konu oldu."
    ],
-   "a": "C",
-   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b> <ul><li>Aranan: neden-sonuç ilişkisi <b>olmayan</b> cümle</li></ul><b>İstenen</b><p>Neden-sonuç bulunmayan cümle.</p></div><ol class=\"sv-s\"><li><b>Kuralı adlandır</b> <b>Neden-sonuç</b>: Eylem, zaten var olan bir sebepten doğar (-ınca, -dığından, -dığı için). <b>Amaç-sonuç</b>: Eylem bir hedefe ulaşmak için yapılır (-mek için, -mek amacıyla).</li> <li><b>Ekleri tara</b> Her şıkta bağlayan eki bul. <span class=\"sv-m\">A: «yağınca» → neden</span> <span class=\"sv-m\">B: «kalmadığından» → neden</span> <span class=\"sv-m\">C: «korumak için» → amaç</span> <span class=\"sv-m\">D: «olduğu için» → neden</span></li> <li><b>Kurala bağla</b> C'deki «-mak için» amaç bildirir; neden-sonuç yoktur.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>«yağınca» → neden-sonuç var</td></tr><tr><td>B</td><td>«kalmadığından» → neden-sonuç var</td></tr><tr class=\"ok\"><td>C</td><td>«korumak için» → amaç-sonuç; neden-sonuç yok</td></tr><tr><td>D</td><td>«beklenmedik olduğu için» → neden-sonuç var</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> «-mek/-mak için» → amaç; «-dığı/-diği için» → neden. «için»in önündeki eke bak.</div><div class=\"sv-w\"><b>Tuzak:</b> C ve D'nin ikisinde de «için» var; önündeki ek farklı olduğu için anlam ilişkisi de farklıdır.</div><div class=\"sv-a\">Cevap <b>C</b></div></div>"
+   "a": "A",
+   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b> <ul><li>I: Çiftçi mührü 1987'de tarlayı sürerken buldu.</li> <li>II: Mühür «o tarihten bu yana» müzede sergileniyor.</li> <li>III: «Son yapılan incelemelerde» 4 bin yıllık olduğu belirlendi.</li></ul><b>İstenen</b><p>Üç cümlenin anlamı bozulmadan birleştirilmiş hâli.</p></div><ol class=\"sv-s\"><li><b>Kuralı adlandır</b> <b>Cümle birleştirme</b>: Kim, ne zaman, ne oldu bilgileri aynen korunur; sıra ve neden-sonuç ilişkisi değişmez.</li> <li><b>Bilgileri sırala</b> Önce bulunma (1987), sonra sergilenme (1987'den beri), en son yaş tespiti (son incelemeler). <span class=\"sv-m\">bulan: çiftçi · sergilenme: 1987'den beri · yaş: son incelemelerde</span></li> <li><b>Şıklarda kontrol et</b> A'da «bulduğu ve … sergilenen taş mührün … belirlendi» yapısı üç bilgiyi de doğru sırayla korur.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>Üç bilgi de doğru ve sırası korunmuş → doğru</td></tr><tr><td>B</td><td>Sergilenme son incelemelerden sonraya kaymış; 4 bin yıl bilgisi önceden biliniyor gibi → bozuk</td></tr><tr><td>C</td><td>Mührü bulan kişi çiftçiden müze uzmanlarına dönüşmüş → bozuk</td></tr><tr><td>D</td><td>«4 bin yıllık olduğu için incelendi» → ters neden-sonuç; yaş incelemeyle öğrenildi → bozuk</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> Birleştirme sorularında her şıkta üç soruyu sor: Kim? Ne zaman? Hangi sırayla? Biri değişmişse şık elenir.</div><div class=\"sv-w\"><b>Tuzak:</b> D şıkkı tüm bilgileri içerir gibi görünür; ama sebep ile sonucun yerini değiştirmiştir.</div><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+   "r": 1
   },
   {
    "lv": "zor",

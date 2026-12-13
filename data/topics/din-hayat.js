@@ -160,15 +160,16 @@ LGS.add({
   },
   {
    "lv": "kolay",
-   "q": "<p>Ahmet Bey, çalıştığı iş yerinde kendisine emanet edilen paraları titizlikle korur, kimsenin hakkına girmemeye özen gösterir. Alışverişlerinde de ölçü ve tartıda doğruluktan ayrılmaz, aldığı ürünün bedelini tam olarak öder.</p>\n<p>Ahmet Bey’in bu davranışları, İslam dininin korumayı amaçladığı temel değerlerden hangisiyle <b>doğrudan</b> ilgilidir?</p>",
+   "q": "<p>Kur’an-ı Kerim’de bir peygamberin hayatı, çocukluğundan ailesiyle yeniden kavuşmasına kadar tek bir surede baştan sona anlatılır. Bu surenin başında Yüce Allah, <i>“Biz bu Kur’an’ı sana vahyetmekle sana kıssaların en güzelini anlatıyoruz...”</i> buyurur.</p>\n<p><b>Hz. Yusuf’un (a.s.) hayatının anlatıldığı sure ve Kur’an’ın bu kıssayı nitelediği ifade aşağıdakilerin hangisinde birlikte doğru verilmiştir?</b></p>",
    "c": [
-    "Malın korunması",
-    "Neslin korunması",
-    "Aklın korunması",
-    "Dinin korunması"
+    "Asr suresi – Kıssaların en güzeli",
+    "Yusuf suresi – Kur’an’ın kalbi",
+    "Yusuf suresi – Kıssaların en güzeli (Ahsenü’l-kasas)",
+    "Meryem suresi – Peygamberlerin hatibi"
    ],
-   "a": "A",
-   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b> <ul><li>Ahmet Bey «emanet edilen paraları titizlikle korur»</li> <li>«ölçü ve tartıda doğruluktan ayrılmaz», bedeli tam öder</li></ul><b>İstenen</b><p>Bu davranışların ilgili olduğu temel değer.</p></div><ol class=\"sv-s\"><li><b>Davranışları incele</b> Emanet parayı korumak, başkasının hakkına girmemek, doğru tartmak; hepsi <b>başkasının malına</b> saygıdır.</li> <li><b>Değerle eşle</b> Kul hakkına ve mülke saygı = <b>malın korunması</b>.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>Para, emanet, ölçü-tartı → malın korunması.</td></tr><tr><td>B</td><td>Aile konusu yok.</td></tr><tr><td>C</td><td>Akılla ilgili bir ifade yok.</td></tr><tr><td>D</td><td>İnanç ya da ibadet konusu yok.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>"
+   "a": "C",
+   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b> <ul><li>Bir peygamberin hayatı tek bir surede baştan sona anlatılıyor</li> <li>Surenin başında: «sana kıssaların en güzelini anlatıyoruz»</li></ul><b>İstenen</b><p>Hz. Yusuf’un kıssasının anlatıldığı sure ve kıssanın niteliği.</p></div><ol class=\"sv-s\"><li><b>Sureyi bul</b> Hz. Yusuf’un kuyuya atılmasından ailesiyle Mısır’da kavuşmasına kadar bütün hayatı <b>Yusuf suresinde</b> anlatılır.</li> <li><b>Niteliği bul</b> Surenin 3. ayetinde bu kıssa <b>«kıssaların en güzeli» (Ahsenü’l-kasas)</b> olarak nitelenir.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Asr suresi 3 ayettir ve bir kıssa anlatmaz.</td></tr><tr><td>B</td><td>Sure doğru, ama «Kur’an’ın kalbi» Yâsîn suresi için söylenir.</td></tr><tr class=\"ok\"><td>C</td><td>Yusuf suresi – Ahsenü’l-kasas → doğru.</td></tr><tr><td>D</td><td>«Peygamberlerin hatibi» Hz. Şuayb’ın unvanıdır; sure de yanlış.</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> Ahsenü’l-kasas = kıssaların en güzeli = Hz. Yusuf’un Yusuf suresinde anlatılan hayatı.</div><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+   "r": 1
   },
   {
    "lv": "kolay",
@@ -352,15 +353,16 @@ LGS.add({
   },
   {
    "lv": "kolay",
-   "q": "<p>Din Kültürü öğretmeni “Din ve Hayat” ünitesinin sonunda bir “Doğru (D) – Yanlış (Y)” etkinliği yapmış ve her doğru cevaba <b>25 puan</b> vermiştir. Bir öğrencinin cevapları tabloda gösterilmiştir.</p>\n<div class=\"tbl\"><table>\n<tr><th>İfade</th><th>Öğrencinin cevabı</th></tr>\n<tr><td><b>1.</b> İslam dininin korumayı amaçladığı beş temel değer; can, akıl, mal, nesil ve dindir.</td><td><b>D</b></td></tr>\n<tr><td><b>2.</b> Asr suresinde insanın ziyandan kurtulması için yalnızca iman etmesi yeterli görülmüş, salih amel şart koşulmamıştır.</td><td><b>Y</b></td></tr>\n<tr><td><b>3.</b> Hz. Yusuf (a.s.), kendisine kötülük yapan kardeşlerini eline güç geçtiğinde ağır şekilde cezalandırmıştır.</td><td><b>Y</b></td></tr>\n<tr><td><b>4.</b> Hat, tezhip, ebru ve cami mimarisi dinin kültür ve sanatımız üzerindeki etkilerine örnektir.</td><td><b>D</b></td></tr>\n</table></div>\n<p>Buna göre öğrenci bu etkinlikten toplam <b>kaç puan</b> almıştır?</p>",
+   "q": "<p>Aşağıdakilerden hangisi din istismarına <b>örnek değildir</b>?</p>",
    "c": [
-    "25",
-    "50",
-    "75",
-    "100"
+    "Bir imamın, cemaate abdest ve namazla ilgili bilgileri Diyanet İşleri Başkanlığının yayımladığı ilmihalden anlatması",
+    "Bir satıcının sıradan bir ürünün üzerine “okunmuş, şifalı” etiketi yapıştırıp onu üç katı fiyata satması",
+    "Bir kişinin türbe önünde “Buraya bağış yapanın dileği kabul olur.” diyerek para toplaması",
+    "Kendisine keramet atfeden birinin, ücret karşılığında insanlara “manevi koruma” vaat etmesi"
    ],
-   "a": "D",
-   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b> <ul><li>Her doğru cevap 25 puan</li> <li>1: D, 2: Y, 3: Y, 4: D (öğrencinin cevapları)</li></ul><b>İstenen</b><p>Öğrencinin aldığı toplam puan.</p></div><ol class=\"sv-s\"><li><b>1. ifade</b> Beş temel değer can, akıl, mal, nesil ve din → ifade <b>doğru</b>. Öğrenci D dedi ✓</li> <li><b>2. ifade</b> Asr suresi imanla birlikte salih ameli de şart koşar → ifade <b>yanlış</b>. Öğrenci Y dedi ✓</li> <li><b>3. ifade</b> Hz. Yusuf kardeşlerini cezalandırmadı, affetti → ifade <b>yanlış</b>. Öğrenci Y dedi ✓</li> <li><b>4. ifade</b> Hat, tezhip, ebru, cami mimarisi dinin sanata etkisidir → ifade <b>doğru</b>. Öğrenci D dedi ✓</li> <li><b>Puanı hesapla</b> Dört cevabın dördü de doğru. <span class=\"sv-m\">4 · 25 = 100 puan</span></li></ol><div class=\"sv-t\"><b>Püf nokta:</b> D-Y sorularında önce ifadenin gerçek değerini bul, sonra öğrencinin cevabıyla karşılaştır.</div><div class=\"sv-w\"><b>Tuzak:</b> “Y” cevabını gören öğrenci hatalı sanabilir; ifade gerçekten yanlışsa “Y” doğru cevaptır.</div><div class=\"sv-a\">Cevap <b>D</b></div></div>"
+   "a": "A",
+   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b> <ul><li>Din istismarı: dini kişisel çıkar (para, itibar) için kullanmak</li></ul><b>İstenen</b><p>Din istismarına örnek <b>olmayan</b> durum.</p></div><ol class=\"sv-s\"><li><b>Ölçüyü koy</b> İstismarda dinî bir görüntü kullanılarak <b>çıkar</b> sağlanır ve insanlar aldatılır.</li> <li><b>Şıkları tara</b> B, C ve D’de “okunmuş ürün”, “bağış yaparsan dileğin olur”, “ücretli manevi koruma” ile para kazanılıyor. A’da ise imam güvenilir kaynaktan doğru bilgi veriyor; çıkar yok.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>Güvenilir ilmihalden bilgi vermek → istismar değil.</td></tr><tr><td>B</td><td>“Okunmuş, şifalı” etiketle pahalı satış → istismar.</td></tr><tr><td>C</td><td>Bağış karşılığı dilek vaadi → istismar.</td></tr><tr><td>D</td><td>Ücretli “manevi koruma” → istismar.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+   "r": 1
   },
   {
    "lv": "orta",
@@ -976,27 +978,29 @@ LGS.add({
   },
   {
    "lv": "zor",
-   "q": "<p>Aşağıda bazı inanış ve davranışlar verilmiştir:</p><p>I. Kapı eşiğine oturmanın eve uğursuzluk getireceğine inanmak<br>II. Kuraklık zamanında toplu hâlde yağmur duasına çıkmak<br>III. Nazar boncuğu takan kişinin kötülüklerden korunacağına inanmak<br>IV. Hasta bir yakınını doktora götürüp tedavisini sürdürürken onun için dua etmek<br>V. Gece öten bir kuşun, yakında birinin öleceğinin habercisi olduğuna inanmak</p><p>Bunlardan hangileri <b>hurafe</b> örneğidir?</p>",
+   "q": "<p>Asr suresinde ziyandan kurtulanların özellikleri <b>iman etmek</b>, <b>salih amel işlemek</b>, <b>birbirine hakkı tavsiye etmek</b> ve <b>birbirine sabrı tavsiye etmek</b> olarak sayılır. Bir öğrenci, Hz. Yusuf kıssasından seçtiği üç olayı bu özelliklerle eşleştirmek istemektedir.</p>\n<table><tr><th></th><th>Kıssadaki olay</th></tr>\n<tr><td>K</td><td>Hz. Yusuf’un, rüyalarını yorumlamasını isteyen zindan arkadaşlarına önce “Birbirinden ayrı birçok ilah mı daha iyidir, yoksa her şeye galip olan bir tek Allah mı?” diyerek onları tek Allah’a inanmaya çağırması</td></tr>\n<tr><td>L</td><td>Hz. Yusuf’un, hazinenin başına geçince bolluk yıllarında ürünü israf etmeden biriktirip kıtlık yıllarında halkı açlıktan koruması</td></tr>\n<tr><td>M</td><td>Hz. Yakup’un, kardeşlerini de kaybedip üzüntüye kapılan oğullarına “Gidin, Yusuf’u ve kardeşini araştırın. Allah’ın rahmetinden ümit kesmeyin.” diyerek onları dayanmaya ve ümitli olmaya çağırması</td></tr></table>\n<p><b>Bu olaylar, Asr suresinde sayılan özelliklerle sırasıyla nasıl eşleştirilmelidir?</b></p>",
    "c": [
-    "I ve III",
-    "I, III ve V",
-    "II, III ve IV",
-    "I, II, IV ve V"
+    "Salih amel – Hakkı tavsiye – Sabrı tavsiye",
+    "Hakkı tavsiye – Salih amel – Sabrı tavsiye",
+    "Hakkı tavsiye – Sabrı tavsiye – Salih amel",
+    "İman – Sabrı tavsiye – Hakkı tavsiye"
    ],
    "a": "B",
-   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b> <ul><li>I: Kapı eşiğine oturmayı uğursuz saymak</li> <li>II: Kuraklıkta yağmur duasına çıkmak</li> <li>III: Nazar boncuğunun koruyacağına inanmak</li> <li>IV: Doktora gidip tedaviyle birlikte dua etmek</li> <li>V: Gece öten kuşu ölüm habercisi saymak</li></ul><b>İstenen</b><p>Hurafe örnekleri.</p></div><ol class=\"sv-s\"><li><b>Dinde yeri olanlar</b> II: Yağmur duası Peygamberimizin sünnetidir. IV: Tedavi + dua, doğru tevekküldür.</li> <li><b>Batıl inançlar</b> I uğursuzluk, III nazar boncuğu, V kuş sesini ölüm habercisi saymak → akla ve dine aykırı → <b>hurafe</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>V de hurafe; eksik.</td></tr><tr class=\"ok\"><td>B</td><td>I, III ve V → doğru.</td></tr><tr><td>C</td><td>II ve IV hurafe değil.</td></tr><tr><td>D</td><td>II ve IV hurafe değil.</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> Dua ibadettir, hurafe değildir. Hurafe; bir nesneye, güne, sese olağanüstü güç yüklemektir.</div><div class=\"sv-a\">Cevap <b>B</b></div></div>"
+   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b> <ul><li>Asr suresindeki dört özellik: iman, salih amel, hakkı tavsiye, sabrı tavsiye</li> <li>K: zindan arkadaşlarını tek Allah’a çağırma · L: bolluk yıllarında biriktirip halkı kıtlıktan koruma · M: Hz. Yakup’un oğullarına «ümit kesmeyin» demesi</li></ul><b>İstenen</b><p>K, L, M olaylarının sırasıyla eşleştiği özellikler.</p></div><ol class=\"sv-s\"><li><b>«Tavsiye» ile «kendi davranışı»nı ayır</b> İman ve salih amel kişinin kendi inancı ve işidir; hakkı ve sabrı tavsiye ise <b>başkasına</b> öğüt vermektir.</li> <li><b>K</b> Hz. Yusuf burada başkalarını doğruya, tek Allah inancına çağırıyor → <b>hakkı tavsiye</b>.</li> <li><b>L</b> Halkı açlıktan koruyan, Allah rızasına uygun yararlı bir iş → <b>salih amel</b>.</li> <li><b>M</b> Hz. Yakup oğullarına dayanmayı ve ümidi korumayı öğütlüyor → <b>sabrı tavsiye</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>K ile L yer değiştirmiş: tevhide çağırmak bir öğüt (hakkı tavsiye), halkı korumak ise salih ameldir.</td></tr><tr class=\"ok\"><td>B</td><td>Hakkı tavsiye – Salih amel – Sabrı tavsiye → doğru.</td></tr><tr><td>C</td><td>L ile M yer değiştirmiş: «ümit kesmeyin» öğüdü sabrı tavsiyedir.</td></tr><tr><td>D</td><td>K başkasını çağırmaktır (tavsiye); L bir öğüt değil, yararlı bir iştir; M de hakkı değil sabrı tavsiyedir.</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> Asr suresindeki son iki şart «birbirine» yapılan öğüttür; olayda biri başkasına öğüt veriyorsa iman ya da salih amel değil, tavsiye ara.</div><div class=\"sv-w\"><b>Tuzak:</b> K’de konu Allah’ın birliği olduğu için «iman» seçilebilir; ama Hz. Yusuf kendi inancını değil, başkalarını doğruya çağırmasını gösteriyor.</div><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+   "r": 1
   },
   {
    "lv": "zor",
-   "q": "<p>Aşağıdakilerden hangisi din istismarına <b>örnek değildir</b>?</p>",
+   "q": "<p>Din Kültürü öğretmeni “Din ve Hayat” ünitesinin sonunda bir “Doğru (D) – Yanlış (Y)” etkinliği yapmış ve her doğru cevaba <b>25 puan</b> vermiştir. Bir öğrencinin cevapları tabloda gösterilmiştir.</p>\n<div class=\"tbl\"><table>\n<tr><th>İfade</th><th>Öğrencinin cevabı</th></tr>\n<tr><td><b>1.</b> İslam dininin korumayı amaçladığı beş temel değer; can, akıl, mal, nesil ve dindir.</td><td><b>D</b></td></tr>\n<tr><td><b>2.</b> Asr suresinde insanın ziyandan kurtulması için yalnızca iman etmesi yeterli görülmüş, salih amel şart koşulmamıştır.</td><td><b>Y</b></td></tr>\n<tr><td><b>3.</b> Hz. Yusuf (a.s.), kendisine kötülük yapan kardeşlerini eline güç geçtiğinde ağır şekilde cezalandırmıştır.</td><td><b>Y</b></td></tr>\n<tr><td><b>4.</b> Hat, tezhip, ebru ve cami mimarisi dinin kültür ve sanatımız üzerindeki etkilerine örnektir.</td><td><b>D</b></td></tr>\n</table></div>\n<p>Buna göre öğrenci bu etkinlikten toplam <b>kaç puan</b> almıştır?</p>",
    "c": [
-    "Bir imamın, cemaate abdest ve namazla ilgili bilgileri Diyanet İşleri Başkanlığının yayımladığı ilmihalden anlatması",
-    "Bir satıcının sıradan bir ürünün üzerine “okunmuş, şifalı” etiketi yapıştırıp onu üç katı fiyata satması",
-    "Bir kişinin türbe önünde “Buraya bağış yapanın dileği kabul olur.” diyerek para toplaması",
-    "Kendisine keramet atfeden birinin, ücret karşılığında insanlara “manevi koruma” vaat etmesi"
+    "25",
+    "50",
+    "75",
+    "100"
    ],
-   "a": "A",
-   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b> <ul><li>Din istismarı: dini kişisel çıkar (para, itibar) için kullanmak</li></ul><b>İstenen</b><p>Din istismarına örnek <b>olmayan</b> durum.</p></div><ol class=\"sv-s\"><li><b>Ölçüyü koy</b> İstismarda dinî bir görüntü kullanılarak <b>çıkar</b> sağlanır ve insanlar aldatılır.</li> <li><b>Şıkları tara</b> B, C ve D’de “okunmuş ürün”, “bağış yaparsan dileğin olur”, “ücretli manevi koruma” ile para kazanılıyor. A’da ise imam güvenilir kaynaktan doğru bilgi veriyor; çıkar yok.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>Güvenilir ilmihalden bilgi vermek → istismar değil.</td></tr><tr><td>B</td><td>“Okunmuş, şifalı” etiketle pahalı satış → istismar.</td></tr><tr><td>C</td><td>Bağış karşılığı dilek vaadi → istismar.</td></tr><tr><td>D</td><td>Ücretli “manevi koruma” → istismar.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>"
+   "a": "D",
+   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b> <ul><li>Her doğru cevap 25 puan</li> <li>1: D, 2: Y, 3: Y, 4: D (öğrencinin cevapları)</li></ul><b>İstenen</b><p>Öğrencinin aldığı toplam puan.</p></div><ol class=\"sv-s\"><li><b>1. ifade</b> Beş temel değer can, akıl, mal, nesil ve din → ifade <b>doğru</b>. Öğrenci D dedi ✓</li> <li><b>2. ifade</b> Asr suresi imanla birlikte salih ameli de şart koşar → ifade <b>yanlış</b>. Öğrenci Y dedi ✓</li> <li><b>3. ifade</b> Hz. Yusuf kardeşlerini cezalandırmadı, affetti → ifade <b>yanlış</b>. Öğrenci Y dedi ✓</li> <li><b>4. ifade</b> Hat, tezhip, ebru, cami mimarisi dinin sanata etkisidir → ifade <b>doğru</b>. Öğrenci D dedi ✓</li> <li><b>Puanı hesapla</b> Dört cevabın dördü de doğru. <span class=\"sv-m\">4 · 25 = 100 puan</span></li></ol><div class=\"sv-t\"><b>Püf nokta:</b> D-Y sorularında önce ifadenin gerçek değerini bul, sonra öğrencinin cevabıyla karşılaştır.</div><div class=\"sv-w\"><b>Tuzak:</b> “Y” cevabını gören öğrenci hatalı sanabilir; ifade gerçekten yanlışsa “Y” doğru cevaptır.</div><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+   "r": 1
   },
   {
    "lv": "zor",
@@ -1096,15 +1100,16 @@ LGS.add({
   },
   {
    "lv": "zor",
-   "q": "<p>Kur’an-ı Kerim’de “...İyilik ve takva üzerinde yardımlaşın, günah ve düşmanlık üzerinde yardımlaşmayın...” (Mâide, 2) buyrulmaktadır.</p><p>Aşağıdaki davranışlardan hangisi, bu ayette <b>yasaklanan</b> yardımlaşmaya örnektir?</p>",
+   "q": "<p>Kur’an-ı Kerim’de “...İyilik ve takva üzerinde yardımlaşın, <b>günah ve düşmanlık</b> üzerinde yardımlaşmayın...” (Mâide, 2) buyrulmaktadır.</p><p>Aşağıda bazı öğrencilerin arkadaşlarına yaptığı “yardımlar” verilmiştir:</p><p>I. Ödevini yapmayan arkadaşına, öğretmene kendi ödeviymiş gibi teslim etmesi için defterini vermek<br>II. Sınıfta tartıştığı bir öğrenciyi, arkadaşlarıyla birlikte hiçbir oyuna almayarak dışlamalarına katılmak<br>III. Lösemi hastası bir çocuk için başlatılan kan bağışı kampanyasının afişlerini hazırlamak<br>IV. Matematiği anlamakta zorlanan arkadaşıyla teneffüslerde birlikte soru çözmek<br>V. Okuldan kaçmak isteyen arkadaşı için öğretmene “Hastalandı, eve gitti.” diye söylemek</p><p><b>Bu davranışlardan hangileri ayette yasaklanan yardımlaşmaya örnektir?</b></p>",
    "c": [
-    "Sınavda arkadaşının kopya çekebilmesi için cevap kâğıdını ona doğru çevirmek",
-    "Konuyu anlamayan arkadaşına teneffüste dersi tekrar anlatmak",
-    "Sel bölgesindeki aileler için okulda kıyafet ve kırtasiye toplamak",
-    "Yürümekte zorlanan yaşlı komşusunun pazar alışverişini yapmak"
+    "I, II ve V",
+    "I ve V",
+    "II ve V",
+    "I, II, IV ve V"
    ],
    "a": "A",
-   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b> <ul><li>Mâide 2: «...İyilik ve takva üzerinde yardımlaşın, günah ve düşmanlık üzerinde yardımlaşmayın...»</li></ul><b>İstenen</b><p>Ayette <b>yasaklanan</b> yardımlaşmaya örnek.</p></div><ol class=\"sv-s\"><li><b>İki tür yardımlaşma</b> İyilik ve takvada yardımlaşma emredilir; günahta ve haksızlıkta yardımlaşma yasaklanır.</li> <li><b>Günahta yardımlaşmayı bul</b> Kopya çekmek hile ve haksızlıktır. Cevap kâğıdını çevirmek, arkadaşa bu günahta yardım etmektir.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>Kopyaya yardım → günahta yardımlaşma.</td></tr><tr><td>B</td><td>Ders anlatmak → iyilikte yardımlaşma.</td></tr><tr><td>C</td><td>Sel bölgesine yardım → iyilikte yardımlaşma.</td></tr><tr><td>D</td><td>Yaşlıya yardım → iyilikte yardımlaşma.</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> Her “yardım” iyilik değildir; yardımın konusu günahsa ayet onu yasaklar.</div><div class=\"sv-a\">Cevap <b>A</b></div></div>"
+   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b> <ul><li>Mâide 2: iyilik ve takvada yardımlaşın; <b>günah ve düşmanlıkta</b> yardımlaşmayın</li> <li>Beş «yardım» davranışı</li></ul><b>İstenen</b><p>Ayette <b>yasaklanan</b> yardımlaşmaya örnek olanlar.</p></div><ol class=\"sv-s\"><li><b>Ölçüt</b> Yardımın konusu günah (hile, yalan) ya da birine karşı düşmanlıksa bu yardımlaşma yasaktır; görünüşte «arkadaşa yardım» olması sonucu değiştirmez.</li> <li><b>Öncülleri ayır</b> <span class=\"sv-m\">I: başkasının ödevini kendininmiş gibi teslim etmek hiledir → günahta yardımlaşma</span> <span class=\"sv-m\">II: birini topluca dışlamak → düşmanlıkta yardımlaşma</span> <span class=\"sv-m\">V: arkadaşın okuldan kaçması için yalan söylemek → günahta yardımlaşma</span> <span class=\"sv-m\">III ve IV: iyilikte yardımlaşma → emredilen</span></li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>I (hile), II (düşmanlık), V (yalan) → yasaklanan yardımlaşma.</td></tr><tr><td>B</td><td>II eksik: topluca dışlamak, düşmanlıkta yardımlaşmadır.</td></tr><tr><td>C</td><td>I eksik: ödevi kopyalatmak hileye yardımdır.</td></tr><tr><td>D</td><td>IV birlikte ders çalışmaktır; iyilikte yardımlaşmaya örnektir.</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> Ayet iki yasak sayar: günah <b>ve</b> düşmanlık. Hile ve yalanı yakalayıp birini topluca dışlamayı atlama.</div><div class=\"sv-w\"><b>Tuzak:</b> II’de para ya da hile olmadığı için masum görünür; ama birine karşı birlik olmak, düşmanlıkta yardımlaşmadır.</div><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+   "r": 1
   },
   {
    "lv": "zor",

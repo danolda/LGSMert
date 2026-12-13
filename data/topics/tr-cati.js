@@ -1168,15 +1168,16 @@ LGS.add({
   },
   {
    "lv": "zor",
-   "q": "<p>Aşağıdaki cümlelerin hangisinde yüklemin <b>nesnesi</b> bir fiilimsi grubundan oluşmaktadır?</p>",
+   "q": "<p>Bir öğrenci, yüklemin nesnesine göre çatısını belirlemek için şu yolu izliyor: Yükleme yalnızca <b>“neyi?”</b> ve <b>“kimi?”</b> sorularını soruyor; bu soruların cevabı cümlede varsa yüklemi <b>geçişli</b>, yoksa <b>geçişsiz</b> sayıyor.</p><div class=\"box\"><p><b>I.</b> Ablam, resim yarışmasına katılmak için bütün hafta sonu odasında ara vermeden çizdi.<br><b>II.</b> Kardeşim, sokakta gördüğü yavru kediye her sabah süt verir.<br><b>III.</b> Yaşlı adam, torununun mektubunu okurken gözyaşlarını tutamadı.<br><b>IV.</b> Sabaha karşı başlayan yağmur, öğleye kadar hiç dinmedi.</p></div>\n<p><b>Bu öğrenci, numaralanmış cümlelerin hangilerinde yüklemin nesnesine göre çatısını yanlış belirler?</b></p>",
    "c": [
-    "Komşumuz, kedisinin kaybolduğunu bütün mahalleye duyurdu.",
-    "Komşumuz, kedisinin fotoğraflarını bütün mahalleye dağıttı.",
-    "Kedisini arayan komşumuz, akşama kadar sokaklarda yürüdü.",
-    "Kedinin eve döndüğünü gören komşumuz sevinçten ağladı."
+    "I ve II",
+    "I ve III",
+    "II ve IV",
+    "III ve IV"
    ],
    "a": "A",
-   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b> <ul><li>İstenen: yüklemin nesnesinin fiilimsi grubu olması</li></ul><b>İstenen</b><p>Bu özellikteki cümle.</p></div><ol class=\"sv-s\"><li><b>Kural: soruyu yükleme sor</b> «Neyi + yüklem?» cevabı fiilimsi grubuysa koşul sağlanır.</li> <li><b>A’yı incele</b> «Neyi duyurdu?» → «kedisinin kaybolduğunu» → «-duğu» ile kurulmuş fiilimsi grubu ✓.</li> <li><b>Diğerlerini denetle</b> B nesnesi isim tamlaması. C yüklem «yürüdü» geçişsiz. D’deki grup «gören»in nesnesi; «ağladı» geçişsiz.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>Nesne «kedisinin kaybolduğunu» fiilimsi grubu. Doğru.</td></tr><tr><td>B</td><td>Nesne isim tamlaması.</td></tr><tr><td>C</td><td>Yüklem geçişsiz.</td></tr><tr><td>D</td><td>Grup sıfat-fiilin nesnesi; yüklem geçişsiz.</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> A ile B aynı kalıptadır; nesne «-duğunu» ile bitiyorsa fiilimsi, «-larını» ile bitiyorsa isim tamlamasıdır.</div><div class=\"sv-w\"><b>Tuzak:</b> D’de fiilimsi grubu nesne gibi görünür ama yüklemin değildir.</div><div class=\"sv-a\">Cevap <b>A</b></div></div>"
+   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b> <ul><li>Öğrencinin yöntemi: yalnız «neyi, kimi?» sorusu; cevap yoksa → geçişsiz.</li> <li>I çizdi · II verir · III tutamadı · IV dinmedi</li></ul><b>İstenen</b><p>Bu yöntemle yüklemin çatısının yanlış belirleneceği cümleler.</p></div><ol class=\"sv-s\"><li><b>Kural: Yöntemin iki açığı</b> (1) Geçişli bir fiilin nesnesi cümlede yazılmamış olabilir; fiil yine geçişlidir. (2) Belirtisiz nesne «neyi?» sorusuna değil «ne?» sorusuna cevap verir. Bu iki durumda öğrenci geçişli yüklemi geçişsiz sayar.</li> <li><b>Cümleleri gerçek çatıyla karşılaştır</b> <span class=\"sv-m\">I: «neyi çizdi?» → cevap yok, öğrenci: geçişsiz; gerçekte «onu çizdi» ✓ → geçişli ✗</span> <span class=\"sv-m\">II: «neyi verir?» → cevap yok, öğrenci: geçişsiz; gerçekte «süt» belirtisiz nesne → geçişli ✗</span> <span class=\"sv-m\">III: «neyi tutamadı?» → gözyaşlarını; öğrenci: geçişli = gerçek ✓</span> <span class=\"sv-m\">IV: «neyi dinmedi?» → cevap yok; öğrenci: geçişsiz = gerçek ✓</span></li> <li><b>Ayrıntılara dikkat</b> II’deki «kediye» yönelme ekli bir ögedir, nesne değildir. III’teki «mektubunu» ise «okurken» zarf-fiilinin nesnesidir; yüklemin nesnesi «gözyaşlarını»dır.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>I’de nesne yazılmamış, II’de nesne belirtisiz → ikisinde de yanlış belirler. Doğru.</td></tr><tr><td>B</td><td>III’te «gözyaşlarını» bulunur, çatı doğru belirlenir.</td></tr><tr><td>C</td><td>IV’teki «dinmedi» gerçekten geçişsizdir, yöntem doğru sonuç verir.</td></tr><tr><td>D</td><td>III ve IV’te yöntem doğru sonuç verir.</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> Nesnesine göre çatıyı «onu» testiyle bul: «onu çizdi, onu verir» denebiliyorsa fiil geçişlidir; nesnenin yazılı ya da belirtili olması gerekmez.</div><div class=\"sv-w\"><b>Tuzak:</b> II’de «kediye» nesne sanılırsa yöntem doğru çalışıyor gibi görünür; III’te «mektubunu» yüklemin nesnesi sanılabilir.</div><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+   "r": 1
   },
   {
    "lv": "zor",
@@ -1204,15 +1205,16 @@ LGS.add({
   },
   {
    "lv": "zor",
-   "q": "<p>Aşağıdaki cümlelerin hangisinde altı çizili sözcükteki “l” ya da “n” sesi bir <b>edilgenlik ekidir</b>?</p>",
+   "q": "<p>Nesnesine göre çatı belirlenirken cümlede nesnenin yazılı olup olmadığına değil, fiilin <b>o anlamda</b> nesne alıp alamayacağına bakılır. Aynı fiil, cümlede kazandığı anlama göre geçişli ya da geçişsiz kullanılabilir.</p><p><b>Buna göre aşağıdaki cümle çiftlerinin hangisinde altı çizili fiil, her iki cümlede de nesnesine göre aynı çatı özelliğindedir?</b></p>",
    "c": [
-    "Çocuklar, ders zili <u>çalınca</u> sevinçle bahçeye koştu.",
-    "Yangından <u>kurtarılan</u> kedi yavrusu, hemen veteriner kliniğine götürüldü.",
-    "Kardeşim, okulda öğrendiği şiiri bize defalarca <u>dinletti</u>.",
-    "Sabah erkenden <u>uyanan</u> babam, herkes için kahvaltı hazırladı."
+    "Sabah olunca bahçedeki güller tek tek <u>açtı</u>. / Bakkal, dükkânını her sabah yedide <u>açtı</u>.",
+    "Ablam, sabaha kadar çalışma masasının başında <u>yazdı</u>. / Ablam, okulundaki yarışma için bir öykü <u>yazdı</u>.",
+    "Dağcılar, zirveye üç günde güçlükle <u>çıktı</u>. / Yaşlı adam, apartmanın merdivenlerini güçlükle <u>çıktı</u>.",
+    "Çocuk, gol sevinciyle havaya <u>atladı</u>. / Kaçan kuzu, bahçenin alçak duvarını tek hamlede <u>atladı</u>."
    ],
    "a": "B",
-   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b> <ul><li>Altı çizili: A «çalınca» · B «kurtarılan» · C «dinletti» · D «uyanan»</li></ul><b>İstenen</b><p>Altı çizili sözcükteki l/n sesinin edilgenlik eki olduğu cümle.</p></div><ol class=\"sv-s\"><li><b>Kural: sesi at, kalanı dene</b> Kalan anlamlı bir fiil kökü ve yapan belirsizse ses edilgenlik ekidir.</li> <li><b>Sözcükleri ekine ayır</b> Sonuçlar: <span class=\"sv-m\">A çal-ınca → «l» kökte, «-ınca» zarf-fiil eki</span> <span class=\"sv-m\">B kurtar-ıl-an → «-ıl» edilgenlik eki</span> <span class=\"sv-m\">C dinle-t-ti → «l» gövdede, «-t» ettirgen</span> <span class=\"sv-m\">D uyan-an → «n» kökte</span></li> <li><b>Sonuç</b> Yalnız B’de ses ektir; kurtaran belli değildir.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>«l» köke ait.</td></tr><tr class=\"ok\"><td>B</td><td>«-ıl» edilgenlik eki. Doğru.</td></tr><tr><td>C</td><td>«l» gövdeye ait.</td></tr><tr><td>D</td><td>«n» köke ait.</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> «-ınca, -an, -arak» gibi fiilimsi ekleri de «n» içerir; bunları edilgenlik ekiyle karıştırma.</div><div class=\"sv-w\"><b>Tuzak:</b> Her l/n sesini edilgen sayan öğrenci A, C ya da D’yi seçer.</div><div class=\"sv-a\">Cevap <b>B</b></div></div>"
+   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b> <ul><li>Dört çiftte aynı fiil iki farklı cümlede: aç- · yaz- · çık- · atla-</li> <li>İstenen ölçüt: iki cümlede de aynı nesne çatısı</li></ul><b>İstenen</b><p>Fiilin her iki cümlede de geçişli ya da her ikisinde de geçişsiz olduğu çift.</p></div><ol class=\"sv-s\"><li><b>Kural: Anlama göre «onu» testi</b> Fiilin cümledeki anlamıyla başına «onu» getirilebiliyorsa fiil geçişlidir; nesne yazılmamış olsa da sonuç değişmez. «-e, -de, -den» ekli ögeler nesne değildir.</li> <li><b>Çiftleri etiketle</b> <span class=\"sv-m\">A: güller açtı (*onu açtı ✗) → geçişsiz / dükkânını açtı → geçişli</span> <span class=\"sv-m\">B: masanın başında yazdı (onu yazdı ✓, nesne yazılmamış) → geçişli / bir öykü yazdı → geçişli</span> <span class=\"sv-m\">C: zirveye çıktı («zirveye» yönelme) → geçişsiz / merdivenlerini çıktı → geçişli</span> <span class=\"sv-m\">D: havaya atladı («havaya» yönelme) → geçişsiz / duvarını atladı → geçişli</span></li> <li><b>Sonuç</b> Yalnızca B’de fiil iki cümlede de geçişlidir; ilk cümlede nesnenin yazılmamış olması fiili geçişsiz yapmaz.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>«Güller açtı» geçişsiz, «dükkânını açtı» geçişli → farklı.</td></tr><tr class=\"ok\"><td>B</td><td>İki «yazdı» da geçişli; ilkinde nesne yazılmamış → aynı. Doğru.</td></tr><tr><td>C</td><td>«Zirveye çıktı» geçişsiz, «merdivenlerini çıktı» geçişli → farklı.</td></tr><tr><td>D</td><td>«Havaya atladı» geçişsiz, «duvarını atladı» geçişli → farklı.</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> Nesne cümlede yoksa fiili hemen geçişsiz sayma; «onu» getirip fiilin o anlamda nesne alıp alamadığını dene.</div><div class=\"sv-w\"><b>Tuzak:</b> B’nin ilk cümlesinde nesne bulunmadığı için fiil geçişsiz sanılır; C ve D’de ise «zirveye, havaya» gibi yönelme ekli ögeler nesne sanılarak iki cümle de geçişli kabul edilebilir.</div><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+   "r": 1
   },
   {
    "lv": "zor",
