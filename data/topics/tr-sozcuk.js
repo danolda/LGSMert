@@ -4,15 +4,16 @@ LGS.add({
  "qs": [
   {
    "lv": "kolay",
-   "q": "<p>Kırk yıl önce babasından devraldığı sahafı hâlâ açık tutan Rıza Bey’e göre ikinci el kitap satmak, <u>kuma ev kurmaya</u> benzer: Bugün özenle dizdiğin rafları yarın kira artışı, öbür gün internetteki ucuz satışlar dağıtır. Yine de dükkânın tozlu bir köşesinde yıllarca bekleyen bir kitap sonunda sahibini bulduğunda bütün o yorgunluk, Rıza Bey’in deyişiyle, <u>bir çay demi kadar kısalır</u>.</p><p><b>Bu metinde altı çizili sözlerle anlatılmak istenenler sırasıyla aşağıdakilerin hangisinde verilmiştir?</b></p>",
+   "q": "<p><b>“Kesmek” sözcüğü aşağıdakilerin hangisinde “bir şeyin akışına, sürüp gitmesine engel olmak, durdurmak” anlamında kullanılmıştır?</b></p>",
    "c": [
-    "Her an bozulabilecek, kalıcılığı olmayan bir işle uğraşmak – önemini yitirip hafiflemek",
-    "Az kazançla yetinmeyi öğrenmek – bir süreliğine unutulmak",
-    "Emeği her an boşa gidebilecek bir iş yapmak – yerini sabırlı bir beklemeye bırakmak",
-    "Geleceği belirsiz bir işe yeni başlamak – kısa sürede yeniden ortaya çıkmak"
+    "Aşçı, yemeğe koyacağı soğanları incecik <u>kesti</u>.",
+    "Kasabanın kış soğuğu, sabahları insanın iliklerine kadar <u>keserdi</u>.",
+    "Elektrik idaresi, bakım çalışması nedeniyle mahallenin elektriğini öğlene kadar <u>kesti</u>.",
+    "Annemin yıllardır kullandığı bıçak artık hiç <u>kesmiyor</u>."
    ],
-   "a": "A",
-   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b> <ul><li>Rıza Bey ikinci el kitap satmayı «kuma ev kurmaya» benzetiyor.</li> <li>Kitap sahibini bulunca yorgunluk «bir çay demi kadar kısalır».</li></ul><b>İstenen</b><p>İki altı çizili sözün metindeki anlamı, sırasıyla.</p></div><ol class=\"sv-s\"><li><b>Kural: Söz öbeğinde mecaz anlam</b> Altı çizili sözler gerçek anlamıyla değil, benzetme yoluyla kullanılmıştır. Anlamı bulmak için metindeki açıklayıcı cümleye bakılır.</li> <li><b>Birinci ipucu</b> Hemen ardından gelen açıklama: «Bugün özenle dizdiğin rafları yarın kira artışı, öbür gün internetteki ucuz satışlar dağıtır.» Kumdan ev de en küçük dalgada dağılır. Bu yüzden «kuma ev kurmak» = her an bozulabilecek, kalıcı olmayan bir işle uğraşmak.</li> <li><b>İkinci ipucu</b> «bütün o yorgunluk … bir çay demi kadar kısalır» denir. Çayın demlenmesi kısa sürer; yani yorgunluk küçülür, önemini yitirip hafifler.</li> <li><b>İki yarıyı birlikte doğrula</b> Çift altı çizili sorularda şıkkın iki yarısı da metne uymalıdır. İkisini birden karşılayan tek şık A’dır.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>«Dağıtır» → kalıcı olmayan iş; «kısalır» → yorgunluk hafifler. İki yarı da doğru.</td></tr><tr><td>B</td><td>«Az kazanç» metinde geçmez; sorun düzenin bozulmasıdır. «Unutulmak» da «kısalmak» değildir.</td></tr><tr><td>C</td><td>İlk yarı uygun; ama yorgunluk «sabırlı bir beklemeye» dönüşmez, hafifler.</td></tr><tr><td>D</td><td>«Yeni başlamak» kırk yıllık sahaf Rıza Bey’le çelişir; «yeniden ortaya çıkmak» da yanlış.</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> Altı çizili sözün anlamı çoğu zaman hemen yanındaki açıklayıcı cümlededir (iki noktadan sonrası gibi). Önce o cümleyi bul.</div><div class=\"sv-w\"><b>Tuzak:</b> C’nin ilk yarısı doğru olduğu için çekicidir; çift altı çizili sorularda «yarısı doğru şık» en sık çeldiricidir.</div><div class=\"sv-a\">Cevap <b>A</b></div></div>"
+   "a": "C",
+   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b> <ul><li>Sözcük: «kesmek»</li> <li>İstenen anlam: «bir şeyin akışına, sürüp gitmesine engel olmak, durdurmak»</li></ul><b>İstenen</b><p>Bu anlamda kullanılan cümle.</p></div><ol class=\"sv-s\"><li><b>Kural: Çok anlamlılık</b> «Kesmek» nesnesine göre anlam değiştirir; akan/süren bir şey (elektrik, su, söz) kesildiğinde «durdurmak» anlamı çıkar.</li> <li><b>Cümleleri çöz</b> Soğanı kesmek → parçalara ayırmak (gerçek). Soğuğun iliklerine kadar kesmesi → çok üşütmesi. Bıçağın kesmemesi → keskinliğini yitirmesi.</li> <li><b>İpucuyu bağla</b> C’de «mahallenin elektriğini öğlene kadar kesti» → elektriğin akışını durdurdu.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Soğanı kesmek → parçalara ayırmak; gerçek anlam.</td></tr><tr><td>B</td><td>Soğuğun kesmesi → çok üşütmek.</td></tr><tr class=\"ok\"><td>C</td><td>Elektriği kesmek → akışını durdurmak. Doğru.</td></tr><tr><td>D</td><td>Bıçağın kesmemesi → keskinliğini yitirmek.</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> Elektrik, su, yol, söz, ilişki gibi süren şeylerle kullanılan «kesmek» = durdurmak, sona erdirmek.</div><div class=\"sv-w\"><b>Tuzak:</b> B de mecazdır ve çekicidir; ama bir akış durdurulmuyor, soğuk insanı etkiliyor.</div><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+   "r": 1
   },
   {
    "lv": "kolay",
@@ -124,15 +125,16 @@ LGS.add({
   },
   {
    "lv": "kolay",
-   "q": "<p><b>Aşağıdaki metinlerin hangisinde, yay ayraç içinde verilen deyimle ilişkilendirilebilir bir durum vardır?</b></p>",
+   "q": "<p><b>“Her yönüyle, ayrıntılı olarak” anlamı aşağıdakilerin hangisinde altı çizili ikilemeyle karşılanmıştır?</b></p>",
    "c": [
-    "Kardeşim yeni bisikletini alalı bir hafta oldu. Her sabah kalkar kalkmaz onu bezle siler, sonra mahallede bir tur atar. Akşam yine siler, kapının önüne özenle bırakır. (gözü arkada kalmak)",
-    "Ahmet, maçın son dakikasında kaçırdığı penaltıyı unutamadı. Takım arkadaşları onu teselli etmeye çalışsa da o, soyunma odasında başını önüne eğip sessizce oturdu. (burnundan solumak)",
-    "Ninem köyden şehre taşınalı beş yıl oldu. Balkonuna saksılar dizdi, çiçekler yetiştirdi; apartmandaki komşularıyla da kısa sürede kaynaştı. (burnunda tütmek)",
-    "Yurt dışında okuyan ablamın tatile geleceği gün yaklaştıkça evdeki heyecan arttı. Annem takvimdeki günlerin üzerini tek tek çizdi; babam her akşam “Kaç gün kaldı?” diye sordu. (dört gözle beklemek)"
+    "Toplantıya <u>aşağı yukarı</u> elli kişi katıldı.",
+    "Kurul, yeni projenin maliyetini ve yararlarını <u>enine boyuna</u> tartıştı.",
+    "Bu kadar düzenli çalışırsa <u>eninde sonunda</u> başaracak.",
+    "Durağa geç kaldığımız için son otobüsü <u>ucu ucuna</u> yakalayabildik."
    ],
-   "a": "D",
-   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b> <ul><li>Dört kısa metin; her birinin yanında ayraç içinde bir deyim.</li></ul><b>İstenen</b><p>Ayraçtaki deyimle gerçekten ilişkili durumun anlatıldığı metin.</p></div><ol class=\"sv-s\"><li><b>Kural: Deyim–durum eşleştirmesi</b> Önce deyimin anlamını yaz, sonra metinde o anlamı karşılayan bir davranış ara. Konu benzerliği yetmez; durum aynı olmalı.</li> <li><b>Deyimleri çöz</b> gözü arkada kalmak = ayrıldığı yeri düşünüp kaygılanmak; burnundan solumak = çok öfkeli olmak; burnunda tütmek = bir yeri çok özlemek; dört gözle beklemek = sabırsızlıkla, büyük istekle beklemek.</li> <li><b>İpucuyu bağla</b> D’de «Annem takvimdeki günlerin üzerini tek tek çizdi; babam her akşam “Kaç gün kaldı?” diye sordu.» Bu, gelişi sabırsızlıkla beklemektir.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Ayrılık yok; yalnızca bisiklete özen anlatılıyor.</td></tr><tr><td>B</td><td>Ahmet «başını önüne eğip sessizce oturdu» → üzüntü, öfke değil.</td></tr><tr><td>C</td><td>Nine şehre uyum sağlamış, «kaynaştı»; özlemden söz yok.</td></tr><tr class=\"ok\"><td>D</td><td>Günleri saymak, «Kaç gün kaldı?» → dört gözle beklemek. Doğru.</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> Metinde deyimin anlamını gösteren somut bir davranış (gün saymak, ağlamak, bağırmak) ara; yoksa eşleşme yoktur.</div><div class=\"sv-w\"><b>Tuzak:</b> C’de taşınma konusu «burnunda tütmek»i çağrıştırır; ama metin tam tersini (uyum) anlatır.</div><div class=\"sv-a\">Cevap <b>D</b></div></div>"
+   "a": "B",
+   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b> <ul><li>İstenen anlam: «her yönüyle, ayrıntılı olarak»</li></ul><b>İstenen</b><p>Bu anlamı karşılayan ikileme.</p></div><ol class=\"sv-s\"><li><b>Kural: İkilemenin anlamı</b> İkilemeler sayı, zaman, ölçü ya da kapsam bildirebilir; aynı kökten ikilemeler bile farklı anlam taşır.</li> <li><b>Ayır</b> «aşağı yukarı» → yaklaşık (sayı). «eninde sonunda» → er geç (zaman). «ucu ucuna» → son anda, ancak yetecek kadar.</li> <li><b>İpucuyu bağla</b> B’de kurul «maliyetini ve yararlarını enine boyuna tartıştı» → konuyu her yönüyle, ayrıntılı ele aldı.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Aşağı yukarı → yaklaşık; sayıyla ilgili.</td></tr><tr class=\"ok\"><td>B</td><td>Enine boyuna → her yönüyle, ayrıntılı. Doğru.</td></tr><tr><td>C</td><td>Eninde sonunda → er geç; zaman bildirir.</td></tr><tr><td>D</td><td>Ucu ucuna → son anda, kıl payı.</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> «Enine boyuna tartışmak/düşünmek» kalıbı hep «etraflıca» anlamındadır.</div><div class=\"sv-w\"><b>Tuzak:</b> C, B ile aynı kökü («en») taşıdığı için çekicidir; ama zaman bildirir.</div><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+   "r": 1
   },
   {
    "lv": "kolay",
@@ -892,15 +894,16 @@ LGS.add({
   },
   {
    "lv": "zor",
-   "q": "<p><b>“Kesmek” sözcüğü aşağıdakilerin hangisinde “bir şeyin akışına, sürüp gitmesine engel olmak, durdurmak” anlamında kullanılmıştır?</b></p>",
+   "q": "<p>Kırk yıl önce babasından devraldığı sahafı hâlâ açık tutan Rıza Bey’e göre ikinci el kitap satmak, <u>kuma ev kurmaya</u> benzer: Bugün özenle dizdiğin rafları yarın kira artışı, öbür gün internetteki ucuz satışlar dağıtır. Yine de dükkânın tozlu bir köşesinde yıllarca bekleyen bir kitap sonunda sahibini bulduğunda bütün o yorgunluk, Rıza Bey’in deyişiyle, <u>bir çay demi kadar kısalır</u>.</p><p><b>Bu metinde altı çizili sözlerle anlatılmak istenenler sırasıyla aşağıdakilerin hangisinde verilmiştir?</b></p>",
    "c": [
-    "Aşçı, yemeğe koyacağı soğanları incecik <u>kesti</u>.",
-    "Kasabanın kış soğuğu, sabahları insanın iliklerine kadar <u>keserdi</u>.",
-    "Elektrik idaresi, bakım çalışması nedeniyle mahallenin elektriğini öğlene kadar <u>kesti</u>.",
-    "Annemin yıllardır kullandığı bıçak artık hiç <u>kesmiyor</u>."
+    "Her an bozulabilecek, kalıcılığı olmayan bir işle uğraşmak – önemini yitirip hafiflemek",
+    "Az kazançla yetinmeyi öğrenmek – bir süreliğine unutulmak",
+    "Emeği her an boşa gidebilecek bir iş yapmak – yerini sabırlı bir beklemeye bırakmak",
+    "Geleceği belirsiz bir işe yeni başlamak – kısa sürede yeniden ortaya çıkmak"
    ],
-   "a": "C",
-   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b> <ul><li>Sözcük: «kesmek»</li> <li>İstenen anlam: «bir şeyin akışına, sürüp gitmesine engel olmak, durdurmak»</li></ul><b>İstenen</b><p>Bu anlamda kullanılan cümle.</p></div><ol class=\"sv-s\"><li><b>Kural: Çok anlamlılık</b> «Kesmek» nesnesine göre anlam değiştirir; akan/süren bir şey (elektrik, su, söz) kesildiğinde «durdurmak» anlamı çıkar.</li> <li><b>Cümleleri çöz</b> Soğanı kesmek → parçalara ayırmak (gerçek). Soğuğun iliklerine kadar kesmesi → çok üşütmesi. Bıçağın kesmemesi → keskinliğini yitirmesi.</li> <li><b>İpucuyu bağla</b> C’de «mahallenin elektriğini öğlene kadar kesti» → elektriğin akışını durdurdu.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Soğanı kesmek → parçalara ayırmak; gerçek anlam.</td></tr><tr><td>B</td><td>Soğuğun kesmesi → çok üşütmek.</td></tr><tr class=\"ok\"><td>C</td><td>Elektriği kesmek → akışını durdurmak. Doğru.</td></tr><tr><td>D</td><td>Bıçağın kesmemesi → keskinliğini yitirmek.</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> Elektrik, su, yol, söz, ilişki gibi süren şeylerle kullanılan «kesmek» = durdurmak, sona erdirmek.</div><div class=\"sv-w\"><b>Tuzak:</b> B de mecazdır ve çekicidir; ama bir akış durdurulmuyor, soğuk insanı etkiliyor.</div><div class=\"sv-a\">Cevap <b>C</b></div></div>"
+   "a": "A",
+   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b> <ul><li>Rıza Bey ikinci el kitap satmayı «kuma ev kurmaya» benzetiyor.</li> <li>Kitap sahibini bulunca yorgunluk «bir çay demi kadar kısalır».</li></ul><b>İstenen</b><p>İki altı çizili sözün metindeki anlamı, sırasıyla.</p></div><ol class=\"sv-s\"><li><b>Kural: Söz öbeğinde mecaz anlam</b> Altı çizili sözler gerçek anlamıyla değil, benzetme yoluyla kullanılmıştır. Anlamı bulmak için metindeki açıklayıcı cümleye bakılır.</li> <li><b>Birinci ipucu</b> Hemen ardından gelen açıklama: «Bugün özenle dizdiğin rafları yarın kira artışı, öbür gün internetteki ucuz satışlar dağıtır.» Kumdan ev de en küçük dalgada dağılır. Bu yüzden «kuma ev kurmak» = her an bozulabilecek, kalıcı olmayan bir işle uğraşmak.</li> <li><b>İkinci ipucu</b> «bütün o yorgunluk … bir çay demi kadar kısalır» denir. Çayın demlenmesi kısa sürer; yani yorgunluk küçülür, önemini yitirip hafifler.</li> <li><b>İki yarıyı birlikte doğrula</b> Çift altı çizili sorularda şıkkın iki yarısı da metne uymalıdır. İkisini birden karşılayan tek şık A’dır.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>«Dağıtır» → kalıcı olmayan iş; «kısalır» → yorgunluk hafifler. İki yarı da doğru.</td></tr><tr><td>B</td><td>«Az kazanç» metinde geçmez; sorun düzenin bozulmasıdır. «Unutulmak» da «kısalmak» değildir.</td></tr><tr><td>C</td><td>İlk yarı uygun; ama yorgunluk «sabırlı bir beklemeye» dönüşmez, hafifler.</td></tr><tr><td>D</td><td>«Yeni başlamak» kırk yıllık sahaf Rıza Bey’le çelişir; «yeniden ortaya çıkmak» da yanlış.</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> Altı çizili sözün anlamı çoğu zaman hemen yanındaki açıklayıcı cümlededir (iki noktadan sonrası gibi). Önce o cümleyi bul.</div><div class=\"sv-w\"><b>Tuzak:</b> C’nin ilk yarısı doğru olduğu için çekicidir; çift altı çizili sorularda «yarısı doğru şık» en sık çeldiricidir.</div><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+   "r": 1
   },
   {
    "lv": "zor",
@@ -988,15 +991,16 @@ LGS.add({
   },
   {
    "lv": "zor",
-   "q": "<p>I. Sahneye çıkıp kalabalığı görünce <u>eli ayağına dolaştı</u>, ilk sözlerini unuttu.<br>II. Hastanenin koridorunda saatlerce sıra beklemekten <u>ayaklarına kara sular indi</u>.<br>III. Ödül töreninde adının okunduğunu duyunca <u>dili tutuldu</u>, teşekkür bile edemedi.<br>IV. Taşınma günü kolileri beşinci kata taşımaktan hepimizin <u>pestili çıktı</u>.</p><p><b>Numaralanmış cümlelerdeki deyimlerin hangilerinde “çok yorulmak, bitkin düşmek” anlamı vardır?</b></p>",
+   "q": "<div class=\"box\"><p>Bir öğrenci, aşağıdaki cümlelerde altı çizili sözcükler arasındaki anlam ilişkisini yay ayraç içinde belirtmiştir:</p><p>I. Kışın <u>soğuk</u> geçen kasabada yazlar <u>sıcak</u> ve nemli olur. (zıt anlam)<br>II. Dedem, köy kahvesinde kendisi gibi <u>yaşlı</u> komşularıyla o <u>ihtiyar</u> çınarın gölgesinde sohbet ederdi. (eş anlam)<br>III. Kahvaltıda <u>ılık</u> sütünü bitiren kardeşim, ardından <u>soğuk</u> bir bardak su istedi. (zıt anlam)<br>IV. Mutfaktaki <u>yüz</u> yıllık masayı annem, her sabah <u>yüz</u>ünü yıkadıktan sonra silerdi. (eş seslilik)</p></div><p><b>Buna göre öğrencinin yaptığı belirlemelerden hangileri doğrudur?</b></p>",
    "c": [
-    "II ve IV",
+    "I, II ve IV",
     "I ve III",
-    "I ve II",
-    "III ve IV"
+    "II, III ve IV",
+    "I, II, III ve IV"
    ],
    "a": "A",
-   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b> <ul><li>I. eli ayağına dolaştı · II. ayaklarına kara sular indi · III. dili tutuldu · IV. pestili çıktı</li></ul><b>İstenen</b><p>«Çok yorulmak, bitkin düşmek» anlamı taşıyan deyimler.</p></div><ol class=\"sv-s\"><li><b>Kural: Deyimin anlamı</b> Organ adı içeren deyimler bedensel görünse de farklı duygular bildirebilir; her birinin anlamını yaz.</li> <li><b>Deyimleri çöz</b> I. eli ayağına dolaşmak = heyecandan ne yapacağını şaşırmak. II. ayaklarına kara sular inmek = çok yürümekten/beklemekten çok yorulmak ✓. III. dili tutulmak = heyecandan konuşamamak. IV. pestili çıkmak = çok yorulmak, bitkin düşmek ✓.</li> <li><b>Bağlamla doğrula</b> II’de «saatlerce sıra beklemekten», IV’te «kolileri beşinci kata taşımaktan» → yorgunluk nedenleri. Cevap II ve IV.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>II ve IV: ikisi de yorgunluk. Doğru.</td></tr><tr><td>B</td><td>I ve III heyecan/şaşkınlık bildirir.</td></tr><tr><td>C</td><td>I heyecan bildirir.</td></tr><tr><td>D</td><td>III heyecan bildirir.</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> Deyimden önceki «-mekten» ile verilen neden (beklemekten, taşımaktan) yorgunluğu doğrudan ele verir.</div><div class=\"sv-w\"><b>Tuzak:</b> I ve III de el, ayak, dil gibi organ adlarıyla kurulduğu için bedensel yorgunluk sanılabilir.</div><div class=\"sv-a\">Cevap <b>A</b></div></div>"
+   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b> <ul><li>I. soğuk – sıcak (zıt anlam)</li><li>II. yaşlı – ihtiyar (eş anlam)</li><li>III. ılık – soğuk (zıt anlam)</li><li>IV. yüz (sayı) – yüz (surat) (eş seslilik)</li></ul><b>İstenen</b><p>Öğrencinin <b>doğru</b> yaptığı belirlemeler.</p></div><ol class=\"sv-s\"><li><b>Kural: Anlam ilişkileri</b> Zıt anlamlı sözcükler aynı ölçünün iki ucunu gösterir (soğuk ↔ sıcak). Eş anlamlılar aynı anlamı taşır (yaşlı = ihtiyar). Eş sesliler yazılışı ve okunuşu aynı, anlamı ilgisiz sözcüklerdir.</li> <li><b>Belirlemeleri tek tek sına</b> <span class=\"sv-m\">I: soğuk ↔ sıcak → zıt anlam ✓</span> <span class=\"sv-m\">II: yaşlı = ihtiyar → eş anlam ✓</span> <span class=\"sv-m\">III: «ılık», soğuğun karşıtı değil; soğukla sıcak arasında bir derecedir → zıt anlam değil ✗</span> <span class=\"sv-m\">IV: «yüz yıllık» (sayı) – «yüzünü yıkamak» (surat) → eş seslilik ✓</span></li> <li><b>Sonuca bağla</b> Doğru belirlemeler I, II ve IV’tür.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>I, II ve IV doğru; III’te ılık–soğuk zıt anlamlı değil. Doğru.</td></tr><tr><td>B</td><td>III yanlış belirlemedir; II ve IV de dışarıda bırakılmış.</td></tr><tr><td>C</td><td>III yanlış belirlemedir; doğru olan I dışarıda bırakılmış.</td></tr><tr><td>D</td><td>III’ü de doğru sayıyor; ılık–soğuk zıt anlamlı değildir.</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> Zıt anlamı sınamak için iki sözcüğün aynı ölçünün iki ucu olup olmadığına bak: soğuğun karşıtı sıcaktır; ılık ise ara derecedir.</div><div class=\"sv-w\"><b>Tuzak:</b> «ılık» ile «soğuk» farklı sıcaklıkları gösterdiği için zıt sanılabilir; ama karşıtlık değil, derece farkı vardır. Bu yüzden D çekicidir.</div><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+   "r": 1
   },
   {
    "lv": "zor",
@@ -1096,15 +1100,16 @@ LGS.add({
   },
   {
    "lv": "zor",
-   "q": "<p><b>“Her yönüyle, ayrıntılı olarak” anlamı aşağıdakilerin hangisinde altı çizili ikilemeyle karşılanmıştır?</b></p>",
+   "q": "<p><b>Aşağıdaki metinlerin hangisinde, yay ayraç içinde verilen deyimle ilişkilendirilebilir bir durum vardır?</b></p>",
    "c": [
-    "Toplantıya <u>aşağı yukarı</u> elli kişi katıldı.",
-    "Kurul, yeni projenin maliyetini ve yararlarını <u>enine boyuna</u> tartıştı.",
-    "Bu kadar düzenli çalışırsa <u>eninde sonunda</u> başaracak.",
-    "Durağa geç kaldığımız için son otobüsü <u>ucu ucuna</u> yakalayabildik."
+    "Kardeşim yeni bisikletini alalı bir hafta oldu. Her sabah kalkar kalkmaz onu bezle siler, sonra mahallede bir tur atar. Akşam yine siler, kapının önüne özenle bırakır. (gözü arkada kalmak)",
+    "Ahmet, maçın son dakikasında kaçırdığı penaltıyı unutamadı. Takım arkadaşları onu teselli etmeye çalışsa da o, soyunma odasında başını önüne eğip sessizce oturdu. (burnundan solumak)",
+    "Ninem köyden şehre taşınalı beş yıl oldu. Balkonuna saksılar dizdi, çiçekler yetiştirdi; apartmandaki komşularıyla da kısa sürede kaynaştı. (burnunda tütmek)",
+    "Yurt dışında okuyan ablamın tatile geleceği gün yaklaştıkça evdeki heyecan arttı. Annem takvimdeki günlerin üzerini tek tek çizdi; babam her akşam “Kaç gün kaldı?” diye sordu. (dört gözle beklemek)"
    ],
-   "a": "B",
-   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b> <ul><li>İstenen anlam: «her yönüyle, ayrıntılı olarak»</li></ul><b>İstenen</b><p>Bu anlamı karşılayan ikileme.</p></div><ol class=\"sv-s\"><li><b>Kural: İkilemenin anlamı</b> İkilemeler sayı, zaman, ölçü ya da kapsam bildirebilir; aynı kökten ikilemeler bile farklı anlam taşır.</li> <li><b>Ayır</b> «aşağı yukarı» → yaklaşık (sayı). «eninde sonunda» → er geç (zaman). «ucu ucuna» → son anda, ancak yetecek kadar.</li> <li><b>İpucuyu bağla</b> B’de kurul «maliyetini ve yararlarını enine boyuna tartıştı» → konuyu her yönüyle, ayrıntılı ele aldı.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Aşağı yukarı → yaklaşık; sayıyla ilgili.</td></tr><tr class=\"ok\"><td>B</td><td>Enine boyuna → her yönüyle, ayrıntılı. Doğru.</td></tr><tr><td>C</td><td>Eninde sonunda → er geç; zaman bildirir.</td></tr><tr><td>D</td><td>Ucu ucuna → son anda, kıl payı.</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> «Enine boyuna tartışmak/düşünmek» kalıbı hep «etraflıca» anlamındadır.</div><div class=\"sv-w\"><b>Tuzak:</b> C, B ile aynı kökü («en») taşıdığı için çekicidir; ama zaman bildirir.</div><div class=\"sv-a\">Cevap <b>B</b></div></div>"
+   "a": "D",
+   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b> <ul><li>Dört kısa metin; her birinin yanında ayraç içinde bir deyim.</li></ul><b>İstenen</b><p>Ayraçtaki deyimle gerçekten ilişkili durumun anlatıldığı metin.</p></div><ol class=\"sv-s\"><li><b>Kural: Deyim–durum eşleştirmesi</b> Önce deyimin anlamını yaz, sonra metinde o anlamı karşılayan bir davranış ara. Konu benzerliği yetmez; durum aynı olmalı.</li> <li><b>Deyimleri çöz</b> gözü arkada kalmak = ayrıldığı yeri düşünüp kaygılanmak; burnundan solumak = çok öfkeli olmak; burnunda tütmek = bir yeri çok özlemek; dört gözle beklemek = sabırsızlıkla, büyük istekle beklemek.</li> <li><b>İpucuyu bağla</b> D’de «Annem takvimdeki günlerin üzerini tek tek çizdi; babam her akşam “Kaç gün kaldı?” diye sordu.» Bu, gelişi sabırsızlıkla beklemektir.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Ayrılık yok; yalnızca bisiklete özen anlatılıyor.</td></tr><tr><td>B</td><td>Ahmet «başını önüne eğip sessizce oturdu» → üzüntü, öfke değil.</td></tr><tr><td>C</td><td>Nine şehre uyum sağlamış, «kaynaştı»; özlemden söz yok.</td></tr><tr class=\"ok\"><td>D</td><td>Günleri saymak, «Kaç gün kaldı?» → dört gözle beklemek. Doğru.</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> Metinde deyimin anlamını gösteren somut bir davranış (gün saymak, ağlamak, bağırmak) ara; yoksa eşleşme yoktur.</div><div class=\"sv-w\"><b>Tuzak:</b> C’de taşınma konusu «burnunda tütmek»i çağrıştırır; ama metin tam tersini (uyum) anlatır.</div><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+   "r": 1
   },
   {
    "lv": "zor",

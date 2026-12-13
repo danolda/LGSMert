@@ -8,8 +8,10 @@
     'İsim-fiil: -ma/-me, -ış/-iş, -mak/-mek. Kalıcı isimler (dolma, dondurma, çakmak, giriş) fiilimsi değildir.',
     'Sıfat-fiil: -an, -ası, -mez, -ar, -dik, -ecek, -miş. İsmi niteler; ismi düşerse adlaşmış sıfat-fiil olur ve yine fiilimsidir.',
     'Cümle sonunda kip-kişi bildiren -acak, -mış, -ar, -maz çekimli fiildir, sıfat-fiil değildir.',
+    'İsimden türeyen sıfatlar (meyvesiz, boyalı) ismi nitelese de sıfat-fiil değildir: önce köke bak.',
     'Zarf-fiil: -ıp, -arak, -madan, -maksızın, -ınca, -ken, -dıkça, -alı, -a…-a, -r…-maz, -casına, -dığında, -esiye. Fiilin nasıl ya da ne zaman yapıldığını söyler.',
     '-ken ve -casına isme gelirse fiilimsi olmaz: çocukken, evdeyken, delicesine.',
+    '“-mek için” kalıbındaki fiilimsi isim-fiildir; “için” onu zarf-fiil yapmaz. Fiilimsi, çevresiyle bir yan cümlecik kurar.',
     '-ma olumsuzluk ekinden sonra kip-kişi eki gelir (gelmedin); isim-fiil ekinden sonra isim çekim ekleri gelir (gelmene).'
   ],
   scenes: [
@@ -29,7 +31,8 @@
         { s: '“okumak” isim gibi kullanılır: <b>isim-fiil</b>.', v: 'Okumak, isim gibi kullanılır: isim fiil.', on: '.f3' },
         { s: '“okuyan” bir ismi niteler: <b>sıfat-fiil</b>.', v: 'Okuyan, bir ismi niteler: sıfat fiil.', on: '.f4' },
         { s: '“okuyunca” fiilin zamanını ya da durumunu bildirir: <b>zarf-fiil</b>.', v: 'Okuyunca, fiilin zamanını ya da durumunu bildirir: zarf fiil.', on: '.f5' },
-        { s: 'Fiilimsiye <b>eylemsi</b> de denir.', v: 'Fiilimsiye eylemsi de denir.' }
+        { s: 'Fiilimsiye <b>eylemsi</b> de denir.', v: 'Fiilimsiye eylemsi de denir.',
+          h: '<div class="an-tip"><b>fiilimsi = eylemsi</b> · fiil anlamı sürer, görevi değişir: isim, sıfat ya da zarf</div>' }
       ] },
 
     { t: 'Fiilimsiyi tanımanın 4 testi',
@@ -67,7 +70,8 @@
       steps: [
         { s: 'Bazı sözcükler isim-fiil eki taşır ama zamanla bir nesnenin adı olmuştur. Bunlara <b>kalıcı isim</b> denir.',
           h: '<div class="an-trap"><b>Kalıcı isim (fiilimsi değil):</b> dolma, sarma, dondurma, kıyma, çakmak, uçurtma, kazma, giriş, çıkış, yemek, ekmek</div>' },
-        { s: 'Test: olumsuzunu yapmayı dene. “Dondurmama” diye bir yiyecek yoktur; demek ki kalıcı isim.', v: 'Test: olumsuzunu yapmayı dene. Dondurmama diye bir yiyecek yoktur; demek ki kalıcı isim.' },
+        { s: 'Test: olumsuzunu yapmayı dene. “Dondurmama” diye bir yiyecek yoktur; demek ki kalıcı isim.', v: 'Test: olumsuzunu yapmayı dene. Dondurmama diye bir yiyecek yoktur; demek ki kalıcı isim.',
+          h: '<div class="an-ex"><span class="an-l">dondurma → <span class="an-bad-t">dondurmama</span> (böyle yiyecek yok) → <b>kalıcı isim</b></span><span class="an-l">koşmak → koş<span class="an-ek">ma</span>mak ✓ → <b>isim-fiil</b></span></div>' },
         { s: 'Aynı sözcük üç farklı kılıkta gelebilir. “dolma” üzerinden görelim:', v: 'Aynı sözcük üç farklı kılıkta gelebilir. Dolma sözcüğü üzerinden görelim.',
           h: '<table class="an-tbl"><tr class="rv d1"><td>Annem <span class="an-w">dolma</span> pişirdi.</td><td><b>kalıcı isim</b> ✗</td></tr>' +
              '<tr class="rv d2"><td>Kavanozun <span class="an-w">dolmasını</span> bekledik.</td><td><b>isim-fiil</b> ✓</td></tr>' +
@@ -100,6 +104,26 @@
         { s: 've -dik, -ecek, -miş.', v: 've dik, ecek, miş.', on: '.s2' },
         { s: 'Nasıl bulunur? Sözcükten sonra gelen isme “nasıl, hangi” diye sor.',
           h: '<div class="an-ex"><span class="an-l"><span class="an-w">Koşan</span> atlar tozu dumana kattı. <small>(hangi atlar?)</small></span><span class="an-l"><span class="an-w">Okunacak</span> kitapları masaya dizdi.</span><span class="an-l"><span class="an-w">Pişmiş</span> aş, <span class="an-w">akar</span> su, <span class="an-w">bitmez</span> tükenmez yol</span></div>' }
+      ] },
+
+    { t: 'Sıfat mı, sıfat-fiil mi? Köke bak',
+      base: '<svg class="an-svg" viewBox="0 0 340 138" role="img" aria-label="meyvesiz isim kökünden sıfat, küçülmeyen fiil kökünden sıfat-fiil">' +
+        '<g class="rv q1"><rect x="6" y="8" width="72" height="36" rx="8" class="box"/><text x="42" y="32" font-size="15" text-anchor="middle" font-weight="700">meyve</text>' +
+        '<rect x="82" y="8" width="48" height="36" rx="8" class="box"/><text x="106" y="32" font-size="15" text-anchor="middle" font-weight="700" class="acc">siz</text>' +
+        '<text x="140" y="24" font-size="13" font-weight="700">meyvesiz ağaç</text></g>' +
+        '<text x="140" y="40" font-size="11" class="mut rv q2">isim kökü: fiilimsi değil ✗</text>' +
+        '<g class="rv q3"><rect x="6" y="58" width="64" height="36" rx="8" class="boxa"/><text x="38" y="82" font-size="15" text-anchor="middle" font-weight="700">küçül</text>' +
+        '<rect x="74" y="58" width="40" height="36" rx="8" class="box"/><text x="94" y="82" font-size="15" text-anchor="middle" font-weight="700">me</text>' +
+        '<rect x="118" y="58" width="46" height="36" rx="8" class="box"/><text x="141" y="82" font-size="15" text-anchor="middle" font-weight="700" class="acc">yen</text>' +
+        '<text x="172" y="74" font-size="13" font-weight="700">küçülmeyen insan</text></g>' +
+        '<text x="172" y="90" font-size="11" class="mut rv q4">kök fiil → sıfat-fiil ✓</text>' +
+        '<text x="170" y="126" font-size="13" text-anchor="middle" font-weight="700" class="acc rv q5">Kök isimse fiilimsi olamaz!</text></svg>',
+      steps: [
+        { s: 'LGS bir yıl şu tuzağı kurdu: “Meyvesiz ağaç” sözünde “meyvesiz” de ağacı niteliyor. Peki sıfat-fiil mi?', v: 'LGS bir yıl şu tuzağı kurdu: Meyvesiz ağaç sözünde, meyvesiz de ağacı niteliyor. Peki sıfat fiil mi?', on: '.q1' },
+        { s: 'Köke in: “meyve” bir isim, “-siz” isimden sıfat yapan bir ek. Kök fiil olmadığı için bu düz bir sıfattır, fiilimsi değil.', v: 'Köke in: meyve bir isim, siz ise isimden sıfat yapan bir ek. Kök fiil olmadığı için bu düz bir sıfattır, fiilimsi değil.', on: '.q2' },
+        { s: '“Küçülmeyen” ise “küçül-” fiilinden geliyor. Olumsuzluk ekini ve sıfat-fiil ekini almış, insanı niteliyor: sıfat-fiil.', v: 'Küçülmeyen ise küçül fiilinden geliyor. Olumsuzluk ekini ve sıfat fiil ekini almış, insanı niteliyor: sıfat fiil.', on: '.q3,.q4', w: 400 },
+        { s: 'Kısacası önce köke bak. Kök isimse, sözcük bir ismi nitelese de fiilimsi olamaz.', on: '.q5',
+          h: '<div class="an-trap">Çeldirici kalıbı: <b>meyvesiz, boyalı, akıllı, taşlı</b> → isimden türemiş sıfat, sıfat-fiil <b>değil</b>.</div>' }
       ] },
 
     { t: 'Sıfat-fiil mi, çekimli fiil mi?',
@@ -165,7 +189,8 @@
           h: '<div class="an-ex"><span class="an-l">Çocuklar <span class="an-w">gülerek</span> bahçeye çıktı. <small>(Nasıl?)</small></span><span class="an-l">Hiç <span class="an-w">dinlenmeden</span> yürüdük.</span><span class="an-l"><span class="an-w">Ağlaya ağlaya</span> derdini anlattı.</span></div>' },
         { s: 'Zaman bildirenler “ne zaman?” sorusuna cevap verir.', v: 'Zaman bildirenler ne zaman sorusuna cevap verir.', on: '.z2',
           h: '<div class="an-ex"><span class="an-l">Güneş <span class="an-w">batınca</span> hava serinledi. <small>(Ne zaman?)</small></span><span class="an-l">Ders <span class="an-w">çalışırken</span> müzik dinlemem.</span><span class="an-l">Eve <span class="an-w">gelir gelmez</span> ellerini yıkadı.</span></div>' },
-        { s: '“-dıkça” zaman ve süreklilik yanında ölçü-koşul anlamı da katabilir: Okudukça öğrenirsin.', v: 'dıkça eki, zaman ve süreklilik yanında ölçü ve koşul anlamı da katabilir: Okudukça öğrenirsin.' },
+        { s: '“-dıkça” zaman ve süreklilik yanında ölçü-koşul anlamı da katabilir: Okudukça öğrenirsin.', v: 'dıkça eki, zaman ve süreklilik yanında ölçü ve koşul anlamı da katabilir: Okudukça öğrenirsin.',
+          h: '<div class="an-ex"><span class="an-l"><span class="an-w">Okudukça</span> öğrenirsin. → okuduğun ölçüde, okursan</span></div>' },
         { s: 'Gözden kaçanlar: saatteki “kala, geçe” (kal-a, geç-e) ve “-esiye”: Ölesiye çalıştı.', v: 'Gözden kaçanlar: saat söylerken kullanılan kala ve geçe, yani kal a ve geç e; bir de esiye eki: Ölesiye çalıştı.',
           h: '<div class="an-tip">Ona beş <span class="an-w">kala</span> geldi. · Sekizi çeyrek <span class="an-w">geçe</span> çıktık. · <span class="an-w">Ölesiye</span> çalıştı.</div>' }
       ] },
@@ -189,6 +214,22 @@
         { s: 'Nasıl çıktı? Konuşmadan: zarf-fiil.', v: 'Nasıl çıktı? Konuşmadan. Bu zarf fiildir.', on: '.m2' }
       ] },
 
+    { t: 'Tuzak: “-mek için” zarf-fiil değil',
+      base: '<div class="an-big rv e0" style="font-size:18px">Yeni yerler <span class="an-w">keşfetmek için</span> yola çıktılar.</div>' +
+        '<svg class="an-svg" viewBox="0 0 340 128" role="img" aria-label="keşfetmek için: keşfet fiil kökü, mek isim-fiil eki, için edat">' +
+        '<rect x="20" y="8" width="96" height="40" rx="9" class="box rv e2"/><text x="68" y="34" font-size="16" text-anchor="middle" font-weight="700" class="rv e2">keşfet</text>' +
+        '<rect x="122" y="8" width="70" height="40" rx="9" class="boxa rv e2"/><text x="157" y="34" font-size="16" text-anchor="middle" font-weight="700" class="acc rv e2">mek</text>' +
+        '<rect x="216" y="8" width="96" height="40" rx="9" class="box rv e2"/><text x="264" y="34" font-size="16" text-anchor="middle" font-weight="700" class="rv e2">için</text>' +
+        '<text x="68" y="68" font-size="11" text-anchor="middle" class="mut rv e2">fiil kökü</text><text x="157" y="68" font-size="11" text-anchor="middle" class="mut rv e2">isim-fiil eki</text><text x="264" y="68" font-size="11" text-anchor="middle" class="mut rv e2">edat (ayrı sözcük)</text>' +
+        '<path class="st dr e3" d="M157 76 V92"/><rect x="62" y="94" width="190" height="30" rx="9" class="boxa rv e3"/><text x="157" y="114" font-size="13" text-anchor="middle" font-weight="700" class="rv e3">türü: isim-fiil</text></svg>',
+      steps: [
+        { s: 'Bir tuzak daha var ve LGS’de soruldu: “-mek için” kalıbı. Şu cümleye bak.', v: 'Bir tuzak daha var ve LGS’de soruldu: mek için kalıbı. Şu cümleye bak.', on: '.e0' },
+        { s: '“Keşfetmek için” amaç bildiriyor: Niçin yola çıktılar? Bu yüzden zarf-fiil sanılabilir.', v: 'Keşfetmek için, amaç bildiriyor: Niçin yola çıktılar? Bu yüzden zarf fiil sanılabilir.', mk: '.e0 .an-w' },
+        { s: 'Ama sözcüğü parçala: “keşfet-” fiil kökü, “-mek” isim-fiil eki, “için” ise ayrı bir sözcük, bir edat.', v: 'Ama sözcüğü parçala: keşfet fiil kökü, mek isim fiil eki, için ise ayrı bir sözcük, bir edat.', on: '.e2' },
+        { s: 'Fiilimsinin türünü sözcüğün kendi eki belirler. “-mek” isim-fiil ekidir; “için” onu zarf-fiile çevirmez.', v: 'Fiilimsinin türünü sözcüğün kendi eki belirler. Mek, isim fiil ekidir; için edatı onu zarf fiile çevirmez.', on: '.e3', w: 400,
+          h: '<div class="an-trap">“oyna<span class="an-ek">mak</span> için”, “gör<span class="an-ek">mek</span> üzere” → <b>isim-fiil</b>. Zarf-fiil eki sözcüğün kendisinde olmalı: -arak, -ınca, -ıp…</div>' }
+      ] },
+
     { t: 'Fiilimsileri sınıflandır',
       steps: [{ s: 'Dokuz fiilimsiyi üç kutuya ayır: önce öğeye, sonra kutusuna dokun.' }],
       ia: { tip: 'grup', q: '<p>Koyu sözcükleri türüne göre kutulara yerleştir.</p>',
@@ -203,8 +244,16 @@
           h: '<div class="an-ex"><span class="an-l">Dün bizimle gel<span class="an-ek">me</span>din. → gel + me (olumsuzluk) + di + n</span></div>' },
         { s: 'İsim-fiil ekinden sonra isim çekim ekleri gelir.', h: '<div class="an-ex"><span class="an-l">Gel<span class="an-ek">me</span>ne çok sevindim. → Neye sevindim? isim-fiil</span></div>' },
         { s: 'İkisi bir arada da olur: “yapmaması”nda ilk -ma olumsuzluk, ikinci -ma isim-fiil ekidir.', v: 'İkisi bir arada da olur: yapmaması sözcüğünde ilk ma olumsuzluk eki, ikinci ma isim fiil ekidir.',
-          h: '<div class="an-rule">Ödevini yap-<span class="an-ek">ma</span>-<span class="an-ek">ma</span>-sı öğretmeni üzdü.<br><small>1. -ma: olumsuzluk · 2. -ma: isim-fiil</small></div>' },
-        { s: 'LGS’de sorular genelde numaralı cümleler içinden bir türü seçtirir; çeldiriciler isimden türeyen sözcükler ve çekimli fiillerdir.', v: 'LGS’de sorular genelde numaralı cümleler içinden bir türü seçtirir; çeldiriciler, isimden türeyen sözcükler ve çekimli fiillerdir.' }
+          h: '<svg class="an-svg" viewBox="0 0 340 104" role="img" aria-label="yapmaması: yap fiil kökü, ma olumsuzluk, ma isim-fiil, sı iyelik">' +
+             '<text x="170" y="16" font-size="13" text-anchor="middle">Ödevini <tspan font-weight="700">yapmaması</tspan> öğretmeni üzdü.</text>' +
+             '<rect x="22" y="28" width="64" height="40" rx="9" class="box"/><text x="54" y="54" font-size="16" text-anchor="middle" font-weight="700">yap</text>' +
+             '<rect x="94" y="28" width="64" height="40" rx="9" class="boxa"/><text x="126" y="54" font-size="16" text-anchor="middle" font-weight="700" class="acc">ma</text>' +
+             '<rect x="166" y="28" width="64" height="40" rx="9" class="boxa"/><text x="198" y="54" font-size="16" text-anchor="middle" font-weight="700" class="acc">ma</text>' +
+             '<rect x="238" y="28" width="64" height="40" rx="9" class="box"/><text x="270" y="54" font-size="16" text-anchor="middle" font-weight="700">sı</text>' +
+             '<text x="54" y="88" font-size="11" text-anchor="middle" class="mut">fiil kökü</text><text x="126" y="88" font-size="11" text-anchor="middle">1. olumsuzluk</text>' +
+             '<text x="198" y="88" font-size="11" text-anchor="middle">2. isim-fiil</text><text x="270" y="88" font-size="11" text-anchor="middle" class="mut">iyelik</text></svg>' },
+        { s: 'LGS’de sorular genelde numaralı cümleler içinden bir türü seçtirir; çeldiriciler isimden türeyen sözcükler ve çekimli fiillerdir.', v: 'LGS’de sorular genelde numaralı cümleler içinden bir türü seçtirir; çeldiriciler, isimden türeyen sözcükler ve çekimli fiillerdir.',
+          h: '<div class="an-tip"><b>Sık çeldiriciler:</b> meyve<span class="an-ek">siz</span>, boya<span class="an-ek">lı</span> (isimden) · seç<span class="an-ek">erler</span>, çekil<span class="an-ek">ir</span> (çekimli fiil)</div>' }
       ] },
 
     { t: 'Ekleri sırala: yapmamasına',
@@ -215,6 +264,48 @@
         hintV: 'Olumsuzluk eki fiil kökünün hemen ardından gelir; isim çekim ekleri, yani iyelik ve hâl ekleri, en sona gelir.',
         why: 'yap + ma (olumsuzluk) + ma (isim-fiil) + sı (iyelik) + na (yönelme). İlk -ma olumsuzluk, ikinci -ma isim-fiil ekidir.',
         whyV: 'Yap, sonra olumsuzluk eki ma, sonra isim fiil eki ma, sonra iyelik eki sı, en sonda yönelme hâli eki na. İlk ma olumsuzluk, ikinci ma isim fiil ekidir.' } },
+    { t: 'Fiilimsi grubu ve “aynı türler” sorusu',
+      base: '<svg class="an-svg" viewBox="0 0 340 158" role="img" aria-label="Annemin dün pişirdiği yemek güzeldi: fiilimsi grubu yan yargı, yüklem temel yargı">' +
+        '<g class="rv y0"><rect x="4" y="8" width="76" height="36" rx="8" class="box"/><text x="42" y="31" font-size="14" text-anchor="middle">Annemin</text>' +
+        '<rect x="84" y="8" width="44" height="36" rx="8" class="box"/><text x="106" y="31" font-size="14" text-anchor="middle">dün</text>' +
+        '<rect x="132" y="8" width="80" height="36" rx="8" class="boxa"/><text x="172" y="31" font-size="14" text-anchor="middle" font-weight="700">pişirdiği</text>' +
+        '<rect x="216" y="8" width="56" height="36" rx="8" class="box"/><text x="244" y="31" font-size="14" text-anchor="middle">yemek</text>' +
+        '<rect x="276" y="8" width="60" height="36" rx="8" class="box"/><text x="306" y="31" font-size="13" text-anchor="middle">güzeldi.</text></g>' +
+        '<path class="st dr y1" d="M8 50 V58 H208 V50"/><text x="108" y="74" font-size="11" text-anchor="middle" class="acc rv y1">fiilimsi grubu = yan yargı</text>' +
+        '<path class="st2 dr y2" d="M280 50 V58 H332 V50"/><text x="304" y="74" font-size="11" text-anchor="middle" class="rv y2">temel yargı</text>' +
+        '<rect x="4" y="94" width="104" height="58" rx="9" class="box rv y3"/><text x="56" y="118" font-size="11" text-anchor="middle" class="rv y3">1. Fiilimsileri</text><text x="56" y="134" font-size="11" text-anchor="middle" class="rv y3">bul</text>' +
+        '<rect x="118" y="94" width="104" height="58" rx="9" class="box rv y4"/><text x="170" y="118" font-size="11" text-anchor="middle" class="rv y4">2. Her birinin</text><text x="170" y="134" font-size="11" text-anchor="middle" class="rv y4">türünü yaz</text>' +
+        '<rect x="232" y="94" width="104" height="58" rx="9" class="boxa rv y4"/><text x="284" y="118" font-size="11" text-anchor="middle" class="rv y4">3. Şıkta aynı</text><text x="284" y="134" font-size="11" text-anchor="middle" class="rv y4">ikiliyi ara</text></svg>',
+      steps: [
+        { s: 'Fiilimsi tek başına kalmaz, çevresindeki sözcüklerle bir grup kurar. “Annemin dün pişirdiği” bir bütündür ve yemeği niteler.', v: 'Fiilimsi tek başına kalmaz, çevresindeki sözcüklerle bir grup kurar. Annemin dün pişirdiği, bir bütündür ve yemeği niteler.', on: '.y0,.y1', w: 400 },
+        { s: 'Bu gruba yan cümlecik denir. İçinde bir yargı var ama asıl yargı değil; asıl yargı yüklemde: “güzeldi”.', v: 'Bu gruba yan cümlecik denir. İçinde bir yargı var ama asıl yargı değil; asıl yargı yüklemde: güzeldi.', on: '.y2' },
+        { s: 'LGS bazen parçadaki fiilimsilerin türünü verip aynı türlerin bir arada kullanıldığı cümleyi sorar.', on: '.y3' },
+        { s: 'Yolu şu: Fiilimsileri bul, her birinin türünü yaz, sonra şıklarda aynı ikiliyi ara.', on: '.y4' },
+        { s: 'Örneğin parçada “delip geçse” zarf-fiil, “kök salan düş” sıfat-fiilse, doğru şıkta da bir zarf-fiil ile bir sıfat-fiil birlikte olmalı.', v: 'Örneğin parçada delip geçse zarf fiil, kök salan düş sıfat fiilse, doğru şıkta da bir zarf fiil ile bir sıfat fiil birlikte olmalı.',
+          h: '<div class="an-ex"><span class="an-l">del<span class="an-ek">ip</span> geçse → zarf-fiil · kök sal<span class="an-ek">an</span> düş → sıfat-fiil</span><span class="an-l">Aranan şık: <b>zarf-fiil + sıfat-fiil</b> birlikte</span></div>' }
+      ] },
+
+    { t: 'Ara soru', cp: {
+        q: '<p>“Kuşlar <span class="an-w">uçuşarak</span> <span class="an-w">yeşeren</span> dallara kondu.”</p><p>Bu cümledeki fiilimsi türleri aşağıdakilerin hangisinde <b>bir arada</b> kullanılmıştır?</p>',
+        c: ['Okula gelince sınıfımızı süsleyen panolara baktık.', 'Kardeşim ağlaya ağlaya odasına koşup kapıyı kapattı.', 'Bahçede oynamak için çıkan çocuklar yağmurda ıslandı.', 'Annemin yaptığı börekleri yemeyi çok severim.'], a: 'A',
+        hint: 'Önce verilen iki fiilimsinin türünü bul: biri nasıl sorusuna cevap veriyor, öteki ismi niteliyor. “-mak için”e aldanma.',
+        hintV: 'Önce verilen iki fiilimsinin türünü bul: biri nasıl sorusuna cevap veriyor, öteki ismi niteliyor. Mak için kalıbına aldanma.',
+        why: 'Uçuşarak zarf-fiil, yeşeren sıfat-fiil. A’da gelince zarf-fiil, süsleyen sıfat-fiil. B’de yalnız zarf-fiil var; C’de oynamak isim-fiil, çıkan sıfat-fiil; D’de yaptığı sıfat-fiil, yemeyi isim-fiil.',
+        whyV: 'Uçuşarak zarf fiil, yeşeren sıfat fiil. A’da gelince zarf fiil, süsleyen sıfat fiil. B’de yalnız zarf fiil var. C’de oynamak isim fiil, çıkan sıfat fiil. D’de yaptığı sıfat fiil, yemeyi isim fiil.' },
+      steps: [{ s: 'Şimdi bu yolu sen uygula. Her şıkta iki türü birden ara.', v: 'Şimdi bu yolu sen uygula. Her şıkta iki türü birden ara.' }] },
+
+    { t: 'Çözüm yolu',
+      base: '<div class="an-ex"><span class="an-l rv x1"><b>1. Kök fiil mi?</b> İsimse ele: çocukken, meyvesiz.</span>' +
+        '<span class="an-l rv x2"><b>2. Kip-kişi eki var mı?</b> Varsa çekimli fiil: seçerler, gelecek (yarın).</span>' +
+        '<span class="an-l rv x3"><b>3. Kalıcı isim mi?</b> Dolma, dondurma, dolmuş ele.</span>' +
+        '<span class="an-l rv x4"><b>4. Görevi ne?</b> İsim gibi → isim-fiil · ismi niteliyor → sıfat-fiil · nasıl, ne zaman → zarf-fiil</span></div>',
+      steps: [
+        { s: 'Bir sözcük fiilimsi mi diye karar verirken dört adımı sırayla uygula. Birincisi: Kökü fiil mi?', on: '.x1' },
+        { s: 'İkincisi: Kip ve kişi eki almış mı? Almışsa çekimli fiildir, fiilimsi değil.', on: '.x2' },
+        { s: 'Üçüncüsü: Bir nesnenin adı olmuş mu? Olmuşsa kalıcı isimdir.', on: '.x3' },
+        { s: 'Dördüncüsü: Cümledeki görevine bak. İsim gibiyse isim-fiil, ismi niteliyorsa sıfat-fiil, nasıl ya da ne zaman bildiriyorsa zarf-fiil.', v: 'Dördüncüsü: Cümledeki görevine bak. İsim gibiyse isim fiil, ismi niteliyorsa sıfat fiil, nasıl ya da ne zaman bildiriyorsa zarf fiil.', on: '.x4' }
+      ] },
+
     { t: 'Ara soru', cp: {
         q: '<p>Aşağıdaki cümlelerin hangisinde <b>zarf-fiil kullanılmamıştır</b>?</p>',
         c: ['Çocukken bu sokakta saatlerce top oynardık.', 'Kapıyı açınca içeriye serin bir rüzgâr doldu.', 'Ödevini bitirmeden televizyonun başına geçti.', 'Kardeşim ağlaya ağlaya odasına koştu.'], a: 'A',

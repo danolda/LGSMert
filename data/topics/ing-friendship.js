@@ -328,15 +328,16 @@ LGS.add({
   },
   {
    "lv": "kolay",
-   "q": "<p>Kaan sent a message to his friends: “<i>Let’s go to the football match on Saturday!</i>” Read their answers.</p>\n<div class=\"dialog\"><div><b>Efe:</b> I’d love to, but I have to help my dad at his shop.</div><div><b>Arda:</b> Sorry, I can’t. I have a guitar lesson on Saturday.</div><div><b>Mert:</b> Sounds great, but my cousins are coming over.</div><div><b>Ozan:</b> Thanks for asking, but I can’t come this time.</div></div>\n<p>Who refuses the invitation <b>without giving a reason</b>?</p>",
+   "q": "<p>Look at the invitation card.</p><div class=\"box\"><p><b>YOU’RE INVITED!</b><br>Come and celebrate Elif’s 14th birthday!<br><b>Date:</b> Saturday, 12 April<br><b>Time:</b> 4 p.m. – 7 p.m.<br><b>Place:</b> Elif’s house, 8 Lale Street<br><b>Dress code:</b> Wear something blue!<br>Please reply to Elif by Thursday.</p></div><p><b>Which of the following is correct according to the card?</b></p>",
    "c": [
-    "Efe",
-    "Arda",
-    "Mert",
-    "Ozan"
+    "The party is on a Sunday afternoon.",
+    "The guests should wear red clothes.",
+    "The party will take place at a café.",
+    "The guests should reply before Friday."
    ],
    "a": "D",
-   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b> <ul><li>Kaan cumartesi futbol maçı daveti yapıyor; dört cevap var.</li></ul><b>İstenen</b><p>Daveti <b>neden belirtmeden</b> reddeden kişi.</p></div><ol class=\"sv-s\"><li><b>Her cevapta mazeret ara</b> Efe «help my dad at his shop» (babama dükkânda yardım) → neden var. Arda «a guitar lesson» → neden var. Mert «my cousins are coming over» (kuzenlerim geliyor) → neden var.</li> <li><b>Nedensiz ret</b> Ozan «Thanks for asking, but I can't come this time» (Sorduğun için teşekkürler, ama bu sefer gelemem) → neden yok.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Mazeret: babasına yardım. Yanlış.</td></tr><tr><td>B</td><td>Mazeret: gitar dersi. Yanlış.</td></tr><tr><td>C</td><td>Mazeret: kuzenleri geliyor. Yanlış.</td></tr><tr class=\"ok\"><td>D</td><td>Hiçbir neden vermiyor. Doğru.</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> Mazeret genelde «but» ya da «I can't» sonrasında «I have to…», «I have…», «…are coming» ile gelir. Bunlar yoksa nedensiz rettir.</div><div class=\"sv-w\"><b>Tuzak:</b> Mert «Sounds great» diye başlıyor; bu, kabul değil, kibar bir girişten sonra ret.</div><div class=\"sv-a\">Cevap <b>D</b></div></div>"
+   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b> <ul><li>Davet kartı: cumartesi 12 Nisan, 16.00–19.00, Elif’in evi (8 Lale Street)</li><li>«Wear something blue!» · «Please reply to Elif by Thursday.»</li></ul><b>İstenen</b><p>Karta göre <b>doğru</b> olan cümle.</p></div><ol class=\"sv-s\"><li><b>Kart bilgilerini tek tek şıklarla karşılaştır</b> <span class=\"sv-m\">gün: Saturday · kıyafet: blue · yer: Elif’s house · cevap: by Thursday</span></li><li><b>«by Thursday» kalıbını çöz</b> by Thursday = en geç perşembeye kadar → cuma gününden <b>önce</b> cevap verilmeli.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Parti pazar değil, cumartesi (Saturday)</td></tr><tr><td>B</td><td>Kıyafet kuralı mavi (blue), kırmızı değil</td></tr><tr><td>C</td><td>Parti kafede değil, Elif’in evinde</td></tr><tr class=\"ok\"><td>D</td><td>«reply by Thursday» → cuma gününden önce cevap verilmeli ✓</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> Davet kartlarında <b>by + gün/tarih</b> son cevap gününü verir: «en geç o güne kadar».</div><div class=\"sv-w\"><b>Tuzak:</b> Kartta saat «4 p.m. – 7 p.m.» yazdığı için «afternoon» kelimesine takılıp A’yı seçebilirsin; gün bilgisini kontrol et.</div><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+   "r": 1
   },
   {
    "lv": "kolay",
@@ -928,15 +929,16 @@ LGS.add({
   },
   {
    "lv": "zor",
-   "q": "<p>Read what Gaye says about her classmate Merve.</p>\n<div class=\"box\"><p>Merve lent her brand-new tablet to a classmate for a whole week, and she often buys snacks for her friends with her own pocket money. However, once she decides something, nobody can change her mind – even when she is clearly wrong.</p></div>\n<p>Which of the following describes Merve best?</p>",
+   "q": "<p>Read the invitation card.</p><div class=\"box\"><p><b>SCIENCE CLUB END-OF-YEAR PARTY</b><br><b>When:</b> Friday, 6 June, 5 p.m. – 8 p.m.<br><b>Where:</b> School garden (in the gym if it rains)<br><b>Who:</b> Science club members only. Each member can bring <b>one</b> guest.<br><b>Bring:</b> a dish to share. Please, <b>no fizzy drinks</b>!<br><b>Reply</b> to Mr. Uçar <b>by 3 June</b>. We can’t accept late replies because we have to order the food.</p></div><p>Four students talk about the party.</p><div class=\"dialog\"><div><b>Bora (club member):</b> I replied on 4 June. I’m bringing my brother and a big bottle of lemonade.</div><div><b>Cem (not a member):</b> I replied on 1 June. I’m coming alone with a chocolate cake.</div><div><b>Defne (club member):</b> I replied on 2 June. My two cousins are coming with me, and we’re bringing some cola.</div><div><b>Ela (club member):</b> I replied on 30 May. My best friend is coming with me, and we’re bringing a fruit salad.</div></div><p><b>Who follows all the rules on the invitation card?</b></p>",
    "c": [
-    "generous and easygoing",
-    "selfish and stubborn",
-    "mean and determined",
-    "generous and stubborn"
+    "Bora",
+    "Cem",
+    "Defne",
+    "Ela"
    ],
    "a": "D",
-   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b> <ul><li>Merve yeni tabletini bir hafta ödünç verdi, harçlığıyla arkadaşlarına atıştırmalık alıyor.</li> <li>«However, once she decides something, nobody can change her mind – even when she is clearly wrong.»</li></ul><b>İstenen</b><p>Merve'yi en iyi anlatan sıfatlar.</p></div><ol class=\"sv-s\"><li><b>Olumlu özellik</b> Tabletini ödünç vermek ve kendi parasıyla arkadaşlarına bir şey almak → <b>generous</b> (cömert).</li> <li><b>Olumsuz özellik</b> «However» (Ancak) sonrası: «nobody can change her mind – even when she is clearly wrong» (açıkça haksızken bile kimse fikrini değiştiremez) → <b>stubborn</b> (inatçı).</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Cömert doğru, ama «easygoing» (uysal) inatçılığın tersi. Yanlış.</td></tr><tr><td>B</td><td>«selfish» (bencil) cömertliğin tersi. Yanlış.</td></tr><tr><td>C</td><td>«mean» (cimri / kaba) cömertliğin tersi; «determined» (kararlı) olumlu bir sıfat, haksızken bile direnmeyi anlatmaz. Yanlış.</td></tr><tr class=\"ok\"><td>D</td><td>generous and stubborn → ikisi de doğru. Doğru.</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> «determined» (kararlı, azimli) olumlu; «stubborn» (inatçı) olumsuz. «even when she is clearly wrong» ifadesi olumsuz olanı gösterir.</div><div class=\"sv-a\">Cevap <b>D</b></div></div>"
+   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b> <ul><li>Kurallar: yalnız kulüp üyeleri · üye başına <b>bir</b> misafir · paylaşılacak yiyecek · <b>gazlı içecek yok</b> · en geç <b>3 Haziran</b>’a kadar cevap</li><li>Dört öğrencinin üyelik, cevap tarihi, misafir ve getirdikleri</li></ul><b>İstenen</b><p>Kartın <b>bütün</b> kurallarına uyan öğrenci.</p></div><ol class=\"sv-s\"><li><b>Kalıpları çöz</b> «members only» = yalnız üyeler, «one guest» = tek misafir, «no fizzy drinks» = gazlı içecek yok (cola gazlıdır), «by 3 June» = en geç 3 Haziran.</li><li><b>Her öğrenciyi kurallarla sına</b> <span class=\"sv-m\">Bora: üye ✓, bir misafir ✓, 4 Haziran → geç ✗</span> <span class=\"sv-m\">Cem: üye değil ✗</span> <span class=\"sv-m\">Defne: üye ✓, zamanında ✓, iki misafir ✗, cola ✗</span> <span class=\"sv-m\">Ela: üye ✓, 30 Mayıs ✓, bir misafir ✓, meyve salatası ✓</span></li><li><b>Sonuca bağla</b> Bütün koşulları sağlayan tek kişi Ela’dır.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Bora: 4 Haziran’da cevap vermiş; son gün 3 Haziran, geç cevap kabul edilmiyor</td></tr><tr><td>B</td><td>Cem: kulüp üyesi değil; parti yalnız üyelere ve onların misafirlerine açık</td></tr><tr><td>C</td><td>Defne: iki misafir getiriyor (yalnız bir kişi) ve gazlı içecek (cola) getiriyor</td></tr><tr class=\"ok\"><td>D</td><td>Ela: üye, zamanında cevap vermiş, bir misafir, gazsız yiyecek → bütün kurallara uyuyor ✓</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> Çok koşullu davet sorularında önce kuralları madde madde listele, sonra her kişiyi her maddeyle tek tek karşılaştır.</div><div class=\"sv-w\"><b>Tuzak:</b> Lemonade gazlı içecek değildir; Bora’yı içeceği yüzünden değil, geç cevap verdiği için elersin. Cem’in tarihi ve yiyeceği uygun olduğu için B cazip görünür; ama üye değildir.</div><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+   "r": 1
   },
   {
    "lv": "zor",

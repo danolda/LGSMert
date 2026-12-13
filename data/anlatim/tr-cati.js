@@ -9,20 +9,30 @@
     'Kökteki l, n sesi edilgenlik eki değildir: gül-, anla-, dinle-, sevin- etkendir.',
     '“… tarafından” sözü özne değildir; yüklem yine edilgen, işten etkilenen yine sözde öznedir. Geçişsiz fiilden edilgen yapılınca (yola çıkılacak) cümlede hiç özne olmaz.',
     '<b>Geçişli</b>: nesne alabilir, “onu + fiil” anlamlıdır. <b>Geçişsiz</b>: nesne alamaz. Cümlede nesne yazılmasa da fiil geçişli olabilir (bekledik). Anlama da bak: merdivenleri çıktı (geçişli), dışarı çıktı (geçişsiz).',
+    'Nesne -ı/-i ekli ya da eksizdir; -de, -den, -e ekli söz nesne olamaz (kervansaraylarda konakladılar: geçişsiz). Uzun bir söz öbeği de nesne olabilir (inşa edildiğini ortaya çıkardı: geçişli).',
     'Geçişsiz fiil -t, -ir, -dür gibi eklerle geçişli olur: uyu-t-, piş-ir-, gül-dür-.',
     '<b>Altın kural:</b> Edilgen fiil nesne alamaz, nesnesine göre her zaman <b>geçişsizdir</b>.'
   ],
   scenes: [
     { t: 'Çatı nedir? İlk bakış yükleme',
+      base: '<svg class="an-svg" viewBox="0 0 340 108" role="img" aria-label="Çatı: yüklemin özneyle ve nesneyle kurduğu iki bağ">' +
+        '<text x="170" y="16" font-size="13" text-anchor="middle" font-weight="700" class="acc rv z2">Çatı = yüklemin bu iki bağı</text>' +
+        '<rect x="6" y="30" width="92" height="38" rx="10" class="box rv z1"/><text x="52" y="54" font-size="14" text-anchor="middle" font-weight="700" class="rv z1">Özne</text>' +
+        '<rect x="124" y="30" width="92" height="38" rx="10" class="boxa rv z1"/><text x="170" y="54" font-size="14" text-anchor="middle" font-weight="700" class="rv z1">Yüklem</text>' +
+        '<rect x="242" y="30" width="92" height="38" rx="10" class="box rv z1"/><text x="288" y="54" font-size="14" text-anchor="middle" font-weight="700" class="rv z1">Nesne</text>' +
+        '<path class="st dr z2" d="M100 49 L122 49"/><path class="st dr z2" d="M240 49 L218 49"/>' +
+        '<text x="52" y="88" font-size="11" text-anchor="middle" class="mut rv z2">işi yapan kim?</text>' +
+        '<text x="170" y="88" font-size="11" text-anchor="middle" class="mut rv z2">çekimli fiil</text>' +
+        '<text x="288" y="88" font-size="11" text-anchor="middle" class="mut rv z2">nesne alır mı?</text></svg>',
       steps: [
-        { s: 'Merhaba! Bugün fiilin çatısını konuşacağız. Çatı, yüklemdeki fiilin özneyle ve nesneyle kurduğu ilişkidir.' },
+        { s: 'Merhaba! Bugün fiilin çatısını konuşacağız. Çatı, yüklemdeki fiilin özneyle ve nesneyle kurduğu ilişkidir.', on: '.z1,.z2' },
         { s: 'Buradaki ilk ve en önemli kontrol şu: yüklem gerçekten çekimli bir fiil mi? Değilse çatı aramayız bile.',
           h: '<div class="an-rule"><b>Çatı yalnızca fiil cümlesinde aranır.</b> Yüklem isim ya da fiilimsiyse çatı yoktur.</div>' },
         { s: '“Samsun’un sahili akşamları çok kalabalıktı.” Yüklem “kalabalıktı”, yani bir isim. Burada çatı aranmaz.',
           v: 'Samsun’un sahili akşamları çok kalabalıktı. Yüklem kalabalıktı, yani bir isim. Burada çatı aranmaz.',
-          h: '<div class="an-trap">Samsun’un sahili akşamları çok <span class="an-w">kalabalıktı</span>. → isim, çatı yok<br>En büyük hayali birinci <span class="an-w">olmaktı</span>. → isim-fiil + ek-fiil, çatı yok</div>' },
+          h: '<div class="an-trap">Samsun’un sahili akşamları çok <span class="an-w">kalabalıktı</span>. → isim, çatı yok<br><span class="o2">En büyük hayali birinci <span class="an-w">olmaktı</span>. → isim-fiil + ek-fiil, çatı yok</span></div>' },
         { s: '“En büyük hayali birinci olmaktı.” cümlesi de öyle. “Olmaktı” fiile benziyor ama aslında isim-fiil, çatı aranmaz.',
-          v: 'En büyük hayali birinci olmaktı cümlesi de öyle. Olmaktı, fiile benziyor ama aslında isim fiil. Yine çatı aranmaz.' }
+          v: 'En büyük hayali birinci olmaktı cümlesi de öyle. Olmaktı, fiile benziyor ama aslında isim fiil. Yine çatı aranmaz.', mk: '.o2' }
       ] },
 
     { t: 'Çatı aranır mı?',
@@ -40,15 +50,15 @@
         '<path class="st dr k2" d="M140 44 L84 72"/><path class="st dr k3" d="M200 44 L256 72"/>' +
         '<rect x="6" y="74" width="156" height="40" rx="10" class="box rv k2"/><text x="84" y="99" font-size="13" text-anchor="middle" font-weight="700" class="rv k2">Öznesine göre</text>' +
         '<rect x="178" y="74" width="156" height="40" rx="10" class="box rv k3"/><text x="256" y="99" font-size="13" text-anchor="middle" font-weight="700" class="rv k3">Nesnesine göre</text>' +
-        '<text x="84" y="138" font-size="14" text-anchor="middle" font-weight="700" class="acc rv k2">etken · edilgen</text>' +
+        '<text x="84" y="138" font-size="14" text-anchor="middle" font-weight="700" class="acc rv k2 k4">etken · edilgen</text>' +
         '<text x="84" y="160" font-size="11" text-anchor="middle" class="mut rv k2">İşi yapan belli mi?</text>' +
-        '<text x="256" y="138" font-size="14" text-anchor="middle" font-weight="700" class="acc rv k3">geçişli · geçişsiz</text>' +
+        '<text x="256" y="138" font-size="14" text-anchor="middle" font-weight="700" class="acc rv k3 k4">geçişli · geçişsiz</text>' +
         '<text x="256" y="160" font-size="11" text-anchor="middle" class="mut rv k3">Nesne alabilir mi?</text></svg>',
       steps: [
         { s: 'Çatıyı iki ayrı açıdan inceliyoruz. Bunları birbirine karıştırmamak işin yarısı.', on: '.k1' },
         { s: 'Birincisi öznesine göre çatı. Sorumuz: işi yapan belli mi? Cevaba göre fiil etken ya da edilgen olur.', on: '.k2' },
         { s: 'İkincisi nesnesine göre çatı. Sorumuz: bu fiil nesne alabilir mi? Cevaba göre geçişli ya da geçişsiz olur.', on: '.k3' },
-        { s: 'Yani her fiil cümlesinin yüklemine iki etiket birden yapıştırabiliriz. LGS de genelde ikisini birlikte soruyor.', v: 'Yani her fiil cümlesinin yüklemine iki etiket birden yapıştırabiliriz. LGS de genelde ikisini birlikte soruyor.' }
+        { s: 'Yani her fiil cümlesinin yüklemine iki etiket birden yapıştırabiliriz. LGS de genelde ikisini birlikte soruyor.', v: 'Yani her fiil cümlesinin yüklemine iki etiket birden yapıştırabiliriz. LGS de genelde ikisini birlikte soruyor.', mk: '.k4' }
       ] },
 
     { t: 'Etken ve edilgen',
@@ -67,8 +77,8 @@
           v: 'Şimdi aynı olayı, cam kırıldı, diye anlatalım. Fiile ıl eki geldi ve kıranı artık bilmiyoruz. Bu fiil edilgen.', on: '.e2' },
         { s: 'Peki “cam” ne oldu? Etken cümlede nesneydi, şimdi öznenin yerine geçti. İşte buna <b>sözde özne</b> diyoruz.',
           v: 'Peki cam ne oldu? Etken cümlede nesneydi, şimdi öznenin yerine geçti. İşte buna sözde özne diyoruz.', on: '.e3', w: 600 },
-        { s: 'Edilgenlik ekleri -l ve -n’dir: kırıldı, temizlendi, okundu, yıkandı. Gizli özne de etkendir: “Kitapları teslim ettik.”',
-          v: 'Edilgenlik ekleri, ıl ve ın ekleridir: kırıldı, temizlendi, okundu, yıkandı. Gizli özne de etkendir: Kitapları teslim ettik.',
+        { s: 'Edilgenlik ekleri -l ve -n’dir: kırıldı, temizlendi, okundu, yıkandı. Özne gizli olsa da fiil etkendir: “Kitapları teslim ettik.”',
+          v: 'Edilgenlik ekleri, ıl ve ın ekleridir: kırıldı, temizlendi, okundu, yıkandı. Özne gizli olsa da fiil etkendir: Kitapları teslim ettik.',
           h: '<div class="an-rule"><b>Edilgenlik eki:</b> -l (-ıl, -il, -ul, -ül) · -n (-ın, -in, -un, -ün)</div>' }
       ] },
 
@@ -76,15 +86,21 @@
       steps: [
         { s: 'Şimdi LGS’de en sık kurulan tuzaklardan birine geldik. Fiilde l ya da n sesi görünce hemen edilgen deme!',
           v: 'Şimdi LGS’de en sık kurulan tuzaklardan birine geldik. Fiilde le ya da ne sesi görünce hemen edilgen deme!',
-          h: '<div class="an-trap">gül-, anla-, dinle-, sevin-, sil- → l, n kökte ya da gövdede; edilgenlik eki değil!</div>' },
+          h: '<div class="an-trap"><span class="l1">gül-</span>, anla-, dinle-, sevin-, sil- → l, n kökte ya da gövdede; edilgenlik eki değil!</div>' },
         { s: '“Ayşe fıkrayı duyunca kahkahayla güldü.” Gülen kim? Ayşe. Kökteki l edilgenlik eki değil. Fiil etken.',
-          v: 'Ayşe fıkrayı duyunca kahkahayla güldü. Gülen kim? Ayşe. Kökteki le sesi edilgenlik eki değil. Fiil etken.' },
+          v: 'Ayşe fıkrayı duyunca kahkahayla güldü. Gülen kim? Ayşe. Kökteki le sesi edilgenlik eki değil. Fiil etken.', mk: '.l1' },
         { s: 'Peki emin olmanın yolu ne? Çok pratik bir testimiz var: yüklemin önüne “birileri tarafından” sözünü koy.',
           v: 'Peki emin olmanın yolu ne? Çok pratik bir testimiz var: yüklemin önüne, birileri tarafından, sözünü koy.',
           h: '<table class="an-tbl"><tr class="rv b1"><td>Duvarlar dün <b>birileri tarafından</b> boyandı.</td><td class="an-ok-t">anlamlı → edilgen</td></tr>' +
              '<tr class="rv b2"><td>Kardeşim <b>birileri tarafından</b> sevindi.</td><td class="an-bad-t">anlamsız</td></tr></table>' },
         { s: '“Duvarlar birileri tarafından boyandı.” Gayet anlamlı. Demek ki boyandı edilgen.', v: 'Duvarlar birileri tarafından boyandı. Gayet anlamlı. Demek ki boyandı, edilgen.', on: '.b1' },
-        { s: '“Kardeşim birileri tarafından sevindi.” Kulağa çok tuhaf geliyor, değil mi? Sevinen belli, fiil etken.', v: 'Kardeşim birileri tarafından sevindi. Kulağa çok tuhaf geliyor, değil mi? Sevinen belli, fiil etken.', on: '.b2' }
+        { s: '“Kardeşim birileri tarafından sevindi.” Kulağa çok tuhaf geliyor, değil mi? Sevinen belli, fiil etken.', v: 'Kardeşim birileri tarafından sevindi. Kulağa çok tuhaf geliyor, değil mi? Sevinen belli, fiil etken.', on: '.b2' },
+        { s: 'Testin bir ince noktası daha var: kendiliğinden olan doğa olayları. “Şiddetli rüzgârda yaşlı ağaçlar devrildi.”',
+          v: 'Testin bir ince noktası daha var: kendiliğinden olan doğa olayları. Şiddetli rüzgârda yaşlı ağaçlar devrildi.',
+          h: '<table class="an-tbl"><tr class="rv b3"><td>Rüzgârda yaşlı ağaçlar <span class="an-w">devrildi</span>.</td><td>kendiliğinden → <b>etken</b></td></tr>' +
+             '<tr class="rv b4"><td>Yol için yaşlı ağaçlar <span class="an-w">kesildi</span>.</td><td>birileri tarafından → <b>edilgen</b></td></tr></table>', on: '.b3' },
+        { s: 'Ağaçları kimse devirmedi, kendiliğinden devrildiler; MEB bunu etken sayıyor. Ama “kesildi” dediğimizde kesen birileri var: edilgen.',
+          v: 'Ağaçları kimse devirmedi, kendiliğinden devrildiler; Millî Eğitim Bakanlığı bunu etken sayıyor. Ama kesildi dediğimizde kesen birileri var: edilgen.', on: '.b4' }
       ] },
 
     { t: 'Etken mi, edilgen mi?',
@@ -101,14 +117,15 @@
       steps: [
         { s: 'Bazen edilgen cümlede işi yapan da söylenir: “Sınav kâğıtları öğretmenimiz tarafından okundu.”',
           v: 'Bazen edilgen cümlede işi yapan da söylenir: Sınav kâğıtları öğretmenimiz tarafından okundu.',
-          h: '<div class="an-ex"><span class="an-l"><span class="an-w">Sınav kâğıtları</span> öğretmenimiz tarafından okundu.</span><span class="an-l">→ yüklem edilgen · sözde özne: sınav kâğıtları</span></div>' },
+          h: '<div class="an-ex"><span class="an-l"><span class="an-w">Sınav kâğıtları</span> <span class="tz">öğretmenimiz tarafından</span> okundu.</span><span class="an-l">→ yüklem edilgen · sözde özne: sınav kâğıtları</span></div>' },
         { s: 'Kandırılma! “Öğretmenimiz tarafından” özne değil. Yüklem yine edilgen, “sınav kâğıtları” yine sözde özne.',
-          v: 'Kandırılma! Öğretmenimiz tarafından, özne değil. Yüklem yine edilgen, sınav kâğıtları yine sözde özne.' },
+          v: 'Kandırılma! Öğretmenimiz tarafından, özne değil. Yüklem yine edilgen, sınav kâğıtları yine sözde özne.', mk: '.tz' },
         { s: 'Bir de hiç öznesi olmayan edilgen cümleler var: “Yarın sabah erkenden yola çıkılacak.”',
           v: 'Bir de hiç öznesi olmayan edilgen cümleler var: Yarın sabah erkenden yola çıkılacak.',
           h: '<div class="an-tip">Yarın sabah erkenden yola <span class="an-w">çıkılacak</span>. → Çıkılacak olan ne? Cevap yok. Edilgen ama özne yok.</div>' },
-        { s: '“Çıkmak” zaten nesne almayan bir fiil. Edilgen yapınca özneye dönüşecek bir nesne kalmıyor, cümle öznesiz kalıyor.',
-          v: 'Çıkmak zaten nesne almayan bir fiil. Edilgen yapınca özneye dönüşecek bir nesne kalmıyor, cümle öznesiz kalıyor.' }
+        { s: 'Buradaki “yola çıkmak” zaten nesne almıyor. Edilgen yapınca özneye dönüşecek bir nesne kalmıyor, cümle öznesiz kalıyor.',
+          v: 'Buradaki yola çıkmak zaten nesne almıyor. Edilgen yapınca özneye dönüşecek bir nesne kalmıyor, cümle öznesiz kalıyor.',
+          h: '<div class="an-rule"><b>Geçişsiz fiil + -l / -n</b> → edilgen ama öznesiz: yola çıkılacak · erken yatıldı · bu yoldan gidilir</div>' }
       ] },
 
     { t: 'Sözde özne tuzakları',
@@ -132,30 +149,60 @@
       steps: [{ s: 'Hadi bakalım, testini yanında taşı ve dene.' }] },
 
     { t: 'Geçişli ve geçişsiz: “onu” testi',
-      base: '<table class="an-tbl"><tr><th>Fiil</th><th>“Onu” testi</th><th>Sonuç</th></tr>' +
+      base: '<table class="an-tbl"><tr class="rv g0"><th>Fiil</th><th class="g5">“Onu” testi</th><th>Sonuç</th></tr>' +
         '<tr class="rv g1"><td>Dedem dalları <span class="an-w">budadı</span>.</td><td>onu budadı</td><td class="an-ok-t">geçişli</td></tr>' +
         '<tr class="rv g2"><td>Kardeşim süt <span class="an-w">içer</span>.</td><td>onu içer</td><td class="an-ok-t">geçişli</td></tr>' +
         '<tr class="rv g3"><td>Bebek mışıl mışıl <span class="an-w">uyudu</span>.</td><td>onu uyudu?</td><td class="an-bad-t">geçişsiz</td></tr>' +
         '<tr class="rv g4"><td>Çocuklar parkta <span class="an-w">koştu</span>.</td><td>onu koştu?</td><td class="an-bad-t">geçişsiz</td></tr></table>',
       steps: [
-        { s: 'Gelelim ikinci açıya. Nesne alabilen fiile geçişli, nesne alamayan fiile geçişsiz diyoruz.' },
-        { s: 'Burada da pratik bir test var. Fiilin önüne “onu” sözcüğünü getir. Anlamlı oluyorsa fiil geçişlidir.', v: 'Burada da pratik bir test var. Fiilin önüne onu sözcüğünü getir. Anlamlı oluyorsa fiil geçişlidir.' },
+        { s: 'Gelelim ikinci açıya. Nesne alabilen fiile geçişli, nesne alamayan fiile geçişsiz diyoruz.', on: '.g0' },
+        { s: 'Burada da pratik bir test var. Fiilin önüne “onu” sözcüğünü getir. Anlamlı oluyorsa fiil geçişlidir.', v: 'Burada da pratik bir test var. Fiilin önüne onu sözcüğünü getir. Anlamlı oluyorsa fiil geçişlidir.', mk: '.g5' },
         { s: '“Onu budadı.” Oldu. “Onu içer.” O da oldu. İkisi de geçişli.', v: 'Onu budadı. Oldu. Onu içer. O da oldu. İkisi de geçişli.', on: '.g1,.g2' },
         { s: '“Onu uyudu”, “onu koştu” diyebilir miyiz? Hayır, kulağa yanlış geliyor. Bu fiiller geçişsiz.', v: 'Onu uyudu, onu koştu diyebilir miyiz? Hayır, kulağa yanlış geliyor. Bu fiiller geçişsiz.', on: '.g3,.g4' },
-        { s: 'Cümlede de yükleme “neyi, kimi?” diye sorabilirsin. Cevap çıkıyorsa nesne var demektir.', v: 'Cümlede de yükleme, neyi, kimi, diye sorabilirsin. Cevap çıkıyorsa nesne var demektir.' }
+        { s: 'Cümlede de yükleme “neyi, kimi?” diye sorabilirsin. Cevap çıkıyorsa nesne var demektir.', v: 'Cümlede de yükleme, neyi, kimi, diye sorabilirsin. Cevap çıkıyorsa nesne var demektir.',
+          h: '<div class="an-tip">Dedem <span class="an-w">dalları</span> budadı. → <b>neyi</b> budadı? dalları → nesne var</div>' }
       ] },
 
     { t: 'Geçişlilikte iki tuzak',
       steps: [
         { s: 'Birinci tuzak: cümlede nesne yazılmamış olabilir ama fiil yine geçişli olabilir.',
-          h: '<div class="an-trap">Durakta iki saat boyunca <span class="an-w">bekledik</span>. → nesne yok ama “onu bekledik” olur → <b>geçişli</b></div>' },
+          h: '<div class="an-trap">Durakta iki saat boyunca <span class="an-w">bekledik</span>. → nesne yok ama <span class="q0">“onu bekledik”</span> olur → <b>geçişli</b></div>' },
         { s: '“Durakta iki saat bekledik.” Nesne yok, ama “onu bekledik” diyebiliyoruz. Önemli olan fiilin nesne alabilmesi.',
-          v: 'Durakta iki saat bekledik. Nesne yok, ama onu bekledik diyebiliyoruz. Önemli olan fiilin nesne alabilmesi.' },
+          v: 'Durakta iki saat bekledik. Nesne yok, ama onu bekledik diyebiliyoruz. Önemli olan fiilin nesne alabilmesi.', mk: '.q0' },
         { s: 'İkinci tuzak: aynı fiil anlamına göre değişebilir. O yüzden testi yaparken cümlenin anlamına da bak.',
           h: '<table class="an-tbl"><tr class="rv q1"><td>Merdivenleri hızla <span class="an-w">çıktı</span>.</td><td>neyi? merdivenleri → <b>geçişli</b></td></tr>' +
              '<tr class="rv q2"><td>Akşam yemeğinden sonra dışarı <span class="an-w">çıktı</span>.</td><td>neyi? cevap yok → <b>geçişsiz</b></td></tr></table>' },
         { s: 'Neyi çıktı? Merdivenleri. Bu cümlede “çıkmak” nesne almış, geçişli.', v: 'Neyi çıktı? Merdivenleri. Bu cümlede çıkmak nesne almış, geçişli.', on: '.q1' },
         { s: '“Dışarı çıktı” cümlesinde ise “neyi?” sorusunun cevabı yok. Burada geçişsiz.', v: 'Dışarı çıktı cümlesinde ise neyi sorusunun cevabı yok. Burada geçişsiz.', on: '.q2' }
+      ] },
+
+    { t: 'Nesneyi doğru bul',
+      base: '<svg class="an-svg" viewBox="0 0 340 216" role="img" aria-label="Kervansaraylarda sözü nesne değil yer tamlayıcısıdır; inşa edildiğini sözü ise uzun bir nesnedir">' +
+        '<text x="6" y="16" font-size="11" class="mut rv n1">1) -de ekli söz nesne olamaz</text>' +
+        '<rect x="6" y="26" width="66" height="36" rx="9" class="box rv n1"/><text x="39" y="49" font-size="13" text-anchor="middle" class="rv n1">Kervan</text>' +
+        '<rect x="78" y="26" width="140" height="36" rx="9" class="box rv n1"/><text x="148" y="49" font-size="13" text-anchor="middle" class="rv n1">kervansaraylarda</text>' +
+        '<rect x="224" y="26" width="110" height="36" rx="9" class="boxa rv n1"/><text x="279" y="49" font-size="13" text-anchor="middle" font-weight="700" class="rv n1">konakladı.</text>' +
+        '<path class="st2 dr n2" d="M279 64 C279 88, 148 88, 148 64"/>' +
+        '<text x="148" y="106" font-size="11" text-anchor="middle" class="acc rv n2">nerede? → yer tamlayıcısı</text>' +
+        '<text x="286" y="106" font-size="11" text-anchor="middle" class="acc rv n2">neyi? → cevap yok</text>' +
+        '<text x="6" y="128" font-size="11" class="mut rv n3">2) Nesne uzun bir söz öbeği olabilir</text>' +
+        '<rect x="6" y="138" width="52" height="36" rx="9" class="box rv n3"/><text x="32" y="161" font-size="13" text-anchor="middle" class="rv n3">Kazı</text>' +
+        '<rect x="64" y="138" width="138" height="36" rx="9" class="box rv n3"/><text x="133" y="161" font-size="13" text-anchor="middle" class="rv n3">… inşa edildiğini</text>' +
+        '<rect x="208" y="138" width="126" height="36" rx="9" class="boxa rv n3 n5"/><text x="271" y="161" font-size="13" text-anchor="middle" font-weight="700" class="rv n3">ortaya çıkardı.</text>' +
+        '<path class="st dr n4" d="M271 176 C271 200, 133 200, 133 176"/>' +
+        '<text x="202" y="212" font-size="11" text-anchor="middle" class="acc rv n4">neyi? → inşa edildiğini = nesne</text></svg>',
+      steps: [
+        { s: 'LGS nesneyi bulurken iki tuzak kuruyor. İlki şu cümlede: “Kervan kervansaraylarda konakladı.”',
+          v: 'LGS nesneyi bulurken iki tuzak kuruyor. İlki şu cümlede: Kervan kervansaraylarda konakladı.', on: '.n1' },
+        { s: '“Neyi konakladı?” Soru bile anlamsız. “Kervansaraylarda” nesne değil, “nerede?” sorusunun cevabı. Fiil geçişsiz.',
+          v: 'Neyi konakladı? Soru bile anlamsız. Kervansaraylarda nesne değil, nerede sorusunun cevabı. Fiil geçişsiz.', on: '.n2', w: 600 },
+        { s: 'Kuralı aklına yaz: nesne ya -ı, -i ekli ya da eksiz olur. -de, -den, -e ekli sözler nesne olamaz.',
+          v: 'Kuralı aklına yaz: nesne ya ı, i ekli ya da eksiz olur. De, den, e ekli sözler nesne olamaz.',
+          h: '<div class="an-rule"><b>Nesne:</b> kitab<span class="an-ek">ı</span> okudu · kitap okudu ✓<br>kitap<span class="an-ek">ta</span>, kitap<span class="an-ek">tan</span>, kitab<span class="an-ek">a</span> → nesne değil ✗</div>' },
+        { s: 'İkinci tuzak: nesne uzun bir söz öbeği olabilir. “Kazı, kentin plana göre inşa edildiğini ortaya çıkardı.” Neyi ortaya çıkardı?',
+          v: 'İkinci tuzak: nesne uzun bir söz öbeği olabilir. Kazı, kentin plana göre inşa edildiğini ortaya çıkardı. Neyi ortaya çıkardı?', on: '.n3,.n4', w: 600 },
+        { s: 'Cevap: inşa edildiğini. İçindeki edilgen sözcüğe aldanma! Çatıya yalnızca yüklemde bakılır: “ortaya çıkardı” etken ve geçişli.',
+          v: 'Cevap: inşa edildiğini. İçindeki edilgen sözcüğe aldanma! Çatıya yalnızca yüklemde bakılır: ortaya çıkardı, etken ve geçişli.', mk: '.n5' }
       ] },
 
     { t: 'Geçişli yüklemlere dokun',
@@ -172,9 +219,22 @@
         why: '“Onu bekledik” olur: nesne yazılmasa da geçişli. Neyi çıktık? Yokuşu: geçişli. “Dışarı çıktık” ve “uyudu” nesne alamaz: geçişsiz.',
         whyV: 'Onu bekledik denebilir: nesne yazılmasa da geçişli. Neyi çıktık? Yokuşu: geçişli. Dışarı çıktık ve uyudu ise nesne alamaz: geçişsiz.' } },
     { t: 'Ekle geçişli yapmak',
-      base: '<div class="an-grid"><div class="rv x1"><b>uyu- → uyut-</b>bebeği uyuttu</div><div class="rv x2"><b>piş- → pişir-</b>yemeği pişirdi</div><div class="rv x3"><b>gül- → güldür-</b>bizi güldürdü</div></div>',
+      base: '<svg class="an-svg" viewBox="0 0 340 186" role="img" aria-label="Geçişsiz fiiller t, ir, dür ekleriyle geçişli olur: uyut, pişir, güldür">' +
+        '<text x="58" y="16" font-size="12" text-anchor="middle" font-weight="700" class="mut rv x0">geçişsiz</text><text x="268" y="16" font-size="12" text-anchor="middle" font-weight="700" class="acc rv x0">geçişli</text>' +
+        '<rect x="8" y="26" width="100" height="36" rx="9" class="box rv x1"/><text x="58" y="50" font-size="15" text-anchor="middle" class="rv x1">uyu-</text>' +
+        '<path class="st dr x1" d="M114 44 L190 44"/><path class="st dr x1" d="M182 37 L190 44 L182 51"/><text x="152" y="38" font-size="13" text-anchor="middle" font-weight="700" class="acc rv x1">+t</text>' +
+        '<rect x="198" y="26" width="136" height="36" rx="9" class="boxa rv x1"/><text x="266" y="50" font-size="15" text-anchor="middle" font-weight="700" class="rv x1">uyu<tspan class="acc">t</tspan>-</text>' +
+        '<text x="266" y="75" font-size="11" text-anchor="middle" class="mut rv x1">bebeği uyuttu</text>' +
+        '<rect x="8" y="80" width="100" height="36" rx="9" class="box rv x2"/><text x="58" y="104" font-size="15" text-anchor="middle" class="rv x2">piş-</text>' +
+        '<path class="st dr x2" d="M114 98 L190 98"/><path class="st dr x2" d="M182 91 L190 98 L182 105"/><text x="152" y="92" font-size="13" text-anchor="middle" font-weight="700" class="acc rv x2">+ir</text>' +
+        '<rect x="198" y="80" width="136" height="36" rx="9" class="boxa rv x2"/><text x="266" y="104" font-size="15" text-anchor="middle" font-weight="700" class="rv x2">piş<tspan class="acc">ir</tspan>-</text>' +
+        '<text x="266" y="129" font-size="11" text-anchor="middle" class="mut rv x2">yemeği pişirdi</text>' +
+        '<rect x="8" y="134" width="100" height="36" rx="9" class="box rv x3"/><text x="58" y="158" font-size="15" text-anchor="middle" class="rv x3">gül-</text>' +
+        '<path class="st dr x3" d="M114 152 L190 152"/><path class="st dr x3" d="M182 145 L190 152 L182 159"/><text x="152" y="146" font-size="13" text-anchor="middle" font-weight="700" class="acc rv x3">+dür</text>' +
+        '<rect x="198" y="134" width="136" height="36" rx="9" class="boxa rv x3"/><text x="266" y="158" font-size="15" text-anchor="middle" font-weight="700" class="rv x3">gül<tspan class="acc">dür</tspan>-</text>' +
+        '<text x="266" y="183" font-size="11" text-anchor="middle" class="mut rv x3">bizi güldürdü</text></svg>',
       steps: [
-        { s: 'Geçişsiz bir fiil bazı eklerle geçişli hâle gelebilir. Bu ekler -t, -ir, -dür gibi eklerdir.', v: 'Geçişsiz bir fiil bazı eklerle geçişli hâle gelebilir. Bu ekler, t, ır, dür gibi eklerdir.' },
+        { s: 'Geçişsiz bir fiil bazı eklerle geçişli hâle gelebilir. Bu ekler -t, -ir, -dür gibi eklerdir.', v: 'Geçişsiz bir fiil bazı eklerle geçişli hâle gelebilir. Bu ekler, t, ır, dür gibi eklerdir.', on: '.x0' },
         { s: 'Bebek uyudu, geçişsiz. Ama “Annem bebeği uyuttu.” Neyi uyuttu? Bebeği. Artık geçişli.', v: 'Bebek uyudu, geçişsiz. Ama annem bebeği uyuttu. Neyi uyuttu? Bebeği. Artık geçişli.', on: '.x1' },
         { s: 'Yemek pişti, geçişsiz. “Yemeği pişirdi” dediğimizde geçişli oldu.', v: 'Yemek pişti, geçişsiz. Yemeği pişirdi dediğimizde geçişli oldu.', on: '.x2' },
         { s: 'Güldük, geçişsiz. “Palyaço bizi güldürdü”, geçişli. Ek gelince fiil nesne almaya başladı.', v: 'Güldük, geçişsiz. Palyaço bizi güldürdü, geçişli. Ek gelince fiil nesne almaya başladı.', on: '.x3' }
@@ -190,12 +250,24 @@
         why: 'uyuttu, pişirdi, güldürdü: üçü de artık nesne alıyor (bebeği, yemeği, bizi). -ül, -ün, -il edilgen yapar, nesne alamaz.',
         whyV: 'Uyuttu, pişirdi, güldürdü: üçü de artık nesne alıyor; bebeği, yemeği, bizi. Ül, ün, il ekleri ise fiili edilgen yapar; edilgen fiil nesne alamaz.' } },
     { t: 'Altın kural: edilgen = geçişsiz',
+      base: '<svg class="an-svg" viewBox="0 0 340 176" role="img" aria-label="Öğrenciler kitapları okudu cümlesi edilgen yapılınca kitaplar okundu olur; nesne sözde özne olur, fiil geçişsiz olur">' +
+        '<text x="149" y="15" font-size="11" text-anchor="middle" class="mut rv a1">nesne</text>' +
+        '<rect x="6" y="22" width="92" height="36" rx="9" class="box rv a1"/><text x="52" y="45" font-size="14" text-anchor="middle" class="rv a1">Öğrenciler</text>' +
+        '<rect x="104" y="22" width="90" height="36" rx="9" class="boxa rv a1"/><text x="149" y="45" font-size="14" text-anchor="middle" font-weight="700" class="rv a1">kitapları</text>' +
+        '<rect x="200" y="22" width="68" height="36" rx="9" class="box rv a1"/><text x="234" y="45" font-size="14" text-anchor="middle" class="rv a1">okudu.</text>' +
+        '<text x="304" y="37" font-size="11" text-anchor="middle" font-weight="700" class="acc rv a1">etken</text><text x="304" y="52" font-size="11" text-anchor="middle" font-weight="700" class="acc rv a1">geçişli</text>' +
+        '<path class="st dr a2" d="M149 60 L149 92"/><path class="st dr a2" d="M143 85 L149 92 L155 85"/>' +
+        '<text x="140" y="80" font-size="11" text-anchor="end" class="acc rv a2">-n eki gelince</text>' +
+        '<rect x="104" y="96" width="90" height="36" rx="9" class="boxa rv a2"/><text x="149" y="119" font-size="14" text-anchor="middle" font-weight="700" class="rv a2">Kitaplar</text>' +
+        '<rect x="200" y="96" width="68" height="36" rx="9" class="box rv a2"/><text x="234" y="119" font-size="14" text-anchor="middle" class="rv a2">oku<tspan class="acc">n</tspan>du.</text>' +
+        '<text x="304" y="111" font-size="11" text-anchor="middle" font-weight="700" class="acc rv a2">edilgen</text><text x="304" y="126" font-size="11" text-anchor="middle" font-weight="700" class="acc rv a2">geçişsiz</text>' +
+        '<text x="149" y="148" font-size="11" text-anchor="middle" class="mut rv a2">sözde özne</text>' +
+        '<text x="170" y="170" font-size="12" text-anchor="middle" font-weight="700" class="acc rv a3">Neyi okundu? → cevap yok, nesne yok</text></svg>',
       steps: [
         { s: 'Şimdi iki açıyı birleştiriyoruz. Bu kural LGS sorularında çözümün anahtarı oldu, çok iyi dinle.', v: 'Şimdi iki açıyı birleştiriyoruz. Bu kural LGS sorularında çözümün anahtarı oldu, çok iyi dinle.',
           h: '<div class="an-rule" style="font-size:16px"><b>Edilgen fiil nesne alamaz → her zaman geçişsizdir.</b></div>' },
-        { s: 'Neden mi? Hatırla: edilgen yapınca nesne sözde özneye dönüşüyordu. Cümlede artık nesne kalmıyor.',
-          h: '<div class="an-ex"><span class="an-l">Öğrenciler <span class="an-w">kitapları</span> okudu. → etken, geçişli</span><span class="an-l"><span class="an-w">Kitaplar</span> okundu. → edilgen, geçişsiz</span></div>' },
-        { s: '“Kitaplar okundu.” Neyi okundu? Bu soru anlamsız. Kitaplar artık nesne değil, sözde özne.', v: 'Kitaplar okundu. Neyi okundu? Bu soru anlamsız. Kitaplar artık nesne değil, sözde özne.' },
+        { s: 'Neden mi? Hatırla: edilgen yapınca nesne sözde özneye dönüşüyordu. Cümlede artık nesne kalmıyor.', on: '.a1,.a2', w: 600 },
+        { s: '“Kitaplar okundu.” Neyi okundu? Bu soru anlamsız. Kitaplar artık nesne değil, sözde özne.', v: 'Kitaplar okundu. Neyi okundu? Bu soru anlamsız. Kitaplar artık nesne değil, sözde özne.', on: '.a3' },
         { s: 'Kısacası şıklarda “edilgen ve geçişli” diye bir eşleşme görürsen, gözün kapalı ele.', v: 'Kısacası şıklarda edilgen ve geçişli diye bir eşleşme görürsen, gözün kapalı ele.',
           h: '<div class="an-trap">“edilgen + geçişli” olamaz! · edilgen ise geçişsiz</div>' }
       ] },
@@ -216,6 +288,40 @@
         whyV: 'Uyuyan kim? Yolcular, yani etken. Onu uyudu denmez, yani geçişsiz. A ve D edilgen: anlatıldı ve yıkıldı. B’de gazetesini nesnesi var; etken ama geçişli.' },
       steps: [{ s: 'Bu sefer iki soruyu birden soracaksın. Önce öznesine, sonra nesnesine bak.' }] },
 
+    { t: 'Karar şeması: üç soru',
+      base: '<svg class="an-svg" viewBox="0 0 340 242" role="img" aria-label="Çatı karar şeması: yüklem fiil mi, birileri tarafından uyuyor mu, onu uyuyor mu">' +
+        '<rect x="68" y="4" width="204" height="32" rx="9" class="boxa rv f1"/><text x="170" y="25" font-size="13" text-anchor="middle" font-weight="700" class="rv f1">Yüklem çekimli fiil mi?</text>' +
+        '<path class="st2 dr f2" d="M68 20 L52 20 L52 46"/><text x="30" y="36" font-size="11" text-anchor="middle" class="mut rv f2">hayır</text>' +
+        '<rect x="4" y="48" width="96" height="28" rx="8" class="box rv f2"/><text x="52" y="67" font-size="12" text-anchor="middle" class="rv f2">çatı aranmaz</text>' +
+        '<path class="st dr f2" d="M170 36 L170 84"/><text x="178" y="64" font-size="11" class="mut rv f2">evet</text>' +
+        '<rect x="46" y="86" width="248" height="32" rx="9" class="boxa rv f2"/><text x="170" y="107" font-size="12" text-anchor="middle" font-weight="700" class="rv f2">“birileri tarafından” uyuyor mu?</text>' +
+        '<path class="st dr f3" d="M110 118 L72 146"/><text x="84" y="138" font-size="11" text-anchor="end" class="mut rv f3">evet</text>' +
+        '<rect x="4" y="148" width="136" height="34" rx="9" class="boxa rv f3"/><text x="72" y="170" font-size="14" text-anchor="middle" font-weight="700" class="acc rv f3">Edilgen</text>' +
+        '<text x="72" y="200" font-size="11" text-anchor="middle" font-weight="700" class="acc rv f3">→ her zaman geçişsiz</text>' +
+        '<path class="st dr f4" d="M230 118 L268 146"/><text x="256" y="138" font-size="11" class="mut rv f4">hayır</text>' +
+        '<rect x="200" y="148" width="136" height="34" rx="9" class="boxa rv f4"/><text x="268" y="170" font-size="14" text-anchor="middle" font-weight="700" class="acc rv f4">Etken</text>' +
+        '<path class="st dr f4" d="M268 184 L268 194"/><text x="268" y="207" font-size="11" text-anchor="middle" class="rv f4">“onu” uyuyor mu?</text>' +
+        '<text x="268" y="223" font-size="11" text-anchor="middle" font-weight="700" class="acc rv f4">evet → geçişli</text>' +
+        '<text x="268" y="238" font-size="11" text-anchor="middle" font-weight="700" class="acc rv f4">hayır → geçişsiz</text></svg>',
+      steps: [
+        { s: 'Şimdi bütün dersi tek bir karar şemasında toplayalım. İlk soru hep aynı: yüklem çekimli bir fiil mi?', on: '.f1' },
+        { s: 'Değilse orada dur, çatı aranmaz. Fiilse ikinci soruya geç: yüklemin önüne “birileri tarafından” uyuyor mu?',
+          v: 'Değilse orada dur, çatı aranmaz. Fiilse ikinci soruya geç: yüklemin önüne, birileri tarafından, uyuyor mu?', on: '.f2', w: 500 },
+        { s: 'Uyuyorsa fiil edilgen. Üçüncü soruya gerek yok: edilgen fiil nesne alamadığı için aynı zamanda geçişsiz.', on: '.f3', w: 500 },
+        { s: 'Uymuyorsa fiil etken. Etken fiile son soruyu sor: “onu” uyuyor mu? Uyuyorsa geçişli, uymuyorsa geçişsiz.',
+          v: 'Uymuyorsa fiil etken. Etken fiile son soruyu sor: onu uyuyor mu? Uyuyorsa geçişli, uymuyorsa geçişsiz.', on: '.f4', w: 500 }
+      ] },
+
+    { t: 'Çatı kimliklerini eşleştir',
+      steps: [{ s: 'Her cümleyi çatı kimliğiyle eşleştir. İki edilgen cümle var; birinde özne var, birinde yok. Dikkat!' }],
+      ia: { tip: 'eslestir', q: '<p>Her cümleyi yükleminin <b>çatı özelliğiyle</b> eşleştir.</p>', solBaslik: 'Cümle', sagBaslik: 'Çatı',
+        sol: ['Vazo kırıldı.', 'Sabah yola çıkıldı.', 'Ali vazoyu kırdı.', 'Ali erkenden uyudu.'],
+        sag: ['edilgen · sözde özne var', 'edilgen · özne yok', 'etken · geçişli', 'etken · geçişsiz'],
+        hint: 'Önce “birileri tarafından” testini yap. Edilgense “ne kırıldı, ne çıkıldı?” diye sözde özneyi ara.',
+        hintV: 'Önce birileri tarafından testini yap. Edilgense, ne kırıldı, ne çıkıldı, diye sözde özneyi ara.',
+        why: 'Kırılan vazo: sözde özne. “Yola çıkılmak”ta özneye dönüşecek nesne yok: öznesiz edilgen. Kıran ve uyuyan Ali: etken; “kırdı” vazoyu nesne aldığı için geçişli, “uyudu” geçişsiz.',
+        whyV: 'Kırılan şey vazo, yani sözde özne. Yola çıkıldı cümlesinde özneye dönüşecek bir nesne yok: öznesiz edilgen. Kıran ve uyuyan Ali, yani etken. Kırdı, vazoyu nesne olarak aldığı için geçişli; uyudu ise geçişsiz.' } },
+
     { t: 'Adım adım çözüm',
       base: '<table class="an-tbl"><tr><th></th><th>I. kapsar</th><th>II. geliştirilmiştir</th></tr>' +
         '<tr class="rv w1"><td><b>İşi yapan belli mi?</b></td><td>Türk eğitim tarihi → etken</td><td>-il eki, yapan yok → edilgen</td></tr>' +
@@ -227,7 +333,7 @@
           v: 'Önce öznesine bakalım. Kapsayan ne? Türk eğitim tarihi, yani etken. Geliştirilmiştir sözcüğünde ise il eki var, geliştiren belli değil. Bu edilgen.', on: '.w1' },
         { s: 'Şimdi nesnesine. Neyi kapsar? Bir süreci, geçişli. İkinci fiil edilgen olduğu için kuralımız gereği geçişsiz.',
           v: 'Şimdi nesnesine. Neyi kapsar? Bir süreci, yani geçişli. İkinci fiil edilgen olduğu için kuralımız gereği geçişsiz.', on: '.w2' },
-        { s: 'Gördün mü? Her yükleme iki soruyu sırayla sorunca şıkları tek tek kontrol etmek çok kolaylaşıyor.' }
+        { s: 'Gördün mü? Her yükleme iki soruyu sırayla sorunca şıkları tek tek kontrol etmek çok kolaylaşıyor.', mk: '.w1,.w2' }
       ] },
 
     { t: 'Ara soru', cp: {

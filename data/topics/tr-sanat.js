@@ -220,15 +220,16 @@ LGS.add({
   },
   {
    "lv": "kolay",
-   "q": "<p>Türkçe öğretmeni, panoya astığı dörtlükle ilgili öğrencilerinin yorumlarını almıştır:</p><div class=\"fig\"><svg viewBox=\"0 0 580 300\" width=\"560\" role=\"img\" aria-label=\"Dörtlük ve öğrenci yorumları\">\n<rect x=\"5\" y=\"5\" width=\"570\" height=\"112\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#475569\" stroke-width=\"1.5\"/>\n<g font-size=\"12\" fill=\"#1e293b\">\n<text x=\"20\" y=\"30\">1. Yorgun bir gemi gibi yanaştı akşam limana,</text>\n<text x=\"20\" y=\"52\">2. Dalgalar dertleşti sessizce kayalarla,</text>\n<text x=\"20\" y=\"74\">3. Bir yanda bitmeyen sevinç, bir yanda hüzün,</text>\n<text x=\"20\" y=\"96\">4. Ağaçlar el salladı, gece çökerken yollara.</text>\n</g>\n<g font-size=\"11\" fill=\"#1e293b\">\n<rect x=\"5\" y=\"130\" width=\"280\" height=\"76\" rx=\"10\" fill=\"#dbeafe\" stroke=\"#2563eb\"/>\n<text x=\"15\" y=\"150\" font-weight=\"bold\" fill=\"#1e40af\">Ece:</text>\n<text x=\"15\" y=\"168\">İlk dizede akşam, yorgun bir gemiye</text><text x=\"15\" y=\"184\">benzetilmiştir.</text>\n<rect x=\"295\" y=\"130\" width=\"280\" height=\"76\" rx=\"10\" fill=\"#dcfce7\" stroke=\"#16a34a\"/>\n<text x=\"305\" y=\"150\" font-weight=\"bold\" fill=\"#166534\">Kaan:</text>\n<text x=\"305\" y=\"168\">İkinci dizede dalgalara insana özgü</text><text x=\"305\" y=\"184\">bir davranış yüklenmiştir.</text>\n<rect x=\"5\" y=\"216\" width=\"280\" height=\"76\" rx=\"10\" fill=\"#fef3c7\" stroke=\"#d97706\"/>\n<text x=\"15\" y=\"236\" font-weight=\"bold\" fill=\"#92400e\">Deniz:</text>\n<text x=\"15\" y=\"254\">Üçüncü dizede karşıt kavramlar bir</text><text x=\"15\" y=\"270\">arada kullanılmıştır.</text>\n<rect x=\"295\" y=\"216\" width=\"280\" height=\"76\" rx=\"10\" fill=\"#fee2e2\" stroke=\"#dc2626\"/>\n<text x=\"305\" y=\"236\" font-weight=\"bold\" fill=\"#991b1b\">Mert:</text>\n<text x=\"305\" y=\"254\">Son dizede ağaçlar konuşturulduğu için</text><text x=\"305\" y=\"270\">konuşturma sanatı vardır.</text>\n</g></svg></div><p><b>Buna göre hangi öğrencinin yorumu <u>yanlıştır</u>?</b></p>",
+   "q": "<p><b>Aşağıdaki cümlelerin hangisinde benzetme edatı kullanılmadan benzetme yapılmıştır?</b></p>",
    "c": [
-    "Ece",
-    "Kaan",
-    "Deniz",
-    "Mert"
+    "Gökyüzü kapkara kesilmişti, yağmur yağacak gibiydi.",
+    "Bu küçük ada, okyanusun ortasında unutulmuş yeşil bir düğmeydi.",
+    "Balina, dünyanın en büyük memelisidir.",
+    "Dalgıç, suyun altında bir balık gibi rahatça süzülüyordu."
    ],
-   "a": "D",
-   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b> <ul><li>1. «Yorgun bir gemi gibi yanaştı akşam» → Ece: benzetme</li> <li>2. «Dalgalar dertleşti» → Kaan: kişileştirme</li> <li>3. «bitmeyen sevinç … hüzün» → Deniz: karşıtlık</li> <li>4. «Ağaçlar el salladı» → Mert: konuşturma</li></ul><b>İstenen</b><p>Yorumu <b>yanlış</b> olan öğrenci.</p></div><ol class=\"sv-s\"><li><b>Ece ve Kaan’ı kontrol et</b> «gibi» edatıyla akşam gemiye benzetilmiş → Ece doğru. Dalgalara «dertleşmek» davranışı verilmiş → Kaan doğru.</li> <li><b>Deniz’i kontrol et</b> «sevinç» ile «hüzün» zıt duygular → karşıtlık, Deniz doğru.</li> <li><b>Mert’i kontrol et</b> «el salladı» insana özgü bir davranış → kişileştirme var. Ama ağaçların söylediği bir söz aktarılmamış, bu yüzden konuşturma yok. Mert yanlış.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Akşam «gibi» ile gemiye benzetilmiş → doğru yorum</td></tr><tr><td>B</td><td>Dalgalar dertleşiyor → kişileştirme, doğru yorum</td></tr><tr><td>C</td><td>Sevinç–hüzün → karşıtlık, doğru yorum</td></tr><tr class=\"ok\"><td>D</td><td>El sallamak kişileştirmedir; söz aktarılmadığı için konuşturma yok → yanlış yorum</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> Konuşturmanın kanıtı aktarılan sözdür (genellikle tırnak + «dedi, diye sordu»). Söz yoksa en fazla kişileştirme vardır.</div><div class=\"sv-w\"><b>Tuzak:</b> El sallamak bir iletişim davranışı olduğu için konuşturma sanılabilir.</div><div class=\"sv-a\">Cevap <b>D</b></div></div>"
+   "a": "B",
+   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b> <ul><li>Edatsız benzetme aranıyor.</li></ul><b>İstenen</b><p>Benzetme edatı kullanılmadan benzetme yapılan cümle.</p></div><ol class=\"sv-s\"><li><b>İki şartı yaz</b> Cümlede (1) gerçek bir benzetme olmalı, (2) «gibi, kadar» gibi edat bulunmamalı.</li> <li><b>Şıkları sına</b> A: «yağacak gibi» → tahmin bildiren «gibi», benzetme yok. B: ada «yeşil bir düğmeydi» → edatsız benzetme. C: balina gerçekten memeli → bilgi cümlesi. D: «balık gibi» → edatlı benzetme.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>«yağacak gibi» tahmin bildirir; benzetme yok</td></tr><tr class=\"ok\"><td>B</td><td>Ada = yeşil düğme → edatsız benzetme</td></tr><tr><td>C</td><td>Balina gerçekten memelidir → bilgi, benzetme yok</td></tr><tr><td>D</td><td>Benzetme var ama «gibi» edatıyla</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> «A, B’dir» kalıbında sor: A gerçekten B mi? Evet ise bilgi (balina memelidir), hayır ise benzetme (ada düğmedir).</div><div class=\"sv-w\"><b>Tuzak:</b> «-dir» gördüğü her cümleyi benzetme sayan öğrenci C’de yanılır.</div><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+   "r": 1
   },
   {
    "lv": "kolay",
@@ -856,15 +857,16 @@ LGS.add({
   },
   {
    "lv": "zor",
-   "q": "<p><b>Aşağıdaki dizelerin hangisinde karşıtlıktan <u>yararlanılmamıştır</u>?</b></p>",
+   "q": "<p><b>I. şiir</b><br>Kırk yıl önce dikmiş dedem bu çınarı,<br>Gölgesinde büyüdü babam, ben de büyüdüm;<br>Şimdi oğlum salıncak kurar dalına,<br>Bir ağaçta üç ömür, üç bahar gördüm.</p><p><b>II. şiir</b><br>Annemin elinden aldım bu eski sandığı,<br>İçinde ninemin oyaları, dedemin mektupları;<br>Bir gün kızıma vereceğim aynı özenle,<br>Kuşaktan kuşağa geçsin diye bu hatıraları.</p><p><b>Bu iki şiirin ortak teması aşağıdakilerden hangisidir?</b></p>",
    "c": [
-    "Kalabalık bir sofrada yapayalnız oturdum.",
-    "Ne zaman güldüysem bir yerde ağladı biri.",
-    "Bilmem ki bu yol beni ileri mi götürür geri mi?",
-    "Öğleden ikindiye kadar bekledim kapında."
+    "Doğa sevgisi",
+    "Geçmişe duyulan özlem",
+    "Zamanın hızla geçip gitmesi",
+    "Kuşaktan kuşağa aktarılan aile bağları"
    ],
    "a": "D",
-   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b> <ul><li>Karşıtlık aranıyor; <b>olmayan</b> şık isteniyor.</li></ul><b>İstenen</b><p>Karşıtlık bulunmayan dize.</p></div><ol class=\"sv-s\"><li><b>Zıt çiftleri ara</b> A: «Kalabalık … yapayalnız» (örtük karşıtlık). B: «güldüysem … ağladı». C: «ileri mi … geri mi?» (soru içinde karşıtlık).</li> <li><b>D’yi incele</b> «Öğleden ikindiye» → günün iki farklı vakti, ama iki uç değil; zıtlık yok.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Kalabalık–yapayalnız → örtük karşıtlık</td></tr><tr><td>B</td><td>Gülmek–ağlamak → karşıtlık</td></tr><tr><td>C</td><td>İleri–geri → soru içinde karşıtlık</td></tr><tr class=\"ok\"><td>D</td><td>Öğle–ikindi zıt değil → karşıtlık yok</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> Karşıtlık soru cümlesinde ya da örtük biçimde de kurulabilir; biçime değil anlama bak.</div><div class=\"sv-w\"><b>Tuzak:</b> Yalnız açık zıt çift arayan öğrenci A’yı, soru biçimine aldanan ise C’yi seçer.</div><div class=\"sv-a\">Cevap <b>D</b></div></div>"
+   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b> <ul><li>I. şiir: Dedenin diktiği çınar; babanın, şairin ve oğlunun ömrüne tanıklık eden ağaç</li> <li>II. şiir: Anneden alınıp kıza verilecek, ninenin ve dedenin hatıralarını taşıyan sandık</li></ul><b>İstenen</b><p>İki şiirde <b>birlikte</b> işlenen tema.</p></div><ol class=\"sv-s\"><li><b>Her şiirin temasını ayrı bul</b> I. şiirde çınar dede → baba → şair → oğul zincirini birbirine bağlıyor. II. şiirde sandık nine/dede → anne → şair → kız zinciriyle aktarılıyor.</li> <li><b>Ortak noktayı belirle</b> İki şiirde de bir nesne (çınar, sandık) aracılığıyla aile kuşakları birbirine bağlanıyor. <span class=\"sv-m\">Ortak tema: kuşaktan kuşağa süren aile bağı</span></li> <li><b>Çeldiricileri iki şiirde de ara</b> Ortak tema sorusunda doğru şık her iki şiirde de karşılık bulmalıdır; yalnız birinde geçen ya da hiçbirinde ağır basmayan tema elenir.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Çınar yalnız I. şiirde var ve sevgisi değil, kuşaklara tanıklığı öne çıkıyor; II. şiirde doğa yok.</td></tr><tr><td>B</td><td>II. şiirde hatıralar saklanıyor ama özlem dile getirilmiyor; amaç onları geleceğe aktarmak. I. şiirde de özlem yok.</td></tr><tr><td>C</td><td>«Kırk yıl», «üç ömür» I. şiirde zamanı gösteriyor ama yakınma yok; II. şiirde bu düşünce hiç yok.</td></tr><tr class=\"ok\"><td>D</td><td>Çınar ve sandık, iki şiirde de aileyi kuşaklar boyunca birbirine bağlıyor → ortak tema.</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> Ortak tema sorularında her şıkkı iki şiire ayrı ayrı uygula; ikisinde birden karşılığı olan şık doğrudur.</div><div class=\"sv-w\"><b>Tuzak:</b> «Hatıra», «sandık», «kırk yıl» gibi sözler özlem ya da zaman temasını düşündürür; ama bu sözler geçmişi geleceğe aktarma amacıyla kullanılmıştır.</div><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+   "r": 1
   },
   {
    "lv": "zor",
@@ -940,15 +942,16 @@ LGS.add({
   },
   {
    "lv": "zor",
-   "q": "<p><b>Aşağıdaki cümlelerin hangisinde benzetme edatı kullanılmadan benzetme yapılmıştır?</b></p>",
+   "q": "<p>Türkçe öğretmeni, panoya astığı dörtlükle ilgili öğrencilerinin yorumlarını almıştır:</p><div class=\"fig\"><svg viewBox=\"0 0 580 300\" width=\"560\" role=\"img\" aria-label=\"Dörtlük ve öğrenci yorumları\">\n<rect x=\"5\" y=\"5\" width=\"570\" height=\"112\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#475569\" stroke-width=\"1.5\"/>\n<g font-size=\"12\" fill=\"#1e293b\">\n<text x=\"20\" y=\"30\">1. Yorgun bir gemi gibi yanaştı akşam limana,</text>\n<text x=\"20\" y=\"52\">2. Dalgalar dertleşti sessizce kayalarla,</text>\n<text x=\"20\" y=\"74\">3. Bir yanda bitmeyen sevinç, bir yanda hüzün,</text>\n<text x=\"20\" y=\"96\">4. Ağaçlar el salladı, gece çökerken yollara.</text>\n</g>\n<g font-size=\"11\" fill=\"#1e293b\">\n<rect x=\"5\" y=\"130\" width=\"280\" height=\"76\" rx=\"10\" fill=\"#dbeafe\" stroke=\"#2563eb\"/>\n<text x=\"15\" y=\"150\" font-weight=\"bold\" fill=\"#1e40af\">Ece:</text>\n<text x=\"15\" y=\"168\">İlk dizede akşam, yorgun bir gemiye</text><text x=\"15\" y=\"184\">benzetilmiştir.</text>\n<rect x=\"295\" y=\"130\" width=\"280\" height=\"76\" rx=\"10\" fill=\"#dcfce7\" stroke=\"#16a34a\"/>\n<text x=\"305\" y=\"150\" font-weight=\"bold\" fill=\"#166534\">Kaan:</text>\n<text x=\"305\" y=\"168\">İkinci dizede dalgalara insana özgü</text><text x=\"305\" y=\"184\">bir davranış yüklenmiştir.</text>\n<rect x=\"5\" y=\"216\" width=\"280\" height=\"76\" rx=\"10\" fill=\"#fef3c7\" stroke=\"#d97706\"/>\n<text x=\"15\" y=\"236\" font-weight=\"bold\" fill=\"#92400e\">Deniz:</text>\n<text x=\"15\" y=\"254\">Üçüncü dizede karşıt kavramlar bir</text><text x=\"15\" y=\"270\">arada kullanılmıştır.</text>\n<rect x=\"295\" y=\"216\" width=\"280\" height=\"76\" rx=\"10\" fill=\"#fee2e2\" stroke=\"#dc2626\"/>\n<text x=\"305\" y=\"236\" font-weight=\"bold\" fill=\"#991b1b\">Mert:</text>\n<text x=\"305\" y=\"254\">Son dizede ağaçlar konuşturulduğu için</text><text x=\"305\" y=\"270\">konuşturma sanatı vardır.</text>\n</g></svg></div><p><b>Buna göre hangi öğrencinin yorumu <u>yanlıştır</u>?</b></p>",
    "c": [
-    "Gökyüzü kapkara kesilmişti, yağmur yağacak gibiydi.",
-    "Bu küçük ada, okyanusun ortasında unutulmuş yeşil bir düğmeydi.",
-    "Balina, dünyanın en büyük memelisidir.",
-    "Dalgıç, suyun altında bir balık gibi rahatça süzülüyordu."
+    "Ece",
+    "Kaan",
+    "Deniz",
+    "Mert"
    ],
-   "a": "B",
-   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b> <ul><li>Edatsız benzetme aranıyor.</li></ul><b>İstenen</b><p>Benzetme edatı kullanılmadan benzetme yapılan cümle.</p></div><ol class=\"sv-s\"><li><b>İki şartı yaz</b> Cümlede (1) gerçek bir benzetme olmalı, (2) «gibi, kadar» gibi edat bulunmamalı.</li> <li><b>Şıkları sına</b> A: «yağacak gibi» → tahmin bildiren «gibi», benzetme yok. B: ada «yeşil bir düğmeydi» → edatsız benzetme. C: balina gerçekten memeli → bilgi cümlesi. D: «balık gibi» → edatlı benzetme.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>«yağacak gibi» tahmin bildirir; benzetme yok</td></tr><tr class=\"ok\"><td>B</td><td>Ada = yeşil düğme → edatsız benzetme</td></tr><tr><td>C</td><td>Balina gerçekten memelidir → bilgi, benzetme yok</td></tr><tr><td>D</td><td>Benzetme var ama «gibi» edatıyla</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> «A, B’dir» kalıbında sor: A gerçekten B mi? Evet ise bilgi (balina memelidir), hayır ise benzetme (ada düğmedir).</div><div class=\"sv-w\"><b>Tuzak:</b> «-dir» gördüğü her cümleyi benzetme sayan öğrenci C’de yanılır.</div><div class=\"sv-a\">Cevap <b>B</b></div></div>"
+   "a": "D",
+   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b> <ul><li>1. «Yorgun bir gemi gibi yanaştı akşam» → Ece: benzetme</li> <li>2. «Dalgalar dertleşti» → Kaan: kişileştirme</li> <li>3. «bitmeyen sevinç … hüzün» → Deniz: karşıtlık</li> <li>4. «Ağaçlar el salladı» → Mert: konuşturma</li></ul><b>İstenen</b><p>Yorumu <b>yanlış</b> olan öğrenci.</p></div><ol class=\"sv-s\"><li><b>Ece ve Kaan’ı kontrol et</b> «gibi» edatıyla akşam gemiye benzetilmiş → Ece doğru. Dalgalara «dertleşmek» davranışı verilmiş → Kaan doğru.</li> <li><b>Deniz’i kontrol et</b> «sevinç» ile «hüzün» zıt duygular → karşıtlık, Deniz doğru.</li> <li><b>Mert’i kontrol et</b> «el salladı» insana özgü bir davranış → kişileştirme var. Ama ağaçların söylediği bir söz aktarılmamış, bu yüzden konuşturma yok. Mert yanlış.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Akşam «gibi» ile gemiye benzetilmiş → doğru yorum</td></tr><tr><td>B</td><td>Dalgalar dertleşiyor → kişileştirme, doğru yorum</td></tr><tr><td>C</td><td>Sevinç–hüzün → karşıtlık, doğru yorum</td></tr><tr class=\"ok\"><td>D</td><td>El sallamak kişileştirmedir; söz aktarılmadığı için konuşturma yok → yanlış yorum</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> Konuşturmanın kanıtı aktarılan sözdür (genellikle tırnak + «dedi, diye sordu»). Söz yoksa en fazla kişileştirme vardır.</div><div class=\"sv-w\"><b>Tuzak:</b> El sallamak bir iletişim davranışı olduğu için konuşturma sanılabilir.</div><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+   "r": 1
   },
   {
    "lv": "zor",
@@ -964,15 +967,16 @@ LGS.add({
   },
   {
    "lv": "zor",
-   "q": "<p><b>Aşağıdaki cümlelerin hangisinde abartmaya <u>başvurulmamıştır</u>?</b></p>",
+   "q": "<p>Abartmada bir durum olduğundan çok büyük gösterilebileceği gibi çok küçük de gösterilebilir.</p><p>(I) Dedemin bahçesindeki karpuzlar öyle büyüktü ki birini taşımak için bütün köy toplanırdı. (II) Bu yıl hasat, geçen yıla göre biraz daha bereketli geçti. (III) Kardeşimin harçlığı öyle azdı ki bir serçeye yem almaya bile yetmezdi. (IV) Pazar yerindeki kalabalık öyle yoğundu ki iğne atsan yere düşmezdi. (V) Köydeki evimizin penceresi öyle küçüktü ki güneş ışığı bile içeri eğilerek girerdi.</p><p><b>Bu metindeki numaralanmış cümleler, abartmanın yapılış biçimine göre gruplandırıldığında aşağıdakilerden hangisi doğru olur?</b></p>",
    "c": [
-    "Oda öyle küçüktü ki içine giren kendi gölgesine çarpardı.",
-    "Sınavın sonucunu beklerken geçen o bir hafta, bir asır sürdü.",
-    "Okyanusun en derin noktası, yaklaşık on bir kilometre derinliğe iner.",
-    "Kardeşimin kahkahası, apartmanın bütün duvarlarını çatlatırdı."
+    "Büyütme: I ve II — Küçültme: III ve V",
+    "Büyütme: I ve IV — Küçültme: III",
+    "Büyütme: I ve IV — Küçültme: III ve V",
+    "Büyütme: IV — Küçültme: II, III ve V"
    ],
    "a": "C",
-   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b> <ul><li>Abartma aranıyor; <b>olmayan</b> şık isteniyor.</li></ul><b>İstenen</b><p>Abartma bulunmayan cümle.</p></div><ol class=\"sv-s\"><li><b>Abartmaları alıntıla</b> A: «kendi gölgesine çarpardı» (küçültme). B: «bir hafta, bir asır sürdü». D: kahkaha «bütün duvarlarını çatlatırdı». Üçü de imkânsız.</li> <li><b>C’yi incele</b> Okyanusun en derin noktası (Mariana Çukuru) gerçekten yaklaşık 11 km derinliktedir. Sayı büyük ama doğru bir bilgi.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Kendi gölgesine çarpmak imkânsız → küçültme yoluyla abartma</td></tr><tr><td>B</td><td>Bir haftanın bir asır sürmesi → abartma</td></tr><tr class=\"ok\"><td>C</td><td>11 km derinlik gerçek bilgi → abartma yok</td></tr><tr><td>D</td><td>Kahkahanın duvarları çatlatması → abartma</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> Bilimsel bir gerçek ne kadar büyük olursa olsun abartma değildir.</div><div class=\"sv-w\"><b>Tuzak:</b> Büyük sayıyı abartma sanan öğrenci C’yi eler; küçültmenin de abartma olduğunu bilmeyen A’yı seçer.</div><div class=\"sv-a\">Cevap <b>C</b></div></div>"
+   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b> <ul><li>Beş cümle; abartma büyütme ya da küçültme yoluyla yapılabilir.</li></ul><b>İstenen</b><p>Abartma bulunan cümlelerin <b>büyütme</b> ve <b>küçültme</b> olarak doğru gruplanması.</p></div><ol class=\"sv-s\"><li><b>Abartma olmayanı ayıkla</b> II: Hasadın geçen yıldan «biraz daha bereketli» olması gerçekçi bir karşılaştırmadır → abartma yok.</li> <li><b>Büyütmeleri bul</b> I: Bir karpuzu bütün köyün taşıması imkânsız → büyütme. IV: «İğne atsan yere düşmez» kalabalığı aşırı büyütür → büyütme.</li> <li><b>Küçültmeleri bul</b> III: Harçlığın bir serçenin yemine bile yetmemesi → küçültme. V: Pencerenin ışığı «eğilerek» girecek kadar küçük gösterilmesi → küçültme (ayrıca ışığa insan davranışı verilmiş: kişileştirme). <span class=\"sv-m\">Büyütme: I, IV · Küçültme: III, V · Abartma yok: II</span></li></ol><table class=\"sv-c\"><tr><td>A</td><td>II’de abartma yok; IV büyütmesi eksik.</td></tr><tr><td>B</td><td>V de küçültme yoluyla yapılmış bir abartmadır; eksik gruplama.</td></tr><tr class=\"ok\"><td>C</td><td>I ve IV büyütme, III ve V küçültme; II’de abartma yok → doğru.</td></tr><tr><td>D</td><td>I büyütmesi eksik; II abartma değildir.</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> Önce abartma olmayan cümleyi ayıkla, sonra kalanlarda durumun büyütülüp büyütülmediğine bak.</div><div class=\"sv-w\"><b>Tuzak:</b> V’teki «eğilerek girmek» kişileştirme olduğu için bu cümlenin abartma içermediği sanılabilir; bir cümlede birden fazla sanat bulunabilir.</div><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+   "r": 1
   },
   {
    "lv": "zor",
@@ -1180,15 +1184,16 @@ LGS.add({
   },
   {
    "lv": "zor",
-   "q": "<p>Bu kentin sokaklarında hem kayboldum hem kendimi buldum.</p><p><b>Bu cümlede kullanılan söz sanatı aşağıdakilerin hangisinde de kullanılmıştır?</b></p>",
+   "q": "<p>Bu şehirde kalabalıklar içinde yapayalnızım;<br>Pencerem bile çevirmiş yüzünü, bakmaz olmuş bana;<br>Ne sabahım belli artık ne akşamım;<br>Konuşacak kimsem yok, susarım kendi kendime.</p><p><b>Bu dizelerde ağır basan duygu ve bu duyguyu pekiştirmek için başvurulan söz sanatlarından biri aşağıdakilerin hangisinde birlikte verilmiştir?</b></p>",
    "c": [
-    "Söyle, bu ayrılık bizi büyütür mü küçültür mü?",
-    "Ekimde de kasımda da yağmur dinmedi bu şehirde.",
-    "Sokak lambaları, sabaha kadar kentin uykusunu bekler.",
-    "Kentin ışıkları, kıyıya serpilmiş kıvılcımlardı."
+    "Yalnızlık – Kişileştirme",
+    "Umut – Kişileştirme",
+    "Yalnızlık – Benzetme",
+    "Hayranlık – Karşıtlık"
    ],
    "a": "A",
-   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b> <ul><li>«hem kayboldum hem kendimi buldum»</li></ul><b>İstenen</b><p>Aynı sanatın kullanıldığı cümle.</p></div><ol class=\"sv-s\"><li><b>Sanatı belirle</b> «kaybolmak» ile «(kendini) bulmak» anlamca zıt → <b>karşıtlık</b>.</li> <li><b>Şıklarda zıt çift ara</b> A’da «büyütür mü küçültür mü?» → büyütmek–küçültmek zıt; soru cümlesinin içinde karşıtlık.</li> <li><b>Diğerlerini etiketle</b> B: ekim–kasım ardışık aylar, zıt değil. C: lambaların beklemesi kişileştirme. D: ışıklar = kıvılcım, edatsız benzetme.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>Büyütmek–küçültmek → karşıtlık</td></tr><tr><td>B</td><td>Ekim–kasım zıt değil</td></tr><tr><td>C</td><td>Lambaların beklemesi → kişileştirme</td></tr><tr><td>D</td><td>Işıklar = kıvılcımlar → benzetme</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> «hem … hem», «de … de» yapıları karşıtlık için bir kalıp değildir; içindeki sözcüklerin gerçekten zıt olup olmadığına bak.</div><div class=\"sv-w\"><b>Tuzak:</b> B’deki «de … de» yapısı karşıtlık izlenimi verir; A’da ise karşıtlık soru biçimiyle gizlenmiştir.</div><div class=\"sv-a\">Cevap <b>A</b></div></div>"
+   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b> <ul><li>Dörtlük: kalabalıkta yalnızlık, yüzünü çeviren pencere, belirsiz sabah ve akşam, konuşacak kimsenin olmaması</li></ul><b>İstenen</b><p>Ağır basan duygu ile dizelerdeki söz sanatlarından birinin <b>birlikte</b> doğru verildiği şık.</p></div><ol class=\"sv-s\"><li><b>Duyguyu belirle</b> «yapayalnızım», «bakmaz olmuş bana», «Konuşacak kimsem yok» → ağır basan duygu <b>yalnızlık</b>. Umut ya da hayranlık bildiren söz yok.</li> <li><b>Sanatları belirle</b> «Pencerem … çevirmiş yüzünü, bakmaz olmuş» → pencereye insan davranışı verilmiş: <b>kişileştirme</b>. «kalabalık–yapayalnız», «sabah–akşam» → <b>karşıtlık</b>. «gibi» edatı ya da bir varlığın başka bir varlık yerine konması yok → benzetme yok.</li> <li><b>İki ölçütü birlikte uygula</b> <span class=\"sv-m\">Duygu: yalnızlık · Sanat: kişileştirme ya da karşıtlık</span> Bu ikisini birlikte veren tek şık A.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>Yalnızlık ağır basıyor; pencerenin yüzünü çevirmesi kişileştirme → ikisi de doğru.</td></tr><tr><td>B</td><td>Kişileştirme var ama dizelerde umut yok.</td></tr><tr><td>C</td><td>Duygu doğru ama dizelerde benzetme yok.</td></tr><tr><td>D</td><td>Karşıtlık var ama dizelerde hayranlık yok.</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> İki bilgiyi birlikte isteyen sorularda her şıkkı iki ölçüte ayrı ayrı sok; bir yarısı doğru olan şık yine yanlıştır.</div><div class=\"sv-w\"><b>Tuzak:</b> B ve D’de sanat doğru, C’de duygu doğru olduğu için yalnız bir ölçüte bakan öğrenci bu şıklara kayabilir.</div><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+   "r": 1
   },
   {
    "lv": "zor",

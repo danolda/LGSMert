@@ -6,6 +6,7 @@
   desc: 'Sıralama sözcükleri ve adım mantığı, pişirme fiilleri, mutfak aletleri, miktarlar, How much / How many / How long, tat sıfatları, edilgen yapı ve tarif kartı hesapları.',
   ozet: [
     'Sıra: First / To begin with → Then / Next → After that → Finally. Sözcük yoksa mantığa bak: önce doğra, sonra kızart; servis en sonda.',
+    'Bağlaçlar: <b>When</b> the water boils… (-ınca) · <b>While</b> it is cooking… (aynı anda) · <b>After</b> + V-ing (draining…). Tarif kartı: Serves · Ingredients (malzemeler) · Method (yapılış).',
     'Fiil ≠ alet: <b>grate</b> (rendelemek) – <b>grater</b> (rende); <b>boil</b> (kaynatmak) – <b>bowl</b> (kâse). <b>pot</b> = tencere, <b>pan</b> = tava, <b>oven</b> = fırın.',
     'Miktar: a pinch of salt · a clove of garlic · a slice of bread · a bunch of parsley · a cup of flour · a tablespoon of oil.',
     'How many + sayılabilen (eggs) · How much + sayılamayan (sugar, milk) · How long → süre · What does it taste like? → tat. Soruyu cevabın türünden bul.',
@@ -53,6 +54,25 @@
         hint: '[[First]] en başta, [[enjoy]] en sondadır. Arada şunu düşün: bir şey kızartılmadan önce dilimlenir; altın rengi olmadan da tavadan çıkmaz.',
         why: 'Önce soy, sonra dilimle, sonra kızart. [[When they are golden]] kızartmadan sonra gelir. Tuz ve afiyet olsun en sonda.' } },
 
+    { t: 'Bağlaçlarla akış: When, While, After',
+      base: '<svg class="an-svg" viewBox="0 0 340 250" role="img" aria-label="Makarna tarifinin akış şeması">' +
+        '<rect x="6" y="4" width="328" height="36" rx="9" class="boxa rv l1"/><text x="16" y="27" font-size="13" class="rv l1"><tspan class="acc" font-weight="700">1.</tspan> Fill a pot with water.</text>' +
+        '<path class="st dr l2" d="M170 40 v12 m-5 -5 l5 5 l5 -5"/>' +
+        '<rect x="6" y="54" width="328" height="36" rx="9" class="box rv l2"/><text x="16" y="77" font-size="13" class="rv l2"><tspan class="acc" font-weight="700">When</tspan> the water boils, add the pasta.</text>' +
+        '<path class="st dr l3" d="M170 90 v12 m-5 -5 l5 5 l5 -5"/>' +
+        '<rect x="6" y="104" width="328" height="36" rx="9" class="box rv l3"/><text x="16" y="127" font-size="13" class="rv l3"><tspan class="acc" font-weight="700">While</tspan> it is cooking, make the sauce.</text>' +
+        '<path class="st dr l4" d="M170 140 v12 m-5 -5 l5 5 l5 -5"/>' +
+        '<rect x="6" y="154" width="328" height="36" rx="9" class="box rv l4"/><text x="16" y="177" font-size="13" class="rv l4"><tspan class="acc" font-weight="700">After draining</tspan> the pasta, add the sauce.</text>' +
+        '<path class="st dr l5" d="M170 190 v12 m-5 -5 l5 5 l5 -5"/>' +
+        '<rect x="6" y="204" width="328" height="36" rx="9" class="boxa rv l5"/><text x="16" y="227" font-size="13" class="rv l5"><tspan class="acc" font-weight="700">Finally,</tspan> serve it with cheese.</text></svg>',
+      steps: [
+        { s: 'Adımları başka sözcükler de bağlar. Hadi makarna yapalım. İlk adım: [[Fill a pot with water.]] Tencereyi suyla doldur.', on: '.l1' },
+        { s: '[[When the water boils, add the pasta.]] [[When]] burada “-ınca” demek: su kaynayınca makarnayı ekle. Bu adım, su ocağa konduktan sonra gelir.', on: '.l2' },
+        { s: '[[While it is cooking, make the sauce.]] [[While]] “-irken” demek: makarna pişerken sosu hazırla. İki iş aynı anda yapılır.', on: '.l3' },
+        { s: '[[After draining the pasta, add the sauce.]] [[After]] ve fiilin ing hâli: makarnanın suyunu süzdükten sonra sosu ekle.', on: '.l4' },
+        { s: 'Ve son adım: [[Finally, serve it with cheese.]] Bu bağlaçları görünce hangi adımın önce geldiğini kolayca bulursun.', on: '.l5' }
+      ] },
+
     { t: 'Pişirme fiilleri',
       base: '<div class="an-grid"><div class="rv v1"><b>chop</b>doğramak</div><div class="rv v1"><b>slice</b>dilimlemek</div><div class="rv v1"><b>grate</b>rendelemek</div>' +
         '<div class="rv v2"><b>boil</b>kaynatmak</div><div class="rv v2"><b>fry</b>kızartmak</div><div class="rv v2"><b>bake</b>fırında pişirmek</div>' +
@@ -76,12 +96,22 @@
     { t: 'Mutfak aletleri ve iki tuzak',
       steps: [
         { s: 'Aletler: [[pot]] tencere, [[pan]] tava, [[oven]] fırın, [[bowl]] kâse, [[grater]] rende, [[kettle]] su ısıtıcısı.',
-          h: '<table class="an-tbl"><tr class="rv u1"><td><b>pot</b> tencere</td><td>boil pasta, cook soup</td></tr>' +
-             '<tr class="rv u1"><td><b>pan</b> tava</td><td>fry eggs</td></tr>' +
-             '<tr class="rv u1"><td><b>oven</b> fırın</td><td>bake a cake</td></tr>' +
-             '<tr class="rv u2"><td><b>grater</b> rende</td><td>grate cheese</td></tr>' +
-             '<tr class="rv u2"><td><b>bowl</b> kâse</td><td>mix the flour and eggs in a bowl</td></tr></table>', on: '.u1' },
-        { s: 'Derin olan [[pot]], içinde su kaynatırız. Sığ olan [[pan]], içinde yumurta kızartırız.' },
+          h: '<svg class="an-svg" viewBox="0 0 340 240" role="img" aria-label="Tencere, tava, fırın, rende, kâse ve su ısıtıcısı">' +
+             '<path class="st dr u1" d="M12 46 h88"/><rect x="18" y="48" width="76" height="54" rx="6" class="box rv u1"/><path class="st dr u1" d="M18 60 h-10 M94 60 h10"/>' +
+             '<text x="56" y="80" font-size="12" text-anchor="middle" class="acc rv u3">derin</text>' +
+             '<rect x="128" y="86" width="72" height="16" rx="5" class="box rv u1"/><path class="st dr u1" d="M200 92 h44"/>' +
+             '<text x="164" y="78" font-size="12" text-anchor="middle" class="acc rv u3">sığ</text>' +
+             '<rect x="258" y="42" width="76" height="60" rx="6" class="box rv u1"/><rect x="268" y="60" width="56" height="32" rx="4" class="boxa rv u1"/><circle cx="276" cy="51" r="3" class="boxa rv u1"/><circle cx="288" cy="51" r="3" class="boxa rv u1"/>' +
+             '<text x="56" y="122" font-size="12.5" font-weight="700" text-anchor="middle" class="rv u1">pot · tencere</text><text x="56" y="138" font-size="11" text-anchor="middle" class="mut rv u1">boil pasta</text>' +
+             '<text x="170" y="122" font-size="12.5" font-weight="700" text-anchor="middle" class="rv u1">pan · tava</text><text x="170" y="138" font-size="11" text-anchor="middle" class="mut rv u1">fry eggs</text>' +
+             '<text x="296" y="122" font-size="12.5" font-weight="700" text-anchor="middle" class="rv u1">oven · fırın</text><text x="296" y="138" font-size="11" text-anchor="middle" class="mut rv u1">bake a cake</text>' +
+             '<rect x="34" y="156" width="44" height="46" rx="5" class="box rv u2"/><circle cx="46" cy="168" r="2.5" class="boxa rv u2"/><circle cx="60" cy="168" r="2.5" class="boxa rv u2"/><circle cx="46" cy="182" r="2.5" class="boxa rv u2"/><circle cx="60" cy="182" r="2.5" class="boxa rv u2"/><circle cx="53" cy="194" r="2.5" class="boxa rv u2"/>' +
+             '<path d="M128 172 Q170 222 212 172 Z" class="box rv u2"/>' +
+             '<rect x="272" y="164" width="48" height="38" rx="10" class="box rv u1"/><path class="st dr u1" d="M272 176 l-14 -10"/><path class="st dr u1" d="M284 164 q12 -14 24 0"/>' +
+             '<text x="56" y="218" font-size="12.5" font-weight="700" text-anchor="middle" class="rv u2">grater · rende</text><text x="56" y="232" font-size="11" text-anchor="middle" class="mut rv u2">grate cheese</text>' +
+             '<text x="170" y="218" font-size="12.5" font-weight="700" text-anchor="middle" class="rv u2">bowl · kâse</text><text x="170" y="232" font-size="11" text-anchor="middle" class="mut rv u2">mix in a bowl</text>' +
+             '<text x="296" y="218" font-size="12.5" font-weight="700" text-anchor="middle" class="rv u1">kettle</text><text x="296" y="232" font-size="11" text-anchor="middle" class="mut rv u1">boil water</text></svg>', on: '.u1' },
+        { s: 'Derin olan [[pot]], içinde su kaynatırız. Sığ olan [[pan]], içinde yumurta kızartırız.', on: '.u3' },
         { s: 'Fiil ile aleti karıştırma. [[grate]] rendelemek bir eylem, [[grater]] ise rendenin kendisi.', on: '.u2' },
         { s: '2025 LGS’de [[bowl]] ile [[boil]] yer değiştirmiş olarak soruldu. Yazılışları benzer, ama biri kâse, biri kaynatmak.',
           h: '<div class="an-trap"><b>bowl</b> = kâse (alet) &nbsp;·&nbsp; <b>boil</b> = kaynatmak (yöntem)</div>' }
@@ -100,6 +130,30 @@
         hint: 'Soğan ve biber domatesten önce mi kızartılır, sonra mı? Mantık sırasını düşün.',
         why: 'Önce doğrarız, sonra soğan ve biberi kızartırız, ardından domates ve yumurtayı ekleriz, en son servis ederiz. Yani ikinci ve üçüncü adımlar yer değiştirmeli.' },
       steps: [{ s: 'Mutfak mantığını kullanma zamanı.' }] },
+
+    { t: 'Tarif kartını okumak ve malzemeler',
+      base: '<svg class="an-svg" viewBox="0 0 340 232" role="img" aria-label="Pancakes tarif kartı">' +
+        '<rect x="4" y="4" width="332" height="224" rx="12" class="boxa"/>' +
+        '<text x="170" y="26" font-size="15" font-weight="700" text-anchor="middle" class="acc">PANCAKES</text>' +
+        '<text x="170" y="46" font-size="12" text-anchor="middle" class="rv c1">Serves 4 · Prep: 10 min · Cook: 15 min</text>' +
+        '<text x="16" y="70" font-size="13" font-weight="700" class="acc rv c2">Ingredients</text>' +
+        '<text x="16" y="87" font-size="12" class="rv c2">• 2 eggs   • 1 cup of milk</text>' +
+        '<text x="16" y="103" font-size="12" class="rv c2">• 1 cup of flour   • a pinch of salt</text>' +
+        '<text x="16" y="119" font-size="12" class="rv c2">• some butter   • honey</text>' +
+        '<text x="16" y="143" font-size="13" font-weight="700" class="acc rv c3">Method</text>' +
+        '<text x="16" y="160" font-size="12" class="rv c3">1. Beat the eggs in a bowl.</text>' +
+        '<text x="16" y="176" font-size="12" class="rv c3">2. Add the milk and flour, and mix well.</text>' +
+        '<text x="16" y="192" font-size="12" class="rv c3">3. Fry the mixture in a pan with butter.</text>' +
+        '<text x="16" y="208" font-size="12" class="rv c3">4. Serve with honey.</text></svg>',
+      steps: [
+        { s: 'LGS tarifleri çoğu zaman bir kart olarak verir. En üstte kaç kişilik olduğu ve süreler yazar: [[Serves 4]], hazırlık on, pişirme on beş dakika.', on: '.c1' },
+        { s: '[[Ingredients]] malzemeler demek. [[What are the ingredients?]] ya da [[What do I need?]] sorusunun cevabı burada.', on: '.c2' },
+        { s: '[[Method]] ise yapılış, yani adımlar. [[How do you make it?]] sorusunun cevabı da burada.', on: '.c3' },
+        { s: 'Malzeme kelimelerini de tanı: [[onion]] soğan, [[garlic]] sarımsak, [[flour]] un, [[butter]] tereyağı, [[minced meat]] kıyma, [[lentils]] mercimek.',
+          h: '<div class="an-grid"><div><b>Vegetables</b>onion, garlic, pepper, parsley, mushroom</div><div><b>Dairy &amp; others</b>milk, butter, cheese, flour, rice, lentils</div><div><b>Spices</b>salt, black pepper, mint, cinnamon</div></div>' },
+        { s: 'Bir tuzak: “Kekte hangisi yok?” diye sorulursa öneri cümlesine dikkat et. [[Next time, add some chocolate.]] diyorsa çikolata şu an kekte yoktur.',
+          h: '<div class="an-trap">“The lemon is a bit too much.” → limon kekte <b>var</b> · “Next time, add some chocolate.” → çikolata kekte <b>yok</b></div>' }
+      ] },
 
     { t: 'Miktarlar',
       base: '<table class="an-tbl"><tr><th>Kalıp</th><th>Örnek</th></tr>' +
@@ -192,9 +246,21 @@
         { s: 'Son olarak tarif kartı hesapları. [[Serves 4]] dört kişilik demek. Sekiz kişi için her şey iki katına çıkar.',
           h: '<div class="an-ex"><span class="an-l"><b>Serves 4:</b> 3 eggs, 2 cups of flour</span><span class="an-l">8 kişi → 6 eggs, 4 cups of flour</span><span class="an-l">2 kişi → yarısı (half a cup)</span></div>' },
         { s: 'Toplam süre, hazırlık süresi artı pişirme süresidir. Servisten önce soğuma süresi varsa onu da ekle.',
-          h: '<div class="an-rule"><b>prep time + cooking time (+ let it cool)</b> = toplam</div>' },
+          h: '<div class="an-rule"><b>prep time + cooking time (+ let it cool)</b> = toplam</div>' +
+             '<svg class="an-svg" viewBox="0 0 340 166" role="img" aria-label="Süre şeridi: art arda ve aynı anda yapılan işler">' +
+             '<text x="10" y="14" font-size="11.5" class="mut rv tA">art arda: süreler toplanır</text>' +
+             '<rect x="10" y="22" width="50" height="26" rx="5" class="boxa rv tA"/><text x="35" y="39" font-size="11" text-anchor="middle" class="rv tA">prep 10</text>' +
+             '<rect x="60" y="22" width="100" height="26" rx="5" class="box rv tA"/><text x="110" y="39" font-size="11" text-anchor="middle" class="rv tA">cook 20</text>' +
+             '<rect x="160" y="22" width="75" height="26" rx="5" class="boxa rv tA"/><text x="197" y="39" font-size="11" text-anchor="middle" class="rv tA">cool 15</text>' +
+             '<text x="244" y="40" font-size="13" font-weight="700" class="acc rv tA">= 45 min</text>' +
+             '<text x="10" y="80" font-size="11.5" class="mut rv tB">While the oven is preheating, prepare the dough.</text>' +
+             '<rect x="10" y="88" width="50" height="24" rx="5" class="box rv tB"/><text x="35" y="104" font-size="11" text-anchor="middle" class="rv tB">oven 10</text>' +
+             '<rect x="10" y="116" width="50" height="24" rx="5" class="boxa rv tB"/><text x="35" y="132" font-size="11" text-anchor="middle" class="rv tB">prep 10</text>' +
+             '<rect x="60" y="102" width="100" height="24" rx="5" class="box rv tB"/><text x="110" y="118" font-size="11" text-anchor="middle" class="rv tB">bake 20</text>' +
+             '<text x="35" y="158" font-size="11.5" text-anchor="middle" class="acc rv tB">aynı anda</text>' +
+             '<text x="170" y="119" font-size="13" font-weight="700" class="acc rv tB">= 30 min (40 değil!)</text></svg>', on: '.tA' },
         { s: 'Ama metin [[While the oven is preheating]] diyorsa iki iş aynı anda yapılıyordur. O süreler toplanmaz.',
-          h: '<div class="an-trap"><b>While…</b> = aynı anda → süreleri toplama!</div>' }
+          h: '<div class="an-trap"><b>While…</b> = aynı anda → süreleri toplama!</div>', on: '.tB' }
       ] },
 
     { t: 'Kaç yumurta gerekir?',

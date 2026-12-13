@@ -268,15 +268,16 @@ LGS.add({
   },
   {
    "lv": "kolay",
-   "q": "<p>Bedir Savaşı’nda esir alınanlar arasında Hz. Muhammed’in (s.a.v.) henüz Müslüman olmamış amcası <b>Abbas</b> da vardı. Bazı sahabiler, Peygamberimizin amcası olduğu için Abbas’tan fidye alınmamasını önerdi. Hz. Muhammed (s.a.v.) ise <i>“Ondan bir dirhem bile bırakmayın.”</i> diyerek amcasına da diğer esirlerle aynı şekilde davranılmasını istedi.</p>\n<p>Bu olay Hz. Muhammed’in (s.a.v.) hangi ilkeye bağlılığını göstermektedir?</p>",
+   "q": "<p>Kureyş suresinin 3. ayetinin anlamı şöyledir: <b>“Onlar da bu Evin Rabbine kulluk etsinler.”</b></p><p>Ayette geçen <b>“bu Ev”</b> sözüyle kastedilen yer aşağıdakilerden hangisidir?</p>",
    "c": [
-    "Akrabalarına ayrıcalık tanıma",
-    "Hakkı gözetirken yakın akrabalarına bile ayrıcalık tanımama",
-    "Esirlere sert davranma",
-    "Maddi kazancı her şeyin önünde tutma"
+    "Mescid-i Nebevi",
+    "Kâbe",
+    "Mescid-i Aksa",
+    "Hira Mağarası"
    ],
    "a": "B",
-   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b> <ul><li>Bedir esirleri arasında Peygamberimizin amcası Abbas da var.</li> <li>Sahabiler fidye alınmamasını önerince: «Ondan bir dirhem bile bırakmayın.»</li></ul><b>İstenen</b><p>Olayın gösterdiği ilke.</p></div><ol class=\"sv-s\"><li><b>Durumu belirle</b> Akrabalık nedeniyle bir ayrıcalık teklif edilmiştir.</li> <li><b>Tutumu yorumla</b> Peygamberimiz teklifi reddeder; amcasına da diğer esirlere uygulanan kural uygulanır.</li> <li><b>Kavramı bağla</b> Bu, <b>hakkı gözetme</b> ve kanun önünde eşitliktir.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Olaydaki tutumun tam tersi.</td></tr><tr class=\"ok\"><td>B</td><td>Amcasına bile ayrıcalık tanımadı → doğru.</td></tr><tr><td>C</td><td>Abbas’a diğerlerinden sert davranılmadı, aynı davranıldı.</td></tr><tr><td>D</td><td>Amaç para değil, eşitlik.</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> Mahzumlu kadın olayı ile Abbas olayı aynı ilkeyi anlatır: <b>ayrıcalık yok</b>.</div><div class=\"sv-a\">Cevap <b>B</b></div></div>"
+   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b> <ul><li>Kureyş suresi 3. ayet: «Onlar da bu Evin Rabbine kulluk etsinler.»</li></ul><b>İstenen</b><p>«Bu Ev» ile kastedilen yer.</p></div><ol class=\"sv-s\"><li><b>Muhatabı belirle</b> Sure, Mekke’de yaşayan Kureyş kabilesine seslenir.</li> <li><b>Ev’i bul</b> Kureyşliler Kâbe’nin çevresinde yaşar ve onun hizmetini üstlenmekle övünürdü. Kâbe, «Beytullah» (Allah’ın evi) olarak anılır. <span class=\"sv-m\">Bu Ev = Kâbe</span></li></ol><table class=\"sv-c\"><tr><td>A</td><td>Mescid-i Nebevi Medine’dedir ve hicretten sonra yapılmıştır.</td></tr><tr class=\"ok\"><td>B</td><td>Kureyşlilerin şehri Mekke’deki Kâbe’dir. Doğru.</td></tr><tr><td>C</td><td>Mescid-i Aksa Kudüs’tedir.</td></tr><tr><td>D</td><td>Hira Mağarası ilk vahyin geldiği yerdir; «Ev» değildir.</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> Kureyş suresi: Kureyş → Mekke → Kâbe’nin Rabbi’ne kulluk.</div><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+   "r": 1
   },
   {
    "lv": "kolay",
@@ -808,15 +809,16 @@ LGS.add({
   },
   {
    "lv": "zor",
-   "q": "<p>Sünnet; Hz. Muhammed'in (s.a.v.) sözleri (kavlî sünnet), davranış ve uygulamaları (fiilî sünnet) ile sahabilerin davranışlarını görüp onaylaması veya ses çıkarmaması (takrîrî sünnet) olmak üzere üç türlüdür.</p><table><tr><th>No</th><th>Olay</th></tr><tr><td>I</td><td>Hz. Osman abdest aldıktan sonra “<u>Resulullah'ı tıpkı benim bu abdestim gibi abdest alırken gördüm.</u>” dedi. (Buhârî)</td></tr><tr><td>II</td><td>Peygamberimiz sahabilere “<u>Namazı benim kıldığımı gördüğünüz gibi kılın.</u>” buyurdu. (Buhârî)</td></tr><tr><td>III</td><td>Peygamberimiz bir sefer öncesinde “Kimse ikindiyi Kurayzaoğulları'na varmadan kılmasın.” buyurdu. Yolda ikindi vakti girince sahabilerden bir kısmı namazı varınca kıldı, bir kısmı ise vakit çıkmasın diye yolda kıldı. Durum Peygamberimize anlatıldığında <u>iki gruptan hiçbirini kınamadı.</u> (Buhârî)</td></tr></table><p>Tablodaki olaylarda altı çizili kısımların örnek olduğu sünnet türleri sırasıyla aşağıdakilerin hangisinde doğru verilmiştir?</p>",
+   "q": "<p><b>I. Metin:</b> Kâbe’yi oğlu Hz. İsmail ile birlikte inşa eden Hz. İbrahim, Mekke için şöyle dua etmişti: “Rabbim! Burayı güvenli bir şehir kıl. Halkından Allah’a ve ahiret gününe iman edenleri her türlü ürünle rızıklandır.” (Bakara suresi, 126. ayet)</p><p><b>II. Metin:</b> “Kureyş’e kolaylaştırıldığı, evet, kış ve yaz yolculukları onlara kolaylaştırıldığı için; onlar da bu Evin (Kâbe’nin) Rabbine kulluk etsinler. O Rab ki onları açlıktan doyurmuş ve korkudan emin kılmıştır.” (Kureyş suresi, 1-4. ayetler)</p><p>Kureyşliler, Kâbe’nin bakımını ve hacılara hizmeti üstlendikleri için kendilerini ayrıcalıklı görür, bununla övünürlerdi.</p><p>Bu bilgilerden hareketle,</p><p>I. Hz. İbrahim’in Mekke için dilediği güvenlik ve rızık nimetleri, Kureyş suresinde Kureyşlilere hatırlatılan nimetlerle örtüşmektedir.<br>II. Kureyş suresinde bu nimetlerin karşılığında nimeti verene, yani Kâbe’nin Rabbine kulluk edilmesi istenmiştir.<br>III. Kureyşlilerin kış ve yaz ticaret yolculuklarını güvenle yapabilmesi, Allah’ın onlara verdiği nimetlerdendir.<br>IV. Kâbe’ye hizmet eden Kureyşlilerin bu hizmetleri, Allah’a ayrıca kulluk etmelerine gerek bırakmamıştır.</p><p><b>yargılarından hangilerine ulaşılabilir?</b></p>",
    "c": [
-    "Fiilî – Kavlî – Takrîrî",
-    "Takrîrî – Fiilî – Kavlî",
-    "Fiilî – Takrîrî – Kavlî",
-    "Kavlî – Kavlî – Fiilî"
+    "I, II ve III",
+    "I ve IV",
+    "II ve IV",
+    "II, III ve IV"
    ],
    "a": "A",
-   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b> <ul><li>Kavlî = söz, fiilî = davranış/uygulama, takrîrî = onaylama veya ses çıkarmama.</li> <li>I altı çizili: Hz. Osman «Resulullah’ı … abdest alırken gördüm.»</li> <li>II altı çizili: «Namazı benim kıldığımı gördüğünüz gibi kılın.»</li> <li>III altı çizili: «iki gruptan hiçbirini kınamadı.»</li></ul><b>İstenen</b><p>Altı çizili kısımların sünnet türleri (sırasıyla).</p></div><ol class=\"sv-s\"><li><b>I</b> Aktarılan, Peygamberimizin abdest alma <b>davranışı</b>dır. <span class=\"sv-m\">I → fiilî</span></li> <li><b>II</b> Altı çizili kısım Peygamberimizin <b>kendi sözü</b>dür; içinde «gördüğünüz» kelimesi olması türünü değiştirmez. <span class=\"sv-m\">II → kavlî</span></li> <li><b>III</b> Sahabilerin iki farklı uygulamasını öğrenip kınamaması <b>onay</b>dır. Emir cümlesi altı çizili değildir. <span class=\"sv-m\">III → takrîrî</span></li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>Fiilî – kavlî – takrîrî → doğru.</td></tr><tr><td>B</td><td>I takrîrî değil, II fiilî değil.</td></tr><tr><td>C</td><td>II takrîrî, III kavlî değil.</td></tr><tr><td>D</td><td>I kavlî değil, III fiilî değil.</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> Sünnet türünü bulurken «<b>Kim ne yaptı?</b>» diye sor: Peygamber söyledi → kavlî; Peygamber yaptı → fiilî; sahabi yaptı, Peygamber sustu/onayladı → takrîrî.</div><div class=\"sv-w\"><b>Tuzak:</b> II’deki «gördüğünüz gibi» kelimesine bakıp fiilî demek ya da III’teki emri altı çizili sanıp kavlî demek; yalnızca <b>altı çizili kısma</b> bak.</div><div class=\"sv-a\">Cevap <b>A</b></div></div>"
+   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b> <ul><li>Hz. İbrahim’in duası (Bakara 126): Mekke <b>güvenli</b> olsun, halkı <b>rızıklandırılsın</b>.</li> <li>Kureyş suresi: kış-yaz yolculukları kolaylaştırıldı; Allah onları <b>açlıktan doyurdu</b>, <b>korkudan emin kıldı</b>; «bu Evin Rabbine kulluk etsinler».</li> <li>Kureyşliler Kâbe hizmetiyle övünüyordu.</li></ul><b>İstenen</b><p>Ulaşılabilen yargılar.</p></div><ol class=\"sv-s\"><li><b>I</b> Duada: güvenlik + rızık. Surede: korkudan emin kılma (güvenlik) + açlıktan doyurma (rızık). <span class=\"sv-m\">I ✓</span></li> <li><b>II</b> «Onlar da bu Evin Rabbine kulluk etsinler» → nimete karşılık kulluk. <span class=\"sv-m\">II ✓</span></li> <li><b>III</b> Yolculukların «kolaylaştırıldığı» ve korkudan emin kılındıkları bildiriliyor → güvenli ticaret bir nimettir. <span class=\"sv-m\">III ✓</span></li> <li><b>IV</b> Sure, övündükleri Kâbe hizmetini yeterli saymaz; tam tersine o Evin Rabbine kulluk etmelerini ister. <span class=\"sv-m\">IV ✗</span></li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>I, II ve III iki metinle desteklenir. Doğru.</td></tr><tr><td>B</td><td>IV, surenin kulluk çağrısıyla çelişir; II ve III de eksik.</td></tr><tr><td>C</td><td>IV yanlış.</td></tr><tr><td>D</td><td>IV yanlış; I eksik.</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> Kureyş suresinin iki nimeti (rızık ve güvenlik), Hz. İbrahim’in Mekke için yaptığı duadaki iki istekle aynıdır.</div><div class=\"sv-w\"><b>Tuzak:</b> Kâbe’ye hizmet etmek ile Kâbe’nin Rabbine kulluk etmek aynı şey değildir; sure ikincisini ister.</div><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+   "r": 1
   },
   {
    "lv": "zor",

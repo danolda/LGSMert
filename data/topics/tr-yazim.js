@@ -292,15 +292,16 @@ LGS.add({
   },
   {
    "lv": "kolay",
-   "q": "<p>Yazılışları aynı, anlamları ve okunuşları farklı olan sözcükleri ayırt etmek için <b>düzeltme işareti (^)</b> kullanılır (<i>kar / kâr, hala / hâlâ, adet / âdet</i>).</p>\n<p>Buna göre aşağıdaki cümlelerin hangisinde altı çizili sözcüğün yazımı <b>doğrudur</b>?</p>",
+   "q": "<p><b>Üleştirme (paylaştırma) sayıları</b> (birer, ikişer, üçer, beşer…) rakamla değil, <b>yazıyla</b> yazılır.</p>\n<p>Buna göre aşağıdaki cümlelerin hangisinde bir <b>yazım yanlışı</b> yapılmıştır?</p>",
    "c": [
-    "Anadolu’da bayram sabahları büyüklerin elini öpmek köklü bir <u>âdettir</u>.",
-    "Şirketimiz bu yıl yaptığı ihracattan yüksek oranda <u>kar</u> elde etti.",
-    "Kardeşim dün akşam başladığı ödevini <u>hala</u> bitiremedi.",
-    "Marketten kahvaltı için on <u>âdet</u> yumurta ve taze peynir aldım."
+    "Gezide her öğrenciye 2’şer sandviç ve birer meyve suyu verildi.",
+    "Öğretmenimiz her sıraya ikişer deney kabı bıraktı.",
+    "Sınıftaki öğrenciler proje için beşer kişilik gruplara ayrıldı.",
+    "Bahçıvan, balkondaki her saksıya üçer fide dikti."
    ],
    "a": "A",
-   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b> <ul><li>TDK kuralı: Yazılışı aynı, anlamı ve okunuşu farklı sözcükleri ayırt etmek için <b>düzeltme işareti (^)</b> kullanılır.</li> <li>kar (yağış) / kâr (kazanç) · hala (akraba) / hâlâ (henüz) · adet (tane) / âdet (gelenek)</li></ul><b>İstenen</b><p>Altı çizili sözcüğün yazımı <b>doğru</b> olan cümle.</p></div><ol class=\"sv-s\"><li><b>Kuralı belirle</b> Her altı çizili sözcüğün cümledeki anlamını bulur, o anlamın işaretli mi işaretsiz mi yazıldığına bakarız.</li> <li><b>İpucunu bul</b> A’da «büyüklerin elini öpmek köklü bir âdettir» deniyor; anlam “<b>gelenek</b>”tir.</li> <li><b>Kurala bağla</b> “gelenek” anlamı düzeltme işaretiyle yazılır: <b>âdet</b>. A doğrudur.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>✓ «âdettir» → gelenek anlamı, işaretli.</td></tr><tr><td>B</td><td>✗ «kar elde etti» → kazanç → <b>kâr</b>.</td></tr><tr><td>C</td><td>✗ «hala bitiremedi» → henüz → <b>hâlâ</b>.</td></tr><tr><td>D</td><td>✗ «on âdet yumurta» → tane → <b>adet</b>.</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> Sayıyla gelen “adet” (on adet) işaretsiz; gelenek anlamı (bayram âdeti) işaretli.</div><div class=\"sv-w\"><b>Tuzak:</b> D’de de “âdet” yazıldığı için iki şıkkı birden doğru sanmak; D’deki anlam “tane”dir.</div><div class=\"sv-a\">Cevap <b>A</b></div></div>"
+   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b> <ul><li>TDK kuralı: Üleştirme sayıları (-ar, -er, -şar, -şer ekli sayılar) rakamla değil, <b>yazıyla</b> yazılır.</li> <li>Yanlış: 2’şer, 5’er · Doğru: ikişer, beşer</li></ul><b>İstenen</b><p>Üleştirme sayısının yazımında yanlışlık bulunan cümle.</p></div><ol class=\"sv-s\"><li><b>Kuralı belirle</b> «Her birine kaç tane?» sorusuna cevap veren, paylaştırma bildiren sayıları buluruz.</li> <li><b>İpucunu bul</b> <span class=\"sv-m\">A: «2’şer» → rakamla yazılmış ✗</span> <span class=\"sv-m\">B: «ikişer» ✓</span> <span class=\"sv-m\">C: «beşer» ✓</span> <span class=\"sv-m\">D: «üçer» ✓</span></li> <li><b>Kurala bağla</b> A’daki üleştirme sayısı yazıyla «ikişer» biçiminde yazılmalıdır.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>✗ «2’şer» → rakamla yazılmış → <b>ikişer</b>.</td></tr><tr><td>B</td><td>✓ «ikişer» yazıyla yazılmış.</td></tr><tr><td>C</td><td>✓ «beşer» yazıyla yazılmış.</td></tr><tr><td>D</td><td>✓ «üçer» yazıyla yazılmış.</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> Sayıya «-ar, -er, -şar, -şer» eki geliyorsa o sayı her zaman yazıyla yazılır.</div><div class=\"sv-w\"><b>Tuzak:</b> A’da aynı cümlede yazıyla yazılmış «birer» de bulunduğu için cümle doğru sanılabilir; «2’şer» gözden kaçmamalıdır.</div><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+   "r": 1
   },
   {
    "lv": "kolay",
@@ -448,15 +449,16 @@ LGS.add({
   },
   {
    "lv": "orta",
-   "q": "<p>“dünya, güneş, ay” sözcükleri yalnızca <b>gök cismi</b> anlamında kullanıldığında büyük harfle başlar ve aldıkları ekler kesmeyle ayrılır; bu anlam dışında küçük harfle yazılır. Gezegen adları ise her zaman büyük harfle başlar.</p>\n<p>Buna göre aşağıdaki cümlelerin hangisinde bu kurala <b>uyulmamıştır</b>?</p>",
+   "q": "<p>Aşağıdaki cümleler bir öğrencinin tarih ve matematik notlarından alınmıştır.</p>\n<table class=\"rt\">\n<tr><th>No</th><th>Cümle</th></tr>\n<tr><td><b>I</b></td><td>Mimar Sinan, XVI. yüzyılda yaşamış büyük bir mimardır.</td></tr>\n<tr><td><b>II</b></td><td>Lozan Barış Antlaşması 24.07.1923’de imzalandı.</td></tr>\n<tr><td><b>III</b></td><td>Bu yıl ilçemizdeki kitap fuarını tam 12.500 kişi ziyaret etti.</td></tr>\n<tr><td><b>IV</b></td><td>Okulumuzun 60’ncı kuruluş yıl dönümü coşkuyla kutlandı.</td></tr>\n</table>\n<p>Numaralanmış cümlelerden hangilerinde <b>sayıların yazımıyla ilgili</b> bir yanlışlık yapılmıştır?</p>",
    "c": [
-    "Ay’ın Dünya çevresindeki bir turu yaklaşık bir ay sürer.",
-    "Mars, Güneş’e Dünya’dan daha uzaktır.",
-    "Yıllar sonra çocukluk arkadaşını görünce Dünyalar onun oldu.",
-    "Balkonda unutulan kazak güneşte kalınca rengi soldu."
+    "I ve II",
+    "I ve III",
+    "II ve IV",
+    "III ve IV"
    ],
    "a": "C",
-   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b> <ul><li>TDK kuralı: “dünya, güneş, ay” yalnızca <b>gök cismi</b> anlamında büyük harfle başlar, ekleri kesmeyle ayrılır.</li> <li>Gezegen adları (Mars) her zaman büyük başlar.</li></ul><b>İstenen</b><p>Bu kurala <b>uyulmayan</b> cümle.</p></div><ol class=\"sv-s\"><li><b>Kuralı belirle</b> Her “dünya/ay/güneş”in gök cismi mi yoksa başka bir anlamda mı kullanıldığına bakarız.</li> <li><b>İpucunu bul</b> C’de «Dünyalar onun oldu» yazılmış. Bu bir <b>deyimdir</b>, “çok mutlu oldu” anlamına gelir.</li> <li><b>Kurala bağla</b> Gök cismi anlamı olmadığı için küçük yazılmalıdır: <b>dünyalar onun oldu</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>✓ «Ay’ın Dünya» → gök cismi; sondaki «bir ay» zaman, küçük.</td></tr><tr><td>B</td><td>✓ «Mars, Güneş’e Dünya’dan» → gezegen ve gök cisimleri.</td></tr><tr class=\"ok\"><td>C</td><td>✗ «Dünyalar onun oldu» → deyim → <b>dünyalar</b>.</td></tr><tr><td>D</td><td>✓ «güneşte kalınca» → güneş ışığı anlamı, küçük.</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> Deyim ve “güneş ışığı / yaşam / takvim ayı” anlamları küçük yazılır.</div><div class=\"sv-w\"><b>Tuzak:</b> A’daki iki farklı “ay”ı (Ay ve bir ay) yanlış sanmak; biri uydu, diğeri zaman birimidir.</div><div class=\"sv-a\">Cevap <b>C</b></div></div>"
+   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b> <ul><li>TDK kuralları: Rakamla yazılan sayılara gelen ekler sayının <b>okunuşuna</b> göre yazılır ve kesmeyle ayrılır. Sıra sayısı ya nokta (16.) ya da okunuşa uygun ekle (60’ıncı) yazılır. Dört ve daha çok basamaklı sayılar sondan üçlü gruplara ayrılıp <b>nokta</b>yla yazılır.</li> <li>Yüzyıllar Romen rakamıyla da gösterilebilir: XVI. yüzyıl.</li></ul><b>İstenen</b><p>Sayıların yazımında yanlışlık bulunan cümleler.</p></div><ol class=\"sv-s\"><li><b>Kuralı belirle</b> Her cümledeki sayıyı yüksek sesle okuyup ekin bu okunuşa uyup uymadığını, sayının biçiminin doğru olup olmadığını denetleriz.</li> <li><b>İpucunu bul</b> <span class=\"sv-m\">I: «XVI. yüzyıl» → Romen rakamı + nokta ✓</span> <span class=\"sv-m\">II: «1923’de» → “bin dokuz yüz yirmi üç” sert ç ile biter → <b>1923’te</b> ✗</span> <span class=\"sv-m\">III: «12.500» → üçlü grup noktayla ayrılmış ✓</span> <span class=\"sv-m\">IV: «60’ncı» → “altmış” ünsüzle biter → <b>60’ıncı</b> ✗</span></li> <li><b>Kurala bağla</b> II’de ek okunuşa uymuyor, IV’te sıra sayısı eki eksik yazılmış. Yanlışlar II ve IV’tedir.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>I ve II → I doğru («XVI. yüzyıl»).</td></tr><tr><td>B</td><td>I ve III → ikisi de doğru.</td></tr><tr class=\"ok\"><td>C</td><td>II ve IV ✓ → 1923’te ve 60’ıncı olmalı.</td></tr><tr><td>D</td><td>III ve IV → III doğru («12.500»).</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> Rakama ek getirmeden önce rakamı oku: “yirmi üç-te”, “altmış-ıncı”. Okunuş ünlüyle bitiyorsa -ncı (2’nci, 6’ncı), ünsüzle bitiyorsa -ıncı / -inci (60’ıncı, 5’inci) gelir.</div><div class=\"sv-w\"><b>Tuzak:</b> «6’ncı» doğru olduğu için «60’ncı» da doğru sanılır; oysa “altı” ünlüyle, “altmış” ünsüzle biter.</div><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+   "r": 1
   },
   {
    "lv": "orta",

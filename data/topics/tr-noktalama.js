@@ -304,15 +304,16 @@ LGS.add({
   },
   {
    "lv": "kolay",
-   "q": "<p>Aşağıdaki cümlelerin hangisinde <b>kesme işareti (’)</b> kullanılmaması gereken bir yerde kullanılmıştır?</p>",
+   "q": "<p>TDK’ye göre bazı kısaltmaların sonuna nokta konur: <b>Prof.</b> (profesör), <b>Cad.</b> (cadde), <b>vb.</b> (ve benzeri). Ancak ölçü birimlerini gösteren kısaltmalara (<b>km, kg, cm</b>) ve büyük harflerle yapılan kısaltmalara (<b>TDK, TBMM</b>) nokta konmaz.</p>\n<p><b>Buna göre aşağıdaki cümlelerin hangisinde nokta (.) kullanımıyla ilgili bir yanlışlık yapılmıştır?</b></p>",
    "c": [
-    "Başvurular Türkiye Büyük Millet Meclisi’nin internet sitesinden yapılacak.",
-    "Amasya Genelgesi 22 Haziran 1919’da yayımlanmıştır.",
-    "Hafta sonu teyzemlerle birlikte Bozcaada’ya gideceğiz.",
-    "Uçağımız saat 16.45’te Samsun’dan havalandı."
+    "Annem pazardan 2 kg. elma ve 1 kg. üzüm aldı.",
+    "Dedemin evi Cumhuriyet Cad. üzerindeki sarı binadır.",
+    "Söyleşiye Prof. Dr. Elif Kaya konuşmacı olarak katıldı.",
+    "Kırtasiyeden kalem, defter, silgi vb. malzemeler alındı."
    ],
    "a": "A",
-   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b> <ul><li>Kesme işareti: özel ad, sayı, kısaltma ekleri.</li> <li>İstisna: kurum, kuruluş adları.</li></ul><b>İstenen</b><p>Kesmenin kullanılmaması gereken yerde kullanıldığı cümle.</p></div><ol class=\"sv-s\"><li><b>İstisnayı uygula</b> Kurum ve kuruluş adlarına gelen ekler kesmeyle ayrılmaz. «Türkiye Büyük Millet Meclisi» bir kurumdur. <span class=\"sv-m\">Meclisi’nin ✗ → Meclisinin ✓</span></li> <li><b>Diğerlerini kontrol et</b> «1919’da», «16.45’te» sayı; «Bozcaada’ya», «Samsun’dan» yer adı → kesme doğru.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>Kurum adına kesme → <b>yanlış</b>.</td></tr><tr><td>B</td><td>Sayıya gelen ek → doğru.</td></tr><tr><td>C</td><td>Yer adına gelen ek → doğru.</td></tr><tr><td>D</td><td>Saat ve yer adına gelen ekler → doğru.</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> Kurum adı ek alınca kesme almaz: Türk Dil Kurumuna, Millî Eğitim Bakanlığından, TBMM’nin (kısaltma ise alır).</div><div class=\"sv-a\">Cevap <b>A</b></div></div>"
+   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b> <ul><li>Nokta alan kısaltmalar: Prof., Cad., vb.</li><li>Nokta almayan kısaltmalar: ölçü birimleri (km, kg, cm) ve büyük harfli kısaltmalar (TDK, TBMM).</li></ul><b>İstenen</b><p>Kısaltmada nokta kullanımı yanlış olan cümle.</p></div><ol class=\"sv-s\"><li><b>Kısaltmaları bul</b> Her cümledeki kısaltmanın ölçü birimi mi, sözcük kısaltması mı olduğuna bak.</li><li><b>Kurala vur</b> <span class=\"sv-m\">A: «kg.» → ölçü birimi, nokta almaz ✗</span> <span class=\"sv-m\">B: «Cad.» ✓</span> <span class=\"sv-m\">C: «Prof. Dr.» ✓</span> <span class=\"sv-m\">D: «vb.» ✓</span></li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>✗ «kg» ölçü birimi kısaltmasıdır; nokta konmaz → <b>2 kg elma</b>.</td></tr><tr><td>B</td><td>✓ «Cad.» sonuna nokta konan kısaltmadır.</td></tr><tr><td>C</td><td>✓ «Prof.» ve «Dr.» nokta alan kısaltmalardır.</td></tr><tr><td>D</td><td>✓ «vb.» nokta alan kısaltmadır.</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> Ölçü birimleri (km, kg, cm, m, g) ve TDK, TBMM gibi büyük harfli kısaltmalar <b>noktasız</b> yazılır.</div><div class=\"sv-w\"><b>Tuzak:</b> «Prof.» ve «Cad.» gibi kısaltmalarda nokta gördüğü için öğrenci her kısaltmaya nokta konacağını sanabilir.</div><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+   "r": 1
   },
   {
    "lv": "kolay",
@@ -592,15 +593,16 @@ LGS.add({
   },
   {
    "lv": "orta",
-   "q": "<p>Aşağıdaki cümlelerin hangisinde ayraçla ( ) gösterilen yere <b>noktalı virgül (;)</b> getirilmelidir?</p>",
+   "q": "<p>Aşağıdaki metinde bazı yerler numaralanmıştır.</p>\n<p>Okulumuzun 8 <b>(I)</b> sınıf öğrencilerine yönelik kariyer günü 12 Mart’ta yapıldı. Etkinlik saat 13 <b>(II)</b> 30’da başladı. Etkinliğe her şubeden beşer öğrenci katıldı <b>(III)</b> Konuşmacılardan biri, salondaki öğrencilere şu soruyu yöneltti <b>(IV)</b> “Hayalinizdeki meslek hangisi?”</p>\n<p><b>Bu metinde numaralanmış yerlerden hangisine nokta (.) getirilmez?</b></p>",
    "c": [
-    "Yarın erkenden kalkacağız ( ) yola çıkacağız.",
-    "Sınıfta yalnızca Ahmet ( ) Elif ve Can kalmıştı.",
-    "Müdürümüz konuşmasına şöyle başladı ( ) “Sevgili öğrenciler, hepiniz hoş geldiniz.”",
-    "Annem domates, biber, salatalık ( ) babam ise ekmek, peynir, zeytin aldı."
+    "I",
+    "II",
+    "III",
+    "IV"
    ],
    "a": "D",
-   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b> <ul><li>Noktalı virgül: virgüllerle ayrılmış takımları ayırır.</li></ul><b>İstenen</b><p>Ayraçlı yere noktalı virgül gelmesi gereken cümle.</p></div><ol class=\"sv-s\"><li><b>Virgüllü takımları ara</b> D: «domates, biber, salatalık» (annenin aldıkları) ( ) «ekmek, peynir, zeytin» (babanın aldıkları) → iki virgüllü takım. <span class=\"sv-m\">…salatalık; babam ise…</span></li> <li><b>Diğerleri</b> A virgülsüz sıralı cümle → virgül. B eş görevli sözcük → virgül. C alıntıdan önce → iki nokta.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Sıralı cümleler → virgül.</td></tr><tr><td>B</td><td>Eş görevli sözcükler → virgül.</td></tr><tr><td>C</td><td>Alıntıdan önce → iki nokta.</td></tr><tr class=\"ok\"><td>D</td><td>Virgüllü iki takım → <b>noktalı virgül</b>.</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> «…, …, … ( ) … ise …, …, …» kalıbı noktalı virgülün en tipik yeridir.</div><div class=\"sv-a\">Cevap <b>D</b></div></div>"
+   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b> <ul><li>Nokta; sıra bildiren sayılardan sonra (8.), saat ve dakika arasına (13.30) ve tamamlanmış cümlenin sonuna konur.</li><li>Kendisinden sonra aktarılan söz gelen cümlenin sonuna iki nokta (:) konur.</li></ul><b>İstenen</b><p>Nokta getirilmeyecek numaralı yer.</p></div><ol class=\"sv-s\"><li><b>Her yeri tek tek incele</b> <span class=\"sv-m\">I: «8. sınıf» → sıra sayısı ✓ nokta</span> <span class=\"sv-m\">II: «13.30» → saat ✓ nokta</span> <span class=\"sv-m\">III: «…katıldı.» → cümle sonu ✓ nokta</span></li><li><b>IV’ü değerlendir</b> Ardından tırnak içinde aktarılan söz geliyor: «…şu soruyu yöneltti: “Hayalinizdeki meslek hangisi?”» → <b>iki nokta</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Sıra bildiren sayıdan sonra → nokta gelir.</td></tr><tr><td>B</td><td>Saat ile dakika arasına → nokta gelir.</td></tr><tr><td>C</td><td>Tamamlanmış cümlenin sonuna → nokta gelir.</td></tr><tr class=\"ok\"><td>D</td><td>Aktarılacak sözden önce → <b>iki nokta</b> gelir, nokta getirilmez.</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> «şu soruyu, şunu, şöyle» gibi sözlerle biten ve ardından söz aktarılan cümlelerin sonuna iki nokta konur.</div><div class=\"sv-w\"><b>Tuzak:</b> IV’teki cümle anlamca tamam göründüğü için oraya da nokta konacağı sanılabilir.</div><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+   "r": 1
   },
   {
    "lv": "orta",
@@ -856,15 +858,16 @@ LGS.add({
   },
   {
    "lv": "zor",
-   "q": "<div class=\"box\"><p><b>I.</b> Yaşlı, rehberin anlattığı tarihî hikâyeleri dikkatle dinledi.</p>\n<p><b>II.</b> Evet, bu şehrin en güzel manzarası kalenin burcundan görülüyor.</p>\n<p><b>III.</b> Genç, mimarın tasarladığı köprüyü uzun uzun fotoğrafladı.</p>\n<p><b>IV.</b> Bu, şehrin en eski kapalı çarşısıdır.</p></div>\n<p>Bu cümlelerin hangilerinde virgül kaldırılırsa cümlenin anlamı <b>değişir</b>?</p>",
+   "q": "<p>Türk mutfağını anlatan bir belgeselde sunucu izleyicilere şu soruyu sordu: Bir mutfağı zengin kılan nedir? Belgeselde konuşan uzmanlar cevabı üç kavramla özetledi: coğrafya, tarih ve gelenek. Gerçekten de her bölgenin sofrası farklıydı. Karadeniz’de hamsi, mısır ekmeği, karalahana; Ege’de zeytinyağlılar, ot yemekleri, deniz ürünleri öne çıkıyordu. Belgeselin sonunda yaşlı bir aşçı söz aldı:</p>\n<p>— Hamuru yavaş yoğur, sabırla beklet; acele eden aşçının ekmeği ya hamur kalır ya yanar.</p>\n<p><b>Bu metinde kullanılan iki nokta (:) ve noktalı virgüllerle (;) ilgili aşağıdakilerden hangisi söylenemez?</b></p>",
    "c": [
-    "I ve II",
-    "II ve IV",
-    "I ve III",
-    "I, III ve IV"
+    "İki nokta, kendisinden sonra örnek verilecek cümlenin sonuna konmuştur.",
+    "İki nokta, konuşma çizgisiyle başlayan bir konuşmadan önceki cümlenin sonunda kullanılmıştır.",
+    "Noktalı virgül, virgüllerle ayrılmış tür ve takımları birbirinden ayırmıştır.",
+    "Noktalı virgül, metinde yalnızca tür ve takımları ayırmak amacıyla kullanılmıştır."
    ],
    "a": "D",
-   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b> <ul><li>I «Yaşlı, rehberin…», II «Evet, bu şehrin…», III «Genç, mimarın…», IV «Bu, şehrin en eski…»</li></ul><b>İstenen</b><p>Virgül kaldırılınca anlamı değişen cümleler.</p></div><ol class=\"sv-s\"><li><b>I ve III</b> «Yaşlı rehberin» → yaşlı olan rehber olur. «Genç mimarın» → genç olan mimar olur. Anlam değişir.</li> <li><b>IV</b> «Bu şehrin en eski kapalı çarşısıdır» → «bu» artık özne olan zamir değil, «şehir»i niteleyen sıfat olur. Özne ve anlam değişir. <span class=\"sv-m\">Bu, şehrin… → özne: Bu</span> <span class=\"sv-m\">Bu şehrin… → «bu» sıfat</span></li> <li><b>II</b> «Evet» onay sözü; virgül kalksa da anlam değişmez.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>II’de anlam değişmez.</td></tr><tr><td>B</td><td>II’de değişmez; IV tek başına eksik.</td></tr><tr><td>C</td><td>IV de değişiyor; eksik.</td></tr><tr class=\"ok\"><td>D</td><td>I, III ve IV → <b>doğru</b>.</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> Özne olan <b>bu, şu, o</b> zamirlerinden sonraki virgül de anlam karışıklığını önler.</div><div class=\"sv-w\"><b>Tuzak:</b> Sadece I ve III’ü işaretlemek: IV’teki «Bu,» virgülünün de sıfat tamlaması oluşmasını engellediğini unutma.</div><div class=\"sv-a\">Cevap <b>D</b></div></div>"
+   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b> <ul><li>Metinde üç iki nokta ve iki noktalı virgül var.</li><li>Noktalı virgülün iki görevi: virgüllerle ayrılmış tür/takımları ayırmak; ögeleri arasında virgül bulunan sıralı cümleleri ayırmak.</li></ul><b>İstenen</b><p>Metindeki iki nokta ve noktalı virgüllerle ilgili söylenemeyecek yargı.</p></div><ol class=\"sv-s\"><li><b>İki noktaları bul</b> <span class=\"sv-m\">«…üç kavramla özetledi: coğrafya, tarih ve gelenek» → örnek</span> <span class=\"sv-m\">«…söz aldı:» → ardından «—» ile konuşma</span> <span class=\"sv-m\">«…şu soruyu sordu: Bir mutfağı…» → aktarılan söz</span></li><li><b>Noktalı virgülleri bul</b> <span class=\"sv-m\">«…karalahana; Ege’de…» → Karadeniz takımı ile Ege takımını ayırıyor</span> <span class=\"sv-m\">«…sabırla beklet; acele eden…» → içinde virgül bulunan sıralı cümleleri ayırıyor</span></li><li><b>Yargıları sına</b> İkinci noktalı virgül tür/takım değil, sıralı cümle ayırdığı için «yalnızca» sözü yargıyı yanlış yapar.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>✓ «coğrafya, tarih ve gelenek» örnekleri iki noktadan sonra sıralanmış.</td></tr><tr><td>B</td><td>✓ «söz aldı:» cümlesinden sonra konuşma çizgisiyle konuşma başlıyor.</td></tr><tr><td>C</td><td>✓ Karadeniz ve Ege takımları noktalı virgülle ayrılmış.</td></tr><tr class=\"ok\"><td>D</td><td>✗ Aşçının sözündeki noktalı virgül, ögeleri arasında virgül bulunan <b>sıralı cümleleri</b> ayırıyor → «yalnızca» yanlış, <b>söylenemez</b>.</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> «Yalnızca, hepsi, hiçbiri» gibi kesinlik bildiren yargılarda metindeki her işareti tek tek kontrol et.</div><div class=\"sv-w\"><b>Tuzak:</b> Metnin ilk bölümündeki belirgin tür/takım örneğine odaklanan öğrenci, konuşma bölümündeki ikinci noktalı virgülü gözden kaçırır.</div><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+   "r": 1
   },
   {
    "lv": "zor",
@@ -940,15 +943,16 @@ LGS.add({
   },
   {
    "lv": "zor",
-   "q": "<p>Aşağıdaki cümlelerin hangisinde iki noktadan (:) sonra gelen sözcüğün yazımında (büyük / küçük harf) bir <b>yanlışlık</b> yapılmıştır?</p>",
+   "q": "<p>Aşağıdaki metinde bazı yerler numaralanmıştır.</p>\n<p>Geçen hafta sınıfça el sanatları fuarını gezdik. Fuarda Kütahya’dan çini, seramik <b>(I)</b> Kastamonu’dan ise el dokuması, ahşap oyuncak gibi ürünler sergileniyordu. Bir çini ustasına bu sanatın sırrını sorduk <b>(II)</b> Usta gülümseyerek tek bir kelime söyledi <b>(III)</b> sabır. Ardından şunu ekledi <b>(IV)</b></p>\n<p>— Fırçayı tutmayı herkes öğrenir; asıl zor olan, deseni yüreğinde taşımaktır.</p>\n<p><b>Bu metinde numaralanmış yerlerden hangilerine noktalı virgül (;), hangilerine iki nokta (:) getirilmelidir?</b></p>",
    "c": [
-    "Laboratuvarda deney için şu malzemeler hazırlandı: Beher, deney tüpü, ispirto ocağı ve termometre.",
-    "Bilim insanının uyarısı açıktı: Hipotez, deneyle doğrulanmadıkça yalnızca bir tahmindir.",
-    "Gökbilimci, Güneş’e en yakın üç gezegeni sıraladı: Merkür, Venüs ve Dünya.",
-    "Deneyin sonucu herkesi şaşırttı: Karanlıkta bırakılan fideler de boylarını uzatmıştı."
+    "Noktalı virgül: I — İki nokta: III ve IV",
+    "Noktalı virgül: I ve II — İki nokta: III ve IV",
+    "Noktalı virgül: I — İki nokta: II, III ve IV",
+    "Noktalı virgül: II — İki nokta: I, III ve IV"
    ],
    "a": "A",
-   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b> <ul><li>İki noktadan sonra cümle → büyük harf.</li> <li>İki noktadan sonra örnek → küçük harf (özel ad değilse).</li></ul><b>İstenen</b><p>İki noktadan sonraki sözcüğün yazımında yanlışlık olan cümle.</p></div><ol class=\"sv-s\"><li><b>A’yı incele</b> «şu malzemeler hazırlandı: Beher, deney tüpü…» → yüklem yok, malzemeler örnek olarak sıralanmış; «beher» özel ad değil. Küçük harfle başlamalı. <span class=\"sv-m\">Beher ✗ → beher ✓</span></li> <li><b>Diğerleri</b> B ve D’de iki noktadan sonra yüklemli açıklama cümlesi → büyük harf doğru. C’de örnek var ama «Merkür» gezegen adı, özel ad → büyük harf doğru.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>Cins ad örnek, büyük harfle → <b>yanlış</b>.</td></tr><tr><td>B</td><td>Açıklama cümlesi → büyük harf doğru.</td></tr><tr><td>C</td><td>«Merkür» özel ad → doğru.</td></tr><tr><td>D</td><td>Açıklama cümlesi → büyük harf doğru.</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> İki noktadan sonra iki soru sor: <b>Yüklem var mı?</b> Yoksa <b>özel ad mı?</b> İkisi de hayırsa küçük harf.</div><div class=\"sv-w\"><b>Tuzak:</b> «Örnekten önce hep küçük harf» ezberi C’yi yanlış gösterir; gezegen adları özel addır.</div><div class=\"sv-a\">Cevap <b>A</b></div></div>"
+   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b> <ul><li>Noktalı virgül: virgüllerle ayrılmış tür veya takımları ayırır.</li><li>İki nokta: kendisinden sonra açıklama/örnek verilecek ya da konuşma aktarılacak cümlenin sonuna konur.</li></ul><b>İstenen</b><p>Noktalı virgül ve iki nokta getirilecek yerler.</p></div><ol class=\"sv-s\"><li><b>I</b> «çini, seramik» (Kütahya) ile «el dokuması, ahşap oyuncak» (Kastamonu) virgüllü iki takım → <b>noktalı virgül</b>.</li><li><b>II</b> «…sırrını sorduk» tamamlanmış bir cümle; sonraki cümle açıklama değil, yeni bir anlatım → <b>nokta</b>.</li><li><b>III</b> «tek bir kelime söyledi» → hangi kelime olduğu açıklanıyor: «sabır» → <b>iki nokta</b>.</li><li><b>IV</b> «Ardından şunu ekledi» → konuşma çizgisiyle başlayan söz geliyor → <b>iki nokta</b>.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>✓ ; → I · : → III ve IV</td></tr><tr><td>B</td><td>✗ II’ye noktalı virgül gelmez; orada tamamlanmış cümle vardır, nokta gelir.</td></tr><tr><td>C</td><td>✗ II’den sonra açıklama gelmez; iki nokta konmaz.</td></tr><tr><td>D</td><td>✗ I’de virgüllü takımlar ayrılıyor; iki nokta değil noktalı virgül gerekir.</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> «ise» ile karşılaştırılan, içinde virgül bulunan iki liste noktalı virgülle; «şunu, şöyle, tek bir şey…» gibi açıklama bekleten sözler iki noktayla biter.</div><div class=\"sv-w\"><b>Tuzak:</b> «sorduk» sözcüğünden sonra ustanın cevabı geldiği için II’ye de iki nokta konacağı sanılabilir; ama ardından gelen cümle soruyu açıklamaz, yeni bir cümledir.</div><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+   "r": 1
   },
   {
    "lv": "zor",
@@ -1072,15 +1076,16 @@ LGS.add({
   },
   {
    "lv": "zor",
-   "q": "<p>Aşağıdaki cümlelerin hangisinde ayraçla gösterilen yere noktalı virgül (;) <b>getirilmelidir</b>?</p>",
+   "q": "<p>Bir öğrenci, noktalı virgül ve iki noktayla ilgili yanlışlık bulunduğunu düşündüğü dört cümleyi aşağıdaki tablodaki gibi düzeltmiştir.</p>\n<table class=\"rt\"><tr><th>No</th><th>Cümle</th><th>Öğrencinin düzeltmesi</th></tr><tr><td><b>I</b></td><td>Yaz tatilinde üç şehir gezdik; Amasya, Tokat ve Sivas.</td><td>Noktalı virgül yerine iki nokta konmalıdır.</td></tr><tr><td><b>II</b></td><td>Annem pazardan elma, armut; babam ise ekmek, peynir aldı.</td><td>Noktalı virgül yerine virgül konmalıdır.</td></tr><tr><td><b>III</b></td><td>Öğretmenimizin bize tek bir öğüdü vardı: kitap okumayı asla bırakmayın.</td><td>İki noktadan sonraki «kitap» sözcüğü büyük harfle başlamalıdır.</td></tr><tr><td><b>IV</b></td><td>Sabah erkenden kalktık, kahvaltımızı yaptık; sonra yola çıktık.</td><td>Noktalı virgül yerine iki nokta konmalıdır.</td></tr></table>\n<p><b>Buna göre öğrencinin hangi cümlelerdeki düzeltmesi yerindedir?</b></p>",
    "c": [
-    "Yayla yolunda önce derin bir vadiden geçtik ( ) sonra sisle kaplı bir ormana girdik.",
-    "Karadeniz’de ladin, kayın, kızılağaç ( ) Akdeniz’de ise kızılçam, sandal, mersin gibi bitkiler yaygındır.",
-    "Rehber, yürüyüş öncesinde iki şeyi tekrar tekrar hatırlattı ( ) bol su içmek ve patikadan ayrılmamak.",
-    "Bu ( ) doğada geçirdiğimiz en güzel gündü."
+    "I ve II",
+    "I ve III",
+    "II ve IV",
+    "III ve IV"
    ],
    "a": "B",
-   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b> <ul><li>Noktalı virgül: virgüllü takımları ayırır.</li></ul><b>İstenen</b><p>Ayraçlı yere noktalı virgül gelmesi gereken cümle.</p></div><ol class=\"sv-s\"><li><b>B’yi incele</b> «ladin, kayın, kızılağaç» (Karadeniz) ( ) «kızılçam, sandal, mersin» (Akdeniz) → virgüllü iki takım. <span class=\"sv-m\">…kızılağaç; Akdeniz’de ise…</span></li> <li><b>Diğerleri</b> A virgülsüz sıralı cümle → virgül. C ardından örnekler, küçük harf → iki nokta. D özne olan «Bu» → virgül.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Virgülsüz sıralı cümle → virgül.</td></tr><tr class=\"ok\"><td>B</td><td>Virgüllü iki takım → <b>noktalı virgül</b>.</td></tr><tr><td>C</td><td>Örneklerden önce → iki nokta.</td></tr><tr><td>D</td><td>Özne zamirinden sonra → virgül.</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> «… ise …» ile karşılaştırılan iki liste, noktalı virgülün en sevdiği yerdir.</div><div class=\"sv-a\">Cevap <b>B</b></div></div>"
+   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b> <ul><li>İki nokta: örnek/açıklamadan önce; ardından gelen söz cümle niteliğindeyse büyük harfle başlar.</li><li>Noktalı virgül: virgüllü tür/takımları ve ögeleri arasında virgül bulunan sıralı cümleleri ayırır.</li></ul><b>İstenen</b><p>Yerinde (doğru) olan düzeltmeler.</p></div><ol class=\"sv-s\"><li><b>I</b> «üç şehir gezdik» → ardından örnekler sıralanıyor; noktalı virgül değil <b>iki nokta</b> gerekir. Düzeltme <b>yerinde</b>.</li><li><b>II</b> «elma, armut» ile «ekmek, peynir» virgüllü iki takım → noktalı virgül zaten doğru. Düzeltme <b>yersiz</b>.</li><li><b>III</b> İki noktadan sonra «kitap okumayı asla bırakmayın» cümle niteliğinde → büyük harfle başlamalı. Düzeltme <b>yerinde</b>.</li><li><b>IV</b> İçinde virgül bulunan sıralı cümleler noktalı virgülle doğru ayrılmış; açıklama yok, iki nokta gerekmez. Düzeltme <b>yersiz</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>✗ II’deki noktalı virgül zaten doğru; düzeltme yersiz.</td></tr><tr class=\"ok\"><td>B</td><td>✓ I ve III’teki düzeltmeler kurala uygun.</td></tr><tr><td>C</td><td>✗ II ve IV’teki cümleler zaten doğru yazılmış.</td></tr><tr><td>D</td><td>✗ IV’te açıklama yoktur; iki nokta konmaz.</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> Önce cümlenin kendisinin doğru olup olmadığına, sonra düzeltmenin kurala uyup uymadığına bak: doğru cümleye yapılan düzeltme yersizdir.</div><div class=\"sv-w\"><b>Tuzak:</b> III’te iki noktadan sonra küçük harf, örnek sıralamada da kullanıldığı için doğru sanılabilir; ama burada ardından gelen söz bir cümledir.</div><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+   "r": 1
   },
   {
    "lv": "zor",

@@ -1,7 +1,7 @@
 /* Adım Adım Anlatım · Türkçe · Sözel Mantık ve Görsel Okuma (biçim: tools/ANLATIM.md) */
 (window.LGS_AN = window.LGS_AN || {})['tr-sozelmantik'] = {
   title: 'Sözel Mantık, Grafik ve Tablo',
-  desc: 'Koşulları listeleme, sıralama ve eşleştirme tabloları, “kesinlikle” ile “olabilir” farkı, grafik türleri, oran ve “başına düşen” hesapları, tablo seçme, kuralı görsele uygulama ve son kontrol listesi.',
+  desc: 'Koşulları listeleme, sıralama ve eşleştirme tabloları, “kesinlikle” ile “olabilir” farkı, turnuva tablosu, grafik türleri, oran ve “başına düşen” hesapları, tablo seçme, boşluğa yıl yerleştirme, kuralı görsele uygulama, afiş ölçütleri, şifre ve kadran, son kontrol listesi.',
   ozet: [
     'Dört adım: oku ve koşulları listele, kesin bilgiden başla, tablo ya da şema kur, şıkları ele. Bir şıkkı elemek için tek bir koşulu bozduğunu göstermek yeter.',
     '“Hemen ardından” bitişik demektir; “önce, sonra” bitişik olmak zorunda değildir. “Kurulduğunda yalnızca bir tane vardı” 2. sıra demektir; “önce ve sonra … vardı” yalnızca uçları eler.',
@@ -9,15 +9,18 @@
     'Sütun miktarı, çizgi zaman içindeki değişimi, daire bir bütünün yüzdelerini, değişim grafiği yalnızca artış ya da azalışı gösterir. Değişim grafiğinden miktar, tek zamanlı oran grafiğinden zaman içi değişim okunmaz.',
     'Yüzdeyi sayıya çevir: 160’ın %45’i ile 240’ın %30’u ikisi de 72’dir. “Başına düşen” bölmedir. Genellemeyi tek bir ters örnek çürütür.',
     'Tablo seçmede her yanlış şık genellikle yalnızca bir koşulu bozar; bütün koşulları denetlemeden işaretleme. “Değişmedi” ne artış ne azalıştır.',
-    'Kuralı görsele uygularken değeri doğru aralığa yerleştir ve görselin her parçasını ayrı denetle. “-mak için” amaç, “-dığı için” sebeptir.'
+    'Turnuva tablosunda berabere biten maç sayısı = toplam beraberlik ÷ 2; toplam galibiyet = toplam mağlubiyet. Hiç kaybetmeyen takımdan başla.',
+    'Kuralı görsele uygularken değeri doğru aralığa yerleştir ve görselin her parçasını ayrı denetle. “-mak için” amaç, “-dığı için” sebeptir.',
+    'Şifrede Türk alfabesini unutma: C’den sonra Ç, G’den sonra Ğ gelir. Kadranda sıfırın altına inince tam tur değerini ekle.'
   ],
   scenes: [
     { t: 'Bu konu neyi ölçer?',
       steps: [
-        { s: 'Merhaba! Bu konu dil bilgisi değil. Verilen bilgiyi eksiksiz okuyup yalnızca ona dayanarak karar verebiliyor musun, onu ölçer.' },
+        { s: 'Merhaba! Bu konu dil bilgisi değil. Verilen bilgiyi eksiksiz okuyup yalnızca ona dayanarak karar verebiliyor musun, onu ölçer.',
+          h: '<div class="an-rule"><b>Altın kural:</b> Yalnızca verilen bilgiye dayan. Kendi bildiğini, tahminini ya da “normalde böyle olur” düşünceni işin içine katma.</div>' },
         { s: 'Her yıl birkaç soru bu türden gelir ve son yıllarda neredeyse hepsinde bir tablo, grafik ya da görsel var.',
           h: '<div class="an-grid"><div><b>Tablo / grafik seçme</b>hangisi olabilir?</div><div><b>Grafikten yargı</b>ulaşılabilir mi?</div><div><b>Kural → görsel</b>uygulama doğru mu?</div><div><b>Sıralama</b>zincir kur</div><div><b>Eşleştirme</b>✓ / ✗ tablosu</div><div><b>Şifre, hareket</b>adım adım uygula</div></div>' },
-        { s: 'Soru tipleri farklı görünse de hepsinin çözüm mantığı aynı. Şimdi o mantığı öğrenelim.' }
+        { s: 'Soru tipleri farklı görünse de hepsinin çözüm mantığı aynı. Şimdi o mantığı öğrenelim.', mk: '.an-grid' }
       ] },
 
     { t: 'Dört adımlı çözüm',
@@ -50,7 +53,19 @@
         { s: '“Önceki güne göre artmış” deniyorsa, tablodaki ilk günün önceki günü olmadığı için o gün sayılmaz.', on: '.k4' },
         { s: 'Ve en meşhur tuzak şu. Burada çok dikkat et, LGS sınavında öğrencilerin çoğu burada düştü.',
           h: '<div class="an-trap">“X açıldığında <b>yalnızca bir</b> hat vardı.” → X <b>2. sırada</b>. · “X’ten önce ve sonra açılan hatlar vardı.” → X yalnızca <b>ilk ya da son</b> olamaz.</div>' },
-        { s: 'Bir hat açıldığında yalnızca bir hat varsa, o hat ikinci sıradadır. Birinci değil! “Önce ve sonra hat vardı” sözü ise sadece uçları eler.' }
+        { s: 'Bir hat açıldığında yalnızca bir hat varsa, o hat ikinci sıradadır. Birinci değil! “Önce ve sonra hat vardı” sözü ise sadece uçları eler.',
+          h: '<svg class="an-svg" viewBox="0 0 340 150" role="img" aria-label="Yalnızca bir hat vardı: X ikinci sırada. Önce ve sonra hat vardı: X ikinci, üçüncü ya da dördüncü olabilir, ilk ve son olamaz">' +
+             '<text x="4" y="16" font-size="12" class="mut">“açıldığında yalnızca bir hat vardı”</text>' +
+             '<rect x="4" y="24" width="58" height="36" rx="8" class="box"/><text x="33" y="47" font-size="12" text-anchor="middle">1. hat</text>' +
+             '<rect x="70" y="24" width="58" height="36" rx="8" class="boxa"/><text x="99" y="47" font-size="14" text-anchor="middle" font-weight="700">X</text>' +
+             '<rect x="136" y="24" width="58" height="36" rx="8" class="box"/><rect x="202" y="24" width="58" height="36" rx="8" class="box"/><rect x="268" y="24" width="58" height="36" rx="8" class="box"/>' +
+             '<text x="4" y="88" font-size="12" class="mut">“önce ve sonra açılan hatlar vardı”</text>' +
+             '<rect x="4" y="96" width="58" height="36" rx="8" class="box"/><text x="33" y="119" font-size="14" text-anchor="middle" class="acc">✗</text>' +
+             '<rect x="70" y="96" width="58" height="36" rx="8" class="box"/><text x="99" y="119" font-size="13" text-anchor="middle">X?</text>' +
+             '<rect x="136" y="96" width="58" height="36" rx="8" class="box"/><text x="165" y="119" font-size="13" text-anchor="middle">X?</text>' +
+             '<rect x="202" y="96" width="58" height="36" rx="8" class="box"/><text x="231" y="119" font-size="13" text-anchor="middle">X?</text>' +
+             '<rect x="268" y="96" width="58" height="36" rx="8" class="box"/><text x="297" y="119" font-size="14" text-anchor="middle" class="acc">✗</text>' +
+             '<text x="170" y="148" font-size="12" text-anchor="middle" class="acc">Biri yeri verir, öbürü yalnızca uçları eler.</text></svg>' }
       ] },
 
     { t: 'Koşul sözlerini doğru oku',
@@ -108,13 +123,14 @@
         '<rect x="232" y="20" width="104" height="70" rx="10" class="box rv m3"/><text x="284" y="48" font-size="13" text-anchor="middle" font-weight="700" class="rv m3">Kesin yanlış</text><text x="284" y="68" font-size="11" text-anchor="middle" class="mut rv m3">hiçbir durumda</text>' +
         '<text x="170" y="118" font-size="12" text-anchor="middle" class="acc rv m4">Olabilir olan şık, kesin sorusunda elenir.</text></svg>',
       steps: [
-        { s: 'Eşleştirme sorularında kişileri satırlara, özellikleri sütunlara yaz. Bir hücreye tik koyunca aynı satır ve sütundakilere çarpı koy.' },
-        { s: 'Bazen bütün bilgileri kullansan bile birden çok yerleşim mümkün kalır. İşte o zaman bu üç kavram çok önemli.' },
+        { s: 'Eşleştirme sorularında kişileri satırlara, özellikleri sütunlara yaz. Bir hücreye tik koyunca aynı satır ve sütundakilere çarpı koy.',
+          h: '<table class="an-tbl"><tr><th></th><th>keman</th><th>gitar</th><th>flüt</th></tr><tr><td><b>Ebrar</b></td><td class="an-ok-t">✓</td><td>✗</td><td>✗</td></tr><tr><td><b>Mete</b></td><td>✗</td><td class="bo">?</td><td class="bo">?</td></tr><tr><td><b>Nehir</b></td><td>✗</td><td class="bo">?</td><td class="bo">?</td></tr></table>' },
+        { s: 'Bazen bütün bilgileri kullansan bile birden çok yerleşim mümkün kalır. İşte o zaman bu üç kavram çok önemli.', mk: '.bo' },
         { s: 'Kesinlikle doğru olan, her yerleşimde değişmeyen bilgidir.', on: '.m1' },
         { s: 'Bazı yerleşimlerde doğru, bazılarında yanlış olan bilgi ise “olabilir” durumundadır.', on: '.m2' },
         { s: 'Kesinlikle yanlış olan da hiçbir yerleşimde doğru olamayan yargıdır.', on: '.m3' },
         { s: 'Kesin soruluyorsa olabilir olan şık elenir. Ve dikkat: Yargının bir parçası doğru diye tamamı kesin olmaz.', on: '.m4',
-          h: '<div class="an-trap">Puan tablosu tuzağı: Tablo maç sonuçlarını tek tek vermez. Berabere biten maç sayısı = toplam beraberlik ÷ 2.</div>' }
+          h: '<div class="an-trap"><b>Parçası doğru ≠ tamamı kesin:</b> Bir şıkta çalgı bilgisi kesin doğruydu, ama okul bilgisi yalnızca “olabilir”di. O şık <b>kesin doğru değildir</b>.</div>' }
       ] },
 
     { t: 'Tablosuz eşleştirme',
@@ -137,14 +153,43 @@
         why: 'İki yerleşim mümkün: Ada tenis, Barış satranç, Cem yüzme ya da Ada satranç, Barış yüzme, Cem tenis. A, B, C birinde doğru, yani olabilir. D’de Ada tenis, Barış yüzme olursa Cem’e satranç kalır; bu yasak. D hiçbir yerleşimde doğru değildir.' },
       steps: [{ s: 'Tablonu kur, olası bütün yerleşimleri bul.' }] },
 
-    { t: 'Grafik türleri',
-      base: '<table class="an-tbl"><tr><th>Grafik</th><th>Ne gösterir?</th><th>Dikkat</th></tr>' +
-        '<tr class="rv f1"><td><b>Sütun</b></td><td>miktarları karşılaştırır</td><td>birim ve eksen başlangıcı</td></tr>' +
-        '<tr class="rv f2"><td><b>Çizgi</b></td><td>zaman içindeki değişimi</td><td>“düzenli arttı” için her adım artmalı</td></tr>' +
-        '<tr class="rv f3"><td><b>Daire</b></td><td>bütünün yüzde olarak parçaları</td><td>toplamlar farklıysa yüzde yetmez</td></tr>' +
-        '<tr class="rv f4"><td><b>Değişim (+/−)</b></td><td>önceki döneme göre artış, azalış</td><td>miktarın kendisini göstermez!</td></tr></table>',
+    { t: 'Puan tablosu: turnuva',
+      base: '<svg class="an-svg" viewBox="0 0 340 168" role="img" aria-label="Dört takımın galibiyet, beraberlik, mağlubiyet tablosu">' +
+        '<g class="rv u1"><text x="10" y="18" font-size="12" class="mut">Takım</text><text x="112" y="18" font-size="12" text-anchor="middle" class="mut">G</text><text x="146" y="18" font-size="12" text-anchor="middle" class="mut">B</text><text x="180" y="18" font-size="12" text-anchor="middle" class="mut">M</text>' +
+        '<rect x="4" y="26" width="192" height="26" rx="6" class="box"/><text x="10" y="44" font-size="13">Kartal</text><text x="112" y="44" font-size="13" text-anchor="middle">2</text><text x="146" y="44" font-size="13" text-anchor="middle">1</text><text x="180" y="44" font-size="13" text-anchor="middle">0</text>' +
+        '<rect x="4" y="56" width="192" height="26" rx="6" class="box"/><text x="10" y="74" font-size="13">Aslan</text><text x="112" y="74" font-size="13" text-anchor="middle">1</text><text x="146" y="74" font-size="13" text-anchor="middle">1</text><text x="180" y="74" font-size="13" text-anchor="middle">1</text>' +
+        '<rect x="4" y="86" width="192" height="26" rx="6" class="box"/><text x="10" y="104" font-size="13">Kurt</text><text x="112" y="104" font-size="13" text-anchor="middle">1</text><text x="146" y="104" font-size="13" text-anchor="middle">0</text><text x="180" y="104" font-size="13" text-anchor="middle">2</text>' +
+        '<rect x="4" y="116" width="192" height="26" rx="6" class="box"/><text x="10" y="134" font-size="13">Şahin</text><text x="112" y="134" font-size="13" text-anchor="middle">1</text><text x="146" y="134" font-size="13" text-anchor="middle">0</text><text x="180" y="134" font-size="13" text-anchor="middle">2</text></g>' +
+        '<rect x="133" y="24" width="26" height="120" rx="6" class="boxa rv u3" fill-opacity="0.35"/>' +
+        '<text x="268" y="40" font-size="12" text-anchor="middle" class="rv u2">4 takım → 6 maç</text><text x="268" y="56" font-size="11" text-anchor="middle" class="mut rv u2">her takım 3 maç</text>' +
+        '<text x="268" y="84" font-size="12" text-anchor="middle" class="acc rv u3">B toplamı 2</text><text x="268" y="100" font-size="11" text-anchor="middle" class="mut rv u3">→ 1 maç berabere</text>' +
+        '<text x="268" y="126" font-size="12" text-anchor="middle" class="rv u4">Kartal = Aslan</text><text x="268" y="142" font-size="11" text-anchor="middle" class="mut rv u4">Kurt ve Şahin’i yendi</text>' +
+        '<text x="170" y="162" font-size="11" text-anchor="middle" class="mut rv u4">G toplamı = M toplamı = 5</text></svg>',
       steps: [
-        { s: 'Grafik sorularında ilk iş, grafiğin ne gösterdiğini anlamaktır: miktar mı, oran mı, değişim mi?' },
+        { s: 'Turnuva sorularında her takımın galibiyet, beraberlik ve mağlubiyet sayısı verilir. Ama tablo maç sonuçlarını tek tek söylemez.', on: '.u1' },
+        { s: 'Dört takım birbiriyle birer kez oynarsa toplam altı maç olur. Her takım üç maç yapar, satır toplamı da üçtür.', on: '.u2' },
+        { s: 'Önce beraberlikleri topla: Kartal’da bir, Aslan’da bir, toplam iki. Her berabere maç iki takıma birden yazılır; demek ki bir maç berabere bitmiş.', on: '.u3' },
+        { s: 'Hiç kaybetmeyen Kartal’dan başla. Tek beraberliği Aslan’la yapmış; öbür iki maçını, yani Kurt ve Şahin maçlarını kazanmış.', on: '.u4' },
+        { s: 'Geri kalan sonuçlar iki türlü olabilir. Yeni bir bilgi gelince tablo netleşir; işte o zaman kesin olanı ararsın.',
+          h: '<div class="an-trap">Berabere maç sayısı = toplam beraberlik ÷ 2 · Toplam galibiyet = toplam mağlubiyet. Hiç kaybetmeyen ya da hiç kazanamayan takımdan başla.</div>' }
+      ] },
+
+    { t: 'Ara soru', cp: {
+        q: '<p>Dört takım birbiriyle birer kez oynamıştır. Kartal 2 galibiyet ve 1 beraberlik; Aslan 1 galibiyet, 1 beraberlik ve 1 mağlubiyet; Kurt ve Şahin ise 1’er galibiyet ve 2’şer mağlubiyet almıştır.</p><p><b>Aslan–Kurt</b> maçını Aslan kazandığına göre aşağıdakilerden hangisi <b>kesinlikle doğrudur</b>?</p>',
+        c: ['Şahin, Kurt’u yenmiştir.', 'Kurt, Şahin’i yenmiştir.', 'Kurt ile Şahin berabere kalmıştır.', 'Aslan, Şahin’i yenmiştir.'], a: 'B',
+        hint: 'Aslan’ın bir galibiyeti ve bir mağlubiyeti var. Kurt’u yendiyse kime yenilmiş olmalı? Sonra Kurt’un tek galibiyeti kime karşı kalıyor?',
+        why: 'Aslan, Kurt’u yendiyse tek mağlubiyeti Şahin’e karşıdır. Kurt, Kartal’a ve Aslan’a yenildi; tek galibiyeti ancak Şahin’e karşı olabilir. Tek beraberlik Kartal–Aslan maçında olduğu için C de yanlıştır.' },
+      steps: [{ s: 'Tablodan yola çık, yeni bilgiyi ekle ve kesin olanı bul.' }] },
+
+    { t: 'Grafik türleri',
+      base: '<svg class="an-svg" viewBox="0 0 340 250" role="img" aria-label="Dört grafik türü: sütun, çizgi, daire ve değişim grafiği">' +
+        '<text x="170" y="16" font-size="13" text-anchor="middle" class="acc rv f0">Miktar mı? Oran mı? Değişim mi?</text>' +
+        '<g class="rv f1"><rect x="4" y="26" width="162" height="106" rx="10" class="box"/><text x="14" y="46" font-size="13" font-weight="700">Sütun: miktar</text><path class="ln" d="M14 106 H150"/><rect x="26" y="76" width="18" height="30" class="boxa"/><rect x="56" y="62" width="18" height="44" class="boxa"/><rect x="86" y="84" width="18" height="22" class="boxa"/><text x="14" y="124" font-size="11" class="mut">birim? eksen nereden?</text></g>' +
+        '<g class="rv f2"><rect x="174" y="26" width="162" height="106" rx="10" class="box"/><text x="184" y="46" font-size="13" font-weight="700">Çizgi: değişim</text><path class="ln" d="M184 106 H320"/><path class="st dr f2" d="M190 100 L220 86 L250 92 L280 70 L310 62"/><text x="184" y="124" font-size="11" class="mut">her adım arttı mı?</text></g>' +
+        '<g class="rv f3"><rect x="4" y="138" width="162" height="106" rx="10" class="box"/><text x="14" y="158" font-size="13" font-weight="700">Daire: yüzde</text><circle cx="54" cy="188" r="26" class="box"/><path d="M54 188 L54 162 A26 26 0 0 1 80 188 Z" class="boxa"/><text x="96" y="186" font-size="11" class="mut">bütün</text><text x="96" y="200" font-size="11" class="mut">= %100</text><text x="14" y="236" font-size="11" class="mut">toplamlar aynı mı?</text></g>' +
+        '<g class="rv f4"><rect x="174" y="138" width="162" height="106" rx="10" class="box"/><text x="184" y="158" font-size="13" font-weight="700">Değişim (+/−)</text><path class="st2" d="M184 192 H320"/><rect x="200" y="172" width="18" height="20" class="boxa"/><rect x="236" y="192" width="18" height="16" class="box"/><rect x="272" y="182" width="18" height="10" class="boxa"/><text x="184" y="236" font-size="11" class="mut">miktarı göstermez!</text></g></svg>',
+      steps: [
+        { s: 'Grafik sorularında ilk iş, grafiğin ne gösterdiğini anlamaktır: miktar mı, oran mı, değişim mi?', on: '.f0' },
         { s: 'Sütun grafiği miktarları karşılaştırır. Eksen biriminin bin mi, ton mu, yüzde mi olduğuna bak.', on: '.f1' },
         { s: 'Çizgi grafiği zaman içindeki değişimi gösterir. “Düzenli arttı” diyebilmek için her ara adımın artması gerekir.', on: '.f2' },
         { s: 'Daire grafiği bir bütünün parçalarını yüzde olarak verir. İki daire grafiğinin toplamları farklıysa yüzdelerle sayıları karşılaştıramazsın.', on: '.f3' },
@@ -160,7 +205,7 @@
         '<text x="170" y="16" font-size="12" text-anchor="middle" class="mut">Orman alanındaki değişim (milyon hektar)</text></svg>',
       steps: [
         { s: 'Bir değişim grafiğine bakalım. Üç kıtanın orman alanındaki değişim verilmiş.', on: '.g1' },
-        { s: 'Bu grafikten ne okuyabiliriz? K ve M’de orman alanı artmış, L’de azalmış. Bu kadar.' },
+        { s: 'Bu grafikten ne okuyabiliriz? K ve M’de orman alanı artmış, L’de azalmış. Bu kadar.', mk: '.g1' },
         { s: 'Ama “K’nin orman alanı L’ninkinden fazladır” diyebilir miyiz? Hayır! Grafik alanın kendisini göstermiyor ki.',
           h: '<div class="an-trap">Değişim grafiğinden <b>miktar</b> bulunamaz. “K’deki orman alanı L’dekinden fazladır.” → <b>ulaşılamaz</b>.</div>' },
         { s: 'Benzer bir tuzak daha var. Tek bir yıla ait daire grafiği, zaman içindeki değişimi göstermez. “Yıldan yıla düşmektedir” şıkkına ulaşılamaz.',
@@ -185,8 +230,10 @@
         { s: '160 öğrencinin yüzde 45’i 72 eder. 240 öğrencinin yüzde 30’u da 72. Yüzdeler farklı, sayılar aynı.', v: 'Yüz altmış öğrencinin yüzde kırk beşi yetmiş iki eder. İki yüz kırk öğrencinin yüzde otuzu da yetmiş iki. Yüzdeler farklı, sayılar aynı.', on: '.y1' },
         { s: '“Başına düşen” dendiğinde de bölme yaparsın. Dekar başına ürün, ürünün alana bölümüdür.',
           h: '<div class="an-rule"><b>Başına düşen = bölme.</b> Üretici başına alan = alan ÷ üretici sayısı · Dekar başına ürün = ürün ÷ alan</div>' },
-        { s: 'Toplamı büyük olanın oranı da büyük olmak zorunda değil. “Alan büyüdükçe ürün artar” gibi bir genellemeyi tablodaki tek bir ters örnek çürütür.' },
-        { s: 'Bir de şuna dikkat: İki tabloda aynı sayının görünmesi, bunların aynı kişiler olduğunu göstermez.' }
+        { s: 'Toplamı büyük olanın oranı da büyük olmak zorunda değil. “Alan büyüdükçe ürün artar” gibi bir genellemeyi tablodaki tek bir ters örnek çürütür.',
+          h: '<table class="an-tbl"><tr><th>İl</th><th>Alan</th><th>Ürün</th></tr><tr><td>Bursa</td><td>orta</td><td>en fazla</td></tr><tr class="z9"><td>Edirne</td><td><b>en büyük</b></td><td>Bursa’dan az</td></tr></table>', mk: '.z9 td' },
+        { s: 'Bir de şuna dikkat: İki tabloda aynı sayının görünmesi, bunların aynı kişiler olduğunu göstermez.',
+          h: '<div class="an-trap">Tablo 1: “biliyorum” <b>620</b> kişi · Tablo 2: “yapıyorum” <b>620</b> kişi → aynı 620 kişi olduğu <b>söylenemez</b>.</div>' }
       ] },
 
     { t: 'Dekar başına farkı bul',
@@ -222,22 +269,41 @@
              '<tr class="rv t2"><td>B</td><td class="an-bad-t">✗</td><td>✓</td><td>✓</td></tr>' +
              '<tr class="rv t2"><td>C</td><td>✓</td><td class="an-bad-t">✗</td><td>✓</td></tr>' +
              '<tr class="rv t2"><td>D</td><td>✓</td><td>✓</td><td class="an-bad-t">✗</td></tr></table>' },
-        { s: 'Koşulları önce bir sıralamaya ya da sayılara çevir. Sonra en hızlı denetlenen koşuldan başla.' },
+        { s: 'Koşulları önce bir sıralamaya ya da sayılara çevir. Sonra en hızlı denetlenen koşuldan başla.',
+          h: '<div class="an-ex"><span class="an-l">Koşul 1 → Gelir: Hollanda &gt; İtalya &gt; İspanya</span><span class="an-l">Koşul 2 → Hollanda’nın alanı 8.241</span><span class="an-l">Koşul 3 → azalan <b>tek</b> ülke İtalya</span></div>' },
         { s: 'Gördün mü? Her yanlış şık yalnızca bir koşulu bozuyor. İlk iki koşula bakıp duran öğrenci, yanlış şıkkı işaretler.', on: '.t2' },
         { s: 'Bu yüzden kalan şıkta bütün koşulları sonuna kadar denetle.', on: '.t1', mk: '.t1 td' },
         { s: 'Bir de “değişmedi” tuzağı var. Bir değer değişmediyse, o yıl ne artış ne azalış cümlesine girer.',
           h: '<div class="an-trap">“Değişmedi” ne artıştır ne azalıştır. · Her koşulun hangi günleri kapsadığını ayrıca belirle.</div>' }
       ] },
 
+    { t: 'Boşluğa hangi yıl gelir?',
+      base: '<svg class="an-svg" viewBox="0 0 340 196" role="img" aria-label="İhracat: 2019 40, 2020 50, 2021 45, 2022 45, 2023 55 bin ton">' +
+        '<text x="6" y="14" font-size="12" class="mut">İhracat (bin ton)</text><path class="ln" d="M14 160 H334"/>' +
+        '<path class="st dr v1" d="M40 100 L110 50 L180 75 L250 75 L320 25"/>' +
+        '<g class="rv v1"><circle cx="40" cy="100" r="5" class="boxa"/><circle cx="110" cy="50" r="5" class="boxa"/><circle cx="180" cy="75" r="5" class="boxa"/><circle cx="250" cy="75" r="5" class="boxa"/><circle cx="320" cy="25" r="5" class="boxa"/>' +
+        '<text x="40" y="90" font-size="12" text-anchor="middle">40</text><text x="110" y="40" font-size="12" text-anchor="middle">50</text><text x="180" y="65" font-size="12" text-anchor="middle">45</text><text x="250" y="65" font-size="12" text-anchor="middle">45</text><text x="320" y="44" font-size="12" text-anchor="end">55</text>' +
+        '<text x="40" y="178" font-size="12" text-anchor="middle">2019</text><text x="110" y="178" font-size="12" text-anchor="middle">2020</text><text x="180" y="178" font-size="12" text-anchor="middle">2021</text><text x="250" y="178" font-size="12" text-anchor="middle">2022</text><text x="320" y="178" font-size="12" text-anchor="middle">2023</text></g>' +
+        '<g class="rv v2"><text x="110" y="146" font-size="15" text-anchor="middle" font-weight="700" class="acc">↑</text><text x="180" y="146" font-size="15" text-anchor="middle" font-weight="700">↓</text><text x="320" y="146" font-size="15" text-anchor="middle" font-weight="700" class="acc">↑</text></g>' +
+        '<text x="250" y="146" font-size="15" text-anchor="middle" font-weight="700" class="rv v2 v3">=</text>' +
+        '<text x="40" y="146" font-size="15" text-anchor="middle" font-weight="700" class="mut rv v4">?</text>' +
+        '<text x="170" y="194" font-size="11" text-anchor="middle" class="mut rv v4">“… ve … yıllarında arttı.” → 2020 ve 2023</text></svg>',
+      steps: [
+        { s: 'Bazı sorularda metindeki boşluklara hangi yılların gelebileceği sorulur. Önce her yıl için artış, azalış ya da değişmeme durumunu çıkar.', on: '.v1' },
+        { s: '2020’de ihracat arttı, 2021’de azaldı, 2022’de ise hiç değişmedi. 2023’te yeniden arttı.', on: '.v2' },
+        { s: 'Değişmeyen yıl ne artış ne de azalış cümlesine girer. Şıklarda görünse bile hiçbir boşluğa yerleşmez.', mk: '.v3' },
+        { s: 'İlk yıl da dikkat ister: 2019’un önceki yılı grafikte yok. Onun için “önceki yıla göre arttı” diyemezsin.', on: '.v4' }
+      ] },
+
     { t: 'Kuralı görsele uygulama',
       steps: [
         { s: 'Bu sorularda bir kural tablosu ve bir veri tablosu verilir. Şıklarda da uygulamanın çizimi vardır.',
-          h: '<table class="an-tbl"><tr><th>Rüzgâr (knot)</th><th>Uygulama</th></tr><tr><td>21–25</td><td>ana yelken yarım</td></tr><tr class="rv w1"><td>26–30</td><td>ana yelken tam kapalı</td></tr></table>' },
-        { s: 'İlk iş her değeri doğru aralığa yerleştirmek. 25 değeri 21 ile 25 aralığındadır, 26 ile 30 aralığında değil.', v: 'İlk iş her değeri doğru aralığa yerleştirmek. Yirmi beş değeri, yirmi bir ile yirmi beş aralığındadır, yirmi altı ile otuz aralığında değil.' },
+          h: '<table class="an-tbl"><tr><th>Rüzgâr (knot)</th><th>Uygulama</th></tr><tr class="w0"><td>21–25</td><td>ana yelken yarım</td></tr><tr class="rv w1"><td>26–30</td><td>ana yelken tam kapalı</td></tr></table>' },
+        { s: 'İlk iş her değeri doğru aralığa yerleştirmek. 25 değeri 21 ile 25 aralığındadır, 26 ile 30 aralığında değil.', v: 'İlk iş her değeri doğru aralığa yerleştirmek. Yirmi beş değeri, yirmi bir ile yirmi beş aralığındadır, yirmi altı ile otuz aralığında değil.', mk: '.w0 td' },
         { s: 'Farklı değerler aynı aralığa düşebilir. 29 ve 26 knot ikisi de aynı aralıkta, yani iki saatteki çizim aynı olmalı.', v: 'Farklı değerler aynı aralığa düşebilir. Yirmi dokuz ve yirmi altı knot ikisi de aynı aralıkta, yani iki saatteki çizim aynı olmalı.', on: '.w1' },
         { s: 'Görselde birden çok parça varsa her parçayı ayrı denetle. Bir parçası doğru çizilmiş şık doğru şık değildir.',
-          h: '<div class="an-trap">Flok doğru, ana yelken yanlış → şık <b>yanlış</b>. Görselin her parçasını ayrı denetle.</div>' },
-        { s: 'Afiş ve kural soruları da böyle çözülür. Ölçütleri tek tek işaretle. “Korumak için” amaç, “kolaylaştırdığı için” sebep bildirir; ikisini karıştırma.' }
+          h: '<div class="an-trap">Flok doğru, ana yelken yanlış → şık <b>yanlış</b>. Görselin her parçasını ayrı denetle.</div>' + '<svg class="an-svg" viewBox="0 0 340 168" role="img" aria-label="16.00 ve 19.00 için yelken çizimleri: ikisinde de ana yelken kapalı olmalı">' +
+             '<g class="rv y1"><path d="M14 104 H144 L128 120 H30 Z" class="box"/><path class="st" d="M84 104 V18"/><polygon points="88,24 88,100 138,100" class="boxa"/><path class="st2" d="M36 100 H80"/><text x="79" y="140" font-size="12" text-anchor="middle">16.00 · 29 knot</text></g><g class="rv y2"><path d="M190 104 H320 L304 120 H206 Z" class="box"/><path class="st" d="M260 104 V18"/><polygon points="264,24 264,100 314,100" class="boxa"/><polygon points="256,24 256,100 210,100" class="boxa"/><text x="255" y="140" font-size="12" text-anchor="middle">19.00 · 26 knot</text></g><text x="79" y="160" font-size="12" text-anchor="middle" class="acc rv y1">ana yelken kapalı ✓</text><text x="255" y="160" font-size="12" text-anchor="middle" class="acc rv y2">ana yelken açık ✗</text></svg>', on: '.y1,.y2' }
       ] },
 
     { t: 'Değeri aralığına yerleştir',
@@ -251,10 +317,48 @@
         why: '18 ve 20 tam açık; 21 ve 25 yarım; 26, 29 ve 30 tam kapalı. Farklı değerler aynı aralığa düşebilir; sınırdaki 25 ile 26 ise farklı uygulamalara gider.'
       } },
 
-    { t: 'Şifre, hareket ve son kontrol',
+    { t: 'Kurallara uygun afiş',
       steps: [
-        { s: 'Şifre sorularında kuralı önce verilen örnekte dene. Sonra harf harf uygula. I ile İ, O ile Ö gibi harfleri karıştırma.', v: 'Şifre sorularında kuralı önce verilen örnekte dene. Sonra harf harf uygula. Noktasız ı ile noktalı i, o ile ö gibi harfleri karıştırma.' },
-        { s: 'Hareket sorularında her komuttan sonra konumu ve yönü bir kenara yaz. Tur sorularında çeyrek tur dörtte bir, yarım tur ikide birdir.' },
+        { s: 'Afiş ve kural soruları da böyle çözülür. Ölçütleri tek tek işaretle. “Korumak için” amaç, “kolaylaştırdığı için” sebep bildirir; ikisini karıştırma.',
+          h: '<table class="an-tbl"><tr><th>Ölçüt</th><th>Bozan örnek</th></tr>' +
+             '<tr class="rv o1"><td><b>Olumlu ifade</b></td><td>Çimlere bas<span class="an-ek">ma</span>yın.</td></tr>' +
+             '<tr class="rv o2"><td><b>Nesnel ifade</b></td><td><span class="an-w">en keyifli</span>, <span class="an-w">muhteşem</span></td></tr>' +
+             '<tr class="rv o3"><td><b>Amaç bildirme</b></td><td>kolaylaştır<span class="an-ek">dığı için</span> → sebep</td></tr></table>' },
+        { s: 'Olumsuz ifade, “dokunmayın, girmeyin” gibi -ma, -me ekli emirlerdir. Olumlu bir kural ne yapılacağını söyler.', v: 'Olumsuz ifade, dokunmayın, girmeyin gibi, me ma ekli emirlerdir. Olumlu bir kural ne yapılacağını söyler.', on: '.o1' },
+        { s: 'Öznel ifade kişiden kişiye değişir: “en keyifli, muhteşem, en etkili yol olan” gibi sözler kuralı öznel yapar.', on: '.o2' },
+        { s: '“Korumak için, temiz kalsın diye” amaç bildirir. “Kolaylaştırdığı için” ise sebep bildirir; içinde “için” olsa da amaç değildir.', on: '.o3',
+          h: '<div class="an-trap">Afişlerin çoğu kuralı doğrudur; genellikle <b>yalnızca bir kural</b> ölçütü bozar. Her kuralı her ölçütle tek tek dene.</div>' }
+      ] },
+
+    { t: 'Ölçütü bozan kuralları ele',
+      steps: [{ s: 'Park afişindeki her kural olumlu, nesnel ve amaç bildiren bir ifade olmalı. Ölçütlerden en az birini bozan kuralları ele.' }],
+      ia: {
+        tip: 'eleme',
+        q: '<p>Ölçütler: Her kural <b>olumlu</b> ve <b>nesnel</b> olmalı, <b>amaç</b> bildirmeli. Ölçütü bozan kuralları ele.</p>',
+        ogeler: ['Fidanları korumak için patikadan yürüyün.', 'Çiçeklere dokunmayın.', 'Temiz bir park için çöpü kutuya atın.', 'En güzel köşemiz olan gölete taş atmayın.', 'Yürümeyi kolaylaştırdığı için yaya yolunu kullanın.', 'Kuşlar yuva yapsın diye dalları koruyun.', 'Bu muhteşem parkta sessiz olun.'],
+        ele: [1, 3, 4, 6],
+        hint: 'Her kurala üç soru sor: -ma, -me ile mi bitiyor? Kişiden kişiye değişen bir söz var mı? “İçin” varsa amaç mı, sebep mi?',
+        why: '“Dokunmayın” olumsuz. Gölet kuralı hem öznel hem olumsuz. “Kolaylaştırdığı için” sebep bildirir, amaç değil. “Muhteşem” öznel ve kuralda amaç yok. Kalan üç kural amaç bildiren, olumlu ve nesnel kurallardır.'
+      } },
+
+    { t: 'Şifre, kadran ve hareket',
+      base: '<svg class="an-svg" viewBox="0 0 340 170" role="img" aria-label="Kadran: tam tur 40; 10’dan sola yarım tur dönünce 30’a gelinir">' +
+        '<g class="rv q1"><circle cx="90" cy="88" r="64" class="box"/><text x="90" y="36" font-size="13" text-anchor="middle" font-weight="700">0</text><text x="146" y="93" font-size="13" text-anchor="middle" font-weight="700">10</text><text x="90" y="148" font-size="13" text-anchor="middle" font-weight="700">20</text><text x="34" y="93" font-size="13" text-anchor="middle" font-weight="700">30</text>' +
+        '<text x="90" y="92" font-size="11" text-anchor="middle" class="mut">tam tur 40</text></g>' +
+        '<path class="st2 dr q3" d="M162 88 A72 72 0 0 0 18 88"/><text x="168" y="26" font-size="11" class="mut rv q3">sola dön</text>' +
+        '<text x="250" y="40" font-size="12" text-anchor="middle" class="rv q2">çeyrek tur = 10</text><text x="250" y="58" font-size="12" text-anchor="middle" class="rv q2">yarım tur = 20</text>' +
+        '<text x="250" y="96" font-size="12" text-anchor="middle" class="rv q3">10’dan sola yarım tur:</text><text x="250" y="114" font-size="12" text-anchor="middle" class="rv q3">10 − 20 = −10</text><text x="250" y="134" font-size="13" text-anchor="middle" font-weight="700" class="acc rv q3">−10 + 40 = 30</text></svg>',
+      steps: [
+        { s: 'Şifre sorularında kuralı önce verilen örnekte dene. Sonra harf harf uygula. I ile İ, O ile Ö gibi harfleri karıştırma.', v: 'Şifre sorularında kuralı önce verilen örnekte dene. Sonra harf harf uygula. Noktasız ı ile noktalı i, o ile ö gibi harfleri karıştırma.',
+          h: '<div class="an-ex"><span class="an-l">Kural: Her harf, alfabede kendinden sonraki harf olur.</span><span class="an-l">C A N → <b>Ç B O</b> <small>(C’den sonra Ç gelir, D değil!)</small></span></div>' },
+        { s: 'Hareket sorularında her komuttan sonra konumu ve yönü bir kenara yaz. Tur sorularında çeyrek tur dörtte bir, yarım tur ikide birdir.', on: '.q1,.q2' },
+        { s: 'Bir örnek: Tam tur 40 birimse yarım tur 20 birimdir. 10’dan sola yarım tur dönersen eksi 10’a düşersin; 40 ekleyince 30’a gelirsin.', v: 'Bir örnek: Tam tur kırk birimse yarım tur yirmi birimdir. Ondan sola yarım tur dönersen eksi ona düşersin; kırk ekleyince otuza gelirsin.', on: '.q3' },
+        { s: 'Hareket sorularında kuralın kapsamına dikkat et. Bir komutta engel çıkarsa yalnızca o komutun kalan adımları iptal edilir, sonraki komutlar yine uygulanır.',
+          h: '<div class="an-trap">“Engelde dur” kuralı → <b>o komutun</b> kalan adımları iptal; sonraki komutlar <b>uygulanır</b>.</div>' }
+      ] },
+
+    { t: 'Son kontrol listesi',
+      steps: [
         { s: 'Ve son olarak, işaretlemeden önce şu kontrol listesinden geç.',
           h: '<div class="an-ex"><span class="an-l rv s1">✓ Soru kökü: olabilir mi, kesinlikle mi, söylenemez mi?</span>' +
              '<span class="an-l rv s2">✓ Grafik miktar mı, oran mı, değişim mi? Birim ne?</span>' +

@@ -9,7 +9,8 @@
     '<b>Speaking.</b> = Benim, buyurun (aranan kişi telefondaki kişidir).',
     'Müsait: Hold on. · I’ll put you through. · I’ll get him for you. Müsait değil: I’m afraid he’s out / in a meeting. · Can I take a message? · Would you like to leave a message?',
     '<b>hang up</b> = kapatmak · <b>hang on / hold on</b> = beklemek · pick up · call back · put through · get through · speak up · break up · cut off · run out of battery.',
-    'The line is busy = hat meşgul; I’m busy = işim var.',
+    'The line is busy / engaged = hat meşgul; I’m busy = işim var. Ekran: missed call · voicemail · text · no signal · battery is low · on silent.',
+    'Mesaj teklifine cevap: Could you ask him to call me back? ya da No, thanks. I’ll call again later. Kapanış: Thanks for calling. · Talk to you soon. · Take care!',
     'While You Were Out: <b>Please call back</b> → mesajın sahibi arar; <b>Will call again</b> → arayan yine arar.',
     'Would you mind + V-ing? → “No, not at all.” = sorun değil (kabul). Numara: 0 = oh, 44 = double four.',
     'Arama amacı çoğu zaman ilk cümlelerdedir (şikâyet, randevu, bilgi, rezervasyon).'
@@ -72,9 +73,41 @@
     { t: 'Mesaj bırakmak',
       steps: [
         { s: 'Kişi yoksa arayan mesaj bırakır: [[Can I leave a message?]]',
-          h: '<div class="an-ex"><span class="an-l"><b>Arayan:</b> Can I leave a message? · Could you tell him that I called? · Could you ask her to call me back?</span><span class="an-l"><b>Açan:</b> Can I take a message? · Shall I ask him to ring you back? · I’ll give him the message.</span></div>' },
-        { s: '[[Could you tell him that I called?]] Aradığımı söyler misiniz? [[Could you ask her to call me back?]] Beni geri aramasını söyler misiniz?' },
-        { s: 'Açan kişi de der ki: [[Shall I ask him to ring you back?]] Ve en sonda söz verir: [[I’ll give him the message.]]' }
+          h: '<svg class="an-svg" viewBox="0 0 340 236" role="img" aria-label="Mesaj bırakma diyaloğu">' +
+             '<text x="4" y="13" font-size="11.5" class="mut rv m1">Arayan (caller)</text><text x="336" y="13" font-size="11.5" text-anchor="end" class="mut rv m3">Açan (receiver)</text>' +
+             '<rect x="4" y="20" width="200" height="32" rx="12" class="box rv m1"/><polygon points="16,52 30,52 14,62" class="box rv m1"/>' +
+             '<text x="14" y="41" font-size="12.5" class="rv m1">Can I leave a message?</text>' +
+             '<rect x="4" y="68" width="244" height="50" rx="12" class="box rv m2"/><polygon points="16,118 30,118 14,128" class="box rv m2"/>' +
+             '<text x="14" y="88" font-size="12.5" class="rv m2">Could you tell him that I called?</text>' +
+             '<text x="14" y="107" font-size="12.5" class="rv m2">Could you ask her to call me back?</text>' +
+             '<rect x="92" y="134" width="244" height="32" rx="12" class="boxa rv m3"/><polygon points="310,166 324,166 326,176" class="boxa rv m3"/>' +
+             '<text x="102" y="155" font-size="12.5" class="rv m3">Shall I ask him to ring you back?</text>' +
+             '<rect x="132" y="180" width="204" height="32" rx="12" class="boxa rv m3"/>' +
+             '<text x="142" y="201" font-size="12.5" class="rv m3">I’ll give him the message.</text>' +
+             '<text x="170" y="230" font-size="12" text-anchor="middle" class="acc rv m3">leave a message: arayan · take a message: açan</text></svg>', on: '.m1' },
+        { s: '[[Could you tell him that I called?]] Aradığımı söyler misiniz? [[Could you ask her to call me back?]] Beni geri aramasını söyler misiniz?', on: '.m2' },
+        { s: 'Açan kişi de der ki: [[Shall I ask him to ring you back?]] Ve en sonda söz verir: [[I’ll give him the message.]]', on: '.m3' }
+      ] },
+
+    { t: 'Karar ağacı: müsait mi?',
+      base: '<svg class="an-svg" viewBox="0 0 340 262" role="img" aria-label="Telefon görüşmesi karar ağacı">' +
+        '<rect x="70" y="4" width="200" height="32" rx="10" class="boxa rv k1"/><text x="170" y="25" font-size="12.5" text-anchor="middle" font-weight="700" class="rv k1">Can I speak to Mr. Kaya?</text>' +
+        '<path class="st dr k2" d="M140 36 L82 62"/><text x="92" y="50" font-size="11" text-anchor="end" class="acc rv k2">müsait</text>' +
+        '<rect x="4" y="64" width="156" height="48" rx="10" class="box rv k2"/><text x="82" y="84" font-size="12.5" text-anchor="middle" class="rv k2">Hold on.</text><text x="82" y="102" font-size="12.5" text-anchor="middle" class="rv k2">I’ll put you through.</text>' +
+        '<path class="st dr k3" d="M200 36 L258 62"/><text x="248" y="50" font-size="11" class="acc rv k3">müsait değil</text>' +
+        '<rect x="180" y="64" width="156" height="48" rx="10" class="box rv k3"/><text x="258" y="84" font-size="12.5" text-anchor="middle" class="rv k3">I’m afraid he’s out.</text><text x="258" y="102" font-size="12.5" text-anchor="middle" class="rv k3">Can I take a message?</text>' +
+        '<path class="st2 dr k4" d="M258 112 v14"/>' +
+        '<rect x="180" y="128" width="156" height="42" rx="10" class="boxa rv k4"/><text x="258" y="145" font-size="12" text-anchor="middle" class="rv k4">Could you ask him</text><text x="258" y="162" font-size="12" text-anchor="middle" class="rv k4">to call me back?</text>' +
+        '<text x="258" y="186" font-size="11" text-anchor="middle" class="mut rv k4">ya da</text>' +
+        '<rect x="180" y="192" width="156" height="42" rx="10" class="boxa rv k4"/><text x="258" y="209" font-size="12" text-anchor="middle" class="rv k4">No, thanks. I’ll</text><text x="258" y="226" font-size="12" text-anchor="middle" class="rv k4">call again later.</text>' +
+        '<path class="st2 dr k5" d="M82 112 v126"/>' +
+        '<rect x="4" y="238" width="332" height="22" rx="8" class="box rv k5"/><text x="170" y="253" font-size="11.5" text-anchor="middle" class="rv k5">Thanks for calling. · Talk to you soon. · Take care!</text></svg>',
+      steps: [
+        { s: 'Şimdi bütün görüşmeyi bir karar ağacına dökelim. Arayan birini istedi: [[Can I speak to Mr. Kaya?]]', on: '.k1' },
+        { s: 'Kişi müsaitse açan kişi bekletir ve bağlar: [[Hold on. I’ll put you through.]]', on: '.k2' },
+        { s: 'Müsait değilse önce sebep, sonra mesaj teklifi gelir: [[I’m afraid he’s out. Can I take a message?]]', on: '.k3' },
+        { s: 'Arayan bu teklife iki şekilde cevap verir: [[Could you ask him to call me back?]] ya da [[No, thanks. I’ll call again later.]]', on: '.k4' },
+        { s: 'Hangi yoldan gidersen git, görüşme bir kapanışla biter: [[Thanks for calling.]] [[Talk to you soon.]] [[Take care!]]', on: '.k5' }
       ] },
 
     { t: 'Ara soru', cp: {
@@ -123,6 +156,29 @@
         { s: 'Ses kesik geliyorsa: [[You’re breaking up. I’ll call you back.]]', on: '.s2' },
         { s: 'Şarj azsa: [[My battery is low. Let me call you later.]]', on: '.s3' },
         { s: 'Yanlış numarayı arayan birine de: [[Sorry, I think you’ve got the wrong number.]]', on: '.s4' }
+      ] },
+
+    { t: 'Telefon ekranındaki kelimeler',
+      base: '<svg class="an-svg" viewBox="0 0 340 236" role="img" aria-label="Telefon ekranı ve telefon kelimeleri">' +
+        '<rect x="118" y="4" width="104" height="228" rx="16" class="box"/><rect x="126" y="18" width="88" height="200" rx="6" class="boxa"/>' +
+        '<text x="134" y="36" font-size="12" class="rv v1">🔋 5%</text>' +
+        '<text x="170" y="56" font-size="12" text-anchor="middle" class="rv v1">No signal</text>' +
+        '<text x="170" y="92" font-size="12" text-anchor="middle" class="rv v3">3 missed calls</text>' +
+        '<text x="170" y="126" font-size="12" text-anchor="middle" class="rv v3">1 voicemail</text>' +
+        '<text x="170" y="160" font-size="12" text-anchor="middle" class="rv v5">2 new texts</text>' +
+        '<text x="170" y="200" font-size="12" text-anchor="middle" class="rv v5">🔕 on silent</text>' +
+        '<text x="4" y="32" font-size="12" font-weight="700" class="rv v1">battery is low</text><text x="4" y="46" font-size="11" class="mut rv v1">şarj az</text>' +
+        '<text x="336" y="52" font-size="12" font-weight="700" text-anchor="end" class="rv v1">no signal</text><text x="336" y="66" font-size="11" text-anchor="end" class="mut rv v1">sinyal yok</text>' +
+        '<text x="4" y="88" font-size="12" font-weight="700" class="rv v3">missed call</text><text x="4" y="102" font-size="11" class="mut rv v3">cevapsız çağrı</text>' +
+        '<text x="336" y="122" font-size="12" font-weight="700" text-anchor="end" class="rv v3">voicemail</text><text x="336" y="136" font-size="11" text-anchor="end" class="mut rv v3">sesli mesaj</text>' +
+        '<text x="4" y="156" font-size="12" font-weight="700" class="rv v5">text (message)</text><text x="4" y="170" font-size="11" class="mut rv v5">kısa mesaj</text>' +
+        '<text x="336" y="196" font-size="12" font-weight="700" text-anchor="end" class="rv v5">on silent</text><text x="336" y="210" font-size="11" text-anchor="end" class="mut rv v5">sessizde</text></svg>',
+      steps: [
+        { s: 'Telefon ekranındaki kelimeler de soruluyor. Şarj azsa [[My battery is low.]] Sinyal yoksa [[There’s no signal here.]]', on: '.v1' },
+        { s: '[[Missed call]] cevapsız çağrı demek. Arayan bir sesli mesaj bıraktıysa ekranda [[voicemail]] yazar.', on: '.v3' },
+        { s: '[[Text]] kısa mesaj; fiil olarak da “mesaj atmak” demek: [[Text me later.]] Telefon sessizdeyse de [[My phone was on silent.]]', on: '.v5' },
+        { s: 'Bir de hat kelimeleri: [[landline]] sabit hat, [[mobile phone]] cep telefonu, [[engaged]] hat meşgul, [[dead]] ise şarjı tamamen bitmiş.',
+          h: '<div class="an-grid"><div><b>landline</b>sabit hat</div><div><b>mobile / cell phone</b>cep telefonu</div><div><b>engaged</b>hat meşgul</div><div><b>dead</b>şarjı bitmiş</div><div><b>out of order</b>bozuk</div><div><b>area code</b>alan kodu</div></div>' }
       ] },
 
     { t: 'Sorunlu bir görüşme',
