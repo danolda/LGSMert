@@ -1734,5 +1734,460 @@ LGS.addMeb({
   "o": 150060,
   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Arthur never eats chicken or seafood. Mina prefers vegetables and always chooses cold beverages. Luis always has a dessert after his meal. Sylvia always chooses white meat and a warm drink on cold days.</li></ul><b>İstenen</b><p>Doğru OLAMAYACAK seçenek.</p></div><ol class=\"sv-s\"><li><b>Sylvia</b> Beyaz et ve sıcak içecek seçer; dana burger (kırmızı et) ve buzlu meyve suyu ikisi de uymaz.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Arthur dana biftek → olabilir.</td></tr><tr><td>B</td><td>Mina yeşil salata ve soğuk limonata → olabilir.</td></tr><tr><td>C</td><td>Luis makarnadan sonra çikolatalı kek → olabilir.</td></tr><tr class=\"ok\"><td>D</td><td>Sylvia dana burger ve buzlu içecek → olamaz.</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> White meat = tavuk, balık; red meat = dana, kuzu.</div><div class=\"sv-w\"><b>Tuzak:</b> Hava soğuk; ama Mina “always” soğuk içecek seçiyor, bu yüzden B olabilir.</div><div class=\"sv-a\">Cevap <b>D</b></div></div>",
   "lb": "MEB Tekrar Fasikülü 1 · 60. soru"
+ },
+ "mebi-ing-k4-1": {
+  "t": "ing-phone",
+  "a": "D",
+  "o": 100188,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Susan: \"May I talk to Mrs Smith?\" Secretary: \"I'm afraid she isn't - - - - at the moment.\" (Korkarım şu an - - - - değil.)</li></ul><b>İstenen</b><p>Boşluğa gelecek sıfat.</p></div><ol class=\"sv-s\"><li><b>Telefon kalıbını hatırla</b> Telefona gelemeyen kişi için <b>available</b> (müsait) kullanılır.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>useful = faydalı; anlamsız.</td></tr><tr><td>B</td><td>busy = meşgul; \"isn't busy\" görüşmeye engel olmaz, cümleye ters.</td></tr><tr><td>C</td><td>possible = mümkün; kişiler için kullanılmaz.</td></tr><tr class=\"ok\"><td>D</td><td>available = müsait → \"Şu an müsait değil.\" doğru.</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> She isn't available = Şu anda telefona gelemiyor.</div><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Kelime Testi 4 · 1. soru"
+ },
+ "mebi-ing-k4-2": {
+  "t": "ing-phone",
+  "a": "C",
+  "o": 100189,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>\"Sure. Just - - - - a minute. I'll get him.\" (Tabii. Bir dakika - - - -. Onu çağırayım.)</li></ul><b>İstenen</b><p>Boşluğa gelecek fiil.</p></div><ol class=\"sv-s\"><li><b>Anlam</b> Karşı tarafı hatta bekletmek → <b>hang on</b> (beklemek, hatta kalmak).</li></ol><table class=\"sv-c\"><tr><td>A</td><td>call back = geri aramak.</td></tr><tr><td>B</td><td>pick up = telefonu açmak.</td></tr><tr class=\"ok\"><td>C</td><td>hang on = beklemek → doğru.</td></tr><tr><td>D</td><td>ring off = telefonu kapatmak.</td></tr></table><div class=\"sv-w\"><b>Tuzak:</b> hang on (bekle) ile hang up (kapat) karıştırılmamalı.</div><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Kelime Testi 4 · 2. soru"
+ },
+ "mebi-ing-k4-3": {
+  "t": "ing-phone",
+  "a": "C",
+  "o": 100190,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Ted: \"Could you - - - - me to Jenny, please?\" Sue: \"She isn't available right now.\"</li></ul><b>İstenen</b><p>Boşluğa gelecek fiil.</p></div><ol class=\"sv-s\"><li><b>Anlam</b> Santraldeki kişiden birine <b>bağlanmak</b> istiyor → connect me to (beni ... bağlar mısınız).</li></ol><table class=\"sv-c\"><tr><td>A</td><td>call me to → kalıp değil.</td></tr><tr><td>B</td><td>speak me to → yanlış yapı.</td></tr><tr class=\"ok\"><td>C</td><td>connect = bağlamak → doğru.</td></tr><tr><td>D</td><td>repeat = tekrarlamak; anlamsız.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Kelime Testi 4 · 3. soru"
+ },
+ "mebi-ing-k4-4": {
+  "t": "ing-phone",
+  "a": "D",
+  "o": 100191,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Büyükanne ve büyükbabam teknoloji kullanmayı sevmez. Arkadaşlarıyla iletişim kurmak istediklerinde genellikle - - - -.</li></ul><b>İstenen</b><p>Teknoloji gerektirmeyen iletişim yolu.</p></div><ol class=\"sv-s\"><li><b>Şıkları teknolojiye göre ayır</b> e-posta, telefon, kısa mesaj teknoloji ister; <b>yüz yüze konuşmak</b> istemez.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>send e-mails → teknoloji.</td></tr><tr><td>B</td><td>make phone calls → teknoloji.</td></tr><tr><td>C</td><td>send text messages → teknoloji.</td></tr><tr class=\"ok\"><td>D</td><td>speak face to face = yüz yüze konuşmak → doğru.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Kelime Testi 4 · 4. soru"
+ },
+ "mebi-ing-k4-5": {
+  "t": "ing-phone",
+  "a": "B",
+  "o": 100192,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Tom: \"Can I speak to Mr Clark?\" Judy: \"Hold on a minute. I'll - - - - you through.\"</li></ul><b>İstenen</b><p>Boşluğa gelecek fiil.</p></div><ol class=\"sv-s\"><li><b>Kalıp</b> <b>put someone through</b> = birini telefonda bağlamak.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>call you through → kalıp değil.</td></tr><tr class=\"ok\"><td>B</td><td>put you through = sizi bağlıyorum → doğru.</td></tr><tr><td>C</td><td>take you through → telefon kalıbı değil.</td></tr><tr><td>D</td><td>leave you through → anlamsız.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Kelime Testi 4 · 5. soru"
+ },
+ "mebi-ing-k4-6": {
+  "t": "ing-phone",
+  "a": "A",
+  "o": 100193,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Teacher: \"Which way of - - - - do you prefer?\" Emma: yüz yüze; Judy: mesaj; Kevin: telefon.</li></ul><b>İstenen</b><p>Boşluğa gelecek isim.</p></div><ol class=\"sv-s\"><li><b>Cevaplar iletişim yolları</b> way of <b>communication</b> = iletişim yolu.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>communication = iletişim → doğru.</td></tr><tr><td>B</td><td>extension = dahili numara.</td></tr><tr><td>C</td><td>available = müsait (sıfat), \"way of\" sonrası isim gerekir.</td></tr><tr><td>D</td><td>application = uygulama.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Kelime Testi 4 · 6. soru"
+ },
+ "mebi-ing-k4-7": {
+  "t": "ing-phone",
+  "a": "B",
+  "o": 100194,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Bazı gençler telefonla aramayı tercih eder ama çoğu kısa mesaj - - - - sever.</li></ul><b>İstenen</b><p>\"text messages\" ile kullanılan fiil.</p></div><ol class=\"sv-s\"><li><b>Kalıp</b> <b>send</b> text messages = mesaj göndermek.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>hanging on = beklemek.</td></tr><tr class=\"ok\"><td>B</td><td>sending = göndermek → doğru.</td></tr><tr><td>C</td><td>dialling = numara çevirmek.</td></tr><tr><td>D</td><td>meeting up = buluşmak.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Kelime Testi 4 · 7. soru"
+ },
+ "mebi-ing-k4-8": {
+  "t": "ing-phone",
+  "a": "C",
+  "o": 100195,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Bruce: Kardeşimi aradım ama telefonu - - - -. Mum: Merak etme, odasında uyuyor.</li></ul><b>İstenen</b><p>Boşluğa gelecek fiil.</p></div><ol class=\"sv-s\"><li><b>Uyuyan biri telefonu <b>açmaz</b></b> answer/pick up the phone = telefonu açmak.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>hold on = beklemek.</td></tr><tr><td>B</td><td>hang up = kapatmak.</td></tr><tr class=\"ok\"><td>C</td><td>pick up = açmak → \"didn't pick up\" doğru.</td></tr><tr><td>D</td><td>get back = geri dönmek.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Kelime Testi 4 · 8. soru"
+ },
+ "mebi-ing-k4-9": {
+  "t": "ing-phone",
+  "a": "B",
+  "o": 100196,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Jacob Antalya'da deniz kenarındaki kafede, manzara harika. Gwen: \"Let's - - - -. I want to see the view, too.\"</li></ul><b>İstenen</b><p>Manzarayı görmeyi sağlayan iletişim.</p></div><ol class=\"sv-s\"><li><b>İpucu</b> \"Manzarayı görmek istiyorum\" → görüntülü konuşma gerekir.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>text messages → görüntü yok, fiil de eksik.</td></tr><tr class=\"ok\"><td>B</td><td>make a video call = görüntülü arama → doğru.</td></tr><tr><td>C</td><td>use social networks → anlık görüntü değil.</td></tr><tr><td>D</td><td>send letters → mektup.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Kelime Testi 4 · 9. soru"
+ },
+ "mebi-ing-k4-10": {
+  "t": "ing-phone",
+  "a": "D",
+  "o": 100197,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Mary annesini birkaç kez aradı ama hat hep - - - -. Sanırım başkasıyla konuşuyor.</li></ul><b>İstenen</b><p>Hattın durumu.</p></div><ol class=\"sv-s\"><li><b>Başkasıyla konuşan kişinin hattı <b>meşguldür</b></b> engaged = meşgul.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>connection = bağlantı (isim).</td></tr><tr><td>B</td><td>available → müsait olsa ulaşırdı.</td></tr><tr><td>C</td><td>broken = bozuk; sebep \"konuşuyor\" olarak verilmiş.</td></tr><tr class=\"ok\"><td>D</td><td>engaged = meşgul → doğru.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Kelime Testi 4 · 10. soru"
+ },
+ "mebi-ing-k4-11": {
+  "t": "ing-phone",
+  "a": "A",
+  "o": 100198,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>İnsanlar telefon ve internetin icadından önce iletişim için - - - - kullanırdı.</li></ul><b>İstenen</b><p>Telefondan önceki iletişim yolu.</p></div><ol class=\"sv-s\"><li><b>Zamanı düşün</b> İcatlardan <b>önce</b> → teknoloji gerektirmeyen yöntem.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>smoke signals = duman işaretleri → doğru.</td></tr><tr><td>B</td><td>video chat → internet ister.</td></tr><tr><td>C</td><td>text messages → telefon ister.</td></tr><tr><td>D</td><td>social networks → internet ister.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Kelime Testi 4 · 11. soru"
+ },
+ "mebi-ing-k4-12": {
+  "t": "ing-phone",
+  "a": "B",
+  "o": 100199,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Secretary: \"Wait a minute. Don't - - - - the phone. I will check if she is in her office.\"</li></ul><b>İstenen</b><p>Beklerken yapılmaması gereken.</p></div><ol class=\"sv-s\"><li><b>Bekleyen kişiye \"kapatma\" denir</b> hang up = telefonu kapatmak.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>hold on = beklemek; \"Don't hold on\" çelişir.</td></tr><tr class=\"ok\"><td>B</td><td>hang up → \"Don't hang up\" = kapatmayın, doğru.</td></tr><tr><td>C</td><td>pick up → telefon zaten açık.</td></tr><tr><td>D</td><td>call back → \"geri aramayın\" anlamsız.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Kelime Testi 4 · 12. soru"
+ },
+ "mebi-ing-k4-13": {
+  "t": "ing-phone",
+  "a": "C",
+  "o": 100200,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Jack: \"I can't hear you well. It's a bad - - - -.\" Linda: Pencere kenarına gideyim, çekim daha iyi olabilir.</li></ul><b>İstenen</b><p>Kötü bağlantıyı anlatan isim.</p></div><ol class=\"sv-s\"><li><b>Kalıp</b> It's a bad <b>line</b> = hat kötü / ses kesik.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>memo = not.</td></tr><tr><td>B</td><td>application = uygulama.</td></tr><tr class=\"ok\"><td>C</td><td>line = hat → doğru.</td></tr><tr><td>D</td><td>extension = dahili.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Kelime Testi 4 · 13. soru"
+ },
+ "mebi-ing-k4-14": {
+  "t": "ing-phone",
+  "a": "A",
+  "o": 100201,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Customer: \"Could you give me the - - - - number for customer service?\" Agent: \"Sure. It's 205.\"</li></ul><b>İstenen</b><p>205 gibi kısa numaranın adı.</p></div><ol class=\"sv-s\"><li><b>Kurum içindeki kısa numara</b> <b>extension</b> number = dahili numara.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>extension → doğru.</td></tr><tr><td>B</td><td>social → anlamsız.</td></tr><tr><td>C</td><td>line number → hat numarası; 205 dahilidir.</td></tr><tr><td>D</td><td>engaged = meşgul (sıfat).</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Kelime Testi 4 · 14. soru"
+ },
+ "mebi-ing-k4-15": {
+  "t": "ing-phone",
+  "a": "B",
+  "o": 100202,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Duman işaretleri, haberci kuşlar ve mektuplar geçmişteki insanların yaygın - - - - idi.</li></ul><b>İstenen</b><p>Hepsini kapsayan isim.</p></div><ol class=\"sv-s\"><li><b>Ortak özellik</b> Hepsi <b>iletişim yolları</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>social media account → geçmişte yok.</td></tr><tr class=\"ok\"><td>B</td><td>communication ways = iletişim yolları → doğru.</td></tr><tr><td>C</td><td>text messages → teknoloji.</td></tr><tr><td>D</td><td>phone conversation → telefon.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Kelime Testi 4 · 15. soru"
+ },
+ "mebi-ing-k4-16": {
+  "t": "ing-phone",
+  "a": "C",
+  "o": 100203,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Teknolojiyle ilgilenmiyorum, eski arkadaşlarımla - - - - için mektup yazmayı tercih ederim.</li></ul><b>İstenen</b><p>İletişimi sürdürmek anlamı.</p></div><ol class=\"sv-s\"><li><b>Kalıp</b> <b>keep in touch with</b> = ile iletişimi sürdürmek.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>ring off = telefonu kapatmak.</td></tr><tr><td>B</td><td>speak up = yüksek sesle konuşmak.</td></tr><tr class=\"ok\"><td>C</td><td>keep in touch → doğru.</td></tr><tr><td>D</td><td>put through = telefonda bağlamak.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Kelime Testi 4 · 16. soru"
+ },
+ "mebi-ing-k4-17": {
+  "t": "ing-phone",
+  "a": "A",
+  "o": 100204,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Telefonsuz bir dünya düşünebilir misin? Bir zamanlar bir numarayı - - - - ve biriyle konuşmak mümkün değildi.</li></ul><b>İstenen</b><p>\"a number\" ile kullanılan fiil.</p></div><ol class=\"sv-s\"><li><b>Kalıp</b> <b>dial</b> a number = numara çevirmek.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>dial → doğru.</td></tr><tr><td>B</td><td>text a number → mesaj atmak; \"speak\" ile uyumsuz.</td></tr><tr><td>C</td><td>make a number → kalıp değil.</td></tr><tr><td>D</td><td>chat a number → yanlış.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Kelime Testi 4 · 17. soru"
+ },
+ "mebi-ing-k4-18": {
+  "t": "ing-phone",
+  "a": "B",
+  "o": 100205,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>- - - - buzdolabına as. Kız kardeşin onu orada kolayca görebilir.</li></ul><b>İstenen</b><p>Buzdolabına asılan şey.</p></div><ol class=\"sv-s\"><li><b>Anlam</b> Hatırlatma notu = <b>memo</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>moment = an.</td></tr><tr class=\"ok\"><td>B</td><td>memo = not → doğru.</td></tr><tr><td>C</td><td>line = hat.</td></tr><tr><td>D</td><td>appointment = randevu; asılmaz.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Kelime Testi 4 · 18. soru"
+ },
+ "mebi-ing-k4-19": {
+  "t": "ing-phone",
+  "a": "D",
+  "o": 100206,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Nancy: \"Is Jason there?\" Peter: \"He is at the guitar course.\" Nancy: \"When will he - - - -?\" Peter: \"About eight o'clock.\"</li></ul><b>İstenen</b><p>\"Ne zaman dönecek?\" anlamı.</p></div><ol class=\"sv-s\"><li><b>Kalıp</b> <b>get back</b> = geri dönmek.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>hold on = beklemek.</td></tr><tr><td>B</td><td>speak up = sesini yükseltmek.</td></tr><tr><td>C</td><td>ring off = kapatmak.</td></tr><tr class=\"ok\"><td>D</td><td>get back → doğru.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Kelime Testi 4 · 19. soru"
+ },
+ "mebi-ing-k4-20": {
+  "t": "ing-phone",
+  "a": "D",
+  "o": 100207,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Customer: \"I'd like to - - - - a flight from İstanbul to Paris on 14 April.\"</li></ul><b>İstenen</b><p>Uçuşla kullanılan fiil.</p></div><ol class=\"sv-s\"><li><b>Kalıp</b> <b>book</b> a flight = uçuş rezervasyonu yapmak.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>report = bildirmek.</td></tr><tr><td>B</td><td>check = kontrol etmek.</td></tr><tr><td>C</td><td>make a flight → kalıp değil.</td></tr><tr class=\"ok\"><td>D</td><td>book → doğru.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Kelime Testi 4 · 20. soru"
+ },
+ "mebi-ing-y13-1": {
+  "t": "ing-phone",
+  "a": "C",
+  "o": 100208,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Yüzlerce yıl önce akıllı telefon ve internet yoktu. İnsanlar bazı kuşları yazılı mesajlarını taşımaları için eğittiler; kuşlar notları şehirler arasında taşıdı.</li></ul><b>İstenen</b><p>Metinde anlatılan iletişim yöntemini gösteren resim.</p></div><ol class=\"sv-s\"><li><b>Anahtar kelime</b> \"trained some birds to deliver messages\" → <b>haberci (posta) güvercini</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Telgraf makinesi → metinde yok.</td></tr><tr><td>B</td><td>Duman işareti → metinde yok.</td></tr><tr class=\"ok\"><td>C</td><td>Ayağında not taşıyan güvercinler → doğru.</td></tr><tr><td>D</td><td>Mektup ve mürekkep → kuşla ilgisi yok.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 13 · 1. soru"
+ },
+ "mebi-ing-y13-2": {
+  "t": "ing-phone",
+  "a": "D",
+  "o": 100209,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Eski zamanlarda insanlar büyük ateşler yakıp duman bulutlarıyla havadan mesaj gönderirdi.</li></ul><b>İstenen</b><p>Metinde anlatılan iletişim yöntemi.</p></div><ol class=\"sv-s\"><li><b>Anahtar kelime</b> \"big fires\", \"clouds of smoke\" → <b>smoke signals</b> (duman işaretleri).</li></ol><table class=\"sv-c\"><tr><td>A</td><td>messenger bird = haberci kuş.</td></tr><tr><td>B</td><td>printing machine = matbaa.</td></tr><tr><td>C</td><td>telegraph = telgraf.</td></tr><tr class=\"ok\"><td>D</td><td>smoke signals → doğru.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 13 · 2. soru"
+ },
+ "mebi-ing-y13-3": {
+  "t": "ing-phone",
+  "a": "B",
+  "o": 100210,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>\"People use smartphones to <b>communicate with</b> others.\" (altı çizili: başkalarıyla iletişim kurmak)</li></ul><b>İstenen</b><p>Altı çizili ifadenin yerine KULLANILAMAYAN.</p></div><ol class=\"sv-s\"><li><b>Eş anlamlıları bul</b> keep in touch with, get in touch with, contact → hepsi \"iletişim kurmak\".</li></ol><table class=\"sv-c\"><tr><td>A</td><td>keep in touch → kullanılabilir.</td></tr><tr class=\"ok\"><td>B</td><td>put through = telefonda birini bağlamak (santral işi) → kullanılamaz, doğru cevap.</td></tr><tr><td>C</td><td>get in touch with → kullanılabilir.</td></tr><tr><td>D</td><td>contact → kullanılabilir.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 13 · 3. soru"
+ },
+ "mebi-ing-y13-4": {
+  "t": "ing-phone",
+  "a": "C",
+  "o": 100211,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul></ul><b>İstenen</b><p>Telefon konuşmasını BAŞLATABİLECEK cümle.</p></div><ol class=\"sv-s\"><li><b>Açılış kalıbı</b> Selam + kendini tanıtma: \"Hello, this is ... speaking.\"</li></ol><table class=\"sv-c\"><tr><td>A</td><td>See you later, goodbye → kapanış.</td></tr><tr><td>B</td><td>I'm afraid she is busy now → aranan kişi yokken verilen cevap.</td></tr><tr class=\"ok\"><td>C</td><td>Hello, this is Mary speaking → açılış, doğru.</td></tr><tr><td>D</td><td>Can you repeat that? → konuşma ortasında.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 13 · 4. soru"
+ },
+ "mebi-ing-y13-5": {
+  "t": "ing-phone",
+  "a": "A",
+  "o": 100212,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul></ul><b>İstenen</b><p>Telefonda birini İSTEYEN cümle.</p></div><ol class=\"sv-s\"><li><b>Kalıp</b> \"I'd like to talk to / Can I speak to ...\" → birini istemek.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>Müdürle görüşmek istiyorum → doğru.</td></tr><tr><td>B</td><td>Geri aramasını söyler misiniz → mesaj bırakmak.</td></tr><tr><td>C</td><td>Şu an meşgul → cevap veren tarafın cümlesi.</td></tr><tr><td>D</td><td>Mesaj bırakabilir miyim → mesaj bırakma.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 13 · 5. soru"
+ },
+ "mebi-ing-y13-6": {
+  "t": "ing-phone",
+  "a": "D",
+  "o": 100213,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Secretary: \"One moment, please. Don't hang up the phone. I will - - - - to his department.\" Tim: \"Thank you. I'll wait.\"</li></ul><b>İstenen</b><p>Boşluk.</p></div><ol class=\"sv-s\"><li><b>Sekreter aramayı bölüme <b>aktarıyor</b></b> put you through = sizi bağlıyorum.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>leave a message → arayan kişi yapar.</td></tr><tr><td>B</td><td>call back → kapatmayın dedikten sonra uyumsuz.</td></tr><tr><td>C</td><td>pick up → telefon zaten açık.</td></tr><tr class=\"ok\"><td>D</td><td>put you through → doğru.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 13 · 6. soru"
+ },
+ "mebi-ing-y13-7": {
+  "t": "ing-phone",
+  "a": "C",
+  "o": 100214,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Mariana: \"This is her mum. She is - - - - right now. I'll tell her and she'll call you back then.\"</li></ul><b>İstenen</b><p>Susan'ın durumu.</p></div><ol class=\"sv-s\"><li><b>Geri arayacağına göre şu an konuşamıyor</b> <b>engaged</b> = meşgul.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>at home → konuşabilirdi.</td></tr><tr><td>B</td><td>available → müsait olsa telefona gelirdi.</td></tr><tr class=\"ok\"><td>C</td><td>engaged → doğru.</td></tr><tr><td>D</td><td>here → konuşabilirdi.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 13 · 7. soru"
+ },
+ "mebi-ing-y13-8": {
+  "t": "ing-phone",
+  "a": "B",
+  "o": 100215,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Secretary: \"Sorry. I can't hear you well. - - - -. Can you say it again?\"</li></ul><b>İstenen</b><p>Duyamamanın nedeni.</p></div><ol class=\"sv-s\"><li><b>Ses sorunu</b> <b>The line is bad</b> = hat kötü.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>He is engaged → duymamakla ilgisiz.</td></tr><tr class=\"ok\"><td>B</td><td>The line is bad → doğru.</td></tr><tr><td>C</td><td>I'll put you through → \"tekrar söyleyin\" ile çelişir.</td></tr><tr><td>D</td><td>I'm busy now → ilgisiz.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 13 · 8. soru"
+ },
+ "mebi-ing-y13-9": {
+  "t": "ing-phone",
+  "a": "B",
+  "o": 100216,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>George: \"I'm Martin's brother. He is not - - - - now. Do you want to leave a message?\"</li></ul><b>İstenen</b><p>Boşluk.</p></div><ol class=\"sv-s\"><li><b>Mesaj bırakma teklifi</b> Martin telefona gelemiyor → not <b>available</b> (müsait değil).</li></ol><table class=\"sv-c\"><tr><td>A</td><td>not engaged → meşgul değil; mesaj gerekmez.</td></tr><tr class=\"ok\"><td>B</td><td>not available → doğru.</td></tr><tr><td>C</td><td>not busy → mesaj gerekmez.</td></tr><tr><td>D</td><td>not online → telefon için uygun değil.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 13 · 9. soru"
+ },
+ "mebi-ing-y13-10": {
+  "t": "ing-phone",
+  "a": "A",
+  "o": 100217,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Helen bacağını incitti, kıpırdayamıyor. Mum: \"- - - - 112 now! I'm coming.\"</li></ul><b>İstenen</b><p>112 ile kullanılacak fiil.</p></div><ol class=\"sv-s\"><li><b>Numara aramak</b> <b>Dial</b> 112 = 112'yi ara.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>Dial → doğru.</td></tr><tr><td>B</td><td>Push → itmek.</td></tr><tr><td>C</td><td>Send message → acil durumda arama gerekir.</td></tr><tr><td>D</td><td>Hang up → kapatmak.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 13 · 10. soru"
+ },
+ "mebi-ing-y13-11": {
+  "t": "ing-phone",
+  "a": "C",
+  "o": 100218,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Lucy: \"- - - - do you keep in touch with people?\" Rose: \"I usually make phone calls.\"</li></ul><b>İstenen</b><p>Soru kelimesi.</p></div><ol class=\"sv-s\"><li><b>Cevap bir <b>yol/yöntem</b></b> \"telefonla\" → How (nasıl).</li></ol><table class=\"sv-c\"><tr><td>A</td><td>When → zaman sorar.</td></tr><tr><td>B</td><td>Who → kişi sorar.</td></tr><tr class=\"ok\"><td>C</td><td>How → doğru.</td></tr><tr><td>D</td><td>Why → neden sorar.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 13 · 11. soru"
+ },
+ "mebi-ing-y14-1": {
+  "t": "ing-phone",
+  "a": "C",
+  "o": 100219,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Mike: \"I can't hear you clearly. There is a lot of noise here.\" Olivia: \"What should we do?\" Mike: \"Let's - - - -, and I will call you back in ten minutes.\"</li></ul><b>İstenen</b><p>Boşluk.</p></div><ol class=\"sv-s\"><li><b>Sonra geri arayacak</b> Önce telefonu <b>kapatmalılar</b> → hang up the phone.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>leave a message → Olivia zaten konuşuyor.</td></tr><tr><td>B</td><td>put you through → santral işi.</td></tr><tr class=\"ok\"><td>C</td><td>hang up the phone → doğru.</td></tr><tr><td>D</td><td>hold on a moment → \"10 dakika sonra ararım\" ile uyumsuz.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 14 · 1. soru"
+ },
+ "mebi-ing-y14-2": {
+  "t": "ing-phone",
+  "a": "A",
+  "o": 100220,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Secretary: \"Let me check his schedule. - - - -, please.\" Arthur: \"Sure, I'll wait.\"</li></ul><b>İstenen</b><p>Boşluk.</p></div><ol class=\"sv-s\"><li><b>Cevap \"beklerim\"</b> Sekreter beklemesini istiyor → <b>Don't hang up</b> (kapatmayın).</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>Don't hang up → doğru.</td></tr><tr><td>B</td><td>Take a memo → not alın; uyumsuz.</td></tr><tr><td>C</td><td>Call back later → \"I'll wait\" ile çelişir.</td></tr><tr><td>D</td><td>Leave a message → sonra bağlanıyor, mesaj gerekmez.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 14 · 2. soru"
+ },
+ "mebi-ing-y14-3": {
+  "t": "ing-phone",
+  "a": "B",
+  "o": 100221,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Grace: \"I can't hear you well. The line is bad. Can you - - - -, please?\" Amy: \"I said, 'Are you coming to the party?'\"</li></ul><b>İstenen</b><p>Boşluk.</p></div><ol class=\"sv-s\"><li><b>Amy sözünü yeniden söylüyor</b> <b>repeat it</b> = tekrar et.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>hang up → kapatmak.</td></tr><tr class=\"ok\"><td>B</td><td>repeat it → doğru.</td></tr><tr><td>C</td><td>take a note → not almak.</td></tr><tr><td>D</td><td>text a message → mesaj atmak.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 14 · 3. soru"
+ },
+ "mebi-ing-y14-4": {
+  "t": "ing-phone",
+  "a": "A",
+  "o": 100222,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Lisa: \"Your voice is too quiet. Could you - - - -, please?\" Oscar: \"Sure. Is it better now?\"</li></ul><b>İstenen</b><p>Boşluk.</p></div><ol class=\"sv-s\"><li><b>Ses çok alçak</b> <b>speak up</b> = daha yüksek sesle konuş.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>speak up → doğru.</td></tr><tr><td>B</td><td>hold on → beklemek.</td></tr><tr><td>C</td><td>pick up → açmak.</td></tr><tr><td>D</td><td>repeat it → ses alçaklığına çözüm değil.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 14 · 4. soru"
+ },
+ "mebi-ing-y14-5": {
+  "t": "ing-phone",
+  "a": "D",
+  "o": 100223,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul></ul><b>İstenen</b><p>Telefon konuşmasını BİTİREBİLECEK cümle.</p></div><ol class=\"sv-s\"><li><b>Kapanış kalıbı</b> İyi dilek ve vedalaşma.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Hold on → bekletme.</td></tr><tr><td>B</td><td>Hello → açılış.</td></tr><tr><td>C</td><td>Don't hang up → bekletme.</td></tr><tr class=\"ok\"><td>D</td><td>Have a nice day = İyi günler → kapanış, doğru.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 14 · 5. soru"
+ },
+ "mebi-ing-y14-6": {
+  "t": "ing-phone",
+  "a": "B",
+  "o": 100224,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul></ul><b>İstenen</b><p>Aramanın NEDENİNİ bildiren cümle.</p></div><ol class=\"sv-s\"><li><b>Kalıp</b> \"I'm calling to ...\" = ... için arıyorum.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Geri aramasını rica → mesaj.</td></tr><tr class=\"ok\"><td>B</td><td>Seni partime davet etmek için arıyorum → neden, doğru.</td></tr><tr><td>C</td><td>Şu an müsait değil → cevap.</td></tr><tr><td>D</td><td>Hatta bekler misiniz → bekletme.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 14 · 6. soru"
+ },
+ "mebi-ing-y14-7": {
+  "t": "ing-phone",
+  "a": "D",
+  "o": 100225,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul></ul><b>İstenen</b><p>Arayanı BEKLETMEYEN cümle.</p></div><ol class=\"sv-s\"><li><b>Bekletme kalıpları</b> hold on, hang on, don't hang up.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Bekletir.</td></tr><tr><td>B</td><td>Bekletir.</td></tr><tr><td>C</td><td>Bekletir.</td></tr><tr class=\"ok\"><td>D</td><td>Mesajınızı bırakabilirsiniz → bekletme değil, doğru cevap.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 14 · 7. soru"
+ },
+ "mebi-ing-y14-8": {
+  "t": "ing-phone",
+  "a": "C",
+  "o": 100226,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Kate Sam'i istiyor; sekreter \"Burada bu isimde kimse yok.\" Kate: \"555-12-34 değil mi?\" Sekreter: \"Hayır, numarayı kontrol edip tekrar çevirin.\"</li></ul><b>İstenen</b><p>Kate'in çevirdiği numara.</p></div><ol class=\"sv-s\"><li><b>Numara tutmuyor</b> <b>wrong number</b> = yanlış numara.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Acil durum numarası değil.</td></tr><tr><td>B</td><td>Dahili numara değil.</td></tr><tr class=\"ok\"><td>C</td><td>A wrong number → doğru.</td></tr><tr><td>D</td><td>Bilinmeyen numara değil; Kate numarayı biliyor ama yanlış çevirdi.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 14 · 8. soru"
+ },
+ "mebi-ing-y14-9": {
+  "t": "ing-phone",
+  "a": "B",
+  "o": 100227,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul></ul><b>İstenen</b><p>Arayandan bir şeyi TEKRAR söylemesini isteyen cümle.</p></div><ol class=\"sv-s\"><li><b>Anahtar fiil</b> <b>repeat</b> = tekrar etmek.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Mesaj alma.</td></tr><tr class=\"ok\"><td>B</td><td>Could you repeat that? → doğru.</td></tr><tr><td>C</td><td>Bekletme.</td></tr><tr><td>D</td><td>Bekletme.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 14 · 9. soru"
+ },
+ "mebi-ing-y14-10": {
+  "t": "ing-phone",
+  "a": "B",
+  "o": 100228,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>George John'u istiyor; John müsait değil. George: \"Ona Cuma toplantısına gelemeyeceğimi söyler misiniz?\" Sekreter not alıyor.</li></ul><b>İstenen</b><p>Konuşmaya göre doğru olan.</p></div><ol class=\"sv-s\"><li><b>Olayı özetle</b> George John'a <b>mesaj bırakıyor</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>John müsait değil.</td></tr><tr class=\"ok\"><td>B</td><td>George John'a mesaj bırakıyor → doğru.</td></tr><tr><td>C</td><td>Sekreter yardım ediyor.</td></tr><tr><td>D</td><td>Toplantı Cuma; George katılmayacak.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 14 · 10. soru"
+ },
+ "mebi-ing-y14-11": {
+  "t": "ing-phone",
+  "a": "D",
+  "o": 100229,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Linda arkadaşlarıyla bağlantıda kalmak için hep akıllı telefonunu kullanır; mesaj ve sosyal ağı konuşmaya tercih eder; fotoğraf paylaşır; çevrim içi dil gruplarına katılır.</li></ul><b>İstenen</b><p>Metne göre doğru olan.</p></div><ol class=\"sv-s\"><li><b>Ana fikir</b> Telefon onun için insanlarla iletişimin en iyi yolu.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Tersine mesajlaşmayı tercih eder.</td></tr><tr><td>B</td><td>Telefonu en iyi yol görür.</td></tr><tr><td>C</td><td>Fotoğraf paylaşır.</td></tr><tr class=\"ok\"><td>D</td><td>İnsanlarla iletişim için telefonunu kullanır → doğru.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 14 · 11. soru"
+ },
+ "mebi-ing-y14-12": {
+  "t": "ing-phone",
+  "a": "C",
+  "o": 100230,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Metinde: arkadaşlarla bağlantı, mesaj ve sosyal ağ, fotoğraf paylaşma, çevrim içi dil grupları.</li></ul><b>İstenen</b><p>Metinde BAHSEDİLMEYEN.</p></div><ol class=\"sv-s\"><li><b>Seçenekleri metinde ara</b> Alışverişten hiç söz edilmiyor.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Bahsedilmiş.</td></tr><tr><td>B</td><td>Bahsedilmiş.</td></tr><tr class=\"ok\"><td>C</td><td>Doing online shopping → bahsedilmemiş, doğru cevap.</td></tr><tr><td>D</td><td>Bahsedilmiş.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 14 · 12. soru"
+ },
+ "mebi-ing-y14-13": {
+  "t": "ing-phone",
+  "a": "A",
+  "o": 100231,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>I. O zaman yarın Moonlight Café'de buluşalım. II. Selam Sue! Yarın boş musun? III. Harika! Orada 14.00'te görüşürüz. IV. Evet, boşum. Neden?</li></ul><b>İstenen</b><p>Doğru sıra.</p></div><ol class=\"sv-s\"><li><b>Diyaloğu kur</b> II (soru) → IV (evet, neden?) → I (öneri) → III (kabul ve vedalaşma).</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>II - IV - I - III → doğru.</td></tr><tr><td>B</td><td>I, IV'ten önce olamaz.</td></tr><tr><td>C</td><td>I ile başlamaz.</td></tr><tr><td>D</td><td>IV cevap; başa gelemez.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 14 · 13. soru"
+ },
+ "mebi-ing-y15-1": {
+  "t": "ing-phone",
+  "a": "A",
+  "o": 100232,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Jack: \"I called your brother, but he didn't - - - - the phone. May I speak to him if he's at home?\"</li></ul><b>İstenen</b><p>Boşluk.</p></div><ol class=\"sv-s\"><li><b>Kardeşi aramaya cevap vermemiş</b> didn't <b>pick up</b> the phone = telefonu açmadı.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>pick up → doğru.</td></tr><tr><td>B</td><td>hold on = beklemek.</td></tr><tr><td>C</td><td>call back = geri aramak; \"aradım ama geri aramadı\" bağlamı değil.</td></tr><tr><td>D</td><td>hang up = kapatmak; açmadan kapatılmaz.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 15 · 1. soru"
+ },
+ "mebi-ing-y15-2": {
+  "t": "ing-phone",
+  "a": "B",
+  "o": 100233,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Mark: Şehir parkının yanındaki binada büyük yangın var. Adresi veriyor, \"Lütfen acele edin!\" İtfaiye yolda.</li></ul><b>İstenen</b><p>Mark'ın arama amacı.</p></div><ol class=\"sv-s\"><li><b>Yangın bildiriyor</b> <b>report an emergency</b> = acil durum bildirmek.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Bilet almak değil.</td></tr><tr class=\"ok\"><td>B</td><td>Acil durum bildirmek → doğru.</td></tr><tr><td>C</td><td>Randevu değil.</td></tr><tr><td>D</td><td>Ürün şikâyeti değil.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 15 · 2. soru"
+ },
+ "mebi-ing-y15-3": {
+  "t": "ing-phone",
+  "a": "A",
+  "o": 100234,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>I. İki kişilik lütfen. II. Merhaba, Sun Restaurant, nasıl yardımcı olabilirim? III. Tabii, kaç kişilik? IV. Merhaba, ben Oliver, bu akşam için masa ayırtmak istiyorum. V. Tamam, not alıyorum, akşam görüşürüz.</li></ul><b>İstenen</b><p>Doğru sıra.</p></div><ol class=\"sv-s\"><li><b>Diyaloğu kur</b> II (restoran açar) → IV (istek) → III (kaç kişi?) → I (iki kişi) → V (kapanış).</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>II – IV – III – I – V → doğru.</td></tr><tr><td>B</td><td>III, IV'ten önce olamaz.</td></tr><tr><td>C</td><td>Restoran telefonu açar; IV başa gelemez.</td></tr><tr><td>D</td><td>Aynı sebeple yanlış.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 15 · 3. soru"
+ },
+ "mebi-ing-y15-4": {
+  "t": "ing-phone",
+  "a": "B",
+  "o": 100235,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Alex Martin'i istiyor. Mr Darcy: \"I'm sorry, Alex. - - - -.\" Alex: \"Can you tell him to call me back?\"</li></ul><b>İstenen</b><p>Mr Darcy'nin söyleyebileceği.</p></div><ol class=\"sv-s\"><li><b>Özür + mesaj bırakma</b> Martin telefona gelemiyor → <b>evde değil</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>He is here → özür ve mesaj gereksiz olurdu.</td></tr><tr class=\"ok\"><td>B</td><td>He is out now = şu an dışarıda → doğru.</td></tr><tr><td>C</td><td>He is available → telefona gelirdi.</td></tr><tr><td>D</td><td>He is in his room → çağırabilirdi.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 15 · 4. soru"
+ },
+ "mebi-ing-y15-5": {
+  "t": "ing-phone",
+  "a": "C",
+  "o": 100236,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Dave: fotoğraf paylaşır, gönderileri takip eder. Jason: internette gezinir, oyun oynar. Susan: telefonla arama yapar. Tina: e-posta ve haber.</li></ul><b>İstenen</b><p>Telefonu yalnızca konuşmak için kullanan.</p></div><ol class=\"sv-s\"><li><b>\"Konuşmak\" = <b>make phone calls</b></b> Yalnız Susan arama yapıyor.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Dave → sosyal medya.</td></tr><tr><td>B</td><td>Jason → internet ve oyun.</td></tr><tr class=\"ok\"><td>C</td><td>Susan → doğru.</td></tr><tr><td>D</td><td>Tina → e-posta ve haber.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 15 · 5. soru"
+ },
+ "mebi-ing-y15-6": {
+  "t": "ing-phone",
+  "a": "D",
+  "o": 100237,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul></ul><b>İstenen</b><p>Başkası için BIRAKILAN bir mesajı gösteren cümle.</p></div><ol class=\"sv-s\"><li><b>Mesaj kalıbı</b> \"Can you tell ... to ...?\" = ...'ya ... demesini söyler misin?</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Mesaj bırakmak ister misiniz → teklif, mesajın kendisi değil.</td></tr><tr><td>B</td><td>Bağlama isteği.</td></tr><tr><td>C</td><td>Tekrar isteği.</td></tr><tr class=\"ok\"><td>D</td><td>Tom'a beni geri aramasını söyler misin → mesaj, doğru.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 15 · 6. soru"
+ },
+ "mebi-ing-y15-7": {
+  "t": "ing-phone",
+  "a": "D",
+  "o": 100238,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul></ul><b>İstenen</b><p>Arayanı bir süre BEKLETEN cümle.</p></div><ol class=\"sv-s\"><li><b>Bekletme kalıbı</b> hold on, hang on, <b>don't hang up</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Geri arama mesajı.</td></tr><tr><td>B</td><td>Dışarıda olduğunu bildirme.</td></tr><tr><td>C</td><td>Mesaj teklifi.</td></tr><tr class=\"ok\"><td>D</td><td>Don't hang up the phone → doğru.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 15 · 7. soru"
+ },
+ "mebi-ing-y15-8": {
+  "t": "ing-phone",
+  "a": "C",
+  "o": 100239,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Sekreter: \"Sizi bağlıyorum.\" (birkaç saniye sonra) \"I'm sorry, but the line is - - - -. Would you like to leave a message?\"</li></ul><b>İstenen</b><p>Boşluk.</p></div><ol class=\"sv-s\"><li><b>Müdürün hattı <b>meşgul</b></b> engaged.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>bad → ses kötü olsa konuşmaya devam ederdi.</td></tr><tr><td>B</td><td>available → bağlanırdı.</td></tr><tr class=\"ok\"><td>C</td><td>engaged → doğru.</td></tr><tr><td>D</td><td>clear → bağlanırdı.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 15 · 8. soru"
+ },
+ "mebi-ing-y15-9": {
+  "t": "ing-phone",
+  "a": "C",
+  "o": 100240,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Jane Mrs Jones'u istiyor; müsait değil. Jane mesaj bırakıyor: Saat 2'de Nice Restaurant'ta buluşalım.</li></ul><b>İstenen</b><p>Konuşmanın konusu.</p></div><ol class=\"sv-s\"><li><b>\"Can I leave a message?\"</b> Konu <b>mesaj bırakmak</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Yanlış numara değil.</td></tr><tr><td>B</td><td>Masa ayırtmıyor.</td></tr><tr class=\"ok\"><td>C</td><td>Leaving a message → doğru.</td></tr><tr><td>D</td><td>Acil durum yok.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 15 · 9. soru"
+ },
+ "mebi-ing-y15-10": {
+  "t": "ing-phone",
+  "a": "A",
+  "o": 100241,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Alice geçen hafta aldığı dizüstünün ekranının kırık olduğunu söylüyor; firma iade ve para iadesi öneriyor.</li></ul><b>İstenen</b><p>Alice'in arama amacı.</p></div><ol class=\"sv-s\"><li><b>Kusurlu ürün</b> <b>complain about a product</b> = ürün şikâyeti.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>Ürün şikâyeti → doğru.</td></tr><tr><td>B</td><td>Randevu değil.</td></tr><tr><td>C</td><td>Acil durum değil.</td></tr><tr><td>D</td><td>Otel değil.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 15 · 10. soru"
+ },
+ "mebi-ing-y15-11": {
+  "t": "ing-phone",
+  "a": "C",
+  "o": 100242,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Henry seni Cumartesi rock konserine davet ediyor; gitmek istiyorsun ama saat ve yeri bilmiyorsun; Henry açmıyor, sesli mesaj bırakıyorsun.</li></ul><b>İstenen</b><p>Sesli mesajda söylemen gereken.</p></div><ol class=\"sv-s\"><li><b>İki istek</b> Gelmek istiyorum + <b>ayrıntıları</b> öğrenmem lazım.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Gelemem diyor → istekle çelişir.</td></tr><tr><td>B</td><td>Gelmiyor.</td></tr><tr class=\"ok\"><td>C</td><td>Gelmeyi çok isterim ama ayrıntılar lazım, beni arar mısın → doğru.</td></tr><tr><td>D</td><td>Rock sevmediğini söylüyor → çelişir.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 15 · 11. soru"
+ },
+ "mebi-ing-y16-1": {
+  "t": "ing-phone",
+  "a": "A",
+  "o": 100243,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Telefon konuşmasının aşamaları: 1. Aramanın amacını söyle, 2. Mazeret bildir, 3. Yeni tarih ayarla, 4. Konuşmayı bitir.</li></ul><b>İstenen</b><p>Hiçbir aşamaya UYMAYAN cümle.</p></div><ol class=\"sv-s\"><li><b>Cümleleri aşamalara yerleştir</b> D → 1 (amaç). B → 2 (mazeret: hastayım). C → 3 (yeni tarih: Pazartesi?).</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>\"Jason speaking. How are things going?\" selamlaşma ve hal hatır sormadır; listedeki aşamaların hiçbiri değil → doğru cevap.</td></tr><tr><td>B</td><td>Mazeret.</td></tr><tr><td>C</td><td>Yeni tarih.</td></tr><tr><td>D</td><td>Amaç.</td></tr></table><div class=\"sv-w\"><b>Tuzak:</b> Selamlaşma da konuşmanın parçasıdır ama bu listede yer almıyor.</div><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 16 · 1. soru"
+ },
+ "mebi-ing-y16-2": {
+  "t": "ing-phone",
+  "a": "B",
+  "o": 100244,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Adrian: Dr Miller'ı görmek istiyorum, Salı müsait mi? Sekreter: Saat 14.00'te boş. Adrian: Beni o saate yazın.</li></ul><b>İstenen</b><p>Adrian'ın arama amacı.</p></div><ol class=\"sv-s\"><li><b>Doktorla gün-saat ayarlıyor</b> <b>make an appointment</b> = randevu almak.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Acil durum değil.</td></tr><tr class=\"ok\"><td>B</td><td>Randevu → doğru.</td></tr><tr><td>C</td><td>Şikâyet değil.</td></tr><tr><td>D</td><td>Restoran değil.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 16 · 2. soru"
+ },
+ "mebi-ing-y16-3": {
+  "t": "ing-phone",
+  "a": "D",
+  "o": 100245,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Kate: adres bulur, e-kitap okur. Liam: hava durumuna bakar. Mary: yemek siparişi, alışveriş, öğrenme. Norman: Uygulamalara çok vakit harcadığı için hepsini sildi, artık yalnız arama yapıyor.</li></ul><b>İstenen</b><p>Akıllı telefonla olumsuz deneyim yaşayan.</p></div><ol class=\"sv-s\"><li><b>Olumsuzluk ifadesi</b> \"spent too much time on them\" → çok zaman kaybı.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Kate → olumlu.</td></tr><tr><td>B</td><td>Liam → olumlu.</td></tr><tr><td>C</td><td>Mary → olumlu.</td></tr><tr class=\"ok\"><td>D</td><td>Norman → doğru.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 16 · 3. soru"
+ },
+ "mebi-ing-y16-4": {
+  "t": "ing-phone",
+  "a": "D",
+  "o": 100246,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Operator: \"Please, - - - - a moment. I'm afraid he is - - - - now.\" Customer: \"It's Julie, - - - -.\"</li></ul><b>İstenen</b><p>Hiçbir boşluğa UYMAYAN.</p></div><ol class=\"sv-s\"><li><b>Boşlukları doldur</b> 1. <b>hang on</b> a moment; 2. he is <b>in a meeting</b>; 3. Julie, <b>555-23-10</b> (numara istendi).</li></ol><table class=\"sv-c\"><tr><td>A</td><td>2. boşluk.</td></tr><tr><td>B</td><td>3. boşluk.</td></tr><tr><td>C</td><td>1. boşluk.</td></tr><tr class=\"ok\"><td>D</td><td>waiting for you → hiçbir boşluğa uymuyor, doğru cevap.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 16 · 4. soru"
+ },
+ "mebi-ing-y16-5": {
+  "t": "ing-phone",
+  "a": "C",
+  "o": 100247,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Margaret sosyal medyayı arkadaşlarla iletişim için harika bulur; Edward katılmaz, bağımlılık yaptığını düşünür.</li></ul><b>İstenen</b><p>Edward'ın söyleyeceği.</p></div><ol class=\"sv-s\"><li><b>Edward'ın görüşü olumsuz</b> bağımlılık → <b>zaman kaybı</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Ödev için faydalı → olumlu.</td></tr><tr><td>B</td><td>İnsanlarla iletişimin en iyi yolu → Margaret'in görüşü.</td></tr><tr class=\"ok\"><td>C</td><td>İnsanlar zamanlarının çoğunu onda harcıyor → doğru.</td></tr><tr><td>D</td><td>Haber takibi → olumlu.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 16 · 5. soru"
+ },
+ "mebi-ing-y16-6": {
+  "t": "ing-phone",
+  "a": "C",
+  "o": 100248,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>100 genç: e-posta 5, telefon 15, kısa mesaj 45, sosyal ağ 35.</li></ul><b>İstenen</b><p>Doğru olan.</p></div><ol class=\"sv-s\"><li><b>Sayıları karşılaştır</b> En az e-posta (5), en çok kısa mesaj (45).</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Yarısı 50 olurdu; kısa mesaj 45.</td></tr><tr><td>B</td><td>Telefon 15 &lt; mesaj 45; tersi.</td></tr><tr class=\"ok\"><td>C</td><td>E-posta en az tercih edilen → doğru.</td></tr><tr><td>D</td><td>En popüler kısa mesaj (45), sosyal medya değil (35).</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 16 · 6. soru"
+ },
+ "mebi-ing-y16-7": {
+  "t": "ing-phone",
+  "a": "A",
+  "o": 100249,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Mrs Parker kamerayı iade etmek istiyor. Call Centre: \"Please dial - - - - 10 for the Returns Department.\"</li></ul><b>İstenen</b><p>Boşluk.</p></div><ol class=\"sv-s\"><li><b>Kurum içinde bir bölüme ulaşmak</b> <b>extension</b> 10 = dahili 10.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>extension → doğru.</td></tr><tr><td>B</td><td>area code = alan kodu; bölüm için değil.</td></tr><tr><td>C</td><td>emergency → acil durum yok.</td></tr><tr><td>D</td><td>available line → kalıp değil.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 16 · 7. soru"
+ },
+ "mebi-ing-y16-8": {
+  "t": "ing-phone",
+  "a": "B",
+  "o": 100250,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Resimler: 1) Görüntülü konuşma yapan telefon. 2) Telefonla konuşan adam. 3) Tuş takımında numara çeviren el.</li></ul><b>İstenen</b><p>Resimlerle eşleşMEYEN etkinlik.</p></div><ol class=\"sv-s\"><li><b>Resimleri adlandır</b> video call, speak on the phone, dial a number.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Numara çevirme → 3. resim.</td></tr><tr class=\"ok\"><td>B</td><td>Mesaj yazma → hiçbir resimde yok, doğru cevap.</td></tr><tr><td>C</td><td>Görüntülü arama → 1. resim.</td></tr><tr><td>D</td><td>Telefonda konuşma → 2. resim.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 16 · 8. soru"
+ },
+ "mebi-ing-y16-9": {
+  "t": "ing-phone",
+  "a": "C",
+  "o": 100251,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Julie klinikten arıyor: Dr Miller Pazartesi şehir dışında olacak, randevu gününüzü değiştirmemiz gerek; Çarşamba 10.00 uygun mu?</li></ul><b>İstenen</b><p>Sesli mesaja göre doğru olan.</p></div><ol class=\"sv-s\"><li><b>Mesajın amacı</b> <b>Randevuyu değiştirmek</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Masa ayırtma yok.</td></tr><tr><td>B</td><td>Dr Miller Pazartesi şehir dışında.</td></tr><tr class=\"ok\"><td>C</td><td>Hastanın randevusunu değiştirmek için arıyor → doğru.</td></tr><tr><td>D</td><td>Önerilen gün Çarşamba, hafta sonu değil.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 16 · 9. soru"
+ },
+ "mebi-ing-y16-10": {
+  "t": "ing-phone",
+  "a": "D",
+  "o": 100252,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Mum: \"Your phone is ringing. Why don't you - - - - it - - - -?\" Son: \"I can't. I'm having a bath now.\"</li></ul><b>İstenen</b><p>Boşluklar.</p></div><ol class=\"sv-s\"><li><b>Çalan telefon ne yapılır</b> <b>pick it up</b> = telefonu açmak.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>put through → bağlamak.</td></tr><tr><td>B</td><td>hang up → kapatmak.</td></tr><tr><td>C</td><td>hold on → beklemek.</td></tr><tr class=\"ok\"><td>D</td><td>pick / up → doğru.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 16 · 10. soru"
  }
 });

@@ -1160,5 +1160,208 @@ LGS.addMeb({
   "o": 150060,
   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Maun suresi: dini yalanlayan yetimi iter, yoksulu doyurmaya teşvik etmez; namazlarının özünden uzak olanlar gösteriş yapar, hayra engel olur.</li><li>Açıklamalar: ahireti yok sayanlar eleştirilir; inanç-davranış tutarlı olmalı; ibadet samimi olmalı; Rabbe karşı görevler kadar çevreye karşı görevler de önemlidir.</li></ul><b>İstenen</b><p>Ulaşılamayan yargı.</p></div><ol class=\"sv-s\"><li><b>Son açıklamaya dikkat et</b> “Rabbiyle ilişkisi <b>kadar</b> çevresine karşı yükümlülükleri de önem taşır” → ikisi eşit önemde.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Samimiyet → ulaşılır.</td></tr><tr><td>B</td><td>Yetim, yoksul → sosyal sorumluluk dinin parçası → ulaşılır.</td></tr><tr class=\"ok\"><td>C</td><td>Bireysel ibadeti toplumsal görevden üstün tutmak → tabloya ters. Ulaşılamaz.</td></tr><tr><td>D</td><td>İnanç-davranış tutarlılığı → ulaşılır.</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> Maun’da namaz kıldığı hâlde yardımı engelleyen kişi eleştirilir: ibadet ile sosyal sorumluluk birbirinden ayrılmaz.</div><div class=\"sv-w\"><b>Tuzak:</b> “Kadar” sözcüğü eşitlik bildirir; C bir üstünlük sıralaması yapıyor.</div><div class=\"sv-a\">Cevap <b>C</b></div></div>",
   "lb": "MEB Tekrar Fasikülü 1 · 60. soru"
+ },
+ "mebi-din-y08-1": {
+  "t": "din-zekat",
+  "a": "C",
+  "o": 100106,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Bireysel işaretlenen: 1 (minnettarlık), 2 (saygı ve sevgi). Toplumsal işaretlenen: 3 (paylaşma, cimrilik), 4 (dilenmeden uzaklaştırma), 5 (gelir dengesizliği).</li></ul><b>İstenen</b><p>Doğru sınıflandırma için yer değiştirmesi gereken iki madde.</p></div><ol class=\"sv-s\"><li><b>Her maddeyi kime fayda sağladığına göre ayır</b> Minnettarlık ve cimriliğin azalması kişinin <b>iç dünyasıyla</b> ilgilidir → bireysel. Saygı-sevgi, dilenmenin azalması, gelir dengesi <b>toplumla</b> ilgilidir → toplumsal.</li><li><b>Yanlış yerdekileri bul</b> 2 bireysel değil toplumsal; 3 toplumsal değil bireysel → 2 ile 3 yer değiştirmeli.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>1 zaten doğru yerde.</td></tr><tr><td>B</td><td>1 ve 5 doğru yerde.</td></tr><tr class=\"ok\"><td>C</td><td>2 ↔ 3 → doğru.</td></tr><tr><td>D</td><td>4 doğru yerde.</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> \"İnsanlar arasında\" ifadesi toplumsal, \"kişinin kendisinde\" olan değişim bireysel faydadır.</div><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 8 · 1. soru"
+ },
+ "mebi-din-y08-2": {
+  "t": "din-zekat",
+  "a": "B",
+  "o": 100107,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Zekât ve sadaka, imkânların Allah'ın lütfu olduğunu hatırlatır; nimete duyarlılık ve minnettarlığı davranışla göstermeyi sağlar.</li></ul><b>İstenen</b><p>Vurgulanan bireysel fayda.</p></div><ol class=\"sv-s\"><li><b>Anahtar kelimeleri yakala</b> \"Allah'ın lütfu\", \"nimete duyarlılık\", \"minnettarlık\" → <b>şükür</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Kulluk bilinci genel; metnin odağı nimete minnettarlık.</td></tr><tr class=\"ok\"><td>B</td><td>Şükür duygusunu geliştirme → doğru.</td></tr><tr><td>C</td><td>Diğerkâmlık (başkasını düşünme) metinde yok.</td></tr><tr><td>D</td><td>Cimrilik-cömertlik metinde geçmiyor.</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> Nimet + minnettarlık = şükür.</div><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 8 · 2. soru"
+ },
+ "mebi-din-y08-3": {
+  "t": "din-zekat",
+  "a": "C",
+  "o": 100108,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Zekât ve sadaka, malı yalnız kendi isteği için kullanmamayı; malla ilişkide ölçülü olmayı ve malı amaç değil araç görmeyi sağlar.</li></ul><b>İstenen</b><p>Bireye kazandırdığı tutum.</p></div><ol class=\"sv-s\"><li><b>Ana fikri bul</b> Mal bir <b>amaç değil imkân</b> → sahip olunanlara aşırı bağlanmama.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Metin imkânı artırmayı değil, ölçülü olmayı anlatıyor.</td></tr><tr><td>B</td><td>Başkasının imkânıyla ihtiyaç karşılamak konu dışı.</td></tr><tr class=\"ok\"><td>C</td><td>Sahip olunanlara fazla değer vermekten kaçınma → doğru.</td></tr><tr><td>D</td><td>Biriktirme, paylaşma anlayışına ters.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 8 · 3. soru"
+ },
+ "mebi-din-y08-4": {
+  "t": "din-zekat",
+  "a": "D",
+  "o": 100109,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Hadis: Müminler sevgi ve merhamette, bir organı rahatsızlanınca bütün vücudu acıyı paylaşan bir bedene benzer.</li></ul><b>İstenen</b><p>Vurgulanan düşünce.</p></div><ol class=\"sv-s\"><li><b>Benzetmeyi çöz</b> Bir organın acısını tüm bedenin paylaşması → toplumun birbirinin derdine <b>ortak duyarlılıkla</b> sahip çıkması.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>İbadet ve iç disiplin hadiste yok.</td></tr><tr><td>B</td><td>İç denetim konu dışı.</td></tr><tr><td>C</td><td>Sabır ve olgunlaşma konu dışı.</td></tr><tr class=\"ok\"><td>D</td><td>Toplumsal dayanışma ve ortak duyarlılık → doğru.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 8 · 4. soru"
+ },
+ "mebi-din-y08-5": {
+  "t": "din-zekat",
+  "a": "A",
+  "o": 100110,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>I. Şükür bilincine katkı. II. Varlıklı ile ihtiyaç sahibi arasındaki bağı güçlendirir. III. Yardımın değeri yardım edenin tanınmışlığına bağlı. IV. İbadetten çok toplumsal fayda öne çıkarılmalı.</li></ul><b>İstenen</b><p>Doğru önermeler.</p></div><ol class=\"sv-s\"><li><b>Önermeleri tek tek değerlendir</b> I doğru (bireysel fayda). II doğru (toplumsal fayda). III yanlış: değer <b>niyete ve ihlasa</b> bağlıdır. IV yanlış: zekât önce bir <b>ibadettir</b>.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>I ve II → doğru.</td></tr><tr><td>B</td><td>III yanlış.</td></tr><tr><td>C</td><td>IV yanlış.</td></tr><tr><td>D</td><td>İkisi de yanlış.</td></tr></table><div class=\"sv-w\"><b>Tuzak:</b> Zekâtı yalnızca sosyal yardım saymak yanlıştır; Allah rızası için yapılan bir ibadettir.</div><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 8 · 5. soru"
+ },
+ "mebi-din-y08-6": {
+  "t": "din-zekat",
+  "a": "D",
+  "o": 100111,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>İsar: kişinin kendi ihtiyacı olsa bile başkasını önceleyip ona yardım etmesi (fedakârlık).</li></ul><b>İstenen</b><p>İsara örnek gösterilemeyen davranış.</p></div><ol class=\"sv-s\"><li><b>Ölçütü uygula</b> İsarda kişi <b>kendine ait</b> bir imkândan, kendi ihtiyacını erteleyerek vazgeçer.</li><li><b>Başkasının hakkına dikkat et</b> Borcu olan kişinin parası aslında alacaklının hakkıdır. Borcunu ödemeden onu başkasına vermek <b>kul hakkını</b> çiğner; fedakârlık sayılmaz.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Üşümeyi göze alıp kabanını veriyor → isar.</td></tr><tr><td>B</td><td>Kullanmadığı eşyaları bağışlıyor → güzel bir infak örneği.</td></tr><tr><td>C</td><td>Aç olduğu hâlde yemeğini veriyor → isar.</td></tr><tr class=\"ok\"><td>D</td><td>Borcunu ödemesi gereken parayı başkasına veriyor → isar sayılmaz, doğru cevap.</td></tr></table><div class=\"sv-w\"><b>Tuzak:</b> Fedakârlık kendi hakkından olur; başkasına ait hakla yapılan iyilik isar değildir.</div><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 8 · 6. soru"
+ },
+ "mebi-din-y08-7": {
+  "t": "din-zekat",
+  "a": "D",
+  "o": 100112,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>I. Düzenli yardım eden cimriliğinin azaldığını fark eder. II. Borcu gizlice kapatılan incinmeden borcunun silindiğini öğrenir. III. Düzenli destekle eşitsizlik azalır. IV. Yardımlaşmayla gelir farkı ortadan kalkar.</li></ul><b>İstenen</b><p>Doğru ifadeler.</p></div><ol class=\"sv-s\"><li><b>Abartılı ifadeyi ayıkla</b> I, II, III gerçekçi faydalar. IV'teki \"<b>ortadan kalkar</b>\" abartılıdır; yardım farkı azaltır, yok etmez.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>I ve II de doğru.</td></tr><tr><td>B</td><td>IV yanlış.</td></tr><tr><td>C</td><td>IV yanlış.</td></tr><tr class=\"ok\"><td>D</td><td>I, II ve III → doğru.</td></tr></table><div class=\"sv-w\"><b>Tuzak:</b> \"Tamamen\", \"ortadan kalkar\" gibi kesin ifadeler genellikle yanlış öncüldür.</div><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 8 · 7. soru"
+ },
+ "mebi-din-y08-8": {
+  "t": "din-zekat",
+  "a": "D",
+  "o": 100113,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Âl-i İmrân 134: Bollukta ve darlıkta Allah yolunda harcayanlar, öfkesini yenenler, affedenler.</li></ul><b>İstenen</b><p>Ayetle ilişkilendirilemeyen kavram.</p></div><ol class=\"sv-s\"><li><b>Kavramları ayetle eşleştir</b> Allah yolunda harcamak → <b>infak</b>; darlıkta bile vermek → <b>isar</b>, <b>fedakârlık</b>.</li><li><b>Dışarıda kalanı bul</b> <b>Şefaat</b> ahirette Peygamber'in aracılık etmesidir; ayette yok.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Fedakârlık ilgili.</td></tr><tr><td>B</td><td>İnfak ilgili.</td></tr><tr><td>C</td><td>İsar ilgili (darlıkta harcama).</td></tr><tr class=\"ok\"><td>D</td><td>Şefaat → ilgisiz, doğru cevap.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 8 · 8. soru"
+ },
+ "mebi-din-y08-9": {
+  "t": "din-zekat",
+  "a": "B",
+  "o": 100114,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Zekât ve sadaka varlıklılarla ihtiyaç sahipleri arasındaki yakınlığı artırır; \"Birbirinizi sevmedikçe iman etmiş olmazsınız.\" hadisi sevgi bağını vurgular.</li></ul><b>İstenen</b><p>Metne göre toplumsal fayda.</p></div><ol class=\"sv-s\"><li><b>Metnin vurgusunu bul</b> Yakınlık, sevgi bağı, toplumsal huzur → <b>güven ve birlik</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Sıkıntıyı azaltmak doğru ama metnin vurgusu değil.</td></tr><tr class=\"ok\"><td>B</td><td>Güveni artırıp birlik duygusunu güçlendirme → doğru.</td></tr><tr><td>C</td><td>Gelir dengesizliği metinde yok.</td></tr><tr><td>D</td><td>Mahremiyet metinde yok.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 8 · 9. soru"
+ },
+ "mebi-din-y08-10": {
+  "t": "din-zekat",
+  "a": "D",
+  "o": 100115,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Paylaşma malla ilişkiyi dengeler, şükür bilincini besler (bireysel); güveni artırır, sosyal uyumu destekler (toplumsal).</li></ul><b>İstenen</b><p>Ana düşünce.</p></div><ol class=\"sv-s\"><li><b>İki yönü birleştir</b> Metin hem <b>bireysel</b> (şükür) hem <b>toplumsal</b> (huzur, uyum) faydayı anlatıyor.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Yoksulluğun nedenlerini yok etmek abartılı ve metinde yok.</td></tr><tr><td>B</td><td>Kırgınlıklar metinde yok.</td></tr><tr><td>C</td><td>Alışkanlık pekiştirme yan fikir bile değil.</td></tr><tr class=\"ok\"><td>D</td><td>Bireysel duyarlılık + toplumsal huzur → doğru.</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> Ana düşünce metnin tamamını kapsamalı.</div><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 8 · 10. soru"
+ },
+ "mebi-din-y08-11": {
+  "t": "din-zekat",
+  "a": "B",
+  "o": 100116,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Münafikun 9: Mallar ve evlatlar sizi Allah'ı zikretmekten alıkoymasın. Zekât ve infak servetle ilişkiyi dengeler, manevi yönü canlı tutar.</li></ul><b>İstenen</b><p>Asıl anlatılmak istenen.</p></div><ol class=\"sv-s\"><li><b>Ayet ile yorumu birleştir</b> Mal Allah'ı unutturmamalı; paylaşmak bu dengeyi sağlar → <b>Allah'ı anma bilinci diri kalır</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Toplumsal yakınlık konu dışı.</td></tr><tr class=\"ok\"><td>B</td><td>Paylaşmanın Allah'ı anma bilincini diri tutması → doğru.</td></tr><tr><td>C</td><td>Metin dünyevi önceliklere karşı uyarıyor, onları savunmuyor.</td></tr><tr><td>D</td><td>Hayır kurumları metinde yok.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 8 · 11. soru"
+ },
+ "mebi-din-y08-12": {
+  "t": "din-zekat",
+  "a": "C",
+  "o": 100117,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Haşr 9: Kendileri ihtiyaç içinde olsalar bile onları kendilerine tercih ederler.</li></ul><b>İstenen</b><p>Ayetin mesajına uygun infak örneği.</p></div><ol class=\"sv-s\"><li><b>Mesajı adlandır</b> İhtiyacı varken başkasını kendine tercih etmek → <b>isar</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Sadaka taşı incitmeden vermeyi anlatır.</td></tr><tr><td>B</td><td>Zekât düzenli paylaşmadır, fedakârlık vurgusu yok.</td></tr><tr class=\"ok\"><td>C</td><td>Kendi ihtiyacı sürerken başkasına öncelik → doğru.</td></tr><tr><td>D</td><td>Zimem defteri gizli yardımdır.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 8 · 12. soru"
+ },
+ "mebi-din-y08-13": {
+  "t": "din-zekat",
+  "a": "A",
+  "o": 100118,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Zekât hem iç dünyayı (bireysel) hem toplumsal ilişkileri etkiler.</li></ul><b>İstenen</b><p>Bireysel fayda OLMAYAN.</p></div><ol class=\"sv-s\"><li><b>Kime fayda sağladığına bak</b> Şükür, cimriliğin azalması, bencilliğin azalması kişinin kendisindeki değişimdir → bireysel.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>Sevgi ve saygı bağları insanlar arasıdır → toplumsal, doğru cevap.</td></tr><tr><td>B</td><td>Bireysel.</td></tr><tr><td>C</td><td>Bireysel.</td></tr><tr><td>D</td><td>Bireysel.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 8 · 13. soru"
+ },
+ "mebi-din-y08-14": {
+  "t": "din-zekat",
+  "a": "C",
+  "o": 100119,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Paylaşmak bencilliği yok eder, dayanışmayı ve güveni güçlendirir.</li></ul><b>İstenen</b><p>Bu düşünceyle aynı doğrultuda OLMAYAN ayet.</p></div><ol class=\"sv-s\"><li><b>Ayetlerin konusuna bak</b> A, B, D Allah yolunda <b>harcamayı (infakı)</b> övüyor.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Sevdiğinden harcama → paylaşma.</td></tr><tr><td>B</td><td>Gece gündüz harcayanların mükâfatı → paylaşma.</td></tr><tr class=\"ok\"><td>C</td><td>Malları haksız yere yememe, rüşvet yasağı → kul hakkı konusudur; paylaşmayla ilgili değil, doğru cevap.</td></tr><tr><td>D</td><td>Yedi başak benzetmesi → infak.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 8 · 14. soru"
+ },
+ "mebi-din-y08-15": {
+  "t": "din-zekat",
+  "a": "B",
+  "o": 100120,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Hadis: Kim Allah'a ve ahiret gününe iman ederse komşusuna iyilik etsin!</li></ul><b>İstenen</b><p>Hadisten çıkarılamayan.</p></div><ol class=\"sv-s\"><li><b>Hadiste geçenleri say</b> İman + komşuya iyilik → inanç sosyal davranışı yönlendirir, yakın çevreye sorumluluk.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Çıkarılır.</td></tr><tr class=\"ok\"><td>B</td><td>Hadiste <b>zekât</b> geçmiyor → çıkarılamaz, doğru cevap.</td></tr><tr><td>C</td><td>Çıkarılır.</td></tr><tr><td>D</td><td>Çıkarılır.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 8 · 15. soru"
+ },
+ "mebi-din-y08-16": {
+  "t": "din-zekat",
+  "a": "A",
+  "o": 100121,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>1) Veren ile alanı karşılaştırmadan yardım → sadaka taşı. 2) Kimlik açıklanmadan borç kapatma → zimem defteri. 3) Kimsesizlerin barınma ve bakımı → Darülaceze.</li></ul><b>İstenen</b><p>Hakkında bilgi verilmeyen infak örneği.</p></div><ol class=\"sv-s\"><li><b>Eşleştir</b> Sadaka taşı, zimem defteri ve Darülaceze anlatılmış.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>Vakıf Guraba Hastanesi (yoksullara ücretsiz sağlık hizmeti) anlatılmamış → doğru.</td></tr><tr><td>B</td><td>Anlatılmış.</td></tr><tr><td>C</td><td>Anlatılmış.</td></tr><tr><td>D</td><td>Anlatılmış.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 8 · 16. soru"
+ },
+ "mebi-din-y09-1": {
+  "t": "din-zekat",
+  "a": "D",
+  "o": 100122,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Hz. Şuayb hileci kavmini Nuh, Hud ve Salih kavimlerinin başına gelenlerle uyarır (Hud 89).</li><li>Şuayb'ı yalanlayanlar sanki orada hiç yaşamamış gibi oldu; asıl ziyana uğrayanlar onlardır (Araf 92).</li></ul><b>İstenen</b><p>Ayetlerden ulaşılabilecek yargı.</p></div><ol class=\"sv-s\"><li><b>İki ayeti birleştir</b> Uyarı yapıldı → dikkate alınmadı → kavim <b>yok oldu</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Bütün geçmiş kavimlerin helak sebebi hile değildir; yalnız Medyen için geçerli.</td></tr><tr><td>B</td><td>Ayetlerde dünyadaki felaket anlatılıyor, ahiret azabı değil.</td></tr><tr><td>C</td><td>Okuma ve öğrenme gerekliliği ayetlerde yok.</td></tr><tr class=\"ok\"><td>D</td><td>Peygamber uyarısını dinlememek toplumun sonunu getirebilir → doğru.</td></tr></table><div class=\"sv-w\"><b>Tuzak:</b> \"Geçmiş kavimlerin hepsi\" gibi genellemeler ayetteki tek örneği aşar.</div><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 9 · 1. soru"
+ },
+ "mebi-din-y09-2": {
+  "t": "din-zekat",
+  "a": "B",
+  "o": 100123,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Pazarcı fiyatları günceller, teraziyi sıfırlar, müşterinin hakkını gözetir, güveni zedeleyecek davranıştan kaçınır.</li></ul><b>İstenen</b><p>Bu tutumla ilişkili OLMAYAN ayet.</p></div><ol class=\"sv-s\"><li><b>Pazarcının tutumunu adlandır</b> Ticarette <b>dürüstlük, doğru tartı, helal kazanç, hak gözetme</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Helal kazanç → ilgili.</td></tr><tr class=\"ok\"><td>B</td><td>Cuma namazı için alışverişi bırakmak → ibadet vakti konusu, dürüstlükle ilgisi yok, doğru cevap.</td></tr><tr><td>C</td><td>Ölçü ve tartıyı tam yapın → ilgili.</td></tr><tr><td>D</td><td>Malları batıl yolla yemeyin, karşılıklı rıza → ilgili.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 9 · 2. soru"
+ },
+ "mebi-din-y09-3": {
+  "t": "din-zekat",
+  "a": "B",
+  "o": 100124,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Hud 88: \"Ben size yasakladığımı kendim yapmak istemiyorum. Sadece gücüm yettiğince düzeltmek istiyorum.\"</li></ul><b>İstenen</b><p>Ayete göre Hz. Şuayb hakkında ulaşılabilecek yargı.</p></div><ol class=\"sv-s\"><li><b>Kilit cümleyi bul</b> \"Yasakladığımı kendim yapmak istemiyorum\" → söylediğini <b>önce kendisi uygular</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Baskı ve küçümseme bu ayette geçmiyor.</td></tr><tr class=\"ok\"><td>B</td><td>Öğütlediği ilkelere kendisi de uyar → doğru.</td></tr><tr><td>C</td><td>Geçmiş kavimlerden ibret başka ayette (Hud 89).</td></tr><tr><td>D</td><td>Ticaret uyarısı bu ayette yok.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 9 · 3. soru"
+ },
+ "mebi-din-y09-4": {
+  "t": "din-zekat",
+  "a": "C",
+  "o": 100125,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>I. Kolaylaştırın, zorlaştırmayın. II. Dürüst davranıp kusuru söyleyenlerin alışverişi bereketlenir. III. Dürüst ve güvenilir tüccar peygamberlerle beraberdir. IV. Veren el alan elden üstündür.</li></ul><b>İstenen</b><p>Hz. Şuayb'ın uyarılarıyla ilişkili hadisler.</p></div><ol class=\"sv-s\"><li><b>Hz. Şuayb'ın mesajını hatırla</b> Ticarette <b>dürüstlük</b>, ölçü-tartıda hile yapmamak.</li><li><b>Hadisleri eşleştir</b> II ve III ticarette dürüstlük → ilgili. I kolaylık, IV yardımlaşma → ilgisiz.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>I ilgisiz.</td></tr><tr><td>B</td><td>I ve IV ilgisiz.</td></tr><tr class=\"ok\"><td>C</td><td>II ve III → doğru.</td></tr><tr><td>D</td><td>IV ilgisiz.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 9 · 4. soru"
+ },
+ "mebi-din-y09-5": {
+  "t": "din-zekat",
+  "a": "B",
+  "o": 100126,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Araf 85: Allah'a kulluk edin; ölçüyü ve tartıyı tam yapın; insanların mallarını eksiltmeyin; yeryüzünde bozgunculuk etmeyin; inananlar iseniz bunlar sizin için hayırlıdır.</li></ul><b>İstenen</b><p>Ayetten ulaşılamayan.</p></div><ol class=\"sv-s\"><li><b>Ayetteki her emri seçeneklerle eşleştir</b> Kulluk çağrısı (A), adalet ve hak (C), bozgunculuktan uzak durmak (D) ayette var.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Ulaşılır.</td></tr><tr class=\"ok\"><td>B</td><td>Ayet ölçü-tartıda eksiltmeyi yasaklar; \"malın <b>kullanılarak</b> eksiltilmesi\" ayette geçmez → ulaşılamaz, doğru cevap.</td></tr><tr><td>C</td><td>Ulaşılır.</td></tr><tr><td>D</td><td>\"İnananlar iseniz\" → inancın gereği, ulaşılır.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 9 · 5. soru"
+ },
+ "mebi-din-y09-6": {
+  "t": "din-zekat",
+  "a": "A",
+  "o": 100127,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>I. Teraziyi satıcı lehine ayarlamak. II. Ürünün kusurunu bildirmek. III. Alırken tam, satarken eksik ölçmek. IV. Son tüketim tarihini güncel tutmamak. V. Ürünün iyi ve taze tarafından vermek.</li></ul><b>İstenen</b><p>Dürüstlük ilkesine uyan davranışlar.</p></div><ol class=\"sv-s\"><li><b>Hileleri ayıkla</b> I, III, IV müşteriyi aldatır → hile.</li><li><b>Kalanlar</b> II ve V hakkı gözetir → dürüstlük.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>II ve V → doğru.</td></tr><tr><td>B</td><td>İkisi de hile.</td></tr><tr><td>C</td><td>I hile.</td></tr><tr><td>D</td><td>Hepsi hile.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 9 · 6. soru"
+ },
+ "mebi-din-y09-7": {
+  "t": "din-zekat",
+  "a": "C",
+  "o": 100128,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Mutaffifin 1-6: Ölçüde ve tartıda hile yapanlara yazıklar olsun; hesap günü için diriltileceklerini sanmıyorlar mı?</li><li>Araf 8: O gün amellerin tartılması haktır; sevabı ağır basan kurtulur.</li></ul><b>İstenen</b><p>İki ayetin birlikte verdiği ortak sonuç.</p></div><ol class=\"sv-s\"><li><b>Ayetleri bağla</b> Dünyadaki <b>tartı</b> (ölçüde hile) ↔ ahiretteki <b>amellerin tartılması</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Yalnız ilk ayet; ahiret bağlantısı eksik.</td></tr><tr><td>B</td><td>Yalnız ikinci ayet.</td></tr><tr class=\"ok\"><td>C</td><td>Ölçü-tartıdaki tutum ahiretteki hesabı etkiler → ikisini birleştiren sonuç, doğru.</td></tr><tr><td>D</td><td>Yalnız ilk ayet.</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> \"Birlikte değerlendirildiğinde\" diyorsa iki metni de kapsayan seçeneği seç.</div><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 9 · 7. soru"
+ },
+ "mebi-din-y09-8": {
+  "t": "din-zekat",
+  "a": "D",
+  "o": 100129,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Hud 85: Ölçüyü ve tartıyı adaletle tam yapın; insanların mallarını ve haklarını eksiltmeyin.</li></ul><b>İstenen</b><p>Uyarının asıl amacı.</p></div><ol class=\"sv-s\"><li><b>Uyarının hedefini bul</b> Eksik tartı karşı tarafın <b>hakkını</b> yer → amaç insanların zarar görmesini önlemek.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Ticaretin önemi vurgulanmıyor.</td></tr><tr><td>B</td><td>Zenginlik nimeti bu ayette yok.</td></tr><tr><td>C</td><td>Araçların kullanımını öğretmek değil, adaletli olmak isteniyor.</td></tr><tr class=\"ok\"><td>D</td><td>Karşı tarafın zarara uğratılmasını engellemek → doğru.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 9 · 8. soru"
+ },
+ "mebi-din-y09-9": {
+  "t": "din-zekat",
+  "a": "B",
+  "o": 100130,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Hud 87: \"Babalarımızın taptığını, mallarımızda dilediğimizi yapmayı bırakmamızı namazın mı emrediyor?\"</li><li>Hud 91: \"Dediklerinin çoğunu anlamıyoruz; seni zayıf görüyoruz; kabilen olmasa seni taşa tutardık.\"</li></ul><b>İstenen</b><p>Medyenliler hakkında söylenemeyen.</p></div><ol class=\"sv-s\"><li><b>Ayetleri tek tek oku</b> Atalara bağlılık (A), kişiyi güç ve kabileyle değerlendirme (C), tehdit (D) ayetlerde var.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Söylenir.</td></tr><tr class=\"ok\"><td>B</td><td>\"Anlamıyoruz\" demeleri bahanedir; anlamamak onları <b>sorumluluktan kurtarmaz</b>, ayette böyle bir şey yok → doğru cevap.</td></tr><tr><td>C</td><td>Söylenir.</td></tr><tr><td>D</td><td>\"Taşa tutardık\" → tehdit, söylenir.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 9 · 9. soru"
+ },
+ "mebi-din-y09-10": {
+  "t": "din-zekat",
+  "a": "D",
+  "o": 100131,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Araf 88: İleri gelenler \"Ya dinimize dönersiniz ya da seni ve inananları kentimizden çıkarırız.\" dediler.</li></ul><b>İstenen</b><p>İleri gelenler hakkında söylenebilecek.</p></div><ol class=\"sv-s\"><li><b>Tehdidin niteliği</b> \"Ya dinimize dön ya da sürgün\" → inancı <b>baskıyla</b> dayatma.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Sürgün kararı alınmadı, tehdit edildi.</td></tr><tr><td>B</td><td>\"Seninle beraber inananlar\" deniyor; inananlar var.</td></tr><tr><td>C</td><td>Delilleri incelediklerine dair bilgi yok.</td></tr><tr class=\"ok\"><td>D</td><td>İnançlarını baskıyla kabul ettirmeye çalıştılar → doğru.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 9 · 10. soru"
+ },
+ "mebi-din-y09-11": {
+  "t": "din-zekat",
+  "a": "C",
+  "o": 100132,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Hud 89: Hz. Şuayb kavmini geçmiş kavimlerin başına gelenlerle uyarır.</li><li>Hud 94: Azap gelince Şuayb ve inananlar kurtarıldı, zulmedenler yurtlarında çöküp kaldı.</li></ul><b>İstenen</b><p>En kapsamlı yargı.</p></div><ol class=\"sv-s\"><li><b>Ayetlerdeki üç bilgiyi topla</b> Geçmişten ibret çağrısı + zalimlerin helaki + müminlerin kurtuluşu.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Yalnız ilk ayet.</td></tr><tr><td>B</td><td>Yalnız müminlerin kurtuluşu.</td></tr><tr class=\"ok\"><td>C</td><td>İbret almayan zalimler helak, inananlar kurtuldu → hepsini kapsar, doğru.</td></tr><tr><td>D</td><td>Yalnız zalimlerin helaki.</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> \"En kapsamlı\" sorularında diğer seçenekleri içine alan seçeneği ara.</div><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 9 · 11. soru"
+ },
+ "mebi-din-y09-12": {
+  "t": "din-zekat",
+  "a": "A",
+  "o": 100133,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Medyen halkı hileden vazgeçerse kazancının azalacağını düşünüp Hz. Şuayb'a karşı çıktı.</li></ul><b>İstenen</b><p>Bu tutumu anlatan kavram.</p></div><ol class=\"sv-s\"><li><b>Gerekçeye bak</b> Karşı çıkma nedeni <b>kazanç kaygısı</b> → çıkar.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>Çıkar → doğru.</td></tr><tr><td>B</td><td>Yalan söyledikleri belirtilmiyor.</td></tr><tr><td>C</td><td>Kibir değil, kazanç kaygısı öne çıkıyor.</td></tr><tr><td>D</td><td>İnatçılık gerekçesi verilmemiş.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 9 · 12. soru"
+ },
+ "mebi-din-y09-13": {
+  "t": "din-zekat",
+  "a": "A",
+  "o": 100134,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Medyenliler yol üstlerinde propaganda yaparak inananları yıldırıp Allah yolundan çevirmeye çalıştı (Araf 86).</li></ul><b>İstenen</b><p>Bu tutumla ilişkilendirilemeyen ayet.</p></div><ol class=\"sv-s\"><li><b>Tutumu adlandır</b> İnsanları <b>yoldan saptırmak, Allah yolundan alıkoymak</b>.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>Gayba inanan, namaz kılan, infak eden müminlerin özellikleri → ilgisiz, doğru cevap.</td></tr><tr><td>B</td><td>Başkalarının da sapmasını istiyorlar → ilgili.</td></tr><tr><td>C</td><td>Kendilerini saptırıyorlar → ilgili.</td></tr><tr><td>D</td><td>Allah yolundan alıkoyanlar → ilgili.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 9 · 13. soru"
  }
 });

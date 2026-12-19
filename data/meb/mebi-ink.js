@@ -978,5 +978,292 @@ LGS.addMeb({
   "o": 150050,
   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Mustafa Kemal: “Ben size taarruzu emretmiyorum, ölmeyi emrediyorum!” Anafartalar, Conkbayırı, Kocaçimen’de karşı taarruzla Anzakları geri çekilmeye zorladı.</li><li>57. Alay’ı merkezden emir beklemeden kendi kararıyla cepheye sürdü; 57. Alay’ın tüm askerleri şehit oldu. İtilaf Devletleri 1916 başında Çanakkale’den çekildi.</li></ul><b>İstenen</b><p>Ulaşılabilen yargılar.</p></div><ol class=\"sv-s\"><li><b>Öncülleri sına</b> I: Anzaklar (Avustralya ve Yeni Zelanda) İngiltere’nin sömürge askerleridir ✓. II: Diğer cepheler hakkında bilgi yok ✗. III: “Ölmeyi emrediyorum”, tüm alay şehit → fedakârlık ve direniş belirleyici ✓. IV: Emir beklemeden kendi kararıyla hareket etti ✗.</li></ol><table class=\"sv-c\"><tr><td>I</td><td>Ulaşılır (Anzaklar).</td></tr><tr><td>II</td><td>Metinde yok.</td></tr><tr><td>III</td><td>Ulaşılır.</td></tr><tr><td>IV</td><td>Tersi: emir beklemedi.</td></tr><tr class=\"ok\"><td>B</td><td>I ve III.</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> ANZAK = Avustralya ve Yeni Zelanda Kolordusu; İngiliz sömürgelerinden gelen askerler.</div><div class=\"sv-w\"><b>Tuzak:</b> IV, metindeki “merkezden emir beklemeden” ifadesinin tam tersidir.</div><div class=\"sv-a\">Cevap <b>B</b></div></div>",
   "lb": "MEB Tekrar Fasikülü 1 · 50. soru"
+ },
+ "mebi-ink-y91-1": {
+  "t": "ink-uyanis",
+  "a": "D",
+  "o": 100090,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Amasya Genelgesi'nden sonra Mustafa Kemal Sivas'ta ulusal kongre hazırlıklarını başlattı, sonra Kâzım Karabekir'in daveti üzerine Erzurum'a gitti.</li><li>İşgalciler endişelendi; Damat Ferit onların baskısıyla Mustafa Kemal'i geri çağırdı; Mustafa Kemal istifa etti ama mücadeleyi sürdürdü; Karabekir desteğini bildirdi.</li></ul><b>İstenen</b><p>Metne göre söylenemeyen.</p></div><ol class=\"sv-s\"><li><b>Metindeki bilgileri seçeneklerle eşleştir</b> İşgalcilerin endişelenmesi (A), Damat Ferit'in tutumu (B), istifaya rağmen devam (C) metinde var.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>\"İşgalci güçleri endişelendirdi\" → söylenir.</td></tr><tr><td>B</td><td>Damat Ferit'in geri çağırması → söylenir.</td></tr><tr><td>C</td><td>Engellere rağmen devam etti → söylenir.</td></tr><tr class=\"ok\"><td>D</td><td>Metinde Erzurum'a <b>Karabekir'in daveti</b> üzerine gidildiği yazıyor; kongre kararını Mustafa Kemal'in aldığı bilgisi yok → söylenemez, doğru cevap.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 9.1 · 1. soru"
+ },
+ "mebi-ink-y91-2": {
+  "t": "ink-uyanis",
+  "a": "C",
+  "o": 100091,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Amasya Genelgesi: Milletin bağımsızlığını yine milletin azim ve kararı kurtaracaktır; etki ve denetimden uzak millî bir kurul gerekir; Sivas'ta millî kongre toplanmalıdır.</li></ul><b>İstenen</b><p>Genelgenin amacı.</p></div><ol class=\"sv-s\"><li><b>İlk maddeye odaklan</b> Kurtuluş padişaha ya da yabancılara değil <b>millete</b> dayanıyor.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Sivas'ta \"millî\" kongre isteniyor; bölgesel değil ulusal.</td></tr><tr><td>B</td><td>Diplomasi değil millî irade vurgulanıyor.</td></tr><tr class=\"ok\"><td>C</td><td>Kurtuluşu Türk milletine dayandırmak → doğru.</td></tr><tr><td>D</td><td>\"Her türlü etki ve denetimden uzak\" kurul → İstanbul Hükûmeti'ne dayanılmıyor.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 9.1 · 2. soru"
+ },
+ "mebi-ink-y91-3": {
+  "t": "ink-uyanis",
+  "a": "A",
+  "o": 100092,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>İngilizlerin notası üzerine hükûmet Mustafa Kemal'i 9. Ordu Müfettişliğine atadı; görevi asayişi sağlamak, silahları toplamak, direniş kuvvetlerini dağıtmak.</li></ul><b>İstenen</b><p>Samsun'a gönderiliş nedeni (resmî görev).</p></div><ol class=\"sv-s\"><li><b>Görevleri Mondros'la bağla</b> Silah toplama, direnişi dağıtma, asayiş → <b>Mondros'un hükümleri</b>.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>Mondros'un hükümlerini uygulamak → doğru.</td></tr><tr><td>B</td><td>Padişahın otoritesinden söz edilmiyor.</td></tr><tr><td>C</td><td>Ermeni faaliyetleri metinde yok.</td></tr><tr><td>D</td><td>Mustafa Kemal'in gerçek amacıydı ama hükûmetin gönderme nedeni değildi.</td></tr></table><div class=\"sv-w\"><b>Tuzak:</b> Soru hükûmetin gönderme nedenini soruyor, Mustafa Kemal'in kendi amacını değil.</div><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 9.1 · 3. soru"
+ },
+ "mebi-ink-y91-4": {
+  "t": "ink-uyanis",
+  "a": "C",
+  "o": 100093,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Mustafa Kemal Amasya'da Rauf Bey, Ali Fuat Paşa, Refet Bey ile istişare etti; yol haritası belirlendi; Müdâfaa-i Hukuk Cemiyeti kurulması kararlaştırıldı; amacı, gerekçesi ve yöntemi belirten Amasya Genelgesi yayımlandı.</li></ul><b>İstenen</b><p>Söylenemeyen.</p></div><ol class=\"sv-s\"><li><b>İpuçlarını değerlendir</b> Birlikte karar → bireysellikten çıkma, istişare (A, B); gerekçe-yöntem-amaç → program (D).</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Söylenir.</td></tr><tr><td>B</td><td>İstişare → söylenir.</td></tr><tr class=\"ok\"><td>C</td><td>Amasya Genelgesi <b>ulusal</b> kurtuluşu hedefler; bölgesel çare aranmadı → söylenemez, doğru cevap.</td></tr><tr><td>D</td><td>Söylenir.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 9.1 · 4. soru"
+ },
+ "mebi-ink-y91-5": {
+  "t": "ink-uyanis",
+  "a": "B",
+  "o": 100094,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Havza Genelgesi: Mitingler yapılırken Hristiyan halka karşı taşkınlık yapılmamalıdır.</li></ul><b>İstenen</b><p>Önlem alınmak istenen Mondros maddesi.</p></div><ol class=\"sv-s\"><li><b>Bağlantıyı kur</b> Azınlıklara saldırı olursa İtilaf Devletleri \"güvenlik tehdidi\" diyerek işgal edebilirdi → Mondros'un <b>7. maddesi</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Tersane ve telgraf denetimi ilgisiz.</td></tr><tr class=\"ok\"><td>B</td><td>Güvenliği tehdit eden durumda stratejik yer işgali → doğru.</td></tr><tr><td>C</td><td>Ordunun terhisi ilgisiz.</td></tr><tr><td>D</td><td>Boğazlar ilgisiz.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 9.1 · 5. soru"
+ },
+ "mebi-ink-y91-6": {
+  "t": "ink-uyanis",
+  "a": "A",
+  "o": 100095,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Havza Genelgesi millî bilinci sokağa taşıdı; Amasya Genelgesi bu bilinci siyasi programa dönüştürdü; millet teslimiyet yerine direnişi seçti.</li></ul><b>İstenen</b><p>Hazırlık dönemiyle ilgili doğru yargılar.</p></div><ol class=\"sv-s\"><li><b>Öncülleri metne göre sına</b> I \"bilinci sokağa taşıdı\" → doğru. II \"siyasi program\" → yol haritası, doğru.</li><li><b>Metinde olmayanlar</b> III yeni devletin temelleri metinde yok. IV silahlı mücadele vurgusu yok; mitinglerle bilinç anlatılıyor.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>I ve II → doğru.</td></tr><tr><td>B</td><td>III yok.</td></tr><tr><td>C</td><td>IV yok.</td></tr><tr><td>D</td><td>İkisi de yok.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 9.1 · 6. soru"
+ },
+ "mebi-ink-y91-7": {
+  "t": "ink-uyanis",
+  "a": "D",
+  "o": 100096,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Nutuk: Genel savaşta yenilmiş, ordu zedelenmiş (askerî); ağır ateşkes imzalanmış, savaşa sürükleyenler kaçmış (siyasi); millet yorgun ve fakir (sosyal-ekonomik).</li></ul><b>İstenen</b><p>Bilgi verilmeyen alan.</p></div><ol class=\"sv-s\"><li><b>Cümleleri alanlara ayır</b> Askerî, siyasi, sosyal bilgiler var.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Ordu zedelenmiş → askerî var.</td></tr><tr><td>B</td><td>Ateşkes, liderlerin kaçışı → siyasi var.</td></tr><tr><td>C</td><td>Yorgun ve fakir millet → sosyal var.</td></tr><tr class=\"ok\"><td>D</td><td>Din ile ilgili hiçbir bilgi yok → doğru.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 9.1 · 7. soru"
+ },
+ "mebi-ink-y91-8": {
+  "t": "ink-uyanis",
+  "a": "B",
+  "o": 100097,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>\"Padişah ve hükûmet İtilaf Devletleri elinde esirdir. Memleket elden gitmek üzeredir. Çare bulmak için iş birliği yapmaya geldim. Dağlara çekilip vatanı savunacağız.\"</li></ul><b>İstenen</b><p>Söylenemeyen.</p></div><ol class=\"sv-s\"><li><b>\"Esir\" ile \"iş birliği\"ni ayır</b> Hükûmet <b>esir</b> deniyor; isteyerek iş birliği yaptığı söylenmiyor.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Çare bulmak → söylenir.</td></tr><tr class=\"ok\"><td>B</td><td>İngilizlerle iş birliği → metinde yok, doğru cevap.</td></tr><tr><td>C</td><td>Padişah ve hükûmet İtilaf'ın elinde esir → İstanbul işgal altında, söylenir.</td></tr><tr><td>D</td><td>Dağlarda savunma → söylenir.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 9.1 · 8. soru"
+ },
+ "mebi-ink-y91-9": {
+  "t": "ink-uyanis",
+  "a": "D",
+  "o": 100098,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Tarihçi: Amasya Genelgesi'nde Millî Mücadele'nin amacı, gerekçesi ve yöntemi belirtilmiştir.</li></ul><b>İstenen</b><p>Bu sözün kanıtı OLAMAYAN madde.</p></div><ol class=\"sv-s\"><li><b>Maddeleri sınıflandır</b> A ve C → gerekçe (neden mücadele). B → amaç ve yöntem (millet kurtaracak).</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Gerekçe → kanıt olur.</td></tr><tr><td>B</td><td>Amaç-yöntem → kanıt olur.</td></tr><tr><td>C</td><td>Gerekçe → kanıt olur.</td></tr><tr class=\"ok\"><td>D</td><td>Sivas'ta kongre bir <b>karar/uygulama</b>; amaç, gerekçe ya da yöntem bildirmez → doğru cevap.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 9.1 · 9. soru"
+ },
+ "mebi-ink-y91-10": {
+  "t": "ink-uyanis",
+  "a": "C",
+  "o": 100099,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Havza Genelgesi: İşgaller mitinglerle protesto edilsin; azınlıklara düşmanca davranılmasın; askerî ve millî teşkilatlar dağıtılmasın, silahlar korunsun.</li></ul><b>İstenen</b><p>Amaçlanan yargılar.</p></div><ol class=\"sv-s\"><li><b>Mitingler</b> Halkın işgallere <b>bilinçli tepki</b> göstermesi → II doğru.</li><li><b>Azınlıklara saldırmama</b> İtilaf'a işgal bahanesi (hukuki dayanak) vermemek → IV doğru.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>I yanlış: doğrudan silahlı direniş istenmedi, silahlar korunması istendi.</td></tr><tr><td>B</td><td>III yanlış: İstanbul Hükûmeti ile iş birliği yok.</td></tr><tr class=\"ok\"><td>C</td><td>II ve IV → doğru.</td></tr><tr><td>D</td><td>III yanlış.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 9.1 · 10. soru"
+ },
+ "mebi-ink-y91-11": {
+  "t": "ink-uyanis",
+  "a": "A",
+  "o": 100100,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>İstanbul Hükûmeti Mondros'u uygulatmak için padişah onayıyla Mustafa Kemal'i 9. Ordu Müfettişi atadı; görev direniş kuvvetlerini dağıtmak, silahları toplatmak.</li></ul><b>İstenen</b><p>Ulaşılabilecek yargılar.</p></div><ol class=\"sv-s\"><li><b>Hükûmetin tutumu</b> İtilaf'ın isteğini uygulamak → <b>teslimiyetçi</b> (I doğru).</li><li><b>Silah toplama</b> Halkın savunma gücünü kısıtlamak (II doğru).</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>I ve II → doğru.</td></tr><tr><td>B</td><td>III metinden çıkmaz; metin resmî görevi anlatır.</td></tr><tr><td>C</td><td>IV \"tüm yurtta\" abartı; yalnız iddia edilen kuvvetler var.</td></tr><tr><td>D</td><td>İkisi de çıkmaz.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 9.1 · 11. soru"
+ },
+ "mebi-ink-y92-1": {
+  "t": "ink-uyanis",
+  "a": "D",
+  "o": 100101,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Sivas Kongresi'nde cemiyetler birleştirildi, manda ve himaye kesin reddedildi.</li><li>Temsil Heyeti, İstanbul'da yasal hükûmet kuruluncaya kadar Anadolu-İstanbul resmî haberleşmesini kesti; Damat Ferit istifa etti, Ali Rıza Paşa Hükûmeti kuruldu.</li></ul><b>İstenen</b><p>Metne göre ulaşılamayan.</p></div><ol class=\"sv-s\"><li><b>Var olan bilgiler</b> Cemiyetlerin birleşmesi (A), haberleşmenin kesilmesiyle hükûmete baskı (B), manda reddi = tam bağımsızlık (C).</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Ulaşılır.</td></tr><tr><td>B</td><td>Damat Ferit'in istifası → ulaşılır.</td></tr><tr><td>C</td><td>Manda ve himayenin reddi → ulaşılır.</td></tr><tr class=\"ok\"><td>D</td><td>İstanbul'da hâlâ bir hükûmet (Ali Rıza Paşa) var; Temsil Heyeti'nin <b>tek temsilci</b> olduğu söylenemez, doğru cevap.</td></tr></table><div class=\"sv-w\"><b>Tuzak:</b> Temsil Heyeti'nin hükûmet gibi davranması, onu ülkenin tek temsilcisi yapmaz.</div><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 9.2 · 1. soru"
+ },
+ "mebi-ink-y92-2": {
+  "t": "ink-uyanis",
+  "a": "B",
+  "o": 100102,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Erzurum, ilklerin kongresi: ilk kez millî sınırlar, ilk Temsil Heyeti, manda ve himayenin ilk reddi, geçici hükûmet fikri, Mustafa Kemal'in sivil katıldığı ilk kongre.</li></ul><b>İstenen</b><p>Vurgu yapıldığı söylenemeyen.</p></div><ol class=\"sv-s\"><li><b>Maddeleri ilkelerle eşleştir</b> Manda reddi → <b>bağımsızlık</b>; millî sınırlar → <b>toprak bütünlüğü</b>; Temsil Heyeti ve ortak karar → <b>birlik ve beraberlik</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Vurgulanmış.</td></tr><tr class=\"ok\"><td>B</td><td>Kişi egemenliği vurgulanmamış; tersine millet egemenliği öne çıkıyor → doğru cevap.</td></tr><tr><td>C</td><td>Vurgulanmış.</td></tr><tr><td>D</td><td>Vurgulanmış.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 9.2 · 2. soru"
+ },
+ "mebi-ink-y92-3": {
+  "t": "ink-uyanis",
+  "a": "A",
+  "o": 100103,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Erzurum: Doğu illeri cemiyetleri düzenledi; Temsil Heyeti doğu illerini kapsar (9 kişi).</li><li>Sivas: Amasya Genelgesi'yle kararlaştırıldı; yurdun dört bir yanından delegeler; Temsil Heyeti tüm yurdu temsil eder.</li></ul><b>İstenen</b><p>Tablodan ulaşılabilecek.</p></div><ol class=\"sv-s\"><li><b>Kapsamı karşılaştır</b> Erzurum <b>bölgesel</b>, Sivas <b>ulusal</b> katılımlı.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>Sivas'la hareket ülke geneline yayıldı → doğru.</td></tr><tr><td>B</td><td>Erzurum kararları (ör. vatan bütünlüğü) yurdun tamamını ilgilendiriyordu; tablo da kararların sınırlı kaldığını söylemiyor.</td></tr><tr><td>C</td><td>Ters: Sivas daha kapsayıcı.</td></tr><tr><td>D</td><td>Sivas'ta Temsil Heyeti tüm yurdu temsil ediyor.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 9.2 · 3. soru"
+ },
+ "mebi-ink-y92-4": {
+  "t": "ink-uyanis",
+  "a": "B",
+  "o": 100104,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Ankara cephelere yakın, ulaşımı kolay ve güvenli konumdadır; yönetenler tehlikeye ve hedefe yakın olmalıdır.</li></ul><b>İstenen</b><p>Ankara'nın seçilmesinde etkili olanlar.</p></div><ol class=\"sv-s\"><li><b>Metindeki gerekçeler</b> Cephelere yakın + ulaşım → <b>stratejik konum</b> (I). Güvenli konum → <b>işgalden uzak</b> (III).</li></ol><table class=\"sv-c\"><tr><td>A</td><td>II mimari yapı metinde yok.</td></tr><tr class=\"ok\"><td>B</td><td>I ve III → doğru.</td></tr><tr><td>C</td><td>II ve IV metinde yok.</td></tr><tr><td>D</td><td>IV halk desteği metinde geçmiyor.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 9.2 · 4. soru"
+ },
+ "mebi-ink-y92-5": {
+  "t": "ink-uyanis",
+  "a": "C",
+  "o": 100105,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Mustafa Kemal Samsun-Havza-Amasya-Erzurum sürecinde İstanbul'un baskıları ve tutuklama tehditlerine rağmen çalıştı; Damat Ferit, Sivas Kongresi'ni dağıtmak için Ali Galip'i görevlendirdi ama başarısız oldu.</li></ul><b>İstenen</b><p>Ulaşılamayan.</p></div><ol class=\"sv-s\"><li><b>Metinde olanlar</b> İstanbul'la çatışma (A), risk alarak devam (B), hükûmetin işgalcilerin işine yarayan engellemeleri (D).</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Ulaşılır.</td></tr><tr><td>B</td><td>Ulaşılır.</td></tr><tr class=\"ok\"><td>C</td><td>Damat Ferit'in istifası metinde geçmiyor → ulaşılamaz, doğru cevap.</td></tr><tr><td>D</td><td>Ulaşılır.</td></tr></table><div class=\"sv-w\"><b>Tuzak:</b> Bilgi tarihsel olarak doğru olsa da metinde yoksa \"ulaşılamaz\".</div><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 9.2 · 5. soru"
+ },
+ "mebi-ink-y92-6": {
+  "t": "ink-uyanis",
+  "a": "A",
+  "o": 100106,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Anadolu Ajansı kuruldu; İrade-i Milliye ve Hâkimiyet-i Milliye çıkarıldı; İstanbul'da bazı gazeteler destekledi, bazıları karşı yayın yaptı.</li></ul><b>İstenen</b><p>Ulaşılabilecek.</p></div><ol class=\"sv-s\"><li><b>Ortak noktayı bul</b> Ajans ve gazeteler halkı bilinçlendirmek için → <b>kamuoyu oluşturmak</b>.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>İletişim araçlarıyla kamuoyu oluşturma → doğru.</td></tr><tr><td>B</td><td>Destekçi gazeteler İstanbul'da da vardı; yalnız Anadolu değil.</td></tr><tr><td>C</td><td>Karşıt yayınların hükûmetçe desteklendiği metinde yok.</td></tr><tr><td>D</td><td>Gazeteler taraf tuttu; tarafsız değildi.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 9.2 · 6. soru"
+ },
+ "mebi-ink-y92-7": {
+  "t": "ink-uyanis",
+  "a": "C",
+  "o": 100107,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Mustafa Kemal'in görevine son verilip İstanbul'a çağrıldı; aynı gün askerlikten istifa etti, sivil oldu; Karabekir bağlılığını bildirdi.</li></ul><b>İstenen</b><p>Ulaşılabilecek yargılar.</p></div><ol class=\"sv-s\"><li><b>Öncülleri sına</b> II istifa edip sivil olarak sürdürdü → doğru. IV görevden alınıp geri çağrılması → bazı kesimleri rahatsız etti, doğru.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>I: Askerliğe bir daha dönmediği metinden çıkmaz (sonradan yeniden döndü).</td></tr><tr><td>B</td><td>III: Geri dönmedi, hükûmetin isteğini yapmadı.</td></tr><tr class=\"ok\"><td>C</td><td>II ve IV → doğru.</td></tr><tr><td>D</td><td>III yanlış.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 9.2 · 7. soru"
+ },
+ "mebi-ink-y92-8": {
+  "t": "ink-uyanis",
+  "a": "C",
+  "o": 100108,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Amasya Görüşmeleri İstanbul'un olumsuz tutumunu kısa süre engelledi; yakınlaşma işgalcileri telaşlandırdı; Temsil Heyeti resmen tanındı.</li></ul><b>İstenen</b><p>İtilaf'ı rahatsız eden durum.</p></div><ol class=\"sv-s\"><li><b>\"Yakınlaşma telaşlandırdı\"</b> Telaşın nedeni <b>Temsil Heyeti ile İstanbul Hükûmeti'nin yakınlaşması</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>İtilaf içi görüş ayrılığı metinde yok.</td></tr><tr><td>B</td><td>Tersine hareket güçleniyordu.</td></tr><tr class=\"ok\"><td>C</td><td>Temsil Heyeti ile mevcut yönetimin birlikte hareketi → doğru.</td></tr><tr><td>D</td><td>Halkın İstanbul'a desteği konu edilmiyor.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 9.2 · 8. soru"
+ },
+ "mebi-ink-y92-9": {
+  "t": "ink-uyanis",
+  "a": "D",
+  "o": 100109,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Erzurum ve Sivas dışında Balıkesir, Alaşehir, Nazilli, Lüleburgaz, Edirne, Pozantı kongreleri ve Denizli Ulusal Kurulu yapıldı; Kuvayımilliye ve bağımsızlık için çalışıldı.</li></ul><b>İstenen</b><p>Ulaşılabilecek.</p></div><ol class=\"sv-s\"><li><b>Kongreleri sınıflandır</b> Erzurum-Sivas <b>ulusal</b> nitelikli; diğerleri <b>bölgesel</b>. Hepsinin amacı bağımsızlık.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Millî Mücadele Samsun'a çıkışla başladı; metin bunu söylemiyor.</td></tr><tr><td>B</td><td>Bölgesel kongreler kendi bölgeleriyle ilgilendi.</td></tr><tr><td>C</td><td>Çok sayıda ayrı kongre → tek merkez değil.</td></tr><tr class=\"ok\"><td>D</td><td>Ulusal ve bölgesel çalışmalar yapıldı → doğru.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 9.2 · 9. soru"
+ },
+ "mebi-ink-y92-10": {
+  "t": "ink-uyanis",
+  "a": "A",
+  "o": 100110,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Damat Ferit Sivas Kongresi'ni engellemeye çalıştı; Temsil Heyeti resmî haberleşmeyi kesip yazışmaları kendi denetimine aldı; Damat Ferit istifa etti, Ali Rıza Paşa hükûmeti kurdu.</li></ul><b>İstenen</b><p>Ulaşılabilecek yargılar.</p></div><ol class=\"sv-s\"><li><b>Sonuçları değerlendir</b> Temsil Heyeti bir hükûmeti istifa ettirdi → <b>siyasi güç</b> (I). Haberleşme kesilince İstanbul Anadolu'yu yönetemedi → <b>otorite zayıfladı</b> (II).</li><li><b>III'ü sına</b> Ali Rıza Paşa'nın tutumu metinde anlatılmıyor.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>I ve II → doğru.</td></tr><tr><td>B</td><td>III çıkarılamaz.</td></tr><tr><td>C</td><td>III çıkarılamaz.</td></tr><tr><td>D</td><td>III çıkarılamaz.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 9.2 · 10. soru"
+ },
+ "mebi-ink-y10-1": {
+  "t": "ink-uyanis",
+  "a": "D",
+  "o": 100111,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>İstanbul'un resmen işgaliyle Mebusan Meclisi çalışamaz oldu. Mustafa Kemal 19 Mart 1920 genelgesiyle seçim yapılacağını ve Ankara'da olağanüstü yetkili bir meclis toplanacağını bildirdi.</li></ul><b>İstenen</b><p>Ulaşılamayan.</p></div><ol class=\"sv-s\"><li><b>Metnin konusu</b> Seçim + meclis → <b>siyasi</b> bir adım; Ankara merkez; İstanbul'un yerine yeni otorite.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Seçimle meclis → millî egemenlik adımı, ulaşılır.</td></tr><tr><td>B</td><td>Meclis Ankara'da toplanacak → ulaşılır.</td></tr><tr><td>C</td><td>Yeni meclis İstanbul'un otoritesini sarsar → ulaşılır.</td></tr><tr class=\"ok\"><td>D</td><td>Askerî safha (cephe savaşları) metinde anlatılmıyor → ulaşılamaz, doğru cevap.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 10 · 1. soru"
+ },
+ "mebi-ink-y10-2": {
+  "t": "ink-uyanis",
+  "a": "A",
+  "o": 100112,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>BMM halkın her kesiminden temsilcilerle, millî egemenliğe dayalı, olağanüstü yetkili ve kurucu nitelikte açıldı; zor şartlarda çalıştı.</li></ul><b>İstenen</b><p>Ulaşılamayan.</p></div><ol class=\"sv-s\"><li><b>\"Kurucu\" ifadesine dikkat</b> Kurucu meclis <b>yeni bir düzen</b> kurar, eskisini sürdürmez.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>Mevcut yönetimi sürdürmek → ulaşılamaz, doğru cevap.</td></tr><tr><td>B</td><td>Kurucu nitelik → ulaşılır.</td></tr><tr><td>C</td><td>Zor şartlar, halkın temsilcileri → ulaşılır.</td></tr><tr><td>D</td><td>Millî egemenlik → ulaşılır.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 10 · 2. soru"
+ },
+ "mebi-ink-y10-3": {
+  "t": "ink-uyanis",
+  "a": "C",
+  "o": 100113,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>BMM bir savaş meclisiydi; amacı Misakımillî'yi gerçekleştirmek; siyasi partilere yer verilmedi, çekişmelerden uzak durulmak istendi; ortak hareket hedeflendi.</li></ul><b>İstenen</b><p>Söylenemeyen.</p></div><ol class=\"sv-s\"><li><b>Metinde olanları ayıkla</b> Bağımsızlık hedefi (A), fikir ayrılıklarını geri plana atma (B), savaş koşulları (D) metinde var.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Söylenir.</td></tr><tr><td>B</td><td>Söylenir.</td></tr><tr class=\"ok\"><td>C</td><td>Güçler birliğinden metinde söz edilmiyor → söylenemez, doğru cevap.</td></tr><tr><td>D</td><td>Savaş meclisi → söylenir.</td></tr></table><div class=\"sv-w\"><b>Tuzak:</b> Güçler birliği tarihsel olarak doğrudur ama bu metinde geçmez; \"bu bilgilere göre\" sorusunda metne bağlı kal.</div><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 10 · 3. soru"
+ },
+ "mebi-ink-y10-4": {
+  "t": "ink-uyanis",
+  "a": "B",
+  "o": 100114,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Misakımillî'de toprak bütünlüğü ve tam bağımsızlık temel ilkedir.</li></ul><b>İstenen</b><p>Buna kanıt OLAMAYAN karar.</p></div><ol class=\"sv-s\"><li><b>Kararları ilkelerle eşleştir</b> Manda reddi ve kapitülasyonların kaldırılması → tam bağımsızlık; vatanın bölünmezliği → toprak bütünlüğü.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Kanıt olur.</td></tr><tr class=\"ok\"><td>B</td><td>Mebusan Meclisinin toplanması bir <b>yöntem/öneri</b>dir; iki ilkeyle doğrudan ilgili değil → doğru cevap.</td></tr><tr><td>C</td><td>Kanıt olur.</td></tr><tr><td>D</td><td>Kanıt olur.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 10 · 4. soru"
+ },
+ "mebi-ink-y10-5": {
+  "t": "ink-uyanis",
+  "a": "B",
+  "o": 100115,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Amasya Görüşmeleri sonucu Mebusan Meclisi toplandı, Misakımillî'yi kabul etti; bunun üzerine İtilaf İstanbul'u resmen işgal etti, vekilleri tutukladı ve sürgün etti.</li></ul><b>İstenen</b><p>Ulaşılabilecek yorumlar.</p></div><ol class=\"sv-s\"><li><b>I</b> Milletin seçtiği vekilleri tutuklamak → millî irade yok sayıldı, doğru.</li><li><b>III</b> Meclis dağılınca Ankara'da yeni meclis gerekti → TBMM'ye zemin, doğru.</li><li><b>II</b> Osmanlı hukuken 1922'de saltanatın kaldırılmasıyla sona erdi → ulaşılamaz.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>II yanlış.</td></tr><tr class=\"ok\"><td>B</td><td>I ve III → doğru.</td></tr><tr><td>C</td><td>II yanlış.</td></tr><tr><td>D</td><td>II yanlış.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 10 · 5. soru"
+ },
+ "mebi-ink-y10-6": {
+  "t": "ink-uyanis",
+  "a": "A",
+  "o": 100116,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>BMM açılınca Temsil Heyeti'nin görevi bitti; millî egemenliğe dayalı yönetim başladı; yasama, yürütme ve yargı BMM'de toplandı.</li></ul><b>İstenen</b><p>Ulaşılamayan.</p></div><ol class=\"sv-s\"><li><b>Güçler birliğini yorumla</b> Yargı da mecliste toplanınca mahkemeler <b>bağımsız değildir</b>.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>Bağımsız mahkemeler → ulaşılamaz, doğru cevap.</td></tr><tr><td>B</td><td>Millî egemenlik → ulaşılır.</td></tr><tr><td>C</td><td>Yetkilerin tek elde olması hızlı karar sağlar → ulaşılır.</td></tr><tr><td>D</td><td>Olağanüstü dönem yönetimi → ulaşılır.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 10 · 6. soru"
+ },
+ "mebi-ink-y10-7": {
+  "t": "ink-uyanis",
+  "a": "D",
+  "o": 100117,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>İstanbul'un işgalinde Millî Mücadele taraftarları tutuklandı, postaneler denetlenip Anadolu ile haberleşme engellendi, Mebusan Meclisi basılıp vekiller Malta'ya sürgün edildi.</li></ul><b>İstenen</b><p>Ulaşılamayan.</p></div><ol class=\"sv-s\"><li><b>Metindeki sonuçları ayır</b> Meclisin basılması → egemenlik ihlali (A); tutuklamalar → bağımsızlık yanlılarını etkisizleştirme (B); posta denetimi → haberin Anadolu'ya ulaşmasını engelleme (C).</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Ulaşılır.</td></tr><tr><td>B</td><td>Ulaşılır.</td></tr><tr><td>C</td><td>Ulaşılır.</td></tr><tr class=\"ok\"><td>D</td><td>Halkın mücadele gücünün zayıfladığı bilgisi yok; tersine işgal BMM'nin açılmasını hızlandırdı → ulaşılamaz, doğru cevap.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 10 · 7. soru"
+ },
+ "mebi-ink-y10-8": {
+  "t": "ink-uyanis",
+  "a": "A",
+  "o": 100118,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Önerge: Hükûmet kurmak zorunlu; Meclis üzerinde güç yok; geçici hükûmet başkanı ya da padişah vekili atanmaz; BMM yasama ve yürütme yetkisine sahip; meclisten seçilen heyet işleri yürütür, meclis başkanı hükûmet başkanıdır.</li></ul><b>İstenen</b><p>Söylenemeyen.</p></div><ol class=\"sv-s\"><li><b>Maddeleri yorumla</b> Padişah vekili yok → saltanat reddi (B). Yasama + yürütme mecliste → güçler birliği (C). Meclis üstünde güç yok → kalıcı ve bağımsız hükûmet (D).</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>Gelecekte kabine sistemine geçileceğine dair bilgi yok; tersine meclis hükûmeti kuruluyor → söylenemez, doğru cevap.</td></tr><tr><td>B</td><td>Söylenir.</td></tr><tr><td>C</td><td>Söylenir.</td></tr><tr><td>D</td><td>Söylenir.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 10 · 8. soru"
+ },
+ "mebi-ink-y10-9": {
+  "t": "ink-uyanis",
+  "a": "C",
+  "o": 100119,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>I. Mondros öncesi işgal edilmemiş topraklar bölünmez bütündür. II. Azınlık hakları, komşu ülkelerdeki Müslümanlara aynı haklar verilmesi şartıyla tanınır. III. Kapitülasyonlar kaldırılacak.</li></ul><b>İstenen</b><p>Doğru kavram eşleştirmesi.</p></div><ol class=\"sv-s\"><li><b>Eşleştir</b> I → <b>toprak bütünlüğü</b>. II → karşılıklılık → <b>uluslararası eşitlik</b>. III → <b>tam bağımsızlık</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>II ve III ters.</td></tr><tr><td>B</td><td>I ve II ters.</td></tr><tr class=\"ok\"><td>C</td><td>Toprak bütünlüğü – Uluslararası eşitlik – Tam bağımsızlık → doğru.</td></tr><tr><td>D</td><td>I ve III ters.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 10 · 9. soru"
+ },
+ "mebi-ink-y10-10": {
+  "t": "ink-uyanis",
+  "a": "D",
+  "o": 100120,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Misakımillî'de iki temel vurgu: toprak bütünlüğü ve tam bağımsızlık; kapitülasyonlara ve dayatmalara karşı çıkıldı.</li></ul><b>İstenen</b><p>Bu bilgilerle ilişkilendirilebilecek kararlar.</p></div><ol class=\"sv-s\"><li><b>Kararları vurgu ile eşleştir</b> III kapitülasyonlar → tam bağımsızlık. IV bölünmez vatan → toprak bütünlüğü.</li><li><b>Diğerleri</b> I uluslararası eşitlik, II halkoyu (plebisit) ilkesi.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>I ve II ilişkisiz.</td></tr><tr><td>B</td><td>I ilişkisiz.</td></tr><tr><td>C</td><td>II ilişkisiz.</td></tr><tr class=\"ok\"><td>D</td><td>III ve IV → doğru.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 10 · 10. soru"
+ },
+ "mebi-ink-y11-1": {
+  "t": "ink-uyanis",
+  "a": "D",
+  "o": 100121,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Hıyanet-i Vataniye Kanunu'nun nedenleri: isyanları önlemek, halkın meclise güvenini artırmak, asker alımını hızlandırmak, Kuvayımilliye'nin savunma dışı faaliyetlerini önlemek.</li></ul><b>İstenen</b><p>Meclisin amaçları arasında gösterilemeyen.</p></div><ol class=\"sv-s\"><li><b>Nedenleri amaçlara çevir</b> İsyanları önlemek → iç düzen; güven → otorite; asker alımı → düzenli ordu.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Otoriteyi sağlamlaştırmak → var.</td></tr><tr><td>B</td><td>Düzenli orduyu güçlendirmek → var.</td></tr><tr><td>C</td><td>İç düzen → var.</td></tr><tr class=\"ok\"><td>D</td><td>Vergi gelirlerinden hiç söz edilmiyor → doğru cevap.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 11 · 1. soru"
+ },
+ "mebi-ink-y11-2": {
+  "t": "ink-uyanis",
+  "a": "D",
+  "o": 100122,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Karabekir: Sevr'i millet ve vatanla alakası olmayan kişiler imzaladı; Saltanat Şûrasında oy verenler ve imzalayanlar vatan hainliğiyle suçlanıp gıyaben yargılansın.</li></ul><b>İstenen</b><p>Ulaşılabilecek yargılar.</p></div><ol class=\"sv-s\"><li><b>Sözleri öncüllerle eşleştir</b> \"Millet ve vatanla alakası olmayan kişiler\" → millî irade yok sayıldı (III). \"Gıyaben hüküm verilsin\" → yargılanmalı (IV).</li></ol><table class=\"sv-c\"><tr><td>A</td><td>I yanlış: halk benimsemedi. II yanlış: Saltanat Şûrası onayladı, Mebusan Meclisi değil.</td></tr><tr><td>B</td><td>I yanlış.</td></tr><tr><td>C</td><td>II yanlış.</td></tr><tr class=\"ok\"><td>D</td><td>III ve IV → doğru.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 11 · 2. soru"
+ },
+ "mebi-ink-y11-3": {
+  "t": "ink-uyanis",
+  "a": "A",
+  "o": 100123,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Kanun-ı Esasi'ye göre antlaşmanın meclisçe onaylanması gerekir; Sevr imzalanırken Mebusan Meclisi kapalıydı, yalnız Saltanat Şûrası kabul etti.</li></ul><b>İstenen</b><p>Ulaşılabilecek.</p></div><ol class=\"sv-s\"><li><b>Kuralla uygulamayı karşılaştır</b> Meclis onayı yok → <b>anayasaya aykırı</b>.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>Anayasaya aykırı imzalandı → doğru.</td></tr><tr><td>B</td><td>Millî menfaat korunmadı; tersine ağır şartlar.</td></tr><tr><td>C</td><td>Zaman kazanma bilgisi yok.</td></tr><tr><td>D</td><td>Meclis bile onaylamadı; ulusal kabul yok.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 11 · 3. soru"
+ },
+ "mebi-ink-y11-4": {
+  "t": "ink-uyanis",
+  "a": "B",
+  "o": 100124,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>İstanbul ve İtilaf halkı kışkırtıp isyanlar çıkardı. Meclis Hıyanet-i Vataniye Kanunu'nu çıkardı, İstiklal Mahkemelerini kurdu, Rıfat Börekçi ve din adamlarının fetvalarıyla karşı propaganda yaptı.</li></ul><b>İstenen</b><p>TBMM'nin tutumu.</p></div><ol class=\"sv-s\"><li><b>Araçları sınıflandır</b> Kanun ve mahkeme → <b>hukuki</b>; fetva → <b>dinî</b>; propaganda → <b>toplumsal</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Diplomasi değil iç önlemler alındı.</td></tr><tr class=\"ok\"><td>B</td><td>Hukuki, dinî ve toplumsal araçlarla meşruiyetini savundu → doğru.</td></tr><tr><td>C</td><td>İsyancıların talepleri kabul edilmedi.</td></tr><tr><td>D</td><td>Gizli antlaşma yok.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 11 · 4. soru"
+ },
+ "mebi-ink-y11-5": {
+  "t": "ink-uyanis",
+  "a": "C",
+  "o": 100125,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Osmanlı heyeti San Remo'da devletin yok sayıldığını düşünüp taslağı onaylamadı; İtilaf Yunanları destekledi; Yunanlar Balıkesir, Uşak, Bursa'yı aldı, Trakya'ya ilerledi; Damat Ferit kabul etti; Saltanat Şûrası Sevr'i imzaladı.</li></ul><b>İstenen</b><p>Söylenemeyen.</p></div><ol class=\"sv-s\"><li><b>Sırayı doğru kur</b> Önce Yunan ilerleyişi (işgal genişledi), <b>sonra</b> Sevr imzalandı.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>\"Devletin yok sayıldığını düşünerek\" → ağır buldu, söylenir.</td></tr><tr><td>B</td><td>Söylenir.</td></tr><tr class=\"ok\"><td>C</td><td>İşgaller Sevr'den önce genişledi; imzayla genişlediği söylenemez → doğru cevap.</td></tr><tr><td>D</td><td>Hükûmet yanlısı bürokratlar → söylenir.</td></tr></table><div class=\"sv-w\"><b>Tuzak:</b> Neden-sonuç sırasını karıştırma: işgal genişlemesi imzanın sonucu değil, sebebidir.</div><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 11 · 5. soru"
+ },
+ "mebi-ink-y11-6": {
+  "t": "ink-uyanis",
+  "a": "B",
+  "o": 100126,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Sevr Türk milletince reddedildi; karamsarlık yerine istiklal azmini artırdı.</li></ul><b>İstenen</b><p>Bu düşünceye kanıt OLAMAYAN.</p></div><ol class=\"sv-s\"><li><b>Kanıt olacak olanlar tepki ve azim göstermeli</b> Mitingler, telgraflar, İstanbul'a güvensizlik → tepki.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Kanıt.</td></tr><tr class=\"ok\"><td>B</td><td>Meclise karşı isyanlar milletin bölündüğünü gösterir; azim ve birlik göstermez → doğru cevap.</td></tr><tr><td>C</td><td>Kanıt.</td></tr><tr><td>D</td><td>Kanıt.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 11 · 6. soru"
+ },
+ "mebi-ink-y11-7": {
+  "t": "ink-uyanis",
+  "a": "D",
+  "o": 100127,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Meclis başlangıçta zorlandı; İstanbul ile resmî ilişkiler kesildi; Rıfat Börekçi ve 150 müftü karşı fetva yayımladı; Hıyanet-i Vataniye Kanunu çıkarıldı; firariler kanunu ve İstiklal Mahkemeleri kuruldu.</li></ul><b>İstenen</b><p>Söylenemeyen.</p></div><ol class=\"sv-s\"><li><b>Metindeki önlemler</b> İlişki kesme → İstanbul yok sayıldı (A); fetva → dinî tedbir (B); İstiklal Mahkemeleri → yargı gücü (C).</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Söylenir.</td></tr><tr><td>B</td><td>Söylenir.</td></tr><tr><td>C</td><td>Söylenir.</td></tr><tr class=\"ok\"><td>D</td><td>Metin önlemleri anlatıyor; Millî Mücadele'nin güç kazandığı bilgisi yok, başlangıçta zorluk yaşandığı söyleniyor → doğru cevap.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 11 · 7. soru"
+ },
+ "mebi-ink-y11-8": {
+  "t": "ink-uyanis",
+  "a": "B",
+  "o": 100128,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Le Temps: Ordusu ve otoritesi olmayan Damat Ferit'e kalem vermekle ne elde edilecek? Varlığı olmayan bir hükûmetle uygulanmayacak bir antlaşma mı yapılacak?</li></ul><b>İstenen</b><p>Vurgulanan.</p></div><ol class=\"sv-s\"><li><b>Gazetenin sorgusu</b> \"Varlığı olmayan hükûmet\" → İstanbul Hükûmeti'nin <b>meşruiyeti ve gücü</b> sorgulanıyor.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Başarı değil, kuşku dile getiriliyor.</td></tr><tr class=\"ok\"><td>B</td><td>İstanbul Hükûmeti'nin meşruiyeti ve gücünün sorgulanması → doğru.</td></tr><tr><td>C</td><td>Türk milleti açısından önem vurgulanmıyor.</td></tr><tr><td>D</td><td>Mebusan Meclisinden söz edilmiyor.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 11 · 8. soru"
+ },
+ "mebi-ink-y11-9": {
+  "t": "ink-uyanis",
+  "a": "A",
+  "o": 100129,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Mustafa Kemal: Düşmanlar bizi birbirimize vurdurmayı seçti; İstanbul'da düşmana hizmet edenler var; Anzavur İngilizlerin parası, silahı ve kışkırtmasıyla hareket etti.</li></ul><b>İstenen</b><p>Söylenemeyen.</p></div><ol class=\"sv-s\"><li><b>Konuşmadaki fikirler</b> İngiliz desteği (B), birliğin önemi (C), mücadeleyi zayıflatma amacı (D).</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>Konuşmada İstanbul'dakilerin düşmana hizmet ettiği söyleniyor; Osmanlı'nın otoritesini güçlendirmek istediği bilgisi yok → doğru cevap.</td></tr><tr><td>B</td><td>Söylenir.</td></tr><tr><td>C</td><td>Söylenir.</td></tr><tr><td>D</td><td>Söylenir.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 11 · 9. soru"
+ },
+ "mebi-ink-y11-10": {
+  "t": "ink-uyanis",
+  "a": "C",
+  "o": 100130,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Harita: Anzavur, Kuva-yı İnzibatiye, Bolu-Düzce, Çerkez Ethem, Demirci Mehmet Efe, Yozgat (Çapanoğlu), Koçgiri, Milli Aşireti, Pontus, Ermeni isyanları gibi pek çok ayaklanma Anadolu'nun farklı yerlerinde.</li></ul><b>İstenen</b><p>Haritaya göre söylenemeyen.</p></div><ol class=\"sv-s\"><li><b>Haritanın gösterdiği</b> Yalnızca isyanların <b>yerleri</b>; bastırılma yolları haritada yok.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Farklı bölgelere yayıldı → söylenir.</td></tr><tr><td>B</td><td>Bu kadar isyan meclis otoritesini sarstı → söylenir.</td></tr><tr class=\"ok\"><td>C</td><td>Kimin bastırdığı haritada yok → söylenemez, doğru cevap.</td></tr><tr><td>D</td><td>Çerkez Ethem ve Demirci Mehmet Efe Kuvayımilliye liderleriydi → bozulma, söylenir.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 11 · 10. soru"
  }
 });

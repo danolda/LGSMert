@@ -1776,5 +1776,397 @@ LGS.addMeb({
   "o": 150046,
   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Dikdörtgen kartondan alanları 64 cm² ve 18 cm² olan iki kare kesiliyor; 64’lük kare solda, 18’lik kare sağ üstte. Sağ altta kalan parça atılmıyor.</li></ul><b>İstenen</b><p>Kalan parçanın kısa kenarının hangi iki doğal sayı arasında olduğu.</p></div><div class=\"sv-i\"><b>Ana fikir:</b> Karelerin kenarları √64 = 8 ve √18 = 3√2’dir. Kalan parçanın genişliği 3√2, yüksekliği 8 − 3√2’dir. √18 4 ile 5 arasında (≈ 4,24) olduğundan 8 − 3√2 ≈ 3,76’dır; kısa kenar bu olup 3 ile 4 arasındadır.</div><ol class=\"sv-s\"><li><b>Kenarlar</b> √64 = 8, √18 = 3√2.</li><li><b>Kalan parça</b> Genişliği 3√2, yüksekliği 8 − 3√2.</li><li><b>Tahmin</b> 3√2 = √18 → 4 ile 5 arası (≈ 4,24). 8 − 3√2 ≈ 3,76 → 3 ile 4 arası. Kısa kenar 8 − 3√2.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>3 ile 4 → doğru.</td></tr><tr><td>B</td><td>4 ile 5 → uzun kenar (3√2).</td></tr><tr><td>C</td><td>5 ile 6 yanlış.</td></tr><tr><td>D</td><td>6 ile 7 yanlış.</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> √18’i tahmin et: 4² = 16 &lt; 18 &lt; 25 = 5² → ≈ 4,2. 8’den çıkarınca ≈ 3,8.</div><div class=\"sv-w\"><b>Tuzak:</b> Hangi kenarın kısa olduğunu kontrol et: 3√2 ≈ 4,24 ile 8 − 3√2 ≈ 3,76.</div><div class=\"sv-a\">Cevap <b>A</b></div></div>",
   "lb": "MEB Tekrar Fasikülü 1 · 46. soru"
+ },
+ "mebi-mat-y14-1": {
+  "t": "mat-veri",
+  "a": "A",
+  "o": 100208,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Okunan kitaplar: Roman 12, Hikâye 10, Bilim 8, Tarih 6, Şiir 4.</li></ul><b>İstenen</b><p>Doğru ifade.</p></div><ol class=\"sv-s\"><li><b>Toplamı bul</b> 12 + 10 + 8 + 6 + 4 = <b>40</b> kitap.</li><li><b>A'yı sına</b> Şiir 4; 4 ÷ 40 = {{1|10}} = %10 ✓.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>%10 → doğru.</td></tr><tr><td>B</td><td>En az / en çok = 4 ÷ 12 = {{1|3}}; 3 değil.</td></tr><tr><td>C</td><td>Roman hikâyeden 2 fazla; 2 ÷ 10 = %20, %40 değil.</td></tr><tr><td>D</td><td>Bilim 8 &lt; Roman 12.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 14 · 1. soru"
+ },
+ "mebi-mat-y14-2": {
+  "t": "mat-veri",
+  "a": "D",
+  "o": 100209,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Ceket %20, Pantolon %40, Gömlek %25, Etek %15. Gömlek sayısı 50.</li></ul><b>İstenen</b><p>YANLIŞ ifade.</p></div><ol class=\"sv-s\"><li><b>Toplamı bul</b> %25 → 50 ise %100 → 50 × 4 = <b>200</b> ürün.</li><li><b>Diğerleri</b> Ceket 200 × 0,20 = 40; Pantolon 80; Etek 200 × 0,15 = 30.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Pantolon 80 ✓.</td></tr><tr><td>B</td><td>Ceket 40 − Etek 30 = 10 ✓.</td></tr><tr><td>C</td><td>Pantolon 80 − Gömlek 50 = 30 ✓.</td></tr><tr class=\"ok\"><td>D</td><td>Etek 30'dur, 40 değil → yanlış, doğru cevap.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 14 · 2. soru"
+ },
+ "mebi-mat-y14-3": {
+  "t": "mat-veri",
+  "a": "C",
+  "o": 100210,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>A Barajı (10<sup>6</sup> m<sup>3</sup>): 2022: 30, 2023: 45, 2024: 40, 2025: 40, 2026: 30.</li><li>B Barajı: 2022: 35, 2023: 30, 2024: 40, 2025: 30, 2026: 35.</li></ul><b>İstenen</b><p>Toplamın en fazla olduğu yıl.</p></div><ol class=\"sv-s\"><li><b>Toplamlar</b> 2022: 65, 2023: 75, 2024: <b>80</b>, 2025: 70, 2026: 65.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>65.</td></tr><tr><td>B</td><td>75.</td></tr><tr class=\"ok\"><td>C</td><td>80 → en fazla, doğru.</td></tr><tr><td>D</td><td>70.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 14 · 3. soru"
+ },
+ "mebi-mat-y14-4": {
+  "t": "mat-veri",
+  "a": "B",
+  "o": 100211,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>B Barajı: 2022: 35, 2023: 30, 2024: 40, 2025: 30, 2026: 35.</li></ul><b>İstenen</b><p>B'nin bir önceki yıla göre %25 azaldığı yıl.</p></div><ol class=\"sv-s\"><li><b>Azalışları yüzdeye çevir</b> 2023: 35 → 30, azalış 5; 5 ÷ 35 ≈ %14. 2025: 40 → 30, azalış 10; 10 ÷ 40 = <b>%25</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>2026'da artmış.</td></tr><tr class=\"ok\"><td>B</td><td>2025 → doğru.</td></tr><tr><td>C</td><td>2024'te artmış.</td></tr><tr><td>D</td><td>2023'te azalış %25 değil.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 14 · 4. soru"
+ },
+ "mebi-mat-y14-5": {
+  "t": "mat-veri",
+  "a": "B",
+  "o": 100212,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>A: 30, 45, 40, 40, 30. B: 35, 30, 40, 30, 35 (2022–2026).</li></ul><b>İstenen</b><p>Farkın en büyük olduğu yıldaki fark.</p></div><ol class=\"sv-s\"><li><b>Farklar</b> 2022: 5, 2023: <b>15</b>, 2024: 0, 2025: 10, 2026: 5.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>20 hiçbir yılda yok.</td></tr><tr class=\"ok\"><td>B</td><td>15 · 10<sup>6</sup> m<sup>3</sup> → doğru.</td></tr><tr><td>C</td><td>2025'teki fark.</td></tr><tr><td>D</td><td>2022 ve 2026'daki fark.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 14 · 5. soru"
+ },
+ "mebi-mat-y14-6": {
+  "t": "mat-veri",
+  "a": "C",
+  "o": 100213,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>A: 30, 45, 40, 40, 30. B: 35, 30, 40, 30, 35 (2022–2026).</li></ul><b>İstenen</b><p>YANLIŞ ifade.</p></div><ol class=\"sv-s\"><li><b>B'nin değişimi</b> 35 → 30 (azaldı) → 40 → 30 (azaldı) → 35. Sürekli artmamış.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>A en fazla 2023'te (45) ✓.</td></tr><tr><td>B</td><td>2026: B 35 &gt; A 30 ✓.</td></tr><tr class=\"ok\"><td>C</td><td>B sürekli artmamış → yanlış, doğru cevap.</td></tr><tr><td>D</td><td>2025: A 40 &gt; B 30 ✓.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 14 · 6. soru"
+ },
+ "mebi-mat-y14-7": {
+  "t": "mat-veri",
+  "a": "A",
+  "o": 100214,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Futbol: 8-A 12, 8-B 11, 8-C 13, 8-D 10. Basketbol: 8-A 10, 8-B 13, 8-C 12, 8-D 14.</li></ul><b>İstenen</b><p>Futbolun basketboldan fazla olduğu şubeler.</p></div><ol class=\"sv-s\"><li><b>Karşılaştır</b> 8-A: 12 &gt; 10 ✓. 8-B: 11 &lt; 13. 8-C: 13 &gt; 12 ✓. 8-D: 10 &lt; 14.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>8-A ve 8-C → doğru.</td></tr><tr><td>B</td><td>İkisinde de basketbol fazla.</td></tr><tr><td>C</td><td>8-B'de basketbol fazla.</td></tr><tr><td>D</td><td>8-D'de basketbol fazla.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 14 · 7. soru"
+ },
+ "mebi-mat-y14-8": {
+  "t": "mat-veri",
+  "a": "B",
+  "o": 100215,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>8-D: Futbol 10, Basketbol 14.</li></ul><b>İstenen</b><p>8-D'deki toplam.</p></div><ol class=\"sv-s\"><li><b>Topla</b> 10 + 14 = <b>24</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>22 değil.</td></tr><tr class=\"ok\"><td>B</td><td>24 → doğru.</td></tr><tr><td>C</td><td>26 değil.</td></tr><tr><td>D</td><td>28 değil.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 14 · 8. soru"
+ },
+ "mebi-mat-y14-9": {
+  "t": "mat-veri",
+  "a": "A",
+  "o": 100216,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Futbol: 12, 11, 13, 10.</li></ul><b>İstenen</b><p>Futbol kulübündeki toplam öğrenci.</p></div><ol class=\"sv-s\"><li><b>Topla</b> 12 + 11 + 13 + 10 = <b>46</b>.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>46 → doğru.</td></tr><tr><td>B</td><td>45 değil.</td></tr><tr><td>C</td><td>44 değil.</td></tr><tr><td>D</td><td>42 değil.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 14 · 9. soru"
+ },
+ "mebi-mat-y14-10": {
+  "t": "mat-veri",
+  "a": "D",
+  "o": 100217,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Futbol: 12, 11, 13, 10. Basketbol: 10, 13, 12, 14.</li></ul><b>İstenen</b><p>YANLIŞ ifade.</p></div><ol class=\"sv-s\"><li><b>Şube toplamları</b> 8-A 22, 8-B 24, 8-C 25, 8-D 24; genel toplam 95.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Basketbolda en çok 8-D (14) ✓.</td></tr><tr><td>B</td><td>Futbolda en az 8-D (10) ✓.</td></tr><tr><td>C</td><td>95 ✓.</td></tr><tr class=\"ok\"><td>D</td><td>8-A 22, 8-C 25; eşit değil → yanlış, doğru cevap.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 14 · 10. soru"
+ },
+ "mebi-mat-y14-11": {
+  "t": "mat-veri",
+  "a": "C",
+  "o": 100218,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Pzt 16, Sal 20, Çar 24, Per 22, Cum 26, Cts 30, Paz 24 (°C).</li></ul><b>İstenen</b><p>YANLIŞ ifade.</p></div><ol class=\"sv-s\"><li><b>Yüzde değişim = değişim ÷ ilk değer</b> A: 16 → 24, 8 ÷ 16 = %50 ✓. B: 16 → 20, 4 ÷ 16 = %25 ✓.</li><li><b>C'yi hesapla</b> 16 → 26, 10 ÷ 16 = %62,5; %60 değil.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Doğru.</td></tr><tr><td>B</td><td>Doğru.</td></tr><tr class=\"ok\"><td>C</td><td>%60 değil → yanlış, doğru cevap.</td></tr><tr><td>D</td><td>30 → 24, 6 ÷ 30 = %20 ✓.</td></tr></table><div class=\"sv-w\"><b>Tuzak:</b> Yüzde değişim her zaman <b>ilk</b> değere göre hesaplanır.</div><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 14 · 11. soru"
+ },
+ "mebi-mat-y14-12": {
+  "t": "mat-veri",
+  "a": "D",
+  "o": 100219,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Gelir: 8000, 7000, 10 000, 9000. Gider: 6000, 9000, 8000, 9000 (TL).</li></ul><b>İstenen</b><p>YANLIŞ ifade.</p></div><ol class=\"sv-s\"><li><b>Toplamlar</b> Gelir 34 000, gider 32 000 → kâr 2000.</li><li><b>Haftalık kâr</b> 1. hafta +2000, 2. hafta −2000, 3. hafta +2000, 4. hafta 0.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>34 000 − 32 000 = 2000 ✓.</td></tr><tr><td>B</td><td>1. ve 3. hafta 2000 ✓.</td></tr><tr><td>C</td><td>2000 + 2000 = 4000 ✓.</td></tr><tr class=\"ok\"><td>D</td><td>2000 ÷ 34 000 ≈ %5,9; %10 değil → yanlış, doğru cevap.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 14 · 12. soru"
+ },
+ "mebi-mat-y14-13": {
+  "t": "mat-veri",
+  "a": "D",
+  "o": 100220,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>A: 1500, 1600, 1800, 1600, 1500. B: 1600, 1700, 1600, 1700, 1800. C: 1800, 1900, 1900, 1800, 1700 (2005–2025).</li></ul><b>İstenen</b><p>YANLIŞ ifade.</p></div><ol class=\"sv-s\"><li><b>2025</b> A 1500, B 1800, C 1700 → en fazla <b>B</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>2015'te C 1900 en fazla ✓.</td></tr><tr><td>B</td><td>A 2015'ten sonra 1800 → 1600 → 1500 ✓.</td></tr><tr><td>C</td><td>C 2010 ve 2015'te 1900 ✓.</td></tr><tr class=\"ok\"><td>D</td><td>2025'te en fazla B; A en az → yanlış, doğru cevap.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 14 · 13. soru"
+ },
+ "mebi-mat-y14-14": {
+  "t": "mat-veri",
+  "a": "C",
+  "o": 100221,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>A: 1500, 1600, 1800, 1600, 1500. B: 1600, 1700, 1600, 1700, 1800. C: 1800, 1900, 1900, 1800, 1700.</li></ul><b>İstenen</b><p>Kesinlikle doğru ifade.</p></div><ol class=\"sv-s\"><li><b>C ile A'yı yıl yıl karşılaştır</b> 1800 &gt; 1500, 1900 &gt; 1600, 1900 &gt; 1800, 1800 &gt; 1600, 1700 &gt; 1500 → her yıl C fazla.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>A 2015'ten sonra azalmış.</td></tr><tr><td>B</td><td>2015'te B 1600 &lt; A 1800.</td></tr><tr class=\"ok\"><td>C</td><td>Doğru.</td></tr><tr><td>D</td><td>B'nin nüfusu değişmiş.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 14 · 14. soru"
+ },
+ "mebi-mat-y14-15": {
+  "t": "mat-veri",
+  "a": "C",
+  "o": 100222,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Geri dönüşüme giden: Pzt 120, Sal 110, Çar 100, Per 90, Cum 150, Cts 70, Paz 50. Üretim: hafta içi 1000, hafta sonu 500.</li></ul><b>İstenen</b><p>Doğru ifade.</p></div><ol class=\"sv-s\"><li><b>Satılan = üretilen − geri dönüşüm</b> Pzt 880, Sal 890, Çar 900, Per 910, Cum 850, Cts 430, Paz 450.</li><li><b>Hafta sonu</b> 430 + 450 = <b>880</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Pazartesi 880 ÷ 1000 = %88, %90 değil.</td></tr><tr><td>B</td><td>En fazla satış perşembe (910).</td></tr><tr class=\"ok\"><td>C</td><td>880 → doğru.</td></tr><tr><td>D</td><td>Pazar 450 ÷ 500 = %90, %80 değil.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 14 · 15. soru"
+ },
+ "mebi-mat-y14-16": {
+  "t": "mat-veri",
+  "a": "B",
+  "o": 100223,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Puanlar: yakın 2, orta 3, uzak 5. Atış sayıları: Ali 3, Veli 5, Cemil 4. Toplam puan: Ali 11, Veli 17, Cemil 14.</li></ul><b>İstenen</b><p>Kesinlikle doğru ifade.</p></div><ol class=\"sv-s\"><li><b>Veli</b> 5 atışın hepsi 3 puanlık olsa en fazla 15 puan eder; 17'ye ulaşmak için en az bir 5 puanlık atış şart.</li><li><b>Diğerleri</b> Ali: 5 + 3 + 3 = 11 (bir tane 5'lik var). Cemil: 5 + 3 + 3 + 3 = 14 ya da 5 + 5 + 2 + 2 = 14 (iki olasılık).</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Ali'nin 1, Cemil'in 1 ya da 2 uzak atışı var; eşitlik kesin değil.</td></tr><tr class=\"ok\"><td>B</td><td>Veli en az bir 5'lik attı → doğru.</td></tr><tr><td>C</td><td>Ali'nin hepsi 2'lik olsa 6 puan ederdi.</td></tr><tr><td>D</td><td>Cemil 14 puanı tek mesafeden toplayamaz (4 atış: 8, 12 ya da 20).</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 14 · 16. soru"
+ },
+ "mebi-mat-y15-1": {
+  "t": "mat-veri",
+  "a": "B",
+  "o": 100224,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Gıda 10 000, Kira 20 000, Eğitim 9000, Ulaşım 5000, Diğer 10 000 TL.</li></ul><b>İstenen</b><p>Eğitim diliminin merkez açısı.</p></div><ol class=\"sv-s\"><li><b>Toplamı bul</b> 10 000 + 20 000 + 9000 + 5000 + 10 000 = <b>54 000</b> TL.</li><li><b>Oranı açıya çevir</b> {{9000|54 000}} = {{1|6}} → 360° × {{1|6}} = <b>60°</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>50° değil.</td></tr><tr class=\"ok\"><td>B</td><td>60° → doğru.</td></tr><tr><td>C</td><td>70° değil.</td></tr><tr><td>D</td><td>80° değil.</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> Merkez açı = (parça ÷ bütün) × 360°.</div><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 15 · 1. soru"
+ },
+ "mebi-mat-y15-2": {
+  "t": "mat-veri",
+  "a": "C",
+  "o": 100225,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Adım sayıları: Pzt 8000, Sal 6000, Çar 9000, Per 6000, Cum 7000, Cts 7000, Paz 5000.</li></ul><b>İstenen</b><p>Hafta sonu diliminin merkez açısı.</p></div><ol class=\"sv-s\"><li><b>Toplam</b> 8000 + 6000 + 9000 + 6000 + 7000 + 7000 + 5000 = <b>48 000</b>.</li><li><b>Hafta sonu</b> Cts + Paz = 7000 + 5000 = <b>12 000</b>.</li><li><b>Açı</b> {{12 000|48 000}} = {{1|4}} → 360° ÷ 4 = <b>90°</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>72° değil.</td></tr><tr><td>B</td><td>80° değil.</td></tr><tr class=\"ok\"><td>C</td><td>90° → doğru.</td></tr><tr><td>D</td><td>100° değil.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 15 · 2. soru"
+ },
+ "mebi-mat-y15-3": {
+  "t": "mat-veri",
+  "a": "A",
+  "o": 100226,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Daire grafiği: Yeşil 150°, Mavi 120°, Sarı 360° − 150° − 120° = 90°.</li></ul><b>İstenen</b><p>Uygun sütun grafiği.</p></div><ol class=\"sv-s\"><li><b>Açıları orana çevir</b> Sarı : Mavi : Yeşil = 90 : 120 : 150 = <b>3 : 4 : 5</b>.</li><li><b>Seçenekleri sına</b> A: 30, 40, 50 → 3 : 4 : 5 ✓.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>Sarı 30, Mavi 40, Yeşil 50 → doğru.</td></tr><tr><td>B</td><td>Sarı 40, Mavi 30 → sarı maviden fazla olamaz.</td></tr><tr><td>C</td><td>Oran 3 : 4 : 5 değil.</td></tr><tr><td>D</td><td>Oran 3 : 4 : 5 değil.</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> Sütun grafiğinde sayıların oranı, daire grafiğindeki açıların oranıyla aynı olmalı.</div><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 15 · 3. soru"
+ },
+ "mebi-mat-y15-4": {
+  "t": "mat-veri",
+  "a": "C",
+  "o": 100227,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Öğrenci sayıları: T 5, M 8, S 3, F 6, İ 2.</li></ul><b>İstenen</b><p>Uygun daire grafiği.</p></div><ol class=\"sv-s\"><li><b>Toplam</b> 5 + 8 + 3 + 6 + 2 = <b>24</b> → bir öğrenci 360° ÷ 24 = <b>15°</b>.</li><li><b>Açılar</b> T 75°, M 120°, S 45°, F 90°, İ 30°.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Dilim sayısı ve açılar uymuyor.</td></tr><tr><td>B</td><td>Açılar derslere yanlış yerleştirilmiş.</td></tr><tr class=\"ok\"><td>C</td><td>M 120°, F 90°, T 75°, S 45°, İ 30° → doğru.</td></tr><tr><td>D</td><td>Açılar uymuyor.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 15 · 4. soru"
+ },
+ "mebi-mat-y15-5": {
+  "t": "mat-veri",
+  "a": "C",
+  "o": 100228,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Toplam 7200 cihaz. Akıllı saat dilimi 50°. Hatalı yüzdeleri: Telefon %10, Tablet %15, Bilgisayar %5, Akıllı saat %20.</li><li>Hatalı tablet 270; hatalı akıllı saat sayısı = hatalı telefon sayısı.</li></ul><b>İstenen</b><p>Hatalı bilgisayar sayısı.</p></div><ol class=\"sv-s\"><li><b>Akıllı saat</b> 7200 × {{50|360}} = <b>1000</b> → hatalı 1000 × %20 = 200.</li><li><b>Tablet</b> %15'i 270 → tablet sayısı 270 ÷ 0,15 = <b>1800</b>.</li><li><b>Telefon</b> Hatalı telefon 200 ve bu %10 → telefon sayısı <b>2000</b>.</li><li><b>Bilgisayar</b> 7200 − 1000 − 1800 − 2000 = <b>2400</b> → hatalı 2400 × %5 = <b>120</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>90 değil.</td></tr><tr><td>B</td><td>100 değil.</td></tr><tr class=\"ok\"><td>C</td><td>120 → doğru.</td></tr><tr><td>D</td><td>150 değil.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 15 · 5. soru"
+ },
+ "mebi-mat-y15-6": {
+  "t": "mat-veri",
+  "a": "D",
+  "o": 100229,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Sipariş sayıları: Sabah 120, Öğle 180, Akşam 240, Gece 180.</li></ul><b>İstenen</b><p>Uygun daire grafiği.</p></div><ol class=\"sv-s\"><li><b>Toplam</b> 120 + 180 + 240 + 180 = <b>720</b> → bir sipariş 360° ÷ 720 = 0,5°.</li><li><b>Açılar</b> Sabah 60°, Öğle 90°, Akşam 120°, Gece 90°.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Açılar uymuyor.</td></tr><tr><td>B</td><td>Açılar uymuyor.</td></tr><tr><td>C</td><td>Hepsi 100° olamaz.</td></tr><tr class=\"ok\"><td>D</td><td>Gece 90°, Öğle 90°, Akşam 120° (Sabah 60°) → doğru.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 15 · 6. soru"
+ },
+ "mebi-mat-y15-7": {
+  "t": "mat-veri",
+  "a": "D",
+  "o": 100230,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Daire grafiği: 1. parkur 90°, 2. parkur 120°, 3. parkur 150°.</li><li>Her 100 m süresi: 1. parkur 6 dk., 2. parkur 10 dk., 3. parkur 8 dk. Toplam süre 49 dk.</li></ul><b>İstenen</b><p>Parkurların toplam uzunluğu.</p></div><ol class=\"sv-s\"><li><b>Uzunlukları oranla yaz</b> 90 : 120 : 150 = 3 : 4 : 5 → uzunluklar 3k, 4k, 5k (toplam 12k).</li><li><b>Süre denklemi</b> {{3k|100}} · 6 + {{4k|100}} · 10 + {{5k|100}} · 8 = 49<span class=\"sv-m\">{{18k + 40k + 40k|100}} = {{98k|100}} = 49 → k = 50</span></li><li><b>Toplam</b> 12k = 12 × 50 = <b>600 m</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>450 değil.</td></tr><tr><td>B</td><td>500 değil.</td></tr><tr><td>C</td><td>550 değil.</td></tr><tr class=\"ok\"><td>D</td><td>600 → doğru.</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> Kontrol: 150 m (9 dk.) + 200 m (20 dk.) + 250 m (20 dk.) = 49 dk. ✓</div><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 15 · 7. soru"
+ },
+ "mebi-mat-y15-8": {
+  "t": "mat-veri",
+  "a": "B",
+  "o": 100231,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Grafik 1: Mavi 120°, Yeşil 60°, Kırmızı 70°, Siyah 110°.</li><li>Grafik 2 (mavi kalemler): Dolma 150°, Tükenmez 120°, Kurşun 90°. Mavi tükenmez 60 tane.</li></ul><b>İstenen</b><p>Toplam kalem sayısı.</p></div><ol class=\"sv-s\"><li><b>Mavi kalemler</b> Tükenmez 120° = mavilerin {{1|3}}'ü → mavi kalem 60 × 3 = <b>180</b>.</li><li><b>Toplam</b> Mavi 120° = toplamın {{1|3}}'ü → toplam 180 × 3 = <b>540</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>720 değil.</td></tr><tr class=\"ok\"><td>B</td><td>540 → doğru.</td></tr><tr><td>C</td><td>360 değil.</td></tr><tr><td>D</td><td>180 yalnız mavi kalem sayısı.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 15 · 8. soru"
+ },
+ "mebi-mat-y16-1": {
+  "t": "mat-olasilik",
+  "a": "C",
+  "o": 100232,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Torbalar: A) 2 sarı 3 mavi, B) 5 sarı 5 mavi, C) 6 sarı 5 mavi, D) 5 sarı 6 mavi.</li></ul><b>İstenen</b><p>Sarı çekme olasılığının en fazla olduğu torba.</p></div><ol class=\"sv-s\"><li><b>Olasılık = sarı ÷ toplam</b> A: {{2|5}} = 0,40. B: {{5|10}} = 0,50. C: {{6|11}} ≈ 0,55. D: {{5|11}} ≈ 0,45.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>0,40.</td></tr><tr><td>B</td><td>0,50.</td></tr><tr class=\"ok\"><td>C</td><td>≈ 0,55 → en büyük, doğru.</td></tr><tr><td>D</td><td>≈ 0,45.</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> Toplamı farklı olasılıkları karşılaştırırken sayıları değil kesirleri karşılaştır.</div><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 16 · 1. soru"
+ },
+ "mebi-mat-y16-2": {
+  "t": "mat-olasilik",
+  "a": "C",
+  "o": 100233,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>\"OLASILIK\" kelimesinin her harfi ayrı bir karta yazılıyor.</li></ul><b>İstenen</b><p>Bir kart çekme deneyinde tüm olası durum sayısı.</p></div><ol class=\"sv-s\"><li><b>Kartları say</b> O, L, A, S, I, L, I, K → <b>8 kart</b>.</li><li><b>Her kart ayrı bir çıktı</b> Tekrar eden harfler (L, I) farklı kartlardadır; tüm olası durum = 8.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>6 farklı harf sayısıdır, kart sayısı değil.</td></tr><tr><td>B</td><td>7 değil.</td></tr><tr class=\"ok\"><td>C</td><td>8 → doğru.</td></tr><tr><td>D</td><td>9 değil.</td></tr></table><div class=\"sv-w\"><b>Tuzak:</b> Olası durum sayısı farklı harf sayısı değil, torbadaki kart sayısıdır.</div><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 16 · 2. soru"
+ },
+ "mebi-mat-y16-3": {
+  "t": "mat-olasilik",
+  "a": "B",
+  "o": 100234,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>12 kız, 10 erkek.</li></ul><b>İstenen</b><p>Erkek olasılığının kızdan fazla olması için gelmesi gereken en az erkek sayısı.</p></div><ol class=\"sv-s\"><li><b>Koşul</b> Erkek sayısı &gt; 12 → en az <b>13</b> erkek.</li><li><b>Eklenecek</b> 13 − 10 = <b>3</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>2 eklenirse 12 = 12, olasılıklar eşit.</td></tr><tr class=\"ok\"><td>B</td><td>3 → doğru.</td></tr><tr><td>C</td><td>4 en az değil.</td></tr><tr><td>D</td><td>5 en az değil.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 16 · 3. soru"
+ },
+ "mebi-mat-y16-4": {
+  "t": "mat-olasilik",
+  "a": "B",
+  "o": 100235,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>15 doktor; hemşire olma olasılığı doktor olma olasılığından az.</li></ul><b>İstenen</b><p>Hemşire sayısının en büyük değeri.</p></div><ol class=\"sv-s\"><li><b>Koşul</b> Hemşire &lt; 15 → en fazla <b>14</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>13 en fazla değil.</td></tr><tr class=\"ok\"><td>B</td><td>14 → doğru.</td></tr><tr><td>C</td><td>15 olursa olasılıklar eşit.</td></tr><tr><td>D</td><td>16 olursa hemşire olasılığı fazla.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 16 · 4. soru"
+ },
+ "mebi-mat-y16-5": {
+  "t": "mat-olasilik",
+  "a": "D",
+  "o": 100236,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Çark 1'den 9'a kadar numaralı.</li></ul><b>İstenen</b><p>\"Tam kare sayı gelmesi\" olayının çıktıları.</p></div><ol class=\"sv-s\"><li><b>1–9 arasındaki tam kareler</b> 1 = 1<sup>2</sup>, 4 = 2<sup>2</sup>, 9 = 3<sup>2</sup>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>9 eksik.</td></tr><tr><td>B</td><td>2 tam kare değil.</td></tr><tr><td>C</td><td>8 tam kare değil.</td></tr><tr class=\"ok\"><td>D</td><td>{1, 4, 9} → doğru.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 16 · 5. soru"
+ },
+ "mebi-mat-y16-6": {
+  "t": "mat-olasilik",
+  "a": "C",
+  "o": 100237,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>8 mavi, 8 kırmızı, 5 yeşil (toplam 21).</li></ul><b>İstenen</b><p>Doğru ifade.</p></div><ol class=\"sv-s\"><li><b>Olasılıklar</b> Mavi {{8|21}}, kırmızı {{8|21}}, yeşil {{5|21}}.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Mavi ile kırmızı eşit.</td></tr><tr><td>B</td><td>Yeşil maviden az.</td></tr><tr class=\"ok\"><td>C</td><td>Kırmızı ({{8|21}}) &gt; yeşil ({{5|21}}) → doğru.</td></tr><tr><td>D</td><td>Yeşil diğerlerinden az.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 16 · 6. soru"
+ },
+ "mebi-mat-y16-7": {
+  "t": "mat-olasilik",
+  "a": "A",
+  "o": 100238,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>10 mavi, 9 sarı top var; 15'i torbaya atılıyor. Torbada mavi olasılığı sarıdan küçük.</li></ul><b>İstenen</b><p>Torba dışında kalabilecek en fazla sarı top.</p></div><ol class=\"sv-s\"><li><b>Torbadaki toplar</b> Mavi + sarı = 15 ve sarı &gt; mavi → sarı en az <b>8</b> (8 sarı, 7 mavi).</li><li><b>Dışarıda kalan sarı</b> 9 − 8 = <b>1</b> (en fazla).</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>1 → doğru.</td></tr><tr><td>B</td><td>2 sarı dışarıda kalırsa torbada 7 sarı, 8 mavi olur; mavi fazla.</td></tr><tr><td>C</td><td>Olmaz.</td></tr><tr><td>D</td><td>Olmaz.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 16 · 7. soru"
+ },
+ "mebi-mat-y16-8": {
+  "t": "mat-olasilik",
+  "a": "A",
+  "o": 100239,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Saat 12.__; dakika kutularına 0, 1, 2, 3, 4 kartlarından ikisi (farklı) yerleştirilecek.</li></ul><b>İstenen</b><p>12.30 ile 13.00 arasındaki zamanların sayısı.</p></div><ol class=\"sv-s\"><li><b>Onlar basamağı</b> 3 ya da 4 olmalı (5 kartı yok).</li><li><b>3 ile başlayanlar</b> 31, 32, 34 (30 = 12.30 aralığın sınırı, dahil değil; 3 tekrar kullanılamaz) → 3 durum.</li><li><b>4 ile başlayanlar</b> 40, 41, 42, 43 → 4 durum.</li><li><b>Toplam</b> 3 + 4 = <b>7</b>.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>7 → doğru.</td></tr><tr><td>B</td><td>8 olması için 12.30 da sayılmalı; \"arasında\" dendiği için sayılmaz.</td></tr><tr><td>C</td><td>9 değil.</td></tr><tr><td>D</td><td>10 değil.</td></tr></table><div class=\"sv-w\"><b>Tuzak:</b> Aynı kart iki kez kullanılamaz: 33 ve 44 olmaz.</div><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 16 · 8. soru"
+ },
+ "mebi-mat-y16-9": {
+  "t": "mat-olasilik",
+  "a": "B",
+  "o": 100240,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>1'den 20'ye numaralar; öğretmenin söylediği rakam = numaranın rakamları toplamı.</li></ul><b>İstenen</b><p>Kalkabilecek öğrenci sayısı en fazla olan rakam.</p></div><ol class=\"sv-s\"><li><b>Her rakam için say</b> 1 → 1, 10 (2 öğrenci). 2 → 2, 11, 20 (3). 7 → 7, 16 (2). 8 → 8, 17 (2).</li></ol><table class=\"sv-c\"><tr><td>A</td><td>2 öğrenci.</td></tr><tr class=\"ok\"><td>B</td><td>3 öğrenci → doğru.</td></tr><tr><td>C</td><td>2 öğrenci.</td></tr><tr><td>D</td><td>2 öğrenci.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 16 · 9. soru"
+ },
+ "mebi-mat-y16-10": {
+  "t": "mat-olasilik",
+  "a": "D",
+  "o": 100241,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Yiyecekler: Tost, Simit, Poğaça (3). İçecekler: Çay, Kahve, Ayran, Meyve suyu (4).</li></ul><b>İstenen</b><p>Bir yiyecek ve bir içecek seçiminin olası durum sayısı.</p></div><ol class=\"sv-s\"><li><b>Her yiyecek her içecekle eşleşir</b> 3 × 4 = <b>12</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>4 yalnız içecek sayısıdır.</td></tr><tr><td>B</td><td>7 = 3 + 4; toplama değil çarpma gerekir.</td></tr><tr><td>C</td><td>10 değil.</td></tr><tr class=\"ok\"><td>D</td><td>12 → doğru.</td></tr></table><div class=\"sv-w\"><b>Tuzak:</b> \"Bir yiyecek VE bir içecek\" seçiminde seçenek sayıları çarpılır.</div><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 16 · 10. soru"
+ },
+ "mebi-mat-y16-11": {
+  "t": "mat-olasilik",
+  "a": "B",
+  "o": 100242,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Simit 30, Poğaça 40, Tost 50, Çay 20 TL. Her öğrencinin 60 TL'si var; birer çay ve çay dışında bir ürün alacaklar.</li></ul><b>İstenen</b><p>Ürün ikililerinin olası durum sayısı.</p></div><ol class=\"sv-s\"><li><b>Bir öğrencinin seçebilecekleri</b> Çay 20 TL → kalan 40 TL. Simit (30) ✓, Poğaça (40) ✓, Tost (50) ✗ → 2 seçenek.</li><li><b>İki öğrenci</b> Her biri 2 seçenekten birini seçer → 2 × 2 = <b>4</b> durum.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>3 değil.</td></tr><tr class=\"ok\"><td>B</td><td>4 → doğru.</td></tr><tr><td>C</td><td>6 değil.</td></tr><tr><td>D</td><td>9 değil.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 16 · 11. soru"
+ },
+ "mebi-mat-y16-12": {
+  "t": "mat-olasilik",
+  "a": "B",
+  "o": 100243,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Kutuda başlangıçta 13 sarı, 7 kırmızı, x mavi. Her saniye 5 sarı, 7 kırmızı, 6 mavi ekleniyor; üç renk eşit olunca duruyor.</li></ul><b>İstenen</b><p>Başlangıçtaki mavi sayısı.</p></div><ol class=\"sv-s\"><li><b>Sarı ile kırmızıyı eşitle</b> 13 + 5t = 7 + 7t → 2t = 6 → t = <b>3 saniye</b>.</li><li><b>O anda sayılar</b> Sarı 13 + 15 = 28, kırmızı 7 + 21 = 28.</li><li><b>Mavi</b> x + 6 · 3 = 28 → x = <b>10</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>7 değil.</td></tr><tr class=\"ok\"><td>B</td><td>10 → doğru.</td></tr><tr><td>C</td><td>13 değil.</td></tr><tr><td>D</td><td>28 son durumdaki sayı.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 16 · 12. soru"
+ },
+ "mebi-mat-y16-13": {
+  "t": "mat-olasilik",
+  "a": "D",
+  "o": 100244,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Kırmızı 10, Beyaz 15, Siyah 12 araç; 9 araç daha geliyor.</li></ul><b>İstenen</b><p>OLAMAYACAK sıralama.</p></div><ol class=\"sv-s\"><li><b>D'yi sına</b> B &lt; K &lt; S için K &gt; 15 → K en az 16 (+6), S &gt; K → S en az 17 (+5). Gereken 11 araç &gt; 9 → olamaz.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>K &lt; S &lt; B → zaten öyle, olabilir.</td></tr><tr><td>B</td><td>K &lt; B &lt; S → S en az 16 (+4), olabilir.</td></tr><tr><td>C</td><td>S &lt; K &lt; B → K en az 13 (+3), S 12 kalır, olabilir.</td></tr><tr class=\"ok\"><td>D</td><td>Olamaz → doğru cevap.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 16 · 13. soru"
+ },
+ "mebi-mat-y16-14": {
+  "t": "mat-olasilik",
+  "a": "D",
+  "o": 100245,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Torbada 5 kırmızı, 4 mavi top (9 top). Eklemeden sonra her topun seçilme olasılığı {{1|12}}; kırmızı ve mavi eş olasılıklı.</li></ul><b>İstenen</b><p>Eklenen top sayıları.</p></div><ol class=\"sv-s\"><li><b>Toplam</b> Her top {{1|12}} → toplam <b>12</b> top → 3 top eklenmiş.</li><li><b>Eşitlik</b> Kırmızı = mavi = 6 → 1 kırmızı, 2 mavi.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>4 top eklenir, toplam 13.</td></tr><tr><td>B</td><td>6 kırmızı, 7 mavi olur.</td></tr><tr><td>C</td><td>7 kırmızı, 5 mavi olur.</td></tr><tr class=\"ok\"><td>D</td><td>1 kırmızı, 2 mavi → doğru.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 16 · 14. soru"
+ },
+ "mebi-mat-y16-15": {
+  "t": "mat-olasilik",
+  "a": "C",
+  "o": 100246,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Göbeklitepe 100 dk (11.30, 14.15); Yardım 90 dk (13.30, 15.45); Gelecek Bizim 105 dk (14.00, 16.00); Göktürkler 95 dk (13.20, 15.10).</li></ul><b>İstenen</b><p>13.20 ve sonrası başlayan, en az 95 dk, en geç 16.45'te biten seans sayısı.</p></div><ol class=\"sv-s\"><li><b>Süre şartı</b> Yardım (90 dk) elenir.</li><li><b>Seansları sına</b> Göbeklitepe 14.15 → 15.55 ✓ (11.30 erken). Gelecek Bizim 14.00 → 15.45 ✓; 16.00 → 17.45 ✗. Göktürkler 13.20 → 14.55 ✓; 15.10 → 16.45 ✓.</li><li><b>Toplam</b> <b>4</b> seans.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>2 değil.</td></tr><tr><td>B</td><td>3 değil.</td></tr><tr class=\"ok\"><td>C</td><td>4 → doğru.</td></tr><tr><td>D</td><td>5 değil.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 16 · 15. soru"
+ },
+ "mebi-mat-y16-16": {
+  "t": "mat-olasilik",
+  "a": "D",
+  "o": 100247,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>1. kutu: 3 mavi, 5 yeşil. 2. kutu: 2 mavi, 6 yeşil. 3. kutu: 3 mavi, 3 yeşil. 4. kutu: 0 mavi, 4 yeşil.</li></ul><b>İstenen</b><p>Mavi yeşilden fazla olacak şekilde en az mavi eklenince YANLIŞ verilen olasılık.</p></div><ol class=\"sv-s\"><li><b>Mavi = yeşil + 1 olmalı</b> 1. kutu 6 mavi + 5 yeşil = 11. 2. kutu 7 + 6 = 13. 3. kutu 4 + 3 = 7. 4. kutu 5 + 4 = 9.</li><li><b>Bir bilyenin seçilme olasılığı = 1 ÷ toplam</b> {{1|11}}, {{1|13}}, {{1|7}}, {{1|9}}.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Doğru.</td></tr><tr><td>B</td><td>Doğru.</td></tr><tr><td>C</td><td>Doğru.</td></tr><tr class=\"ok\"><td>D</td><td>4. kutu {{1|9}} olmalı, {{1|8}} yanlış → doğru cevap.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 16 · 16. soru"
+ },
+ "mebi-mat-y17-1": {
+  "t": "mat-olasilik",
+  "a": "D",
+  "o": 100248,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul></ul><b>İstenen</b><p>Kesin olay.</p></div><ol class=\"sv-s\"><li><b>Kesin olay</b> Olasılığı <b>1</b> olan, her durumda gerçekleşen olay.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>90 soruda 100 net imkânsız (olasılık 0).</td></tr><tr><td>B</td><td>Mavi de gelebilir; kesin değil.</td></tr><tr><td>C</td><td>Çarkta tek sayı yok → imkânsız.</td></tr><tr class=\"ok\"><td>D</td><td>Öğrenci sayısı her zaman tam sayıdır → kesin olay, doğru.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 17 · 1. soru"
+ },
+ "mebi-mat-y17-2": {
+  "t": "mat-olasilik",
+  "a": "C",
+  "o": 100249,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul></ul><b>İstenen</b><p>Olasılık değeri OLAMAYAN.</p></div><ol class=\"sv-s\"><li><b>Olasılık aralığı</b> 0 ≤ P ≤ 1 (yani %0 ile %100 arası).</li></ol><table class=\"sv-c\"><tr><td>A</td><td>0 → imkânsız olay, olabilir.</td></tr><tr><td>B</td><td>%40 = 0,4 → olabilir.</td></tr><tr class=\"ok\"><td>C</td><td>{{6|5}} = 1,2 &gt; 1 → olamaz, doğru cevap.</td></tr><tr><td>D</td><td>{{9|9}} = 1 → kesin olay, olabilir.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 17 · 2. soru"
+ },
+ "mebi-mat-y17-3": {
+  "t": "mat-olasilik",
+  "a": "B",
+  "o": 100250,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Erkek olma olasılığı {{3|7}}.</li></ul><b>İstenen</b><p>Kız sayısı OLAMAYAN.</p></div><ol class=\"sv-s\"><li><b>Oranı yorumla</b> Erkek 3k, kız 4k, toplam 7k → kız sayısı <b>4'ün katı</b> olmalı.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>8 = 4 · 2 → olabilir.</td></tr><tr class=\"ok\"><td>B</td><td>10, 4'ün katı değil → olamaz, doğru cevap.</td></tr><tr><td>C</td><td>12 = 4 · 3 → olabilir.</td></tr><tr><td>D</td><td>20 = 4 · 5 → olabilir.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 17 · 3. soru"
+ },
+ "mebi-mat-y17-4": {
+  "t": "mat-olasilik",
+  "a": "A",
+  "o": 100251,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul></ul><b>İstenen</b><p>Rakamlardan rastgele seçilenin asal olma olasılığı.</p></div><ol class=\"sv-s\"><li><b>Tüm durumlar</b> Rakamlar 0, 1, …, 9 → <b>10</b> durum.</li><li><b>İstenen</b> Asal rakamlar 2, 3, 5, 7 → <b>4</b> durum.</li><li><b>Olasılık</b> {{4|10}} = {{2|5}}.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>{{2|5}} → doğru.</td></tr><tr><td>B</td><td>3 asal sayılırsa olur; 2 de asaldır.</td></tr><tr><td>C</td><td>Payda 10 olmalı.</td></tr><tr><td>D</td><td>Yanlış.</td></tr></table><div class=\"sv-w\"><b>Tuzak:</b> 1 asal değildir; 2 tek çift asal sayıdır.</div><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 17 · 4. soru"
+ },
+ "mebi-mat-y17-5": {
+  "t": "mat-olasilik",
+  "a": "C",
+  "o": 100252,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Olma olasılığı %80.</li></ul><b>İstenen</b><p>Olmama olasılığı.</p></div><ol class=\"sv-s\"><li><b>Tümleyen</b> 1 − 0,80 = 0,20 = {{1|5}}.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>{{8|10}} olma olasılığıdır.</td></tr><tr><td>B</td><td>{{3|5}} = %60.</td></tr><tr class=\"ok\"><td>C</td><td>{{1|5}} → doğru.</td></tr><tr><td>D</td><td>{{1|10}} = %10.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 17 · 5. soru"
+ },
+ "mebi-mat-y17-6": {
+  "t": "mat-olasilik",
+  "a": "D",
+  "o": 100253,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>D: {{1|2}} – {{1|2}}; E: {{3|15}} – {{4|5}}; F: %65 – %35; G: 0,3 – 0,8.</li></ul><b>İstenen</b><p>Değerleri yanlış verilen olay.</p></div><ol class=\"sv-s\"><li><b>Olma + olmama = 1 olmalı</b> D: 1 ✓. E: {{3|15}} = {{1|5}}, {{1|5}} + {{4|5}} = 1 ✓. F: %100 ✓. G: 0,3 + 0,8 = <b>1,1</b> ✗.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Doğru verilmiş.</td></tr><tr><td>B</td><td>Doğru verilmiş.</td></tr><tr><td>C</td><td>Doğru verilmiş.</td></tr><tr class=\"ok\"><td>D</td><td>G → yanlış, doğru cevap.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 17 · 6. soru"
+ },
+ "mebi-mat-y17-7": {
+  "t": "mat-olasilik",
+  "a": "A",
+  "o": 100254,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>50 kişi, %60'ı kız. Erkeklerin %30'u, kızların %20'si gözlüklü.</li></ul><b>İstenen</b><p>Gözlüksüz olma olasılığı.</p></div><ol class=\"sv-s\"><li><b>Sayılar</b> Kız 30, erkek 20.</li><li><b>Gözlüklüler</b> Erkek 20 × 0,30 = 6; kız 30 × 0,20 = 6 → toplam 12.</li><li><b>Gözlüksüz</b> 50 − 12 = 38 → {{38|50}} = {{19|25}}.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>{{19|25}} → doğru.</td></tr><tr><td>B</td><td>Yanlış.</td></tr><tr><td>C</td><td>Yanlış.</td></tr><tr><td>D</td><td>{{6|25}} gözlüklü olma olasılığıdır.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 17 · 7. soru"
+ },
+ "mebi-mat-y17-8": {
+  "t": "mat-olasilik",
+  "a": "B",
+  "o": 100255,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>24 oyuncu; sahadakiler: 1, 4, 5, 8, 9, 10, 11, 12, 15, 18, 21 (11 kişi).</li></ul><b>İstenen</b><p>Yedekten seçilenin forma numarasının asal olma olasılığı.</p></div><ol class=\"sv-s\"><li><b>Yedekler</b> 2, 3, 6, 7, 13, 14, 16, 17, 19, 20, 22, 23, 24 → <b>13</b> oyuncu.</li><li><b>Asal olanlar</b> 2, 3, 7, 13, 17, 19, 23 → <b>7</b>.</li><li><b>Olasılık</b> {{7|13}}.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Yanlış.</td></tr><tr class=\"ok\"><td>B</td><td>{{7|13}} → doğru.</td></tr><tr><td>C</td><td>Yanlış.</td></tr><tr><td>D</td><td>Yanlış.</td></tr></table><div class=\"sv-w\"><b>Tuzak:</b> Sahadaki 5 ve 11 asal olsa da yedeklerde değil; yalnızca yedekleri say.</div><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 17 · 8. soru"
+ },
+ "mebi-mat-y17-9": {
+  "t": "mat-olasilik",
+  "a": "A",
+  "o": 100256,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>1 TL'ler toplam 12 TL, 50 kuruşlar 8 TL, 25 kuruşlar 5 TL.</li></ul><b>İstenen</b><p>Rastgele alınan paranın 50 kuruş olma olasılığı.</p></div><ol class=\"sv-s\"><li><b>Adetleri bul</b> 1 TL: 12 adet. 50 kuruş: 8 ÷ 0,5 = 16 adet. 25 kuruş: 5 ÷ 0,25 = 20 adet.</li><li><b>Olasılık</b> Toplam 48 → {{16|48}} = {{1|3}}.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>{{1|3}} → doğru.</td></tr><tr><td>B</td><td>Yanlış.</td></tr><tr><td>C</td><td>Yanlış.</td></tr><tr><td>D</td><td>{{8|25}} değer oranıdır, adet değil.</td></tr></table><div class=\"sv-w\"><b>Tuzak:</b> Olasılık para <b>adetiyle</b> hesaplanır, değeriyle değil.</div><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 17 · 9. soru"
+ },
+ "mebi-mat-y17-10": {
+  "t": "mat-olasilik",
+  "a": "A",
+  "o": 100257,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Toplarda 5, 8 ya da 9 yazıyor (her türden en az bir top); sayıların toplamı 300.</li></ul><b>İstenen</b><p>5 yazan top çekme olasılığının en büyük değeri.</p></div><ol class=\"sv-s\"><li><b>Denklem</b> 5a + 8b + 9c = 300 (b, c ≥ 1). 5'liler çok, diğerleri az olmalı.</li><li><b>Küçük b, c dene</b> b = 1 → 292 − 9c, 5'in katı için c = 3 → a = 53, toplam 57 → {{53|57}}. b = 2, c = 1 → 300 − 16 − 9 = 275 → a = 55, toplam 58 → {{55|58}}.</li><li><b>Karşılaştır</b> {{55|58}} ≈ 0,948 &gt; {{53|57}} ≈ 0,930; diğer denemeler daha küçük → en fazla {{55|58}}.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>{{55|58}} → doğru.</td></tr><tr><td>B</td><td>{{18|19}} için 5'lerin dışında yalnız 1 top olmalı; 8 ya da 9 ile toplam 300 tutmaz.</td></tr><tr><td>C</td><td>Yanlış.</td></tr><tr><td>D</td><td>Yanlış.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 17 · 10. soru"
+ },
+ "mebi-mat-y17-11": {
+  "t": "mat-olasilik",
+  "a": "B",
+  "o": 100258,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Erkek olma olasılığı {{1|8}}; çocuk diliminin açısı 90°.</li></ul><b>İstenen</b><p>Kadın olma olasılığı.</p></div><ol class=\"sv-s\"><li><b>Çocuk</b> 90° ÷ 360° = {{1|4}}.</li><li><b>Kadın</b> 1 − {{1|8}} − {{1|4}} = {{8 − 1 − 2|8}} = {{5|8}}.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Yanlış.</td></tr><tr class=\"ok\"><td>B</td><td>{{5|8}} → doğru.</td></tr><tr><td>C</td><td>Yanlış.</td></tr><tr><td>D</td><td>{{7|8}} erkek olmama olasılığıdır.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 17 · 11. soru"
+ },
+ "mebi-mat-y17-12": {
+  "t": "mat-olasilik",
+  "a": "B",
+  "o": 100259,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Puanlar: 60 → 4 kişi, 70 → 4, 80 → 5, 90 → 2, 100 → 1.</li></ul><b>İstenen</b><p>Ortalamadan yüksek puan alan öğrenci seçme olasılığı.</p></div><ol class=\"sv-s\"><li><b>Ortalama</b> Toplam kişi 16; toplam puan 240 + 280 + 400 + 180 + 100 = 1200 → 1200 ÷ 16 = <b>75</b>.</li><li><b>75'ten yüksek</b> 80, 90, 100 → 5 + 2 + 1 = 8 kişi.</li><li><b>Olasılık</b> {{8|16}} = {{1|2}}.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Yanlış.</td></tr><tr class=\"ok\"><td>B</td><td>{{1|2}} → doğru.</td></tr><tr><td>C</td><td>Yanlış.</td></tr><tr><td>D</td><td>Yanlış.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 17 · 12. soru"
+ },
+ "mebi-mat-y17-13": {
+  "t": "mat-olasilik",
+  "a": "C",
+  "o": 100260,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Dış dikdörtgen √108 dm × √75 dm; iç (taralı olmayan sarı) dikdörtgen √48 dm × √27 dm.</li></ul><b>İstenen</b><p>Okun taralı bölgeye isabet etme olasılığı.</p></div><ol class=\"sv-s\"><li><b>Dış alan</b> √108 · √75 = √8100 = <b>90</b> dm<sup>2</sup>.</li><li><b>İç alan</b> √48 · √27 = √1296 = <b>36</b> dm<sup>2</sup>.</li><li><b>Taralı alan</b> 90 − 36 = 54 → {{54|90}} = {{3|5}}.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Yanlış.</td></tr><tr><td>B</td><td>{{2|5}} sarı bölgenin olasılığıdır.</td></tr><tr class=\"ok\"><td>C</td><td>{{3|5}} → doğru.</td></tr><tr><td>D</td><td>Yanlış.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 17 · 13. soru"
+ },
+ "mebi-mat-y17-14": {
+  "t": "mat-olasilik",
+  "a": "D",
+  "o": 100261,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>4 renkten eşit sayıda (her renkten n top). 13'ü sarı olan 20 top çıkarılıyor; kalanlarda sarı olasılığı {{1|5}}.</li></ul><b>İstenen</b><p>Başlangıçtaki top sayısı.</p></div><ol class=\"sv-s\"><li><b>Denklem</b> {{n − 13|4n − 20}} = {{1|5}}<span class=\"sv-m\">5n − 65 = 4n − 20 → n = 45</span></li><li><b>Toplam</b> 4 × 45 = <b>180</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>240 değil.</td></tr><tr><td>B</td><td>200 değil.</td></tr><tr><td>C</td><td>190 değil.</td></tr><tr class=\"ok\"><td>D</td><td>180 → doğru.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 17 · 14. soru"
+ },
+ "mebi-mat-y17-15": {
+  "t": "mat-olasilik",
+  "a": "A",
+  "o": 100262,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Kahverengi her gün 1, siyah 2 günde 1, beyaz 3 günde 1 yumurta. 4 kahverengi, 6 siyah, 9 beyaz; 30 gün.</li></ul><b>İstenen</b><p>Rastgele yumurtanın kahverengi tavuğa ait olma olasılığı.</p></div><ol class=\"sv-s\"><li><b>Yumurtalar</b> Kahverengi 4 × 30 = 120. Siyah 6 × 15 = 90. Beyaz 9 × 10 = 90. Toplam 300.</li><li><b>Olasılık</b> {{120|300}} = {{2|5}}.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>{{2|5}} → doğru.</td></tr><tr><td>B</td><td>{{4|19}} tavuk sayılarının oranıdır, yumurtanın değil.</td></tr><tr><td>C</td><td>Yanlış.</td></tr><tr><td>D</td><td>Yanlış.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 17 · 15. soru"
+ },
+ "mebi-mat-y17-16": {
+  "t": "mat-olasilik",
+  "a": "B",
+  "o": 100263,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>100 cm'lik şerit 5 cm'lik 20 farklı renkli parçaya boyanmış. Kırmızı uçtan başlanarak 4 cm'lik parçalara kesiliyor.</li></ul><b>İstenen</b><p>Tek renkli parça seçme olasılığı.</p></div><ol class=\"sv-s\"><li><b>Parça sayısı</b> 100 ÷ 4 = <b>25</b> parça.</li><li><b>Renk sınırları</b> 5, 10, 15, …, 95 cm → 19 sınır. Bunlardan 4'ün de katı olanlar (20, 40, 60, 80) kesim çizgisine denk gelir, parçayı bölmez.</li><li><b>İki renkli parçalar</b> 19 − 4 = 15 sınır parçaların içinde kalır; her biri ayrı bir parçayı iki renkli yapar → 15 parça.</li><li><b>Tek renkli</b> 25 − 15 = 10 → {{10|25}} = {{2|5}}.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Yanlış.</td></tr><tr class=\"ok\"><td>B</td><td>{{2|5}} → doğru.</td></tr><tr><td>C</td><td>Yanlış.</td></tr><tr><td>D</td><td>Yanlış.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 17 · 16. soru"
  }
 });

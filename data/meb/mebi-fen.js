@@ -1055,5 +1055,376 @@ LGS.addMeb({
   "o": 150055,
   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Kutup ayısının kılları şeffaf ve içi boş: ışığı yansıtıp beyaz görünmesini (kamuflaj) ve suda batmamasını sağlar.</li><li>Şeffaf kılların altındaki siyah deri Güneş ışığını soğurup vücut ısısını korur.</li></ul><b>İstenen</b><p>Doğru yargı.</p></div><div class=\"sv-i\"><b>Ana fikir:</b> Adaptasyon, canlının ortama uyum sağlayan kalıtsal özelliğidir. Kutup ayısının şeffaf kılları ışığı yansıtarak beyaz görünmesini ve suda batmamasını, altındaki siyah deri Güneş ışığını soğurarak vücut ısısını korumasını sağlar.</div><ol class=\"sv-s\"><li><b>Adaptasyon</b> Canlının ortama uyum sağlayan kalıtsal özellikleri adaptasyondur; siyah deri ısının korunmasını sağlar.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>Siyah deri ısı korumaya yönelik adaptasyon → doğru.</td></tr><tr><td>B</td><td>Şeffaf kıl kalıtsal bir özelliktir; modifikasyon değil adaptasyondur.</td></tr><tr><td>C</td><td>Kıllar gizlenmenin yanı sıra suda batmamayı da sağlar; ayrıca adaptasyondur.</td></tr><tr><td>D</td><td>Isıyı koruyan siyah deridir; şeffaf kıllar kamuflaj ve yüzme içindir.</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> Adaptasyon kalıtsaldır ve türün tüm bireylerinde görülür; modifikasyon çevreye bağlı, kalıtsal olmayan değişimdir.</div><div class=\"sv-w\"><b>Tuzak:</b> D’de kıllar ile derinin görevleri karıştırılmış.</div><div class=\"sv-a\">Cevap <b>A</b></div></div>",
   "lb": "MEB Tekrar Fasikülü 1 · 55. soru"
+ },
+ "mebi-fen-y08-1": {
+  "t": "fen-basinc",
+  "a": "B",
+  "o": 100097,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>K: taban 5 cm × 10 cm, yükseklik 2 cm. L: taban 5 cm × 5 cm, yükseklik 2 cm. Aynı madde, homojen.</li><li>İkinci durumda L, K'nin üzerine konmuş; K zeminde.</li></ul><b>İstenen</b><p>Doğru yargılar.</p></div><ol class=\"sv-s\"><li><b>Aynı madde ve aynı yükseklikteki düzgün bloklar</b> Ağırlık ve taban alanı aynı oranda değişir → basınç <b>yalnız yüksekliğe</b> bağlı kalır. K ve L'nin yüksekliği 2 cm → basınçları eşit (I doğru).</li><li><b>L'nin K üzerindeki basıncı</b> L yine aynı yüzeyiyle (5×5) duruyor, ağırlığı aynı → basınç değişmez (II doğru).</li><li><b>K'nin zemine basıncı</b> Üstüne L eklenince ağırlık arttı, taban aynı → basınç <b>artar</b> (III yanlış).</li></ol><table class=\"sv-c\"><tr><td>A</td><td>II de doğru.</td></tr><tr class=\"ok\"><td>B</td><td>I ve II → doğru.</td></tr><tr><td>C</td><td>III yanlış.</td></tr><tr><td>D</td><td>III yanlış.</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> P = F ÷ S. Kuvvet ve yüzey aynı oranda artarsa basınç değişmez.</div><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 8 · 1. soru"
+ },
+ "mebi-fen-y08-2": {
+  "t": "fen-basinc",
+  "a": "D",
+  "o": 100098,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>K: ağırlık G, yüzey 2S. L: ağırlık 2G, yüzey 2S. M: ağırlık 2G, yüzey S.</li></ul><b>İstenen</b><p>Doğru yargılar.</p></div><ol class=\"sv-s\"><li><b>Basınçları hesapla</b> P<sub>K</sub> = G/2S; P<sub>L</sub> = 2G/2S = G/S; P<sub>M</sub> = 2G/S.</li><li><b>I</b> K ve L'nin yüzeyi aynı, ağırlığı farklı → ağırlık etkisi test edilir, doğru.</li><li><b>II</b> L ve M'nin ağırlığı aynı, yüzeyi farklı → yüzey etkisi test edilir, doğru.</li><li><b>III</b> Kuma batma basınçla artar: M &gt; L &gt; K, doğru.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>II ve III de doğru.</td></tr><tr><td>B</td><td>III de doğru.</td></tr><tr><td>C</td><td>I de doğru.</td></tr><tr class=\"ok\"><td>D</td><td>I, II ve III → doğru.</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> Bir değişkeni test ederken yalnız o değişken farklı, diğerleri aynı olmalı.</div><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 8 · 2. soru"
+ },
+ "mebi-fen-y08-3": {
+  "t": "fen-basinc",
+  "a": "D",
+  "o": 100099,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>K: taban 2S, köşegen boyunca üst üçgen kısmı kesiliyor. L: taban 4S (2S + 2S), sağ yarısı kesiliyor.</li></ul><b>İstenen</b><p>Kesimden sonra basınçların değişimi.</p></div><ol class=\"sv-s\"><li><b>K</b> Kalan üçgen parça tabanın <b>tamamına</b> (2S) hâlâ değiyor ama ağırlığı yarıya iner → basınç <b>azalır</b>.</li><li><b>L</b> Yarısı kesilince ağırlık da taban alanı da <b>yarıya</b> iner → basınç <b>değişmez</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>L değişmez.</td></tr><tr><td>B</td><td>K azalır.</td></tr><tr><td>C</td><td>İkisi de artmaz.</td></tr><tr class=\"ok\"><td>D</td><td>Azalır – Değişmez → doğru.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 8 · 3. soru"
+ },
+ "mebi-fen-y08-4": {
+  "t": "fen-basinc",
+  "a": "C",
+  "o": 100100,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>I: 2G, yüzey 2S. II: 2G, yüzey 2S. III: 2G, yüzey S.</li></ul><b>İstenen</b><p>Basınç sıralaması.</p></div><ol class=\"sv-s\"><li><b>P = G ÷ S</b> P<sub>I</sub> = 2G/2S = G/S; P<sub>II</sub> = G/S; P<sub>III</sub> = 2G/S.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>III daha büyük.</td></tr><tr><td>B</td><td>I ile II eşit.</td></tr><tr class=\"ok\"><td>C</td><td>III &gt; I = II → doğru.</td></tr><tr><td>D</td><td>I ile II eşit.</td></tr></table><div class=\"sv-w\"><b>Tuzak:</b> Cismin şekli (yamuk, kare) değil, yere değen yüzey alanı önemlidir.</div><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 8 · 4. soru"
+ },
+ "mebi-fen-y08-5": {
+  "t": "fen-basinc",
+  "a": "A",
+  "o": 100101,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Birinci durumda cisim geniş tabanı 2S üzerinde, ikinci durumda ters çevrilip dar tabanı S üzerinde.</li></ul><b>İstenen</b><p>Doğru yargı.</p></div><ol class=\"sv-s\"><li><b>Ağırlık aynı, yüzey yarıya iniyor</b> Basınç = birim yüzeye düşen dik kuvvet → <b>artar</b>.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>Birim yüzeye uygulanan dik kuvvet (basınç) arttı → doğru.</td></tr><tr><td>B</td><td>İkinci durumda basınç daha fazla.</td></tr><tr><td>C</td><td>Azalmaz, artar.</td></tr><tr><td>D</td><td>Ağırlık değişmediği için ağırlık ilişkisi test edilemez; yüzey ilişkisi test edilir.</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> \"Birim yüzeye etki eden dik kuvvet\" basıncın tanımıdır.</div><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 8 · 5. soru"
+ },
+ "mebi-fen-y08-6": {
+  "t": "fen-basinc",
+  "a": "D",
+  "o": 100102,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Birinci deney: 1, 2, 3 tuğlada basınç P, 2P, 3P. İkinci deney: 1, 2, 3 tuğlada basınç hep 2P.</li></ul><b>İstenen</b><p>Yanlış yargı.</p></div><ol class=\"sv-s\"><li><b>Birinci deney</b> Basınç tuğla sayısıyla aynı oranda artıyor → yüzey değişmiyor, yalnız ağırlık artıyor → tuğlalar <b>üst üste</b>.</li><li><b>İkinci deney</b> Basınç sabit → ağırlık ve yüzey <b>aynı oranda</b> artıyor → tuğlalar <b>yan yana</b>. Tek tuğlada basınç 2P (birinci deneydekinin iki katı) → dar yüzey yere değiyor.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Doğru.</td></tr><tr><td>B</td><td>Doğru.</td></tr><tr><td>C</td><td>Doğru.</td></tr><tr class=\"ok\"><td>D</td><td>Birinci deneyde yüzey değişmedi; basınç ağırlık arttığı için arttı → yanlış, doğru cevap.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 8 · 6. soru"
+ },
+ "mebi-fen-y08-7": {
+  "t": "fen-basinc",
+  "a": "B",
+  "o": 100103,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul></ul><b>İstenen</b><p>Basıncın ARTIRILMASININ amaçlandığı uygulama.</p></div><ol class=\"sv-s\"><li><b>Basıncı artırmak için yüzey <b>küçültülür</b></b> Zincir, tekerleğin buza değdiği yüzeyi küçültür; zincir halkaları buza batarak kaymayı önler.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Çok tekerlek → yüzey artar, basınç azalır.</td></tr><tr class=\"ok\"><td>B</td><td>Tekerleğe zincir → basınç artar, doğru.</td></tr><tr><td>C</td><td>Kar ayakkabısı → yüzey artar, basınç azalır.</td></tr><tr><td>D</td><td>Palet → yüzey artar, basınç azalır.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 8 · 7. soru"
+ },
+ "mebi-fen-y08-8": {
+  "t": "fen-basinc",
+  "a": "D",
+  "o": 100104,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Düzenekler (özdeş küpler): 1) 2 küp yan yana, taban 2 küp. 2) 2 küp üst üste, taban 1 küp. 3) 3 küp yan yana, taban 3 küp. 4) 3 küp, taban 1 küp.</li></ul><b>İstenen</b><p>Basıncın ağırlıkla ilişkisini test eden düzenek çifti.</p></div><ol class=\"sv-s\"><li><b>Kontrol edilen değişken</b> Yüzey <b>aynı</b>, ağırlık <b>farklı</b> olmalı.</li><li><b>Uygun çift</b> 2 ve 4: ikisinin tabanı 1 küp, ağırlıkları 2 ve 3 küp.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Yüzeyler farklı (2 ve 1).</td></tr><tr><td>B</td><td>Yüzeyler farklı (2 ve 3).</td></tr><tr><td>C</td><td>Yüzeyler farklı (2 ve 1).</td></tr><tr class=\"ok\"><td>D</td><td>2 ve 4 → doğru.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 8 · 8. soru"
+ },
+ "mebi-fen-y08-9": {
+  "t": "fen-basinc",
+  "a": "A",
+  "o": 100105,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul></ul><b>İstenen</b><p>Katı basıncıyla ilgili doğru yargı.</p></div><ol class=\"sv-s\"><li><b>Kuralları hatırla</b> Katılar <b>ağırlıkları</b> nedeniyle basınç yapar; basınç ağırlıkla doğru, yüzey alanıyla ters orantılıdır; katılar <b>kuvveti</b> aynen iletir, basıncı değil.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>Ağırlıkları nedeniyle basınç oluşturur → doğru.</td></tr><tr><td>B</td><td>Ağırlıkla doğru orantılıdır.</td></tr><tr><td>C</td><td>Basıncı her yöne aynen ileten sıvılardır.</td></tr><tr><td>D</td><td>Yüzey alanıyla ters orantılıdır.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 8 · 9. soru"
+ },
+ "mebi-fen-y08-10": {
+  "t": "fen-basinc",
+  "a": "C",
+  "o": 100106,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Raptiyeye iki parmakla kuvvet uygulanıyor: geniş uçtaki parmak acımıyor, sivri uçtaki parmak acıyor.</li></ul><b>İstenen</b><p>Bu durumun nedeni.</p></div><ol class=\"sv-s\"><li><b>Kuvvet aynı</b> Katılar kuvveti aynen iletir; iki parmağa da <b>aynı kuvvet</b> etki eder.</li><li><b>Fark yüzeyden</b> Sivri uçta yüzey çok küçük → basınç çok büyük → acı.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>İletilen kuvvet değişmez.</td></tr><tr><td>B</td><td>Katılar basıncı değil kuvveti iletir.</td></tr><tr class=\"ok\"><td>C</td><td>Basıncın yüzey alanına bağlı olması → doğru.</td></tr><tr><td>D</td><td>Kuvvet iki uçta eşittir.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 8 · 10. soru"
+ },
+ "mebi-fen-y08-11": {
+  "t": "fen-basinc",
+  "a": "D",
+  "o": 100107,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul></ul><b>İstenen</b><p>Basınçla ilgili YANLIŞ bilgi.</p></div><ol class=\"sv-s\"><li><b>Bilgileri kontrol et</b> P harfi, birimi Pascal, katı-sıvı-gazın basınç uygulaması doğru.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Doğru bilgi.</td></tr><tr><td>B</td><td>Doğru bilgi.</td></tr><tr><td>C</td><td>Doğru bilgi.</td></tr><tr class=\"ok\"><td>D</td><td>Katı basıncı hem <b>ağırlığa</b> hem <b>yüzey alanına</b> bağlıdır; \"sadece\" yanlış → doğru cevap.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 8 · 11. soru"
+ },
+ "mebi-fen-y08-12": {
+  "t": "fen-basinc",
+  "a": "B",
+  "o": 100108,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Ördek ayağının taban alanı tavuk ayağından büyük.</li></ul><b>İstenen</b><p>Doğru yargı.</p></div><ol class=\"sv-s\"><li><b>P = G ÷ S</b> Ördeğin yüzeyi büyük. Ağırlıklar eşitse tavuğun basıncı büyük olur.</li><li><b>Eşit basınç için</b> G/S oranları eşit olmalı; yüzeyi küçük olan tavuk daha <b>hafif</b> olmalı.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Ağırlık eşitse tavuk daha fazla basınç yapar.</td></tr><tr class=\"ok\"><td>B</td><td>Tavuk ördekten hafifse basınçlar eşit olabilir → doğru.</td></tr><tr><td>C</td><td>Ağırlıklar bilinmediği için \"kesinlikle\" denemez.</td></tr><tr><td>D</td><td>Basınçlar eşitse tavuk daha hafiftir.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 8 · 12. soru"
+ },
+ "mebi-fen-y08-13": {
+  "t": "fen-basinc",
+  "a": "A",
+  "o": 100109,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Ali kar ayakkabısıyla, Ahmet botla yürüyor; kütleleri ve ayakkabı numaraları aynı; Ali karda daha az batıyor.</li></ul><b>İstenen</b><p>Temel sebep.</p></div><ol class=\"sv-s\"><li><b>Ağırlık aynı</b> Fark <b>yüzey alanından</b> gelir. Kar ayakkabısı geniş → basınç küçük → az batar.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>Yüzeyi artırıp basıncı azaltması → doğru.</td></tr><tr><td>B</td><td>Kütleler aynı; dik kuvvetler (ağırlıklar) neredeyse eşit.</td></tr><tr><td>C</td><td>Ağır ayakkabı daha çok batırırdı.</td></tr><tr><td>D</td><td>Ayakkabı ağırlığı azaltmaz.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 8 · 13. soru"
+ },
+ "mebi-fen-y09-1": {
+  "t": "fen-basinc",
+  "a": "C",
+  "o": 100110,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Sıvı basıncı derinlikle artar. Deliklerden fışkıran suyun ulaştığı uzaklıklar: K 30 cm, L 10 cm, M 20 cm.</li></ul><b>İstenen</b><p>Noktaların tabana olan yüksekliklerinin sıralaması.</p></div><ol class=\"sv-s\"><li><b>Uzaklık ↔ basınç</b> Su en uzağa basıncın en büyük olduğu delikten fışkırır → basınç sırası K &gt; M &gt; L.</li><li><b>Basınç ↔ derinlik ↔ yükseklik</b> En büyük basınç = en derin = tabana <b>en yakın</b>. Yükseklik sırası tersine döner: L &gt; M &gt; K.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>K, M'den yukarıda olamaz.</td></tr><tr><td>B</td><td>Bu derinlik sırasıdır, yükseklik değil.</td></tr><tr class=\"ok\"><td>C</td><td>L &gt; M &gt; K → doğru.</td></tr><tr><td>D</td><td>M, L'den aşağıdadır.</td></tr></table><div class=\"sv-w\"><b>Tuzak:</b> Soru derinliği değil, tabana olan uzaklığı soruyor; sıralama ters çevrilmeli.</div><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 9 · 1. soru"
+ },
+ "mebi-fen-y09-2": {
+  "t": "fen-basinc",
+  "a": "D",
+  "o": 100111,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Üstü açık kapta h yüksekliğinde su; bir kenarı sızdırmaz hareketli piston. K noktası kabın tabanında.</li></ul><b>İstenen</b><p>Ayrı ayrı yapıldığında taban basıncını artıran işlemler.</p></div><ol class=\"sv-s\"><li><b>Basıncı artıranlar</b> P = derinlik × yoğunluk; ikisinden biri artarsa basınç artar.</li><li><b>I</b> Yoğunluk büyük sıvı → basınç artar.</li><li><b>II</b> Seviye 2h → derinlik artar → basınç artar.</li><li><b>III</b> Piston içeri itilince kap daralır, aynı su daha yükseğe çıkar → derinlik artar → basınç artar.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>II ve III de artırır.</td></tr><tr><td>B</td><td>III de artırır.</td></tr><tr><td>C</td><td>I de artırır.</td></tr><tr class=\"ok\"><td>D</td><td>I, II ve III → doğru.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 9 · 2. soru"
+ },
+ "mebi-fen-y09-3": {
+  "t": "fen-basinc",
+  "a": "A",
+  "o": 100112,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Soldaki geniş kap su dolu; sağdaki dar kap boş; tıpa açılınca su sağa geçiyor ve denge kuruluyor. K soldaki kabın tabanında, boru hizasında; M sağdaki kapta aynı hizada; L sağdaki kabın en altında.</li></ul><b>İstenen</b><p>Doğru yargılar.</p></div><ol class=\"sv-s\"><li><b>I</b> Su sağa akınca soldaki seviye düşer → K'nin üstündeki su azalır → K'deki basınç <b>azalır</b>, doğru.</li><li><b>II</b> Dengede yüzeyler aynı seviyededir; L, K'den daha aşağıda (daha derinde) → P<sub>L</sub> &gt; P<sub>K</sub>, yanlış.</li><li><b>III</b> K ile M aynı yükseklikte → dengede basınçları <b>eşit</b>, yanlış.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>Yalnız I → doğru.</td></tr><tr><td>B</td><td>II yanlış.</td></tr><tr><td>C</td><td>II ve III yanlış.</td></tr><tr><td>D</td><td>II ve III yanlış.</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> Bağlantılı kaplarda dengede aynı yatay seviyedeki noktaların basıncı eşittir.</div><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 9 · 3. soru"
+ },
+ "mebi-fen-y09-4": {
+  "t": "fen-basinc",
+  "a": "B",
+  "o": 100113,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Eşit hacimde aynı sıvı. K: düz, taban 2S. L: düz, taban S. M: yukarı doğru genişleyen, taban 2S. N: yukarı doğru daralan, taban S.</li></ul><b>İstenen</b><p>Taban basınçlarının sıralaması.</p></div><ol class=\"sv-s\"><li><b>Aynı sıvıda basınç yalnız <b>yüksekliğe</b> bağlı</b> Hacim aynı olduğundan dar kapta sıvı yükselir.</li><li><b>Yükseklikleri karşılaştır</b> Taban S olanlar (L, N) daha yüksek. N yukarı daraldığı için L'den de yüksek. Taban 2S olanlardan M yukarı genişlediği için K'den alçak.</li><li><b>Sıralama</b> N &gt; L &gt; K &gt; M.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Taban alanları aynı olsa da kap şekilleri farklı; yükseklikler eşit değil.</td></tr><tr class=\"ok\"><td>B</td><td>N &gt; L &gt; K &gt; M → doğru.</td></tr><tr><td>C</td><td>Sıralama ters.</td></tr><tr><td>D</td><td>Eşitlik yok.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 9 · 4. soru"
+ },
+ "mebi-fen-y09-5": {
+  "t": "fen-basinc",
+  "a": "C",
+  "o": 100114,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>K: d yoğunluk, 2h derinlik. L: 2d, h. M: 2d, h (geniş kap).</li></ul><b>İstenen</b><p>Taban basınçlarının ilişkisi.</p></div><ol class=\"sv-s\"><li><b>P ∝ derinlik × yoğunluk</b> K: 2h · d = 2hd. L: h · 2d = 2hd. M: h · 2d = 2hd.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>M geniş olsa da basınç taban alanına bağlı değil.</td></tr><tr><td>B</td><td>Hepsi eşit.</td></tr><tr class=\"ok\"><td>C</td><td>P<sub>K</sub> = P<sub>L</sub> = P<sub>M</sub> → doğru.</td></tr><tr><td>D</td><td>Hepsi eşit.</td></tr></table><div class=\"sv-w\"><b>Tuzak:</b> Sıvı basıncı kabın genişliğine ya da sıvının miktarına bağlı değildir.</div><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 9 · 5. soru"
+ },
+ "mebi-fen-y09-6": {
+  "t": "fen-basinc",
+  "a": "D",
+  "o": 100115,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Özdeş kaplar: I'de h yüksekliğinde su (d = 1), II'de h yüksekliğinde yağ (d = 0,8).</li></ul><b>İstenen</b><p>YANLIŞ yargı.</p></div><ol class=\"sv-s\"><li><b>A</b> Derinlik aynı, yoğunluk farklı → yoğunluk etkisi gösterilebilir, doğru.</li><li><b>B</b> II'ye aynı miktar yağ eklenince yükseklik 2h olur → basınç iki katı, doğru.</li><li><b>C</b> h · 1 &gt; h · 0,8 → doğru.</li><li><b>D</b> Yağ I'e dökülünce taban basıncı = h · 1 + h · 0,8 = 1,8 birim; ilk basınç 1 birim → iki katı <b>olmaz</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Doğru yargı.</td></tr><tr><td>B</td><td>Doğru yargı.</td></tr><tr><td>C</td><td>Doğru yargı.</td></tr><tr class=\"ok\"><td>D</td><td>Yanlış yargı → doğru cevap.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 9 · 6. soru"
+ },
+ "mebi-fen-y09-7": {
+  "t": "fen-basinc",
+  "a": "B",
+  "o": 100116,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Özdeş musluklarla doldurulan I, II, III kapları; grafikte K'deki basınç: 0–1 s sıfır, 1–2 s hızla P'ye çıkıyor, 2–3 s sabit, 3–6 s yavaşça 2P'ye çıkıyor.</li></ul><b>İstenen</b><p>Grafiğin ait olabileceği kaplar.</p></div><ol class=\"sv-s\"><li><b>Grafiği oku</b> Önce su K'ye ulaşmıyor (0), sonra dar bir bölmede hızla yükseliyor, sonra başka bir bölme dolarken K'nin üstü değişmiyor (sabit), en sonunda geniş bir kesitte yavaş yükseliyor.</li><li><b>I</b> Musluk soldaki bölmeyi doldurur, su bölmeden taşıp K'nin bulunduğu dar ara bölmeye geçer (hızlı artış), sonra sağ bölme dolarken sabit, sonra tüm genişlikte yavaş artış → uyar.</li><li><b>II</b> Su önce alttaki bölmeleri doldurur, K seviyesine ulaşınca basınç başlar; çıkıntılı bölmeler dolarken seviye bekler, sonra artar → uyar.</li><li><b>III</b> K yan duvarda ve önünde engel yok; su K'ye ulaştıktan sonra basınç kesintisiz artar, sabit bölüm oluşmaz → uymaz.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>II de uyar.</td></tr><tr class=\"ok\"><td>B</td><td>I ve II → doğru.</td></tr><tr><td>C</td><td>III uymaz.</td></tr><tr><td>D</td><td>III uymaz.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 9 · 7. soru"
+ },
+ "mebi-fen-y09-8": {
+  "t": "fen-basinc",
+  "a": "B",
+  "o": 100117,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Su dolu kaba tuz eklenince bir miktar su taştı; tuz çözündü. Sıvı seviyesi yine kabın ağzında.</li></ul><b>İstenen</b><p>Taban basıncının değişimi.</p></div><ol class=\"sv-s\"><li><b>Derinlik</b> Kap yine ağzına kadar dolu → derinlik aynı.</li><li><b>Yoğunluk</b> Tuzlu su, saf sudan <b>yoğundur</b> → basınç artar.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Taşma basıncı artırmaz.</td></tr><tr class=\"ok\"><td>B</td><td>Yoğunluk arttığı için basınç arttı → doğru.</td></tr><tr><td>C</td><td>Derinlik aynı ama yoğunluk değişti.</td></tr><tr><td>D</td><td>Seviye düşmedi; basınç azalmadı.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 9 · 8. soru"
+ },
+ "mebi-fen-y09-9": {
+  "t": "fen-basinc",
+  "a": "A",
+  "o": 100118,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Özdeş bölmeli kaplar. K: haç biçimli, simetrik. L: T biçimli, geniş kısım üstte, sıvı dar gövdeyi doldurmuş (3 bölme yükseklik). M: düz dikdörtgen kap. N: altta sola, üstte sağa çıkıntılı kap.</li></ul><b>İstenen</b><p>Ters çevrilince taban basıncı AZALAN kaplar.</p></div><ol class=\"sv-s\"><li><b>Basınç yükseklikle değişir</b> Ters çevrilince sıvı yüksekliği azalan kabın basıncı azalır.</li><li><b>L</b> 3 bölmelik sıvı ters çevrilince geniş kısma (3 bölme genişlik) dolar → yükseklik 3h'ten h'ye iner, basınç <b>azalır</b>.</li><li><b>Diğerleri</b> K ve M simetrik → aynı yükseklik. N'de ters çevrilince üstteki çıkıntı alta gelir, alt sıra yine 2 bölme genişliğinde → yükseklik değişmez.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>Yalnız L → doğru.</td></tr><tr><td>B</td><td>K değişmez.</td></tr><tr><td>C</td><td>K ve N değişmez.</td></tr><tr><td>D</td><td>M ve N değişmez.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 9 · 9. soru"
+ },
+ "mebi-fen-y09-10": {
+  "t": "fen-basinc",
+  "a": "A",
+  "o": 100119,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Kesit alanları ve şekilleri farklı kollardan oluşan, alttan birbirine bağlı bir bileşik kap.</li></ul><b>İstenen</b><p>Su dolduktan sonraki seviyeler.</p></div><ol class=\"sv-s\"><li><b>Bileşik kap kuralı</b> Kollar alttan bağlıysa ve açıksa aynı sıvının yüzeyi <b>her kolda aynı yatay seviyede</b> olur; kolun şekli ve genişliği önemli değildir.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>Bütün kollarda seviye aynı → doğru.</td></tr><tr><td>B</td><td>Seviyeler farklı.</td></tr><tr><td>C</td><td>Seviyeler farklı.</td></tr><tr><td>D</td><td>Seviyeler farklı.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 9 · 10. soru"
+ },
+ "mebi-fen-y09-11": {
+  "t": "fen-basinc",
+  "a": "C",
+  "o": 100120,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Derinlikler: K en derin, L en sığ, M ortada. Taban basınçları üçünde eşit.</li></ul><b>İstenen</b><p>Doğru yargılar.</p></div><ol class=\"sv-s\"><li><b>P = derinlik × yoğunluk sabit</b> Derinlik küçükse yoğunluk büyük olmalı → yoğunluk sırası L &gt; M &gt; K.</li><li><b>I</b> K, L'den yoğun değil → yanlış.</li><li><b>II</b> L &gt; M → doğru.</li><li><b>III</b> Eşit derinlikte yoğunluğu büyük olan (M) daha çok basınç yapar → doğru.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>III de doğru.</td></tr><tr><td>B</td><td>I yanlış.</td></tr><tr class=\"ok\"><td>C</td><td>II ve III → doğru.</td></tr><tr><td>D</td><td>I yanlış.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 9 · 11. soru"
+ },
+ "mebi-fen-y09-12": {
+  "t": "fen-basinc",
+  "a": "D",
+  "o": 100121,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Özdeş kare bölmeli kap su ile tamamen dolu; su yüzeyi en yüksek bölmenin üstünde (4h). Noktaların yüksekliği: L en altta, sonra M, N ve K aynı seviyede, T en üstte.</li></ul><b>İstenen</b><p>Basınç sıralaması.</p></div><ol class=\"sv-s\"><li><b>Basınç derinlikle artar</b> En alttaki nokta en derindir.</li><li><b>Sırala</b> L (en derin) &gt; M &gt; N = K (aynı seviye) &gt; T (en sığ).</li></ol><table class=\"sv-c\"><tr><td>A</td><td>N ile K aynı seviyede, eşit olmalı.</td></tr><tr><td>B</td><td>Tersi.</td></tr><tr><td>C</td><td>Tersi.</td></tr><tr class=\"ok\"><td>D</td><td>P<sub>L</sub> &gt; P<sub>M</sub> &gt; P<sub>N</sub> = P<sub>K</sub> &gt; P<sub>T</sub> → doğru.</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> Kabın şekli ne olursa olsun, aynı yatay seviyedeki noktalarda basınç eşittir.</div><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 9 · 12. soru"
+ },
+ "mebi-fen-y10-1": {
+  "t": "fen-basinc",
+  "a": "D",
+  "o": 100122,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Torricelli deniz seviyesinde, 0 °C'de cıvalı tüpü ters çevirip cıva dolu kaba daldırdı; cıva 76 cm'de durdu.</li></ul><b>İstenen</b><p>Doğru yargılar.</p></div><ol class=\"sv-s\"><li><b>I</b> Yükseldikçe açık hava basıncı azalır → daha kısa cıva sütunu dengeler, doğru.</li><li><b>II</b> Cıva sütununun basıncı = açık hava basıncı olduğunda denge olur, doğru.</li><li><b>III</b> Aynı basıncı dengelemek için yoğunluğu az olan su çok daha yükseğe çıkar (yaklaşık 10 m), doğru.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>III de doğru.</td></tr><tr><td>B</td><td>II de doğru.</td></tr><tr><td>C</td><td>I de doğru.</td></tr><tr class=\"ok\"><td>D</td><td>I, II ve III → doğru.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 10 · 1. soru"
+ },
+ "mebi-fen-y10-2": {
+  "t": "fen-basinc",
+  "a": "D",
+  "o": 100123,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Süpürgenin fanı içerideki havayı dışarı üfleyerek süpürge içindeki basıncı azaltır.</li></ul><b>İstenen</b><p>Doğru yargılar.</p></div><ol class=\"sv-s\"><li><b>I</b> İç basınç azaldı → dıştaki açık hava basıncı daha büyük, doğru.</li><li><b>II</b> Akışkanlar yüksek basınçtan alçak basınca hareket eder → hava ve toz içeri çekilir, doğru.</li><li><b>III</b> İç basınç düşünce dış hava, açık hava basıncıyla içeri itilir, doğru.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>III de doğru.</td></tr><tr><td>B</td><td>II de doğru.</td></tr><tr><td>C</td><td>I de doğru.</td></tr><tr class=\"ok\"><td>D</td><td>I, II ve III → doğru.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 10 · 2. soru"
+ },
+ "mebi-fen-y10-3": {
+  "t": "fen-basinc",
+  "a": "C",
+  "o": 100124,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Damlalığın plastik kısmı sıkılıp suya daldırılıyor, bırakılınca su damlalıkta yükseliyor.</li></ul><b>İstenen</b><p>Suyun yükselme nedeni.</p></div><ol class=\"sv-s\"><li><b>Sıkınca hava dışarı çıkar</b> Bırakınca damlalığın içindeki basınç <b>düşer</b>.</li><li><b>Dış basınç baskın</b> Bardaktaki su yüzeyine etki eden açık hava basıncı, iç basınçtan büyük olduğu için suyu damlalığa iter.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Açık hava basıncı artmaz; iç basınç azalır.</td></tr><tr><td>B</td><td>İç basınç artmaz, azalır.</td></tr><tr class=\"ok\"><td>C</td><td>Açık hava basıncının içteki basınçtan büyük olması → doğru.</td></tr><tr><td>D</td><td>Miktar karşılaştırması basıncı açıklamaz.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 10 · 3. soru"
+ },
+ "mebi-fen-y10-4": {
+  "t": "fen-basinc",
+  "a": "B",
+  "o": 100125,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Altimetre, ölçtüğü açık hava basıncını yazılımla deniz seviyesinden yüksekliğe çevirir.</li></ul><b>İstenen</b><p>Doğru yargılar.</p></div><ol class=\"sv-s\"><li><b>Temel ilke</b> Yükseklik arttıkça açık hava basıncı <b>azalır</b> (ters orantı).</li><li><b>I</b> Basınç düşüşü = yükseklik artışı, doğru.</li><li><b>II</b> Yükseklik artınca basınç artmaz, azalır → yanlış.</li><li><b>III</b> Ters orantı ilkesine dayanır, doğru.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>II yanlış.</td></tr><tr class=\"ok\"><td>B</td><td>I ve III → doğru.</td></tr><tr><td>C</td><td>II yanlış.</td></tr><tr><td>D</td><td>II yanlış.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 10 · 4. soru"
+ },
+ "mebi-fen-y10-5": {
+  "t": "fen-basinc",
+  "a": "D",
+  "o": 100126,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul></ul><b>İstenen</b><p>Açık hava basıncının etkisinin olduğu durumlar.</p></div><ol class=\"sv-s\"><li><b>I</b> Yükseğe çıkınca dış basınç azalır, kulak içindeki basınçla fark oluşur → kulak tıkanır, etkili.</li><li><b>II</b> Vantuzun içinde hava yok; dıştan açık hava basıncı onu yüzeye bastırır → çekmek zor, etkili.</li><li><b>III</b> Poşetteki hava boşaltılınca açık hava basıncı poşeti cisme bastırır, etkili.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>I ve III de etkili.</td></tr><tr><td>B</td><td>III de etkili.</td></tr><tr><td>C</td><td>II de etkili.</td></tr><tr class=\"ok\"><td>D</td><td>I, II ve III → doğru.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 10 · 5. soru"
+ },
+ "mebi-fen-y10-6": {
+  "t": "fen-basinc",
+  "a": "A",
+  "o": 100127,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Ağzına kâğıt kapatılan su dolu bardak ters çevrildiğinde kâğıt düşmüyor: alttan etki eden açık hava basıncı, suyun kâğıda yaptığı basınçtan büyük.</li></ul><b>İstenen</b><p>Aynı ilkeye dayanan örnekler.</p></div><ol class=\"sv-s\"><li><b>İlke</b> İç basınç düşük/az, <b>dıştaki açık hava basıncı</b> cismi iter veya tutar.</li><li><b>I</b> Vantuz → dış basınç bastırır, benzer.</li><li><b>II</b> Pipette hava çekilince dış basınç meyve suyunu iter, benzer.</li><li><b>III</b> Damacanaya pompa ile hava basmak → içerideki gaz basıncını artırmak; açık hava basıncının iterek etkisi değil, benzemez.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>I ve II → doğru.</td></tr><tr><td>B</td><td>III benzemez.</td></tr><tr><td>C</td><td>III benzemez.</td></tr><tr><td>D</td><td>III benzemez.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 10 · 6. soru"
+ },
+ "mebi-fen-y10-7": {
+  "t": "fen-basinc",
+  "a": "B",
+  "o": 100128,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>1. aşama: pipet takılı kutu değişmiyor. 2. aşama: pipetle hava çekiliyor, kutu içe çöküyor. 3. aşama: içeri hava girince kutu eski hâline dönüyor.</li></ul><b>İstenen</b><p>Doğru yargı.</p></div><ol class=\"sv-s\"><li><b>1. aşama</b> İç basınç = dış basınç → dengede, değişim yok (açık hava basıncı yine etki eder).</li><li><b>2. aşama</b> Hava çekilince iç basınç düşer → dıştaki açık hava basıncı büyük gelir → kutu <b>içe çöker</b>.</li><li><b>3. aşama</b> Hava girince iç ve dış basınç yeniden <b>dengelenir</b>; açık hava basıncı ortadan kalkmaz.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Açık hava basıncı etki eder ama iç basınçla dengelenir.</td></tr><tr class=\"ok\"><td>B</td><td>Açık hava basıncı iç basınçtan büyük → doğru.</td></tr><tr><td>C</td><td>Açık hava basıncı ortadan kalkmaz.</td></tr><tr><td>D</td><td>Çökme dış basınç ile iç basıncın farkından olur, yalnız içten değil.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 10 · 7. soru"
+ },
+ "mebi-fen-y10-8": {
+  "t": "fen-basinc",
+  "a": "A",
+  "o": 100129,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Magdeburg: İçindeki hava boşaltılmış yarım küreleri atlar ayıramadı; musluk açılınca kolayca ayrıldı.</li></ul><b>İstenen</b><p>Doğru yargılar.</p></div><ol class=\"sv-s\"><li><b>I</b> İçeride hava yok → dıştaki açık hava basıncı küreleri birbirine bastırır, doğru.</li><li><b>II</b> Hava girince iç basınç dış basınçla eşitlenir → bastıran net etki kalmaz, doğru.</li><li><b>III</b> İç basınç dış basınçtan <b>büyük olmaz</b>, eşit olur → yanlış.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>I ve II → doğru.</td></tr><tr><td>B</td><td>III yanlış.</td></tr><tr><td>C</td><td>III yanlış.</td></tr><tr><td>D</td><td>III yanlış.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 10 · 8. soru"
+ },
+ "mebi-fen-y10-9": {
+  "t": "fen-basinc",
+  "a": "D",
+  "o": 100130,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Görsel: K düzeneği P noktasında (en alçak), L düzeneği R'de (orta), M düzeneği S'de (en yüksek). Sıvı yükseklikleri h<sub>1</sub> = h<sub>2</sub> = h<sub>3</sub>.</li></ul><b>İstenen</b><p>YANLIŞ yargı.</p></div><ol class=\"sv-s\"><li><b>Açık hava basınçları</b> Alçak yerde basınç büyük → P<sub>P</sub> &gt; P<sub>R</sub> &gt; P<sub>S</sub>.</li><li><b>Yoğunluklar</b> Sütun basıncı = h × d açık hava basıncına eşit. h'ler eşit olduğundan büyük basınçtaki sıvı daha yoğun → d<sub>K</sub> &gt; d<sub>L</sub> &gt; d<sub>M</sub>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>K, R'ye çıkarsa basınç azalır → seviye azalır, doğru yargı.</td></tr><tr><td>B</td><td>Hepsi S'de aynı basınçta; yoğunluğu en az olan (M) en yükseğe çıkar → h<sub>3</sub> &gt; h<sub>2</sub> &gt; h<sub>1</sub>, doğru yargı.</td></tr><tr><td>C</td><td>R, P'den yüksekte → basıncı daha küçük, doğru yargı.</td></tr><tr class=\"ok\"><td>D</td><td>Yoğunluk sırası K &gt; L &gt; M; verilen sıra ters → yanlış, doğru cevap.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 10 · 9. soru"
+ },
+ "mebi-fen-y10-10": {
+  "t": "fen-basinc",
+  "a": "A",
+  "o": 100131,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Özdeş cam tüpler ve cıva ile K ve L noktalarında aynı sıcaklıkta Torricelli deneyi; h<sub>1</sub> &gt; h<sub>2</sub>.</li></ul><b>İstenen</b><p>Bağımsız, bağımlı ve sabit tutulan değişkenler.</p></div><ol class=\"sv-s\"><li><b>Değiştirilen</b> Deneyin yapıldığı <b>konum</b> (yükseklik) → bağımsız değişken.</li><li><b>Ölçülen</b> Cam borudaki <b>cıva yüksekliği</b> → bağımlı değişken.</li><li><b>Sabit tutulan</b> Aynı sıvı (cıva) yani <b>sıvının yoğunluğu</b>, aynı sıcaklık.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>Konum – cıva yüksekliği – sıvının yoğunluğu → doğru.</td></tr><tr><td>B</td><td>Bağımsız ve bağımlı değişken karıştırılmış.</td></tr><tr><td>C</td><td>Cam borunun kalınlığı cıva yüksekliğini etkilemeyen bir özelliktir; sonucu etkileyen ve sabit tutulan değişken sıvının yoğunluğudur.</td></tr><tr><td>D</td><td>Borunun kalınlığı değiştirilmedi.</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> Tüpün kalınlığı ve eğikliği Torricelli deneyinde cıva yüksekliğini değiştirmez.</div><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 10 · 10. soru"
+ },
+ "mebi-fen-y10-11": {
+  "t": "fen-basinc",
+  "a": "C",
+  "o": 100132,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>K 0 m: 76 cm; L 500 m: 71,7 cm; M 1000 m: 67,4 cm.</li></ul><b>İstenen</b><p>Yalnız tabloya göre kesinlikle doğru yargı.</p></div><ol class=\"sv-s\"><li><b>Tabloyu oku</b> Yükseklik arttıkça cıva yüksekliği azalıyor.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Su ile ilgili veri tabloda yok.</td></tr><tr><td>B</td><td>Sıcaklık ölçülmemiş.</td></tr><tr class=\"ok\"><td>C</td><td>Yukarı çıkıldıkça cıva seviyesi azalır → doğru.</td></tr><tr><td>D</td><td>Cıva azaldığına göre basınç azalır, artmaz.</td></tr></table><div class=\"sv-w\"><b>Tuzak:</b> Doğru bilgi olsa da tabloda yoksa \"yalnız tabloya göre\" seçilemez.</div><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 10 · 11. soru"
+ },
+ "mebi-fen-y10-12": {
+  "t": "fen-basinc",
+  "a": "B",
+  "o": 100133,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Deniz seviyesinde bırakılan esnek balon yükseliyor.</li></ul><b>İstenen</b><p>Hacim değişimi ve nedeni.</p></div><ol class=\"sv-s\"><li><b>Dış basınç</b> Yükseldikçe açık hava basıncı <b>azalır</b>.</li><li><b>Balonun durumu</b> İçteki gaz dışarıya göre daha büyük basınç uygular → esnek balon <b>genişler</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Küçülmez, büyür.</td></tr><tr class=\"ok\"><td>B</td><td>Büyür, çünkü açık hava basıncı azalır → doğru.</td></tr><tr><td>C</td><td>Gaz miktarı aynı olsa da dış basınç azaldığı için hacim artar.</td></tr><tr><td>D</td><td>Açık hava basıncı artmaz.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 10 · 12. soru"
+ },
+ "mebi-fen-y10-13": {
+  "t": "fen-basinc",
+  "a": "C",
+  "o": 100134,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Ambalajın içindeki hava vakumlanıyor; ambalaj yiyeceğin şeklini alarak büzüşüyor.</li></ul><b>İstenen</b><p>Doğru yargı.</p></div><ol class=\"sv-s\"><li><b>Vakum</b> İçteki hava alınınca iç basınç <b>azalır</b>.</li><li><b>Sonuç</b> Dıştaki açık hava basıncı ambalajı içe doğru bastırır.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>İç basınç artmaz, azalır.</td></tr><tr><td>B</td><td>Büzüşme dış basınç etkisidir, yiyeceğin basıncı değil.</td></tr><tr class=\"ok\"><td>C</td><td>İç basınç azalır, açık hava basıncı dıştan sıkıştırır → doğru.</td></tr><tr><td>D</td><td>Makine açık hava basıncını değiştirmez.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 10 · 13. soru"
+ },
+ "mebi-fen-y10-14": {
+  "t": "fen-basinc",
+  "a": "C",
+  "o": 100135,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Dik tüpte cıva yüksekliği 74 cm; ortam değiştirilmeden tüp eğiliyor.</li></ul><b>İstenen</b><p>Eğik tüpteki cıva yüksekliği.</p></div><ol class=\"sv-s\"><li><b>Denge koşulu</b> Cıva sütununun <b>düşey yüksekliği</b> açık hava basıncını dengeler.</li><li><b>Ortam aynı</b> Açık hava basıncı değişmedi → düşey yükseklik yine 74 cm. (Tüpteki cıvanın boyu uzar ama yükseklik aynı kalır.)</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Açı yüksekliği değiştirmez.</td></tr><tr><td>B</td><td>Tüpe daha çok cıva girer ama düşey yükseklik artmaz.</td></tr><tr class=\"ok\"><td>C</td><td>Açık hava basıncı değişmediği için yükseklik değişmez → doğru.</td></tr><tr><td>D</td><td>Sıvı basıncı açık hava basıncına eşit kalır.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 10 · 14. soru"
+ },
+ "mebi-fen-y11-1": {
+  "t": "fen-madde",
+  "a": "D",
+  "o": 100136,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul></ul><b>İstenen</b><p>Periyodik tabloyla ilgili doğru yargı.</p></div><ol class=\"sv-s\"><li><b>Temel bilgiler</b> Yatay sıra = <b>periyot</b>, dikey sütun = <b>grup</b>. Elementler artan <b>atom numarasına</b> (proton sayısına) göre dizilir. Periyot numarası = katman (yörünge) sayısı.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Grup ve periyot ters verilmiş.</td></tr><tr><td>B</td><td>Kütle numarasına değil atom numarasına göre sıralanır.</td></tr><tr><td>C</td><td>Aynı grup genelde benzer özellik gösterir ama \"kesinlikle\" denemez (ör. 1A'da H ametal, diğerleri metal).</td></tr><tr class=\"ok\"><td>D</td><td>Katman sayısı aynı olanlar aynı periyottadır → doğru.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 11 · 1. soru"
+ },
+ "mebi-fen-y11-2": {
+  "t": "fen-madde",
+  "a": "D",
+  "o": 100137,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>K, L'nin hemen üstünde (aynı grup); M, L'nin hemen sağında (aynı periyot).</li></ul><b>İstenen</b><p>Kesinlikle doğru yargı.</p></div><ol class=\"sv-s\"><li><b>Konumları oku</b> K-L aynı grup, L-M aynı periyot ve M bir grup sağda.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Aynı periyottakiler benzer özellik göstermez.</td></tr><tr><td>B</td><td>K ve L farklı periyotta.</td></tr><tr><td>C</td><td>Aynı grupta sınıf değişebilir (ör. B yarı metal, altındaki Al metal).</td></tr><tr class=\"ok\"><td>D</td><td>M soygaz (8A) ise L 7A grubundadır; 7A (halojenler) ametaldir → doğru.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 11 · 2. soru"
+ },
+ "mebi-fen-y11-3": {
+  "t": "fen-madde",
+  "a": "A",
+  "o": 100138,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>K: işlenebilir, tel ve levha olur. L: oda koşullarında katı, sıvı ya da gaz olabilir. M: fiziksel olarak metallere, kimyasal olarak ametallere benzer.</li></ul><b>İstenen</b><p>Metal – Ametal – Yarı metal eşleştirmesi.</p></div><ol class=\"sv-s\"><li><b>Eşleştir</b> Tel-levha → <b>metal</b> (K). Üç hâlde bulunabilir (Br sıvı, O gaz, C katı) → <b>ametal</b> (L). Arada özellikler → <b>yarı metal</b> (M).</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>K – L – M → doğru.</td></tr><tr><td>B</td><td>K ve L ters.</td></tr><tr><td>C</td><td>L ve M ters.</td></tr><tr><td>D</td><td>Hepsi karışık.</td></tr></table><div class=\"sv-w\"><b>Tuzak:</b> Metallerin de sıvı olanı (cıva) var ama gaz metal yoktur; üç hâlin hepsi ametallerde görülür.</div><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 11 · 3. soru"
+ },
+ "mebi-fen-y11-4": {
+  "t": "fen-madde",
+  "a": "B",
+  "o": 100139,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>M'nin proton sayısı K'ninkinden fazla; K ve M aynı grupta; L'nin periyot numarası K'ninkinden büyük.</li></ul><b>İstenen</b><p>Uygun yerleşim.</p></div><ol class=\"sv-s\"><li><b>K ve M</b> Aynı grupta, M daha büyük atom numaralı → M, K'nin <b>altında</b>.</li><li><b>L</b> K'den daha aşağı bir periyotta olmalı.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>K ile aynı grupta, K'nin altında L var; M, K ile aynı grupta değil.</td></tr><tr class=\"ok\"><td>B</td><td>K üstte, M altında, L M'nin yanında (K'den aşağıdaki periyotta) → doğru.</td></tr><tr><td>C</td><td>M, K'nin solunda; aynı grupta değil.</td></tr><tr><td>D</td><td>M, K'nin sağında; aynı grupta değil.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 11 · 4. soru"
+ },
+ "mebi-fen-y11-5": {
+  "t": "fen-madde",
+  "a": "C",
+  "o": 100140,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>K ve L aynı periyotta; L ve M aynı grupta; atom numarası en büyük M, en küçük K.</li></ul><b>İstenen</b><p>Kesinlikle doğru yargı.</p></div><ol class=\"sv-s\"><li><b>K ve L</b> Aynı periyotta K'nin atom numarası küçük → K, L'nin <b>solunda</b> → grup numarası küçük.</li><li><b>L ve M</b> Aynı grupta M daha büyük → M, L'nin altında.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Sınıfları farklı olabilir.</td></tr><tr><td>B</td><td>Aynı grupta benzerlik genellikle olur ama 1A'daki H gibi istisnalar nedeniyle kesin değil.</td></tr><tr class=\"ok\"><td>C</td><td>K'nin grup numarası L'ninkinden küçük → kesin, doğru.</td></tr><tr><td>D</td><td>M daha aşağıda → periyot numarası daha büyük.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 11 · 5. soru"
+ },
+ "mebi-fen-y11-6": {
+  "t": "fen-madde",
+  "a": "B",
+  "o": 100141,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Kesit (ilk 18 element): K 2. periyot 4A, L 2. periyot 5A, M 3. periyot 5A (L'nin altında).</li></ul><b>İstenen</b><p>Doğru yargı.</p></div><ol class=\"sv-s\"><li><b>Elementleri bul</b> K = C (6), L = N (7), M = P (15).</li></ol><table class=\"sv-c\"><tr><td>A</td><td>L'nin (7) atom numarası K'den (6) büyük.</td></tr><tr class=\"ok\"><td>B</td><td>K ve L aynı periyot, L ve M aynı grup → doğru.</td></tr><tr><td>C</td><td>C, N ve P'nin üçü de ametal.</td></tr><tr><td>D</td><td>M (15), K'den (6) 9 fazla.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 11 · 6. soru"
+ },
+ "mebi-fen-y11-7": {
+  "t": "fen-madde",
+  "a": "B",
+  "o": 100142,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>İşaretli kutular: H, He ve tablonun sağ üst bölgesi (ametaller).</li></ul><b>İstenen</b><p>Ametallerle ilgili YANLIŞ yargı.</p></div><ol class=\"sv-s\"><li><b>Ametal özellikleri</b> Isı ve elektriği iletmez, katı olanlar kırılgan, oda sıcaklığında katı-sıvı-gaz olabilir, erime-kaynama noktaları genelde <b>düşük</b>tür.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Doğru yargı.</td></tr><tr class=\"ok\"><td>B</td><td>Erime ve kaynama noktaları genelde düşüktür → yanlış, doğru cevap.</td></tr><tr><td>C</td><td>Doğru yargı.</td></tr><tr><td>D</td><td>Doğru yargı.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 11 · 7. soru"
+ },
+ "mebi-fen-y11-8": {
+  "t": "fen-madde",
+  "a": "D",
+  "o": 100143,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Görselde metaller, ametaller ve yarı metaller desenlerle gösteriliyor.</li></ul><b>İstenen</b><p>Doğru yargı.</p></div><ol class=\"sv-s\"><li><b>Grupların başını incele</b> 1A grubunu H (ametal), 2A'yı Be (metal), 3A'yı B (yarı metal) başlatır.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>1A'daki H ametaldir.</td></tr><tr><td>B</td><td>3. periyotta metal: Na, Mg, Al (3); ametal: P, S, Cl, Ar (4) → metal daha az.</td></tr><tr><td>C</td><td>1. periyot H (ametal) ile başlar.</td></tr><tr class=\"ok\"><td>D</td><td>Gruplar metal, ametal ya da yarı metalle başlayabilir → doğru.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 11 · 8. soru"
+ },
+ "mebi-fen-y11-9": {
+  "t": "fen-madde",
+  "a": "B",
+  "o": 100144,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>▲ 1. periyot 1A (H), ● 2. periyot 1A (Li), ♥ 2. periyot 7A (F).</li></ul><b>İstenen</b><p>YANLIŞ yargı.</p></div><ol class=\"sv-s\"><li><b>Sınıflar</b> H ametal, Li metal, F ametal.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>F (9) en büyük → doğru yargı.</td></tr><tr class=\"ok\"><td>B</td><td>H ve Li aynı grupta ama H ametal, Li metal; benzer kimyasal özellik göstermezler → yanlış, doğru cevap.</td></tr><tr><td>C</td><td>Li metal, F ametal, ikisi de 2. periyotta → doğru yargı.</td></tr><tr><td>D</td><td>H ve F ametal, iletken değil → doğru yargı.</td></tr></table><div class=\"sv-w\"><b>Tuzak:</b> 1A grubundaki H, grubun geri kalanına benzemez.</div><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 11 · 9. soru"
+ },
+ "mebi-fen-y11-10": {
+  "t": "fen-madde",
+  "a": "C",
+  "o": 100145,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>S: H (1. periyot 1A). P: Li (2. periyot 1A). Z: O (2. periyot 6A). Y: Al (3. periyot 3A). T: Cl (3. periyot 7A). R: Ar (3. periyot 8A).</li><li>K: 1A grubunda. L: tek atomlu gaz. M: moleküler yapıda. N: kendi sınıfındaki elementlerle bileşik oluşturmaz.</li></ul><b>İstenen</b><p>Doğru eşleştirme.</p></div><ol class=\"sv-s\"><li><b>Özellikleri bağla</b> L → soygaz (R). N → metaller birbirleriyle bileşik oluşturmaz → metal (Y = Al). M → O<sub>2</sub>, Cl<sub>2</sub>, H<sub>2</sub> gibi ametaller. K → S veya P.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>K: P doğru ama M: Y yanlış (Al metal, moleküler değil).</td></tr><tr><td>B</td><td>L: Z yanlış (O moleküler, tek atomlu değil).</td></tr><tr class=\"ok\"><td>C</td><td>L: R ve N: Y → ikisi de doğru.</td></tr><tr><td>D</td><td>N: S yanlış (H ametallerle bileşik yapar).</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 11 · 10. soru"
+ },
+ "mebi-fen-y11-11": {
+  "t": "fen-madde",
+  "a": "C",
+  "o": 100146,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>K: tamamı oda sıcaklığında katı olan sınıf (yarı metaller). L: hem metallerle hem ametallerle bağ kurar (ametal). M: tek atomlu gaz (soygaz). N: erime-kaynama noktası genelde yüksek (metal).</li></ul><b>İstenen</b><p>Doğru eşleştirme.</p></div><ol class=\"sv-s\"><li><b>Seçenekleri sına</b> C: B yarı metal ✓, S ametal ✓, Ar soygaz ✓, Li metal ✓.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Al metal, L olamaz; Be metal ✓ ama Al ✗.</td></tr><tr><td>B</td><td>N (azot) iki atomlu gazdır, tek atomlu değil.</td></tr><tr class=\"ok\"><td>C</td><td>B – S – Ar – Li → doğru.</td></tr><tr><td>D</td><td>He ✓ ama H ametal, N olamaz.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 11 · 11. soru"
+ },
+ "mebi-fen-y11-12": {
+  "t": "fen-madde",
+  "a": "A",
+  "o": 100147,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>K: parlak ya da mat olabilir. L: ısı ve elektriği iletmez. M: doğada tek atomlu gaz.</li></ul><b>İstenen</b><p>Sınıflar.</p></div><ol class=\"sv-s\"><li><b>Eşleştir</b> Parlak <b>ya da</b> mat → yarı metal. İletmez → ametal. Tek atomlu gaz → soygaz (ametal sınıfında sayılır).</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>Yarı metal – Ametal – Ametal → doğru.</td></tr><tr><td>B</td><td>Metaller hep parlaktır, mat olmaz.</td></tr><tr><td>C</td><td>Metal ısı ve elektriği iletir.</td></tr><tr><td>D</td><td>Soygazlar metal değildir.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 11 · 12. soru"
+ },
+ "mebi-fen-y11-13": {
+  "t": "fen-madde",
+  "a": "B",
+  "o": 100148,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Noktalı desen ametalleri, çizgili desen metalleri, dikey çizgili desen yarı metalleri gösteriyor.</li></ul><b>İstenen</b><p>YANLIŞ cevabı veren öğrenci.</p></div><ol class=\"sv-s\"><li><b>Cevapları sına</b> Ömer: ametaller metallerle bileşik yapar → doğru. Hayri: yarı metallerin iletkenliği metallerden az, ametallerden fazla → doğru. Şenol: metallerin erime-kaynama noktası genelde yüksek → doğru.</li><li><b>Faruk</b> Ametaller oda sıcaklığında katı (C, S), sıvı (Br) ya da gaz (O, N) olabilir; \"tamamı katı\" yanlış.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Doğru cevap vermiş.</td></tr><tr class=\"ok\"><td>B</td><td>Faruk → yanlış, doğru cevap.</td></tr><tr><td>C</td><td>Doğru cevap vermiş.</td></tr><tr><td>D</td><td>Doğru cevap vermiş.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 11 · 13. soru"
+ },
+ "mebi-fen-y11-14": {
+  "t": "fen-madde",
+  "a": "C",
+  "o": 100149,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul></ul><b>İstenen</b><p>Soldan sağa gidildikçe GERÇEKLEŞMEYEN durum.</p></div><ol class=\"sv-s\"><li><b>Soldan sağa</b> Atom (proton) numarası artar, grup numarası artar, metalik özellik azalır.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Gerçekleşir.</td></tr><tr><td>B</td><td>Gerçekleşir.</td></tr><tr class=\"ok\"><td>C</td><td>Proton sayısı artar; \"değişmez\" gerçekleşmez → doğru cevap.</td></tr><tr><td>D</td><td>Gerçekleşir.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 11 · 14. soru"
  }
 });
