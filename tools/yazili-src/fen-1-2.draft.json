@@ -1,0 +1,172 @@
+{
+ "id": "fen-1-2",
+ "sid": "fen",
+ "donem": 1,
+ "yazili": 2,
+ "q": [
+  {
+   "no": 1,
+   "text": "Dünya üzerinde konumları bilinmeyen K, L, M ve N şehirlerinin 21 Aralık tarihindeki gece ve gündüz\nsürelerine ait grafikler aşağıda verilmiştir.\nSüre (saat) Süre (saat) Süre (saat) Süre (saat)\n16\n14 14\n12\n10 10\n8\nK şehri L şehri M şehri N şehri\nGündüz süresi Gece süresi\nGrafiklerde verilenlere göre aşağıdaki soruları cevaplayınız.\na) Verilen şehirlerin hangi yarım kürede veya hangi özel konumda bulunduğunu yazınız.\nK şehri: \t\t\t\t\t\t M şehri:\nL şehri:\t\t\t\t\t\t N şehri:\nb) Verilen tarihten sonra hangi şehir ya da şehirler yaz mevsimini yaşar? Sebebi ile birlikte\naçıklayınız.",
+   "parts": [
+    {
+     "label": "a",
+     "key": ""
+    },
+    {
+     "label": "b",
+     "key": ""
+    }
+   ],
+   "sol_text": "a)\nK şehri: Kuzey yarım küre\t\t\t\t M şehri: Güney yarım küre\nL şehri: Ekvator\t\t\t\t\t N şehri: Güney yarım küre\nb)\nFEN BİLİMLERİ\n21 Aralık tarihinde kuzey yarım kürede kış, güney yarım kürede yaz mevsimi yaşanmaya başlar.\nM ve N şehirleri güney yarım kürede oldukları için bu şehirlerde 21 Aralık tarihinden itibaren yaz\nmevsimi yaşanmaya başlanır."
+  },
+  {
+   "no": 2,
+   "text": "Aşağıdaki tabloda bazı değişim örnekleri numaralandırılarak verilmiştir.\na Patatesin soyulması b Yumurtanın haşlanması c Elmanın doğranması\nFEN BİLİMLERİ\nç Bitkilerin fotosentez yapması d Yumurtanın çırpılması e Üzümden sirke yapılması\nf Camın kırılması g Dişin çürümesi h Yoğurttan ayran yapılması\nVerilen değişim örneklerinin numaralarını aşağıdaki tabloya değişim türüne uygun olacak\nşekilde yazınız.\nFiziksel değişim Kimyasal değişim",
+   "parts": [
+    {
+     "label": "",
+     "key": ""
+    }
+   ],
+   "sol_text": "Fiziksel değişim Kimyasal değişim\na-c-d-f-h b-ç-e-g"
+  },
+  {
+   "no": 3,
+   "text": "Aşağıdaki görselde bir DNA molekülünün hatasız eşlenmesi gösterilmiştir.\nP\nO\nC C\nA A G G\nL\nK\nT T C C\nG G\nN\nM\nBuna göre aşağıdaki soruları cevaplayınız.\na) Hangi zincirlerin nükleotid dizilimleri K ile aynıdır? Yazınız.\nb) M ve N zincirlerinin nükleotid dizilimlerini yazınız.",
+   "parts": [
+    {
+     "label": "a",
+     "key": ""
+    },
+    {
+     "label": "b",
+     "key": ""
+    }
+   ],
+   "sol_text": "C C\nA A G G P\nC C O\nT T\nG G\nC C\nA A G G\nL\nK\nT T C C\nG G\nC C\nA A G G N\nM\nT T C C\nG G\na)\nP ve N zincirleri\nb)\nM zinciri: T G T G C G\nN zinciri: A C A C G C"
+  },
+  {
+   "no": 4,
+   "text": "Bezelyelerde mor çiçekli olma özelliğinden sorumlu alel, beyaz çiçekli olma özelliğinden sorumlu alele\nbaskındır.\nAşağıda heterozigot mor çiçekli bezelye bitkisi ile beyaz çiçekli bezelye bitkisi çaprazlanıyor.\nHeterozigot mor Beyaz çiçekli\nçiçekli bezelye bezelye\nYapılan çaprazlama ile ilgili aşağıdaki soruları cevaplayınız.\na) Çaprazlama sonucunda oluşabilecek bezelyelerin fenotip oranlarını yazınız.\nFEN BİLİMLERİ\nb) Çaprazlama sonucunda oluşabilecek bezelyelerin genotip oranlarını yazınız.",
+   "parts": [
+    {
+     "label": "a",
+     "key": ""
+    },
+    {
+     "label": "b",
+     "key": ""
+    }
+   ],
+   "sol_text": "a)\n%50 mor çiçekli bezelye\n%50 beyaz çiçekli bezelye olduğu görülmektedir.\nb)\n%50 heterozigot mor çiçekli bezelye (%50 Aa)\n%50 homozigot beyaz çiçekli bezelye (%50 aa) olduğu görülmektedir.\nFEN BİLİMLERİ"
+  },
+  {
+   "no": 5,
+   "text": "Laboratuvarda bitkiler üzerinde genetik araştırmalar yapan bir grup araştırmacı, 35 °C sıcaklıkta kırmızı\nçiçek açan, yaprak yüzeyi dar olan bir bitki türünü kullanarak iki farklı deney tasarlıyor.\nI. Deney: Kırmızı çiçekli bitki tohumları iki gruba ayrılıyor. Birinci gruptaki tohumlar radyoaktif ışınlara\nmaruz kalırken ikinci gruptaki tohumlara herhangi bir işlem yapılmıyor. Aynı şartlarda yetiştirilen birinci\ngruptaki bitkiler beyaz çiçek açarken ikinci gruptaki kontrol bitkileri kırmızı çiçek açıyor. Beyaz çiçekli\nbitkilerden elde edilen tohumlar tekrar yetiştirildiğinde yeni bitkilerin de beyaz çiçekli olduğu gözleniyor.\nII. Deney: Aynı bitkiden alınan dallardan biri sıcaklığın 15 °C olduğu ortamda, diğeri ise sıcaklığın 35 °C\nolduğu ortamda yetiştiriliyor. 15 °C sıcaklıkta büyüyen bitkilerin geniş yapraklı, 35 °C sıcaklıkta büyüyen\nbitkilerin ise dar yapraklı olduğu görülüyor. 15 °C’ta yetişen geniş yapraklı bitkiden alınan dal 35 °C\nsıcaklıktaki ortama götürülüp yetiştirildiğinde yeni oluşan bitkilerin dar yapraklı olduğu gözleniyor.\nBuna göre aşağıdaki soruları cevaplayınız.\na) Hangi deneyde gerçekleşen durum mutasyona örnektir? Sebebi ile birlikte açıklayınız.\nb) Hangi deneyde gerçekleşen durum modifikasyona örnektir? Sebebi ile birlikte açıklayınız.",
+   "parts": [
+    {
+     "label": "a",
+     "key": ""
+    },
+    {
+     "label": "b",
+     "key": ""
+    }
+   ],
+   "sol_text": "a)\nI. deney mutasyona örnektir. Çünkü yeni oluşan bitkiden elde edilen tohumların tekrar yetiştirildiğinde\nbeyaz çiçekli olması, canlıya ait kalıtsal yapının değiştiğini ve kalıcı olduğunu kanıtlayan bir mutasyon\nörneğidir.\nb)\nII. deney modifikasyona örnektir. Çünkü modifikasyona etki eden faktör ortadan kaldırıldığında canlı\ntekrar eski hâline dönebilir. Verilen deneyde sıcaklık değişimi genlerin yapısını bozmamış, sadece\ngenlerin işleyişini geçici olarak değiştirmiştir. Çevre şartları (sıcaklık) eski hâline (35 °C’a) döndüğünde\nbitkinin tekrar eski dar yapraklı hâline dönmesi bunun bir modifikasyon olduğunu gösterir."
+  },
+  {
+   "no": 6,
+   "text": "Aşağıdaki metni okuyunuz.\n“Bir ada ekosisteminde yaşayan aynı tür kurbağa popülasyonunda, bazı bireyler parlak yeşil renkliyken\nbazı bireyler ise ağaç kabuklarına benzeyen kahverengi tonlarındadır. Adaya sonradan göç eden\nyırtıcı bir kuş türü, parlak yeşil renkli kurbağaları çok kolay fark edip avlamıştır. Buna karşın kahverengi\nkurbağalar, ağaçların gövde rengiyle uyum sağlayarak yırtıcı kuşlardan gizlenmeyi başarmıştır. Zaman\niçerisinde adadaki parlak yeşil kurbağaların sayısı hızla azalırken kahverengi kurbağalar hayatta kalmış,\nüremiş ve adadaki kurbağa popülasyonunun çoğunluğunu oluşturmuştur.”\nFEN BİLİMLERİ\nMetinde anlatılanlardan yola çıkarak aşağıdaki soruları cevaplayınız.\na) Aynı tür kurbağalar arasında görülen renk farklılıkları hangi biyolojik kavramla açıklanır?\nb) Yeşil kurbağaların yırtıcı kuşlar tarafından avlanıp kahverengi kurbağaların ise gizlenerek av\nolmaktan kurtulmasını açıklayan biyolojik kavramı yazınız.",
+   "parts": [
+    {
+     "label": "a",
+     "key": ""
+    },
+    {
+     "label": "b",
+     "key": ""
+    }
+   ],
+   "sol_text": "a)\nVaryasyon\nb)\nDoğal seçilim"
+  },
+  {
+   "no": 7,
+   "text": "Fen bilimleri öğretmeni, katı basıncına etki eden değişkenleri test etmek için özdeş tuğlalar kullanarak\naşağıda verilen deney düzeneklerini hazırlıyor.\n2S 2S S S S Yer (yatay)\n1. 2. 3. 4.\ndüzenek düzenek düzenek düzenek\nÖğretmenin kurduğu düzeneklerle ilgili aşağıdaki soruları cevaplayınız.\na) 1 ve 3. düzenekleri kullandığı deneydeki değişkenleri belirleyiniz.\nBağımlı değişken Bağımsız değişken\nb) 2 ve 4. düzenekleri kullandığı deneydeki değişkenleri belirleyiniz.\nBağımlı değişken Bağımsız değişken",
+   "parts": [
+    {
+     "label": "a",
+     "key": ""
+    },
+    {
+     "label": "b",
+     "key": ""
+    }
+   ],
+   "sol_text": "a)\nBağımlı değişken Bağımsız değişken\nBasınç Ağırlık\nb)\nBağımlı değişken Bağımsız değişken\nBasınç Yüzey alanı"
+  },
+  {
+   "no": 8,
+   "text": "Aşağıdaki tabloda basıncı artıran ya da azaltan uygulamalara yönelik bazı örnekler verilmiştir.\nBu örneklerden hangilerinin basıncı artırmaya, hangilerinin basıncı azaltmaya yönelik olduğunu\nbelirleyerek ilgili kutucuğa çarpı (X) işareti koyarak tabloyu doldurunuz.\nBasıncı artırmaya Basıncı azaltmaya\nGünlük yaşam / teknoloji uygulaması\nyönelik yönelik\nFEN BİLİMLERİ\nKışın karlı yollarda araç tekerleklerine zincir takılması\nTrenlerin ve ağır yük tırlarının tekerlek sayısının fazla\nolması\nDağcıların tırmanma için kullandıkları ayakkabıların\ntabanlarının çivili olması\nÖrdek ve kazların parmak aralarının perdeli yapıda\nolması\nKarlı zeminlerde yürümek için geniş tabanlı kar\nayakkabılarının giyilmesi\nİş makinelerinde tekerlek yerine palet kullanılması",
+   "parts": [
+    {
+     "label": "",
+     "key": ""
+    }
+   ],
+   "sol_text": "Basıncı artırmaya Basıncı azaltmaya\nGünlük yaşam / teknoloji uygulaması\nyönelik yönelik\nKışın karlı yollarda araç tekerleklerine zincir takılması X\nTrenlerin ve ağır yük tırlarının tekerlek sayısının fazla\nX\nolması\nDağcıların tırmanma için kullandıkları ayakkabıların\nX\ntabanlarının çivili olması\nÖrdek ve kazların parmak aralarının perdeli yapıda\nX\nolması\nKarlı zeminlerde yürümek için geniş tabanlı kar\nX\nayakkabılarının giyilmesi\nİş makinelerinde tekerlek yerine palet kullanılması X\nFEN BİLİMLERİ"
+  },
+  {
+   "no": 9,
+   "text": "Aşağıdaki görselde sızdırmaz ve hareketli pistonlarla oluşturulan düzenek, h seviyesine kadar sıvı ile\ndoldurulmuştur.\n4 yönü\nHareketli P pistonu h Hareketli R pistonu 3 yönü 1 yönü\nK 2 yönü\nHareketli S pistonu\nBuna göre aşağıda verilen soruları cevaplandırınız.\na) Yalnızca S pistonu 2 yönünde hareket ettirilirse K noktasına etki eden sıvı basıncı nasıl\ndeğişir?\nb) P pistonu 3 yönünde hareket ettirilirse K noktasına etki eden sıvı basıncı nasıl değişir?\nc) R pistonu 3, P pistonu 1 yönünde hareket ettirilirse K noktasına etki eden sıvı basıncı nasıl\ndeğişir?",
+   "parts": [
+    {
+     "label": "a",
+     "key": ""
+    },
+    {
+     "label": "b",
+     "key": ""
+    },
+    {
+     "label": "c",
+     "key": ""
+    }
+   ],
+   "sol_text": "a)\nYalnızca S pistonu hareket ettirildiğinde sıvının kap içerisindeki yüksekliği yani sıvı derinliği\ndeğişmediğinden K noktasına etki eden sıvı basıncı değişmez.\nb)\nP pistonu 3 yönünde hareket ettirilirse kap genişler, sıvı derinliği azalır. Bu nedenle K noktasına etki\neden sıvı basıncı azalır.\nc)\nPistonlar bu şekilde hareket ettirildiğinde kap daralır, sıvı derinliği artar. Bu nedenle K noktasındaki\nbasınç artar."
+  },
+  {
+   "no": 10,
+   "text": "Fen bilimleri öğretmeni dersinde elementlerin sınıflandırılması konusunu işlerken periyodik cetvelde ilk\n18 elementin yer aldığı bir kesit kullanarak K, L, M ve N elementleri hakkında öğrencilerine şu bilgileri\nveriyor:\nK elementi: Isı ve elektriği iyi iletir. 1A grubunda yer alır. L elementi ile aynı gruptadır.\nL elementi: Bulunduğu gruptaki diğer elementlerle benzer kimyasal özellik göstermez.\nM elementi: K elementi ile farklı periyotta yer alan yarı metal sınıfındaki elementtir.\nFEN BİLİMLERİ\nN elementi: 3. periyotta bulunan kararlı yapıdaki elementtir. M elementi ile aynı periyotta yer alır.\nVerilen bilgilere göre K, L, M ve N elementlerini aşağıdaki periyodik sistem görseline\nyerleştiriniz.",
+   "parts": [
+    {
+     "label": "",
+     "key": ""
+    }
+   ],
+   "sol_text": "L\nK\nM N"
+  },
+  {
+   "no": 11,
+   "text": "Tabloda verilen özelliklerin asitlere mi bazlara mı ait olduğunu belirleyerek ilgili kutucuğa\nçarpı (X) işareti koyunuz.\nİfade Asit Baz\nSulu çözeltilerine hidrojen iyonu verirler.\nCam ve porselen yüzeyleri aşındırırlar.\nTurnusol kâğıdının rengini maviye dönüştürürler.\nMetallerle tepkimeye girerek hidrojen gazı açığa çıkarırlar.\npH değerleri 7-14 arasındadır.\nTatları acıdır.",
+   "parts": [
+    {
+     "label": "",
+     "key": ""
+    }
+   ],
+   "sol_text": "İfade Asit Baz\nSulu çözeltilerine hidrojen iyonu verirler. X\nCam ve poselen yüzeyleri aşındırırlar. X\nTurnusol kâğıdının rengini maviye dönüştürürler. X\nMetallerle tepkimeye girerek hidrojen gazı açığa\nX\nçıkarırlar.\npH değerleri 7-14 arasındadır. X\nTatları acıdır. X"
+  },
+  {
+   "no": 12,
+   "text": "Aşağıda görselleri verilen maddelerin asit mi baz mı olduğunu belirleyerek madde isimlerinin\nkarşısına yazınız.\nYoğurt † Çilek † Sirke †\nFEN BİLİMLERİ\nBulaşık deterjanı † Erik † Portakal suyu †\nLimon † Kabartma tozu † Mide ilacı †",
+   "parts": [
+    {
+     "label": "",
+     "key": ""
+    }
+   ],
+   "sol_text": "Yoğurt † Asit Çilek † Asit Sirke † Asit\nFEN BİLİMLERİ\nBulaşık deterjanı † Baz Erik † Asit Portakal suyu † Asit\nLimon † Asit Kabartma tozu † Baz Mide ilacı † Baz"
+  }
+ ]
+}

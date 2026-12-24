@@ -139,9 +139,9 @@ def find_nums(pw, pages, start=None):
     nxt = 1
     for pi in pages:
         ys = start[1] if start and pi == start[0] else TOP
-        cands = sorted([w for w in pw[pi] if w[0] < 60 and w[1] > ys - 1 and w[1] < BOT and re.fullmatch(r'\d{1,2}\.', w[4])], key=lambda w: w[1])
+        cands = sorted([w for w in pw[pi] if w[0] < 60 and w[1] > ys - 1 and w[1] < BOT and re.match(r'\d{1,2}\.(?:\s|$)', w[4])], key=lambda w: w[1])
         for w in cands:
-            if int(w[4][:-1]) == nxt:
+            if int(w[4].split('.')[0]) == nxt:   # "9.\t\tBaşlık" gibi sekmeyle birleşmiş numara da sayılır
                 res.append((nxt, pi, w[1]))
                 nxt += 1
     return res
@@ -298,15 +298,17 @@ def build():
                     raise SystemExit('%s: %s%d.webp yok' % (yid, k, n))
             qs.append({'no': n, 'img': 'img/yazili/%s/q%d.webp' % (yid, n), 'sol': 'img/yazili/%s/s%d.webp' % (yid, n),
                        'text': q['text'], 'parts': [{'l': p['label'], 'k': p['key']} for p in q['parts']]})
-        rec = {'id': yid, 'sid': d['sid'], 'donem': d['donem'], 'yazili': d['yazili'], 'title': '%s · %d. Dönem %d. Yazılı' % (NAMES.get(d['sid'], d['sid']), d['donem'], d['yazili']),
+        rec = {'id': yid, 'sid': d['sid'], 'donem': d['donem'], 'yazili': d['yazili'], 'title': '%s · %d. Dönem %d. Yazılı' % (NAMES.get(d['sid'], d['sid']), d['donem'], d['yazili']) + (' (%s)' % d['etiket'] if d.get('etiket') else ''),
                'min': d.get('min', 40), 'q': qs}
         with open(os.path.join(out, yid + '.js'), 'w') as fh:
             fh.write('/* MEB "Yazılıya Hazırlanıyorum" · %s · tools/yazili.py ile üretildi, elle düzenleme yapma (kaynak tools/yazili-src/%s.json) */\n' % (rec['title'], yid))
             fh.write('window.LGS_YZ = window.LGS_YZ || {};\nwindow.LGS_YZ[%s] = %s;\n' % (json.dumps(yid), json.dumps(rec, ensure_ascii=False, indent=0)))
-        idx.append({'id': yid, 'sid': d['sid'], 'donem': d['donem'], 'yazili': d['yazili'], 'title': rec['title'], 'n': len(qs),
+        idx.append({'_old': 1 if d.get('etiket') else 0, 'id': yid, 'sid': d['sid'], 'donem': d['donem'], 'yazili': d['yazili'], 'title': rec['title'], 'n': len(qs),
                     'parts': sum(len(q['parts']) for q in qs), 'min': rec['min']})
     order = ['tr', 'ink', 'din', 'ing', 'mat', 'fen']
-    idx.sort(key=lambda r: (order.index(r['sid']) if r['sid'] in order else 9, r['donem'], r['yazili']))
+    idx.sort(key=lambda r: (order.index(r['sid']) if r['sid'] in order else 9, r['donem'], r['yazili'], r['_old']))  # eski yıl kopyası (etiket) yenisinin arkasında
+    for r in idx:
+        del r['_old']
     with open(os.path.join(out, 'index.js'), 'w') as fh:
         fh.write('/* Yazılıya Hazırlanıyorum sınav listesi · tools/yazili.py --build ile üretilir */\nwindow.LGS_YZ_INDEX = %s;\n' % json.dumps(idx, ensure_ascii=False, indent=0))
     print('data/yazili: %d sınav' % len(idx))

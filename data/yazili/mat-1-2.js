@@ -1,11 +1,11 @@
-/* MEB "Yazılıya Hazırlanıyorum" · Matematik · 1. Dönem 2. Yazılı · tools/yazili.py ile üretildi, elle düzenleme yapma (kaynak tools/yazili-src/mat-1-2.json) */
+/* MEB "Yazılıya Hazırlanıyorum" · Matematik · 1. Dönem 2. Yazılı (2025-26) · tools/yazili.py ile üretildi, elle düzenleme yapma (kaynak tools/yazili-src/mat-1-2.json) */
 window.LGS_YZ = window.LGS_YZ || {};
 window.LGS_YZ["mat-1-2"] = {
 "id": "mat-1-2",
 "sid": "mat",
 "donem": 1,
 "yazili": 2,
-"title": "Matematik · 1. Dönem 2. Yazılı",
+"title": "Matematik · 1. Dönem 2. Yazılı (2025-26)",
 "min": 40,
 "q": [
 {

@@ -1,0 +1,201 @@
+{
+ "id": "ing-1-2",
+ "sid": "ing",
+ "donem": 1,
+ "yazili": 2,
+ "q": [
+  {
+   "no": 1,
+   "text": "Read the invitation below. Complete the reply. Say you cannot come and give a reason.\nDear Friend,\nI am organizing a birthday party at my house at 5 p.m.\non Saturday, 25th October. There will be delicious food,\nmusic, and games. I would love to see you there!\nPlease let me know by Thursday if you can join us.\nLove,\nArthur\nDear Arthur,\nThank you for\n..............................................................................................\nI'm sorry, but\n................................................................................................\nbecause\n..........................................................................................................\n.............................................................................................................................\nHope you have\n...........................................................................................\nLove,\nİNGİLİZCE\n..............................................",
+   "parts": [
+    {
+     "label": "",
+     "key": ""
+    }
+   ],
+   "sol_text": "Dear Arthur,\nThank you for inviting me to your birthday party.\nI’m sorry, but I can’t join you on Saturday because I have to visit my grandparents in another city.\nHope you have a great party!\nLove,\n....................... (your name)\nİNGİLİZCE"
+  },
+  {
+   "no": 2,
+   "text": "Read Clara’s blog post about her close friends. Write “T” for true or “F” for false.\nHi, I'm Clara. I have three close friends, and we always back each\nClara other up. Emma is my best buddy because we have a lot in common.\nShe always keeps my secrets, so I can always count on her. Grace is a\nbit stubborn, but she is honest and never tells lies. Lily is a laid-back\nperson; she never gets worried about anything. Next Saturday, I am\norganising a slumber party at my house. Emma and Grace accepted\nmy invitation immediately, but Lily refused it because she has to finish\nher science project.\na. [ ] Clara and her friends support each other all the time.\nb. [ ] Lily is laid-back, so she never gets anxious easily.\nc. [ ] Grace is an unreliable person because she often tells lies.\nd. [ ] All of Clara’s friends accepted her invitation to the slumber party.",
+   "parts": [
+    {
+     "label": "a",
+     "key": ""
+    },
+    {
+     "label": "b",
+     "key": ""
+    },
+    {
+     "label": "c",
+     "key": ""
+    },
+    {
+     "label": "d",
+     "key": ""
+    }
+   ],
+   "sol_text": "a. T\nb. T\nc. F\nd. F"
+  },
+  {
+   "no": 3,
+   "text": "Read the text about Harry’s daily routines and answer the questions.\nHi! My name is Harry. I am a 14-year-old secondary school student. On weekdays, I always wake up\nearly at 7.00 a.m. and have a healthy breakfast with my family. I usually go to school by bus. After\nschool, I attend a chess club on Tuesdays and Thursdays because I am fond of board games. In the\nevenings, I usually do my homework first. Then, I listen to pop music or read detective books. I rarely\nwatch TV because I think it is unbearable. At weekends, I love camping with my close friends. We pitch\nour tents and sit around the campfire.\na. How does Harry go to school?\n.................................................................................................................................\nb. Why does Harry attend the chess club after school?\nİNGİLİZCE\n.................................................................................................................................\nc. What does Harry think about watching TV?\n.................................................................................................................................\nd. What do Harry and his friends do at weekends?\n.................................................................................................................................",
+   "parts": [
+    {
+     "label": "a",
+     "key": ""
+    },
+    {
+     "label": "b",
+     "key": ""
+    },
+    {
+     "label": "c",
+     "key": ""
+    },
+    {
+     "label": "d",
+     "key": ""
+    }
+   ],
+   "sol_text": "a. He goes to school by bus. / By bus\nb. Because he is fond of board games.\nc. He thinks watching TV is unbearable. / He thinks it is unbearable.\nd. They go camping, pitch their tents, and sit around the campfire. / They go camping. / They camp,\npitch their tents, and sit around the campfire."
+  },
+  {
+   "no": 4,
+   "text": "Look at the pictures and write a short paragraph about Jack’s after school activities.\nOn Mondays and Thursdays On Wednesdays\nIn his free time\n....................................................................................................................................................................\n....................................................................................................................................................................\n....................................................................................................................................................................\n....................................................................................................................................................................\n....................................................................................................................................................................",
+   "parts": [
+    {
+     "label": "",
+     "key": ""
+    }
+   ],
+   "sol_text": "Sample Paragraph 1:\nAfter school, Jack rides his bike in the park twice a week. On Wednesdays, Jack and his friends usually\nplay football together. Finally, he listens to music in his free time.\nSample paragraph 2:\nAfter school, Jack cycles in the park on Mondays and Thursdays. He usually plays soccer with his\nfriends once a week. Finally, he enjoys listening to music in his free time.\nİNGİLİZCE"
+  },
+  {
+   "no": 5,
+   "text": "Read the recipe for vegetable soup. Complete each answer with one word from the text.\nVegetable Soup\nFirst, peel two carrots and one onion and cut them into small pieces. Next, heat some olive oil in a pot\nand fry the vegetables for five minutes. Then, pour four glasses of hot water into the pot and boil the\nsoup. After that, add some salt and stir the İNGİLİZCE soup with a spoon for ten minutes. Finally, serve the hot\nsoup in bowls with fresh parsley on top.\nQuestions Answers\nI. How should we prepare the vegetables before cooking a. We should peel and - - - - them into\nthem? small pieces.\nII. What kind of liquid do we add after frying the vegetables? b. We add hot - - - - to the pot.\nIII. How long do we stir the soup after adding salt? c. We stir it for - - - - minutes.\nIV. What kitchen tool do we use while mixing the ingredients? d. We use a - - - -.\nV. What do we put on top of the soup before serving it? e. We put fresh - - - - on it.",
+   "parts": [
+    {
+     "label": "a",
+     "key": ""
+    },
+    {
+     "label": "b",
+     "key": ""
+    },
+    {
+     "label": "c",
+     "key": ""
+    },
+    {
+     "label": "d",
+     "key": ""
+    },
+    {
+     "label": "e",
+     "key": ""
+    }
+   ],
+   "sol_text": "a. cut\nb. water\nc. ten / 10\nd. spoon\ne. parsley"
+  },
+  {
+   "no": 6,
+   "text": "Part A. Complete the recipe with the correct linkers.\na. ........................., cut two slices from a loaf of bread.\nb. ........................., spread some butter or cream cheese on one slice.\nc. ........................., put some cheese slices and tomato pieces on it.\nd. ........................., cover it with the second slice of bread.\ne. ........................., cut the sandwich into two halves and serve it on a plate.\nPart B. Order the pictures from 1 to 5 according to the recipe steps above.\n......................... ......................... ......................... ......................... .........................\nİNGİLİZCE",
+   "parts": [
+    {
+     "label": "a",
+     "key": ""
+    },
+    {
+     "label": "b",
+     "key": ""
+    },
+    {
+     "label": "c",
+     "key": ""
+    },
+    {
+     "label": "d",
+     "key": ""
+    },
+    {
+     "label": "e",
+     "key": ""
+    }
+   ],
+   "sol_text": "Part A\na. First\nb. Second / Next / Then / After that\nc. Next / Then / After that\nd. Next / Then / After that\ne. Finally\nPart B\n4, 5, 3, 1, 2"
+  },
+  {
+   "no": 7,
+   "text": "Read the texts and write the correct word or phrase for each definition from the texts.\nI. I am making a birthday cake for my sister today. First, I whisk the eggs and sugar in a bowl.\nSecond, I add the flour and mix them well. Next, I pour the mixture into a baking tray. After that,\nI bake it in the preheated oven for 30 minutes until it rises. Finally, I serve it.\na. A cake made to celebrate someone’s birthday: -----------\nb. To cook something (like cakes, bread, or biscuits) in an oven: -----------\nII. We are preparing dinner for the family. We put olive oil and spices on a whole chicken. Then, we\nroast it in a hot oven for an hour until it turns brown.\na. The meal you eat in the evening: -----------\nb. To cook something (like meat) in an oven: -----------\nIII. I want to make a healthy vegetable soup. First, I fill a big pot with water and put it on the stove.\nThen, I wait until the water boils. Finally, I put the chopped vegetables into the boiling water and boil\nthem.\na. Good for your health: -----------\nb. To cook food in very hot water (with bubbles) in a pot: -----------\nIV. My brother loves french fries. I put some oil in a pan. When the oil gets very hot, I fry the potatoes\nuntil they turn golden brown.\na. Long, thin pieces of potato that are cooked in hot oil: -----------\nb. To cook something in hot oil in a pan: -----------\nİNGİLİZCE",
+   "parts": [
+    {
+     "label": "a",
+     "key": ""
+    },
+    {
+     "label": "b",
+     "key": ""
+    }
+   ],
+   "sol_text": "I. a. Birthday cake\nb. Bake\nII. a. Dinner\nb. Roast\nIII. a. Healthy\nb. Boil\nIV. a. French fries\nb. Fry\nİNGİLİZCE"
+  },
+  {
+   "no": 8,
+   "text": "Put the telephone conversation into the correct order. Write 1–6 in the boxes.\n[ ] A. I’m sorry, she is out at the moment. Would you like to leave a message?\n[ ] B. Hello, this is Julia speaking. Could I speak to Sarah, please?\n[ ] C. Thank you. Have a good day!\n[ ] D. Yes, please. Could you ask her to call me back when she is available?\n[ ] E. Good morning, TRS&LKR Company. How can I help you?\n[ ] F. Sure, I’ll take a note and give her your message.",
+   "parts": [
+    {
+     "label": "",
+     "key": ""
+    }
+   ],
+   "sol_text": "1- E\n2- B\n3- A\n4- D\n5- F\n6- C"
+  },
+  {
+   "no": 9,
+   "text": "Complete the missing parts of the telephone conversations using the prompts in brackets.\nDialogue 1\nSecretary : MHMT Technology, good morning. How can I help you?\nYou : Hello, this is Clara. 1) .................................................................\n(Ask to speak to Mr Brown.)\nSecretary : I’m sorry, Mr Brown is in a meeting right now. Would you like to leave a message?\nYou : 2) ........................................................................................\n(Ask the secretary to tell Mr Brown to call you back.)\nDialogue 2\nYou : Hello, may I speak to David, please?\nDavid’s mum : Hang on a minute, I’ll get İNGİLİZCE him... Oh, I’m sorry, he is taking a shower at the moment.\nCan I take your message?\nYou : 3) ........................................................................................\n(Say “No, thank you.” and tell her you will call back later.)",
+   "parts": [
+    {
+     "label": "",
+     "key": ""
+    }
+   ],
+   "sol_text": "Dialogue 1 - Blank 1 (Asking to speak to Mr Brown):\nMay I speak to Mr Brown, please?\nCould I talk to Mr Brown, please?\nCan you put me through to Mr Brown?\nDialogue 1 - Blank 2 (Asking the secretary to tell Mr Brown to call you back):\nYes, please. Could you ask him to call me back?\nYes, please. Can you tell him to return my call?\nDialogue 2 - Blank 3 (Saying “No, thank you.” and telling her you will call back later):\nNo, thank you. I will call back later. Goodbye.\nNo, thanks. I’ll try again later. Have a nice day.\nNo, that’s fine. I’ll call him later. Thanks."
+  },
+  {
+   "no": 10,
+   "text": "Read the short texts about teenagers’ Internet habits. Match each paragraph with the correct\nmain idea from the list. Two ideas are extra.\nMain Ideas:\nA. Booking tickets and planning travel online\nB. Using the Internet for entertainment and social media\nC. Online shopping and looking for good prices\nD. Using the Internet for educational purposes and research\nE. Keeping in touch with family and making video calls\nF. Playing multiplayer online games with a team\nI spend about two hours online every day. I usually\nlog on to my favourite video platforms to watch\nTim funny clips and listen to music. I also check my\n1 [ ]\nfriends' photos and share comments on\nsocial media.\nThe Internet helps me with my schoolwork.\nWhenever I have a science project, I use search\nZeynep\n2 [ ] engines to look for information. I also download\ne-books and watch videos to improve my English.\nI am crazy about computer games. After I finish my\nhomework, I connect to the Net to play online\nArthur games with my team members. We put on our\n3 [ ]\nheadsets and communicate while playing.\nİNGİLİZCE\nI rarely visit physical stores nowadays. I prefer\nbrowsing online shopping websites because I can\nSophie\n4 [ ] compare prices easily. I always search for special\ndiscounts before buying clothes or books.",
+   "parts": [
+    {
+     "label": "",
+     "key": ""
+    }
+   ],
+   "sol_text": "1. B\n2. D\n3. F\n4. C\nExtras: A and E\nİNGİLİZCE"
+  },
+  {
+   "no": 11,
+   "text": "Look at the chart about teenagers’ Internet habits and answer the questions.\nWhat do teenagers use the Internet for?\nShopping Online\nDoing Homework\nPlaying Games\nUsing Social Media\n0% 10% 20% 30% 40% 50% 60% 70% 80%\na. What is the least popular online activity among teenagers?\n......................................................................................................................................................\nb. Do more teenagers use the Internet to play games or to do homework?\n......................................................................................................................................................\nc. What percentage of teenagers use the web for online shopping?\n......................................................................................................................................................\nd. Which activity is more popular than playing games?\n......................................................................................................................................................\nİNGİLİZCE",
+   "parts": [
+    {
+     "label": "a",
+     "key": ""
+    },
+    {
+     "label": "b",
+     "key": ""
+    },
+    {
+     "label": "c",
+     "key": ""
+    },
+    {
+     "label": "d",
+     "key": ""
+    }
+   ],
+   "sol_text": "a. Shopping online / Shopping online is least popular online activity among teenagers.\nb. More teenagers use the Internet to play games.\nc. 30% / 30% of teenagers use the web for online shopping.\nd. Using social media / Using socil media is more popular than playing games."
+  }
+ ]
+}

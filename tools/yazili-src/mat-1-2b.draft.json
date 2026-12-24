@@ -1,0 +1,311 @@
+{
+ "id": "mat-1-2b",
+ "sid": "mat",
+ "donem": 1,
+ "yazili": 2,
+ "q": [
+  {
+   "no": 1,
+   "text": "a ve b ardışık doğal sayılar olmak üzere a 133 b sıralaması veriliyor.\n \nBuna göre, a + b işleminin sonucu kaçtır?",
+   "parts": [
+    {
+     "label": "",
+     "key": "23"
+    }
+   ],
+   "sol_text": "121  133  144\n11  133  12\na ve b ardışık doğal sayılar olduğundan a = 11 ve b = 12’dir.\na + b = 11 + 12 = 23\nMATEMATİK\nCevap: 23"
+  },
+  {
+   "no": 2,
+   "text": "Alanı 30 cm 2 olan bir karenin çevresinin uzunluğu santimetre cinsinden hangi ardışık iki doğal\nsayı arasındadır?",
+   "parts": [
+    {
+     "label": "",
+     "key": "Karenin çevresinin uzunluğu 21 cm ile 22 cm arasındadır."
+    }
+   ],
+   "sol_text": "Karenin bir kenar uzunluğu 30 cm’dir.\nKarenin çevresinin uzunluğu 4  30  4 2  30  480 cm\n441  480  484 olduğundan 21  480  22 olur.\nCevap: Karenin çevresinin uzunluğu 21 cm ile 22 cm arasındadır."
+  },
+  {
+   "no": 3,
+   "text": "x ve y birer doğal sayı olmak üzere 180  x y eşitliğini sağlayan en büyük x değeri için x + y\nişleminin sonucu kaçtır?",
+   "parts": [
+    {
+     "label": "",
+     "key": "11"
+    }
+   ],
+   "sol_text": "x’in en büyük değerini alması için 180’in en büyük tam kare çarpanı kök dışına çıkarılmalıdır.\n180  36  5  6 2  5  6 5\nx = 6 ve y = 5 olur. x + y = 6 + 5 = 11\nCevap: 11"
+  },
+  {
+   "no": 4,
+   "text": "Alanları sırasıyla 35 dm 2 , 48 dm 2 ve 56 dm 2 olan ikizkenar dik üçgen, daire ve kare biçiminde üç afiş;\ndikdörtgen biçimindeki bir panoya aşağıdaki gibi yerleştirilmiştir.\nk l m\nMATEMATİK\n.\nÜçgen ve karenin bir kenarı, dairenin ise bir noktası panonun bir kenarına temas etmektedir.\nBu afişlerin panonun diğer kenarına olan uzaklıkları sırasıyla k, l ve m olduğuna göre, bu\nuzaklıkların küçükten büyüğe doğru sıralanışını yazınız. ( yerine 3 alınız.)",
+   "parts": [
+    {
+     "label": "",
+     "key": "k < l < m"
+    }
+   ],
+   "sol_text": "Afişlerin, panonun diğer kenarına olan uzaklıkları, pano yüksekliğinden afişlerin yükseklikleri çıkarılarak\nbulunur. Bu nedenle yüksekliği en büyük olan afişin uzaklığı en küçüktür.\nÜçgen: İkizkenar dik üçgenin dik kenarlarından biri panonun kenarına temas etmektedir. Dik kenarların\nuzunluğu a ise üçgenin yüksekliği de a olur.\na  a\n 35  a 2  70  a  70 dm\n2\nDaire:  r 2  48 (  yerine 3 alınırsa ) 3  r 2  48  r 2  16  r  4 dm\nDairenin yüksekliği çapı kadardır: 2  4  8  64 dm\nKare: Karenin yüksekliği bir kenar uzunluğu kadardır: 56 dm\n56  64  70 olduğundan yüksekliği en az olan kare, en fazla olan afiş ise üçgendir.\nYüksekliği büyük olan afişin panonun diğer kenarına uzaklığı küçük olacağından k < l < m olur.\nCevap: k < l < m"
+  },
+  {
+   "no": 5,
+   "text": "147  300\n5. işleminin sonucunu bulunuz.\n63  175",
+   "parts": [
+    {
+     "label": "",
+     "key": "2"
+    }
+   ],
+   "sol_text": "147  300 7 3  10 3 70  3 210\n5.     2\n63 175 3 7 5 7 15  7 105\n \nCevap: 2"
+  },
+  {
+   "no": 6,
+   "text": "Her birinin ön yüzünün alanı 225 cm 2 olan dikdörtgen biçimindeki özdeş üç karton, Şekil 1’deki gibi\nkenarları çakıştırılarak birleştirildiğinde kare biçiminde, Şekil 2’deki gibi bir kısmı üste gelecek şekilde\nbirleştirildiğinde ise dikdörtgen biçiminde bir yapı elde ediliyor.\nŞekil 1 Şekil 2\nŞekil 2’deki yapıda üst üste gelen bölümler kare biçiminde olduğuna göre, bu yapının ön\nyüzünün alanının santimetrekare cinsinden değerini bulunuz.",
+   "parts": [
+    {
+     "label": "",
+     "key": "525 cm 2"
+    }
+   ],
+   "sol_text": "Şekil 1’deki kare, özdeş üç dikdörtgenin uzun kenarları çakıştırılarak oluşturulmuştur. Dikdörtgenin kısa\nkenar uzunluğu a ise uzun kenar uzunluğu 3a olur.\na  3a  225  3a 2  225  a 2  75  a  75  5 3 cm\nDikdörtgenin kısa kenar uzunluğu 5 3 cm, uzun kenar uzunluğu 3  5 3  15 3 cm’dir.\nŞekil 2’de üst üste gelen bölümler, bir kenar uzunluğu 5 3 cm olan iki karedir.\nŞekil 2’deki yapının alanı dikdörtgenlerin alanlarının toplamından üst üste gelen bölümlerin alanları\nMATEMATİK\nçıkarılarak hesaplanır.\nDikdörtgenlerin toplam alanı 225 · 3 = 675 cm 2\nÜst üste gelen bölümlerden birinin alanı 5 3  5 3  75 cm 2\nYapının ön yüzünün alanı 675 - 2 · 75 = 675 - 150 = 525 cm 2\nCevap: 525 cm 2"
+  },
+  {
+   "no": 7,
+   "text": "192 2 12 3 3 işleminin sonucunu bulunuz.\n ",
+   "parts": [
+    {
+     "label": "",
+     "key": "7 3"
+    }
+   ],
+   "sol_text": "192  64  3  8 3\n2 12  2  4  3  2  2 3  4 3\n192  2 12  3 3  8 3  4 3  3 3  7 3\nCevap: 7 3"
+  },
+  {
+   "no": 8,
+   "text": "Kenar uzunlukları 20 cm ve 45 cm olan eşkenar üçgen biçimindeki iki flama, aralarında 10 5 cm\nmesafe olacak şekilde yeterli uzunlukta doğrusal bir tele aşağıdaki gibi asılmıştır.\n20 cm 10 5 cm 45 cm\nA B\nMATEMATİK\nA flaması sağa doğru 10 5 cm, B flaması sola doğru 18 5 cm birbirini engellemeden hareket ettirilmiştir.\nSon durumda flamaların tel üzerinde birbirine en yakın uçları arasındaki uzaklığı santimetre\ncinsinden bulunuz.",
+   "parts": [
+    {
+     "label": "",
+     "key": "13 5 cm"
+    }
+   ],
+   "sol_text": "A flamasının kenar uzunluğu 20  2 5 cm, B flamasının kenar uzunluğu 45  3 5 cm’dir.\nTelin üzerinde A flamasının sol ucunu başlangıç noktası (0) kabul edelim.\nBaşlangıçta B flamasının sol ucu 2 5  10 5  12 5 , sağ ucu 12 5  3 5  15 5 noktasındadır.\nA flaması sağa doğru 10 5 cm hareket ettirildiğinde sol ucu 0  10 5  10 5 ,\nsağ ucu 2 5  10 5  12 5 noktasına gelir.\nB flaması sola doğru 18 5 cm hareket ettirildiğinde sol ucu 12 5  18 5   6 5 ,\nsağ ucu 15 5  18 5   3 5 noktasına gelir.\nBu durumda B flaması A flamasının soluna geçer. İki flama arasındaki mesafe\n \n10 5   3 5  13 5 cm\nCevap: 13 5 cm"
+  },
+  {
+   "no": 9,
+   "text": "a ve b birer doğal sayı olmak üzere, kenar uzunlukları santimetre cinsinden a b şeklinde yazılabilen\ndikdörtgen biçimindeki bir kartonun alanı santimetrekare cinsinden bir doğal sayıdır.\nBu kartonun kısa kenar uzunluğu 24 cm olup uzun kenar uzunluğu 10 cm’den büyüktür.\nBuna göre, kartonun alanının santimetrekare cinsinden alabileceği en küçük değeri bulunuz.\n\t\t",
+   "parts": [
+    {
+     "label": "",
+     "key": "60 cm 2"
+    }
+   ],
+   "sol_text": "Kartonun kısa kenar uzunluğu 24  2 6 cm\nAlanın doğal sayı olması için uzun kenar uzunluğu a 6 şeklinde olmalıdır.\n4 6  96  100  10 ve 5 6  150  100  10\nUzun kenar uzunluğu 10 cm’den büyük olduğundan alabileceği en küçük değer 5 6 cm’dir.\nKartonun alanı 2 6  5 6  10  6  60 cm 2\nCevap: 60 cm 2"
+  },
+  {
+   "no": 10,
+   "text": "7\n10. a, b, c ve d birbirinden farklı birer rakam olmak üzere, uzunlukları 1,ab m, m ve 2,cd m olan üç\n5\nçubuk aşağıda gösterilmiştir.\n1,ab m\n7\nm\n5\n2,cd m\nÇubukların uzunlukları metre cinsinden rasyonel sayı olduğuna göre, a + b + c + d işleminin\nsonucunun alabileceği en büyük değeri bulunuz.",
+   "parts": [
+    {
+     "label": "",
+     "key": "22"
+    }
+   ],
+   "sol_text": "Çubukların uzunlukları rasyonel sayı olduğundan 1,ab ve 2,cd ifadeleri, ondalık gösterimlerin kareleri\nolmalıdır.\n2 MATEMATİK\n7  7  49\nŞekle göre 1,ab   2,cd ve     1,96 olduğundan 1,ab  1,96  2,cd dir.\n5  5  25\n \n1,96’dan küçük olan uygun değerler (1,1) 2  1,21 (1,3) 2  1,69\n1,96’dan büyük olan uygun değerler (1,5) 2  2,25 (1,6) 2  2,56 (1,7) 2  2,89\nRakamların birbirinden farklı olması şartıyla toplamın en büyük olması için 1,69 ve 2,25 seçilmelidir.\n(1,69 ile 2,89 ya da 2,56 seçilirse 9 ya da 6 rakamı tekrar eder.)\na + b + c + d = 6 + 9 + 2 + 5 = 22\nCevap: 22"
+  },
+  {
+   "no": 11,
+   "text": "Bir marangoz, kare biçimindeki bir levhadan aşağıdaki gibi iki adet kare biçiminde parça kesip çıkarıyor.\nMATEMATİK\nKesilen parçaların alanları 1,69 m 2 ve 0,81 m 2 olduğuna göre, kalan parçanın çevresinin\nuzunluğunu metre cinsinden bulunuz.",
+   "parts": [
+    {
+     "label": "",
+     "key": "7 m"
+    }
+   ],
+   "sol_text": "Kesilen karelerin kenar uzunlukları 1,69  1,3 m ve 0,81  0,9 m\nKesilen kareler levhanın aynı kenarı boyunca yan yana olduğundan levhanın bir kenar uzunluğu\n1,3 + 0,9 = 2,2 m’dir.\n0,9 1,3\n0,9\n1,3\n1,3\nKalan parçanın çevresinin uzunluğu 2,2 + 1,3 + 0,9 + 0,4 + 1,3 + 0,9 = 7 m olarak bulunur.\nCevap: 7 m"
+  },
+  {
+   "no": 12,
+   "text": "Aşağıda verilen sayıları, uygun sayı kümelerine yerleştiriniz.\n3 1 36  24\n49 24 0 2 21 4,8 12 64  0,49 5,3 11\n \n4 5 12 8",
+   "parts": [
+    {
+     "label": "",
+     "key": ""
+    }
+   ],
+   "sol_text": "24 36 53  5 48\n12.  49   7 ,    3 , 3  3 1 , 64 36  8 , 0,49  0,7 ve 5,3   24 olduğundan sayılar\n\n49 24 8 0 12 2 21 4,8 12 64 9  9 0,49 5,3 11\n \nkümelere aşağıdaki gibi yerleştirilir. 4 5 12 8\n3 1 53  5 48\n2 4,8 0,49 0,7    5,3  \n\n4 5 9 9\n24\n 49   7     12       3 24\n8\n21\n\n11\n36\n0     3    64  8\nMATEMATİK\n12"
+  },
+  {
+   "no": 13,
+   "text": "Bir okuldaki 240 öğrencinin her biri yalnızca bir kulübe katılmıştır. Spor kulübündeki öğrencilerin her\nbiri ise yalnızca bir spor branşı seçmiştir. Bu öğrencilerin kulüplerine göre dağılımı Grafik 1’de, spor\nkulübündeki öğrencilerin seçtikleri branşlara göre dağılımı ise Grafik 2’de verilmiştir.\nGrafik 1: Öğrencilerin Kulüplere Grafik 2: Spor Kulübündeki Öğrencilerin\nGöre Dağılımı Branşlara Göre Dağılımı\nResim Spor Masa Basketbol\nTenisi\n150 o\n144 o\n120 o\nVoleybol\nMüzik MATEMATİK\nGrafiklere göre aşağıdaki soruları yanıtlayınız.\na) Basketbol branşını seçen öğrenci sayısı kaçtır?\nb) Voleybol branşını seçen öğrenci sayısı, resim kulübündeki öğrenci sayısından kaç eksiktir?",
+   "parts": [
+    {
+     "label": "a",
+     "key": ""
+    },
+    {
+     "label": "b",
+     "key": ""
+    }
+   ],
+   "sol_text": "Grafik 1’de resim kulübüne ait daire diliminin merkez açısı 360° – (150° + 120°) = 90°\n150 90\nSpor kulübündeki öğrenci sayısı 240   100 Resim kulübündeki öğrenci sayısı 240   60\n360 360\nGrafik 2’de voleybol branşına ait daire diliminin merkez açısı 360° – (90° + 144°) = 126°\n144\na) Basketbol branşını seçen öğrenci sayısı 100   40\n360\n126\nb) Voleybol branşını seçen öğrenci sayısı 100   35\n360\n60 – 35 = 25\nCevap: a) 40 b) 25"
+  },
+  {
+   "no": 14,
+   "text": "Aşağıdaki sütun grafiğinde Emre, İrem ve Alim’in dört ay boyunca çözdüğü matematik soru sayıları\ngösterilmiştir.\nGrafik: Üç Öğrencinin Aylara Göre Çözdüğü Matematik Soru Sayıları\nÇözülen Soru Sayısı\nAylar\nEylül Ekim Kasım Aralık\nGrafiğe göre aşağıdaki soruları yanıtlayınız.\na) İrem, hangi aylarda eşit sayıda soru çözmüştür?\nb) Hangi ayda üç öğrencinin çözdüğü toplam soru sayısı en fazladır?\nc) Dört ayın sonunda en az sayıda soruyu çözen öğrenci hangisidir? İşlem yaparak gösteriniz.\nMATEMATİK",
+   "parts": [
+    {
+     "label": "a",
+     "key": ""
+    },
+    {
+     "label": "b",
+     "key": ""
+    },
+    {
+     "label": "c",
+     "key": ""
+    }
+   ],
+   "sol_text": "a) İrem, eylül ve ekim aylarında üç yüzer soru çözmüştür.\nCevap: Eylül ve ekim\nb) Eylül 250 + 300 + 200 = 750 Ekim 350 + 300 + 400 = 1050\nKasım 300 + 450 + 350 = 1100 Aralık 400 + 350 + 450 = 1200\nCevap: Aralık\nc) Emre 250 + 350 + 300 + 400 = 1300\nİrem 300 + 300 + 450 + 350 = 1400\nAlim 200 + 400 + 350 + 450 = 1400\nCevap: Emre"
+  },
+  {
+   "no": 15,
+   "text": "Bir kırtasiyede başlangıçta bulunan A, B, C ve D marka kalemlerin sayıları sütun grafiğinde,\nbu kırtasiyede satılan kalemlerin markalara göre dağılımı ise daire grafiğinde gösterilmiştir.\nGrafik 1: Başlangıçtaki Kalem Sayıları Grafik 2: Satılan Kalemlerin\nMarkalara Göre Dağılımı\nKalem Sayısı (Adet)\n45 D A\n. .\n30\n25 120 o\nC B\n20\n0 Kalem Markası\nA B C D\nSatış sonunda kırtasiyede toplam 72 adet kalem kaldığına göre, aşağıdaki soruları cevaplayınız.\na) Her bir markadan kaç adet kalem satıldığını bulunuz.\nb) Satış sonunda kırtasiyede kalan kalemlerin sayıları yeni bir daire grafiğinde gösterildiğinde\nB marka kalemlere ait daire diliminin merkez açısının ölçüsünün kaç derece olduğunu bulunuz.",
+   "parts": [
+    {
+     "label": "a",
+     "key": ""
+    },
+    {
+     "label": "b",
+     "key": ""
+    }
+   ],
+   "sol_text": "Başlangıçtaki toplam kalem sayısı 30 + 45 + 25 + 20 = 120\nSatılan kalem sayısı 120 – 72 = 48\nGrafik 2’de A ve D’ye ait merkez açılar 90°, B’ye ait merkez açı 120° olduğundan C’ye ait merkez açı\n360° – (90° + 90° + 120°) = 60° olur.\n90 120 60 90\na) A 48   12 B 48   16 C 48   8 D 48   12\n360 360 360 360\nCevap: A markadan 12, B markadan 16, C markadan 8, D markadan 12 kalem satılmıştır.\nMATEMATİK\nb) Kalan B marka kalem sayısı 45 – 16 = 29\n29 x 29\nB marka kalemlere ait daire diliminin merkez açısı   x  360   x  145 \n72 360 72\nCevap: 145°"
+  },
+  {
+   "no": 16,
+   "text": "30’dan küçük iki basamaklı doğal sayılarla numaralandırılmış özdeş kartların bulunduğu bir torbadan\nrastgele bir kart çekiliyor.\nMATEMATİK\nÇekilen kartın üzerinde yazan sayının rakamları toplamının 5’ten büyük olması olayına ait tüm\nolası durumları yazıp, olası durum sayısını belirtiniz.\t\t\t",
+   "parts": [
+    {
+     "label": "",
+     "key": "Olası durumlar 15, 16, 17, 18, 19, 24, 25, 26, 27, 28 ve 29’dur."
+    }
+   ],
+   "sol_text": "30’dan küçük iki basamaklı doğal sayılar 10, 11, 12, ..., 29’dur.\nBu sayılardan rakamları toplamı 5’ten büyük olanlar 15, 16, 17, 18, 19, 24, 25, 26, 27, 28 ve 29’dur.\nCevap: Olası durumlar 15, 16, 17, 18, 19, 24, 25, 26, 27, 28 ve 29’dur."
+  },
+  {
+   "no": 17,
+   "text": "Bir kutuda renkleri dışında özdeş 7 mavi, 5 kırmızı ve 5 sarı bilye bulunmaktadır.\nKutudan rastgele çekilen bir bilyenin kırmızı olma olasılığının mavi olma olasılığından fazla, sarı\nolma olasılığından az olması için kutuya en az kaç adet bilye eklenmelidir? Açıklayınız.",
+   "parts": [
+    {
+     "label": "",
+     "key": "7"
+    }
+   ],
+   "sol_text": "Kırmızı bilye çekme olasılığının mavi bilye çekme olasılığından fazla olması için kırmızı bilye sayısı\n7’den fazla olmalıdır. Kırmızı bilye sayısı en az 8 olacağından kutuya en az 8 – 5 = 3 kırmızı bilye\neklenmelidir.\nKırmızı bilye çekme olasılığının sarı bilye çekme olasılığından az olması için sarı bilye sayısı 8’den fazla\nolmalıdır. Sarı bilye sayısı en az 9 olacağından kutuya en az 9 – 5 = 4 sarı bilye eklenmelidir.\nBu durumda kutuda 7 mavi, 8 kırmızı ve 9 sarı bilye olur.\nEklenmesi gereken en az bilye sayısı 3 + 4 = 7\nCevap: 7"
+  },
+  {
+   "no": 18,
+   "text": "24 kişilik bir sınıfta sınıf başkanlığı seçimi için her öğrencinin isminin birer kez yazılı olduğu özdeş\nkâğıtlar bir kutuya atılıyor ve kutudan rastgele bir kâğıt çekiliyor.\na) Her bir öğrencinin başkan seçilme olasılığıyla ilgili ne söylenebilir ve bu olasılık değeri\nkaçtır? Açıklayınız.\nb) Sınıfa 6 yeni öğrenci daha katılıp isimleri aynı şekilde kutuya eklenirse başlangıçta sınıfta\nbulunan her bir öğrencinin başkan seçilme olasılığı nasıl değişir? Açıklayınız.",
+   "parts": [
+    {
+     "label": "a",
+     "key": ""
+    },
+    {
+     "label": "b",
+     "key": ""
+    }
+   ],
+   "sol_text": "a) Kutudaki kâğıtların her birinin çekilme olasılığı eşit olduğundan her öğrencinin başkan seçilme\n1\nolasılığı eşittir. Bu olasılık olur.\n24\nb) Sınıftaki öğrenci sayısı 24 + 6 = 30 olur.\n1\nHer öğrencinin başkan seçilme olasılığı yine eşittir ve olur.\n30\n1 1\n olduğundan başlangıçta sınıfta bulunan her bir öğrencinin başkan seçilme olasılığı azalır.\n30 24"
+  },
+  {
+   "no": 19,
+   "text": "Bir mağazadaki rafta renkleri dışında özdeş 10 adet sarı, 8 adet mavi, 16 adet kırmızı ve 6 adet beyaz\nrenkli kazak vardır. Bu raftan rastgele alınan bir kazağın,\na) Sarı renkli olma olasılığı kaçtır?\nb) Kırmızı renkli olma olasılığı kaçtır?\nc) Mavi renkli olmama olasılığı kaçtır?\nMATEMATİK\n\t\t",
+   "parts": [
+    {
+     "label": "a",
+     "key": ""
+    },
+    {
+     "label": "b",
+     "key": ""
+    },
+    {
+     "label": "c",
+     "key": ""
+    }
+   ],
+   "sol_text": "Raftaki toplam kazak sayısı 10 + 8 + 16 + 6 = 40\n10 1\na) Sarı renkli olma olasılığı \n40 4\n16 2\nb) Kırmızı renkli olma olasılığı \n40 5\nc) Mavi renkli olmayan kazak sayısı 40 – 8 = 32\n32 4\nMavi renkli olmama olasılığı \n40 5\n1 2 4\nCevap: a) b) c)\n4 5 5"
+  },
+  {
+   "no": 20,
+   "text": "Aşağıda verilen değerlerden hangileri bir olayın olma olasılığı olabilir? Kutuları işaretleyiniz.\n1 9 4 11\n0,008 %100 1,2 %0\n\n5 8 4 15",
+   "parts": [
+    {
+     "label": "",
+     "key": "0,008; %100; %0; ve değerlerinin altındaki kutucuklar işaretlenmelidir."
+    }
+   ],
+   "sol_text": "Bir olayın olma olasılığı 0 ile 1 arasında (0 ve 1 dâhil) bir değer alır.\nMATEMATİK\n1 9\n negatif, ve 1,2 ise 1’den büyük olduğundan bir olayın olma olasılığı olamaz.\n5 8\n4 11\n0,008; %100 = 1; %0 = 0;  1 ve değerleri 0 ile 1 arasında (0 ve 1 dâhil) olduğundan bir olayın\n4 15\nolma olasılığı olabilir.\n4 11\nCevap: 0,008; %100; %0; ve değerlerinin altındaki kutucuklar işaretlenmelidir.\n4 15"
+  },
+  {
+   "no": 21,
+   "text": "Aşağıdaki ifadelerden kesin olay olanları işaretleyiniz.\n[ ] 60’ın asal çarpanlarından rastgele seçilen birinin 30 sayısının böleni olması\n[ ] Haftanın günlerinin yazılı olduğu kartlardan rastgele seçilen bir kartta “P” harfi ile başlayan bir gün\nyazması\n[ ] Yalnızca 6 ve 7. sınıf öğrencilerinin bulunduğu bir gruptan rastgele seçilen bir öğrencinin\n8. sınıf öğrencisi olmaması\n[ ] 1’den 5’e kadar numaralanmış kartlardan rastgele çekilen kartın üzerindeki sayının 6’dan küçük\nolması",
+   "parts": [
+    {
+     "label": "",
+     "key": "1, 3 ve 4. ifadeler kesin olaydır."
+    }
+   ],
+   "sol_text": "60 = 2 2 · 3 · 5 olduğundan 60’ın asal çarpanları 2, 3 ve 5’tir. Bu sayıların her biri 30’un bölenidir. Kesin\nolaydır.\nHaftanın günlerinden yalnızca pazartesi, perşembe ve pazar “P” harfi ile başlar. Diğer günler de\nseçilebileceğinden kesin olay değildir.\nGrupta 8. sınıf öğrencisi bulunmadığından seçilen öğrenci 8. sınıf öğrencisi olamaz. Kesin olaydır.\n1, 2, 3, 4 ve 5 sayılarının tamamı 6’dan küçüktür. Kesin olaydır.\nCevap: 1, 3 ve 4. ifadeler kesin olaydır."
+  },
+  {
+   "no": 22,
+   "text": "Bir teknoloji mağazasının deposunda yalnızca A ve B marka tabletler bulunmaktadır. Başlangıçta\ndepodaki A marka tabletlerin sayısı, B marka tabletlerin sayısının 2 katından 6 eksiktir. Depoya 10 adet\nA marka ve 8 adet B marka tablet eklendikten sonra depodan rastgele seçilen bir tabletin A marka olma\n3\nolasılığı olmaktadır.\n5\nBuna göre, başlangıçta depoda bulunan toplam tablet sayısı kaçtır?\t\t",
+   "parts": [
+    {
+     "label": "",
+     "key": "42"
+    }
+   ],
+   "sol_text": "Başlangıçta depoda x tane B marka tablet olsun. A marka tablet sayısı 2x – 6 olur.\nEklemeler yapıldıktan sonra A marka tablet sayısı 2x – 6 + 10 = 2x + 4, B marka tablet sayısı x + 8 olur.\n2 x  4 3 2x  4 3\n  \n 2 x 4   x 8  5 3x 12 5\n   \n5  2x 4  3  3x 12  10x 20 9x 36 x 1 6\n          \nBaşlangıçta B marka 16, A marka 2 · 16 – 6 = 26 tablet vardır.\nToplam tablet sayısı 16 + 26 = 42\nCevap: 42"
+  },
+  {
+   "no": 23,
+   "text": "Aşağıdaki tabloda verilen örneği inceleyerek boşlukları uygun ifadelerle doldurunuz.\nCebirsel İfade Değişkenler Terimler Terim Sayısı Sabit Terim Katsayılar\nx 2 + 2x – 3 x x 2 , 2x, –3 3 –3 1, 2, –3\n3a + 5\n2x – 3y\n\t\t\t\na 2 + b 2 + 1\n\t\t\t",
+   "parts": [
+    {
+     "label": "",
+     "key": ""
+    }
+   ],
+   "sol_text": "Tablo aşağıdaki gibi doldurulur.\nCebirsel İfade Değişkenler Terimler Terim Sayısı Sabit Terim Katsayılar\nx 2 + 2x – 3 x x 2 , 2x, –3 3 –3 1, 2, –3\n3a + 5 a 3a, 5 2 5 3, 5\n2x – 3y x, y 2x, –3y 2 0 2, –3\na 2 + b 2 + 1 a, b a 2 , b 2 , 1 3 1 1, 1, 1"
+  },
+  {
+   "no": 24,
+   "text": "Tabloda verilen çarpma işlemlerinin sonuçlarını bulunuz. Her bir sonucu, örnekteki gibi\niki cebirsel ifadenin çarpımı şeklinde üç farklı biçimde yazınız.\nİşlem Sonuç Bazı Farklı Yazılışları\n3a · 2ab 6a 2 b a · 6ab 2a 2 · 3b a 2 · 6b\n2x · 3y\ny · 4y 2\nMATEMATİK",
+   "parts": [
+    {
+     "label": "",
+     "key": ""
+    }
+   ],
+   "sol_text": "2x · 3y = 6xy ve y · 4y 2 = 4y 3 olduğundan bu ifadeler aşağıdaki gibi farklı şekillerde yazılabilir.\nİşlem Sonuç Bazı Farklı Yazılışları\n3a · 2ab 6a 2 b a · 6ab 2a 2 · 3b a 2 · 6b\n2x · 3y 6xy x · 6y 6x · y 3x · 2y\nMATEMATİK\ny · 4y 2 4y 3 4y · y 2 2y · 2y 2 4y 2 · y"
+  },
+  {
+   "no": 25,
+   "text": "Bir kırtasiyeci, tanesini (x + 4) TL’den aldığı kalemleri (2x – 1) TL’ye; tanesini (x – 5) TL’den aldığı defterleri\n(2x + 2) TL’ye satmaktadır. Bir haftada bu kalemlerden (2x + 3) adet, defterlerden ise (x + 5) adet\nsatılmıştır.\nBuna göre, kırtasiyecinin bir haftanın sonunda bu ürünlerden elde ettiği kârı cebirsel ifade\nolarak yazınız.\t\t",
+   "parts": [
+    {
+     "label": "",
+     "key": "(3x 2 + 5x + 20) TL"
+    }
+   ],
+   "sol_text": "Bir kalemden elde edilen kâr (2x – 1) – (x + 4) = (x – 5) TL\n(2x + 3) kalemden elde edilen kâr (2x + 3) · (x – 5) = (2x 2 – 7x – 15) TL\nBir defterden elde edilen kâr (2x + 2) – (x – 5) = (x + 7) TL\n(x + 5) defterden elde edilen kâr (x + 5) · (x + 7) = (x 2 + 12x + 35) TL\nToplam kâr (2x 2 – 7x – 15) + (x 2 + 12x + 35) = (3x 2 + 5x + 20) TL\nCevap: (3x 2 + 5x + 20) TL"
+  }
+ ]
+}
