@@ -2189,5 +2189,285 @@ LGS.addMeb({
   "o": 100252,
   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Mum: \"Your phone is ringing. Why don't you - - - - it - - - -?\" Son: \"I can't. I'm having a bath now.\"</li></ul><b>İstenen</b><p>Boşluklar.</p></div><ol class=\"sv-s\"><li><b>Çalan telefon ne yapılır</b> <b>pick it up</b> = telefonu açmak.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>put through → bağlamak.</td></tr><tr><td>B</td><td>hang up → kapatmak.</td></tr><tr><td>C</td><td>hold on → beklemek.</td></tr><tr class=\"ok\"><td>D</td><td>pick / up → doğru.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
   "lb": "MEB Yaprak Test 16 · 10. soru"
+ },
+ "mebi-ing-y17-1": {
+  "t": "ing-internet",
+  "a": "D",
+  "o": 100253,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Web tasarım kursu afişi: Tarihler 10 – 25 Temmuz, ücret 50 dolar, iletişim webteen@mail.com.</li></ul><b>İstenen</b><p>Afişte cevabı OLMAYAN soru.</p></div><ol class=\"sv-s\"><li><b>Afişteki bilgiler</b> <b>DATES</b> (tarih), <b>PRICE</b> (ücret), <b>CONTACT</b> (iletişim).</li></ol><table class=\"sv-c\"><tr><td>A</td><td>How much is the course? → 50 dolar.</td></tr><tr><td>B</td><td>How long does the course last? → 10 – 25 Temmuz arası.</td></tr><tr><td>C</td><td>How can we get extra information? → e-posta adresi.</td></tr><tr class=\"ok\"><td>D</td><td>Derslerin saat kaçta başladığı afişte yok → doğru cevap.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 17 · 1. soru"
+ },
+ "mebi-ing-y17-2": {
+  "t": "ing-internet",
+  "a": "B",
+  "o": 100254,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Gary: İtalya'daki kuzenlerinle genelde nasıl iletişimde kalırsın? Helen: Konuşurken onları görmek için genelde - - - -.</li></ul><b>İstenen</b><p>Boşluğu tamamla.</p></div><ol class=\"sv-s\"><li><b>İpucu</b> \"onları görmek\" → görüntülü konuşma = <b>make a video call</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>use a search engine → arama motoru kullanmak.</td></tr><tr class=\"ok\"><td>B</td><td>make a video call → görüntülü arama yapmak → doğru.</td></tr><tr><td>C</td><td>follow online news → haber takip etmek.</td></tr><tr><td>D</td><td>buy tickets online → internetten bilet almak.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 17 · 2. soru"
+ },
+ "mebi-ing-y17-3": {
+  "t": "ing-internet",
+  "a": "C",
+  "o": 100255,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Sophie tabletinde hep zaman geçirir; uyanınca sosyal medyaya bakar, günde yaklaşık 9 saat çevrimiçi, ödevini ihmal eder; çevrimdışıyken sinirli ve öfkeli olur.</li></ul><b>İstenen</b><p>Metne göre doğru olan.</p></div><ol class=\"sv-s\"><li><b>Anahtar ifadeler</b> \"9 hours a day online\", \"ignores homework\", \"nervous and angry when offline\" → <b>Internet bağımlısı</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Yalnızca okul projeleri için kullanmıyor.</td></tr><tr><td>B</td><td>Kendini sınırlamıyor.</td></tr><tr class=\"ok\"><td>C</td><td>Sophie is an Internet addict → doğru.</td></tr><tr><td>D</td><td>Dışarıda etkinlik tercih ettiği yazmıyor.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 17 · 3. soru"
+ },
+ "mebi-ing-y17-4": {
+  "t": "ing-internet",
+  "a": "B",
+  "o": 100256,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>İnternet güvenliğine çok dikkat ediyorum. Doğum tarihimi veya 123456 gibi sıralı sayıları kullanmam; sembol, büyük harf ve sayı birleşimi kullanırım.</li></ul><b>İstenen</b><p>Paragraf ne hakkında?</p></div><ol class=\"sv-s\"><li><b>Anahtar sözcükler</b> \"birth date\", \"123456\", \"symbols, capital letters, numbers\" → <b>şifre</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Bağlantı sorunları değil.</td></tr><tr class=\"ok\"><td>B</td><td>Creating a strong password → güçlü şifre oluşturmak → doğru.</td></tr><tr><td>C</td><td>Ek dosya indirmek değil.</td></tr><tr><td>D</td><td>Kişisel bilgi paylaşmak değil.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 17 · 4. soru"
+ },
+ "mebi-ing-y17-5": {
+  "t": "ing-internet",
+  "a": "C",
+  "o": 100257,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Ben David, 1 milyon takipçim var. Sağlıklı yemek videoları paylaşırım ve takipçilerimin sorularına her zaman - - - -.</li></ul><b>İstenen</b><p>Boşluğa gelen.</p></div><ol class=\"sv-s\"><li><b>Anlam</b> Soruya cevap vermek = <b>reply to</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>sign up → kaydolmak.</td></tr><tr><td>B</td><td>delete → silmek.</td></tr><tr class=\"ok\"><td>C</td><td>reply → cevap vermek → doğru.</td></tr><tr><td>D</td><td>download → indirmek.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 17 · 5. soru"
+ },
+ "mebi-ing-y17-6": {
+  "t": "ing-internet",
+  "a": "A",
+  "o": 100258,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Tina yemek fikirleri bulur. Samuel gitar çalmayı öğrenir. Linda alışveriş merkezine gitmeden kıyafet alır. Rick sosyal medyada arkadaşlarıyla konuşur.</li></ul><b>İstenen</b><p>Kim internetten alışveriş yapıyor?</p></div><ol class=\"sv-s\"><li><b>Eşleştir</b> \"buy clothes without going to the mall\" = <b>online shopping</b> → Linda.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>Linda → doğru.</td></tr><tr><td>B</td><td>Samuel öğreniyor.</td></tr><tr><td>C</td><td>Tina yemek fikri arıyor.</td></tr><tr><td>D</td><td>Rick iletişim kuruyor.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 17 · 6. soru"
+ },
+ "mebi-ing-y17-7": {
+  "t": "ing-internet",
+  "a": "D",
+  "o": 100259,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Çevrimiçi güvende olmak için kişisel bilgileri gizli tut: ev adresi, okul adı, telefon numarasını sosyal ağlarda tanımadığın kişilere söyleme.</li></ul><b>İstenen</b><p>Metinde geçen güvenlik kuralı OLMAYAN.</p></div><ol class=\"sv-s\"><li><b>Metindeki kurallar</b> Adres, telefon ve okul adını paylaşma.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Adresi yabancılarla paylaşma → metinde var.</td></tr><tr><td>B</td><td>Telefon numarasını gizli tut → metinde var.</td></tr><tr><td>C</td><td>Okul adını söyleme → metinde var.</td></tr><tr class=\"ok\"><td>D</td><td>Güçlü şifre oluştur ve düzenli değiştir → metinde YOK, doğru cevap.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 17 · 7. soru"
+ },
+ "mebi-ing-y17-8": {
+  "t": "ing-internet",
+  "a": "A",
+  "o": 100260,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Jane: Neyin var? Edward: Çevrimiçi araştırmamı bitiremiyorum çünkü internet - - - - bozuk.</li></ul><b>İstenen</b><p>Boşluğu tamamla.</p></div><ol class=\"sv-s\"><li><b>İpucu</b> \"Internet ... is broken\" → bağlantı = <b>connection</b>.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>connection → bağlantı → doğru.</td></tr><tr><td>B</td><td>password → şifre.</td></tr><tr><td>C</td><td>attachment → ek dosya.</td></tr><tr><td>D</td><td>register → kayıt olmak (fiil).</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 17 · 8. soru"
+ },
+ "mebi-ing-y17-9": {
+  "t": "ing-internet",
+  "a": "C",
+  "o": 100261,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Kevin: Süpermarketlere veya mağazalara gitmekten nefret ediyorum. Her şeyi internetten almayı tercih ederim; daha hızlı ve kolay.</li></ul><b>İstenen</b><p>Kevin interneti ne için kullanıyor?</p></div><ol class=\"sv-s\"><li><b>İpucu</b> \"buying everything on the Internet\" = <b>online shopping</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>education → eğitim.</td></tr><tr><td>B</td><td>communication → iletişim.</td></tr><tr class=\"ok\"><td>C</td><td>online shopping → doğru.</td></tr><tr><td>D</td><td>fun → eğlence.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 17 · 9. soru"
+ },
+ "mebi-ing-y17-10": {
+  "t": "ing-internet",
+  "a": "A",
+  "o": 100262,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>100 öğrenciyle anket: Araştırma yapmak %48, video izlemek %23, online oyun %13, sosyal ağlar %16.</li></ul><b>İstenen</b><p>Sonuçlara göre doğru olan.</p></div><ol class=\"sv-s\"><li><b>Yüzdeleri karşılaştır</b> En çok <b>araştırma (48%)</b>, en az <b>oyun (13%)</b>.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>Yaklaşık yarısı (48%) okul projeleri/araştırma için kullanıyor → doğru.</td></tr><tr><td>B</td><td>Video izlemek (23%) en popüler değil.</td></tr><tr><td>C</td><td>En az tercih edilen oyun (13%), sosyal ağ (16%) değil.</td></tr><tr><td>D</td><td>Oyun ve video eğlence amaçlı; \"never\" yanlış.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 17 · 10. soru"
+ },
+ "mebi-ing-y18-1": {
+  "t": "ing-internet",
+  "a": "A",
+  "o": 100263,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Paul ödevi için bilgi bulur. Sarah şifre ve adresini yabancılarla paylaşmaz. Mike konser/spor bileti alır. Emma İspanyolcasını geliştirmek için Madrid'li arkadaşlarıyla sohbet eder. David okuldan sonra online oyun oynar.</li></ul><b>İstenen</b><p>Doğru olan.</p></div><ol class=\"sv-s\"><li><b>Her kişiyi kontrol et</b> Paul → okul ödevi. Sarah → güvenlik kurallarına uyar. Mike → alışveriş. Emma → dil/iletişim. David → oyun.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>Paul interneti okul işleri için kullanır → doğru.</td></tr><tr><td>B</td><td>Sarah güvenlik kurallarına dikkat eder.</td></tr><tr><td>C</td><td>Emma ve Mike farklı amaçlarla kullanır.</td></tr><tr><td>D</td><td>David oyunu tercih eder, ödevi değil.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 18 · 1. soru"
+ },
+ "mebi-ing-y18-2": {
+  "t": "ing-internet",
+  "a": "B",
+  "o": 100264,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Kevin kitap kurdu, kitapları internetten alır; yemek tarifleri arar; yeni diller öğrenmeyi sever; online oyunlardan nefret eder.</li></ul><b>İstenen</b><p>Kevin'in ziyaret ETMEDİĞİ site.</p></div><ol class=\"sv-s\"><li><b>Sitelerin içeriği</b> read-and-enjoy (kitap), play-block-games (oyun), taste-meals (yemek), learnfast-french (dil).</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Kitap sitesi → Kevin girer.</td></tr><tr class=\"ok\"><td>B</td><td>Oyun sitesi → oyunlardan nefret ediyor, girmez → doğru cevap.</td></tr><tr><td>C</td><td>Yemek sitesi → girer.</td></tr><tr><td>D</td><td>Fransızca öğrenme sitesi → girer.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 18 · 2. soru"
+ },
+ "mebi-ing-y18-3": {
+  "t": "ing-internet",
+  "a": "C",
+  "o": 100265,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Victor → iletişim, Brian → eğitim, Mike → eğlence, Frank → online alışveriş.</li></ul><b>İstenen</b><p>Cümlesi amacına UYMAYAN.</p></div><ol class=\"sv-s\"><li><b>Cümleleri incele</b> Victor: e-posta/mesaj → iletişim ✓. Brian: Fen projesi için bilgi arama → eğitim ✓. Mike: dünyadaki son olayları öğrenmek → <b>haber/eğitim</b>, eğlence değil ✗. Frank: ayakkabı almak → alışveriş ✓.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Victor uyuyor.</td></tr><tr><td>B</td><td>Brian uyuyor.</td></tr><tr class=\"ok\"><td>C</td><td>Mike'ın amacı eğlence, cümlesi haber öğrenmek → uymuyor, doğru cevap.</td></tr><tr><td>D</td><td>Frank uyuyor.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 18 · 3. soru"
+ },
+ "mebi-ing-y18-4": {
+  "t": "ing-internet",
+  "a": "C",
+  "o": 100266,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>100 yetişkin: %40 online alışveriş, %35 sosyal medya, %15 müzik dinleme, %10 haber okuma.</li></ul><b>İstenen</b><p>Doğru olan.</p></div><ol class=\"sv-s\"><li><b>Karşılaştır</b> Alışveriş %40 en çok; müzik %15; haber %10 en az.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Hepsi eğlence için kullanmıyor.</td></tr><tr><td>B</td><td>Alışveriş en çok yapılan.</td></tr><tr class=\"ok\"><td>C</td><td>Alışveriş (%40) müzikten (%15) daha çok tercih ediliyor → doğru.</td></tr><tr><td>D</td><td>%10 haber okuyor; \"never\" yanlış.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 18 · 4. soru"
+ },
+ "mebi-ing-y18-5": {
+  "t": "ing-internet",
+  "a": "A",
+  "o": 100267,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Liste: Bilgiye kolay ulaşım sağlar. Arkadaşlarla kolay iletişim. Yeni dil öğrenmeye yardım. Film ve müzik indirebiliriz.</li></ul><b>İstenen</b><p>Listeye uygun başlık.</p></div><ol class=\"sv-s\"><li><b>Maddeler</b> Hepsi olumlu özellikler → <b>faydalar</b>.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>ADVANTAGES OF THE INTERNET → internetin avantajları → doğru.</td></tr><tr><td>B</td><td>Bağımlılık değil.</td></tr><tr><td>C</td><td>Bağlantı sorunları değil.</td></tr><tr><td>D</td><td>Güvenlik değil.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 18 · 5. soru"
+ },
+ "mebi-ing-y18-6": {
+  "t": "ing-internet",
+  "a": "B",
+  "o": 100268,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Kevin: \"attachment\" ne demek? Amy: Bu bir - - - -.</li></ul><b>İstenen</b><p>Doğru tanım.</p></div><ol class=\"sv-s\"><li><b>Kelime</b> attachment = e-postaya eklenen dosya (fotoğraf, belge).</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Tarayıcı programı tanımı.</td></tr><tr class=\"ok\"><td>B</td><td>E-postaya eklenen fotoğraf veya belge gibi dosya → doğru.</td></tr><tr><td>C</td><td>Çok takipçisi olan kişi (influencer).</td></tr><tr><td>D</td><td>İnternet bağlantı işareti.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 18 · 6. soru"
+ },
+ "mebi-ing-y18-7": {
+  "t": "ing-internet",
+  "a": "B",
+  "o": 100269,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Bu sosyal medya uygulamasını kullanmak istiyorsan önce - - - -. Kullanıcı adı ve güçlü şifre oluşturmalısın.</li></ul><b>İstenen</b><p>Boşluğu tamamla.</p></div><ol class=\"sv-s\"><li><b>Anlam</b> Hesap oluşturmak = <b>sign up</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>log off → oturumu kapatmak.</td></tr><tr class=\"ok\"><td>B</td><td>sign up → kaydolmak → doğru.</td></tr><tr><td>C</td><td>download → indirmek.</td></tr><tr><td>D</td><td>search → aramak.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 18 · 7. soru"
+ },
+ "mebi-ing-y18-8": {
+  "t": "ing-internet",
+  "a": "A",
+  "o": 100270,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Mark yüz yüze iletişimi tercih eder. Chloe: Online sohbeti severim; aynı anda birçok kişiyle konuşabilirim, daha hızlı.</li></ul><b>İstenen</b><p>Chloe ile ilgili doğru yargı.</p></div><ol class=\"sv-s\"><li><b>Chloe'nin görüşü</b> \"I like chatting online\" → online iletişimi sever.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>Chloe enjoys communicating with people online → doğru.</td></tr><tr><td>B</td><td>Mark ile aynı fikirde değil.</td></tr><tr><td>C</td><td>Online'ı sıkıcı ve yavaş bulmuyor; \"faster\".</td></tr><tr><td>D</td><td>Sosyal ağlardan nefret etmiyor.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 18 · 8. soru"
+ },
+ "mebi-ing-y18-9": {
+  "t": "ing-internet",
+  "a": "D",
+  "o": 100271,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Leo online oyun 4 saat/gün. Sarah araştırma 1 saat. Tom vlog 3 saat. Jane e-posta 30 dk.</li></ul><b>İstenen</b><p>DOĞRU OLMAYAN.</p></div><ol class=\"sv-s\"><li><b>Süreleri sırala</b> Leo 4 sa &gt; Tom 3 sa &gt; Sarah 1 sa &gt; Jane 30 dk.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Leo en çok vakit geçirir → doğru.</td></tr><tr><td>B</td><td>Jane en az → doğru.</td></tr><tr><td>C</td><td>Araştırma eğitim amaçlıdır → doğru.</td></tr><tr class=\"ok\"><td>D</td><td>Tom (3 saat) Leo'dan (4 saat) fazla değil → yanlış ifade, doğru cevap.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 18 · 9. soru"
+ },
+ "mebi-ing-y18-10": {
+  "t": "ing-internet",
+  "a": "D",
+  "o": 100272,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Genç: Notlarım düşüyor çünkü internette çok vakit geçiriyorum; hep yorgun ve uykuluyum. Ne yapmalıyım? Cevap: İnternet bağımlılığın var. Bırakmak istiyorsan - - - -.</li></ul><b>İstenen</b><p>Diyaloğu tamamlamayan seçenek.</p></div><ol class=\"sv-s\"><li><b>Uygun tavsiye</b> Bağımlılıktan kurtulmak için sınır koymak, dışarı çıkmak, aileyle vakit geçirmek.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Dışarıda futbol oynamalısın → uygun.</td></tr><tr><td>B</td><td>Ailenle daha çok vakit geçirmelisin → uygun.</td></tr><tr><td>C</td><td>Kullanım süresine sınır koymalısın → uygun.</td></tr><tr class=\"ok\"><td>D</td><td>Geç saatlere kadar online oyun oynamalısın → bağımlılığı artırır, uygun değil, doğru cevap.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 18 · 10. soru"
+ },
+ "mebi-ing-y19-1": {
+  "t": "ing-internet",
+  "a": "A",
+  "o": 100273,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Tom günde 6–7 saat internette; arkadaşlarıyla çıkmak yerine online oyun oynar; ders çalışmaz; ailesi endişeli.</li></ul><b>İstenen</b><p>Metne göre doğru olan.</p></div><ol class=\"sv-s\"><li><b>İpuçları</b> \"6 or 7 hours\", \"rarely studies\", \"parents are worried\" → <b>bağımlı</b>.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>Tom is an Internet addict → doğru.</td></tr><tr><td>B</td><td>İnternette vakit geçirmekten nefret etmiyor.</td></tr><tr><td>C</td><td>Eğitim amaçlı kullanmıyor.</td></tr><tr><td>D</td><td>Sosyal hayatı yok.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 19 · 1. soru"
+ },
+ "mebi-ing-y19-2": {
+  "t": "ing-internet",
+  "a": "B",
+  "o": 100274,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>David çevrimiçi çok dikkatli; kişisel bilgilerini yabancılarla paylaşmaz, tanımadığı kişilerin isteklerini kabul etmez, güçlü şifre oluşturur ve sık değiştirir.</li></ul><b>İstenen</b><p>David hakkında doğru olan.</p></div><ol class=\"sv-s\"><li><b>Davranışları yorumla</b> Hepsi güvenlik kuralı.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Herkese güvenmiyor.</td></tr><tr class=\"ok\"><td>B</td><td>He follows the Internet safety rules → doğru.</td></tr><tr><td>C</td><td>Şifresini paylaşmaz.</td></tr><tr><td>D</td><td>Hesap güvenliğini ihmal etmez.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 19 · 2. soru"
+ },
+ "mebi-ing-y19-3": {
+  "t": "ing-internet",
+  "a": "C",
+  "o": 100275,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Gençler akıllı telefonla arkadaşlarıyla iletişim kurar; nadiren yüz yüze görüşür; mesaj ve sosyal ağlar telefonla konuşmaktan daha popüler.</li></ul><b>İstenen</b><p>Doğru olan.</p></div><ol class=\"sv-s\"><li><b>Anahtar</b> \"text messages ... more popular than talking on the phone\".</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Yüz yüze tercih etmiyorlar.</td></tr><tr><td>B</td><td>Telefon görüşmesi en popüler değil.</td></tr><tr class=\"ok\"><td>C</td><td>Teenagers usually prefer texting to communicate → doğru.</td></tr><tr><td>D</td><td>Sosyal ağları sevmiyorlar demek yanlış.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 19 · 3. soru"
+ },
+ "mebi-ing-y19-4": {
+  "t": "ing-internet",
+  "a": "B",
+  "o": 100276,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>100 öğrenci: online oyun 45, sosyal ağlar 25, araştırma 20, haber 10.</li></ul><b>İstenen</b><p>Doğru olan.</p></div><ol class=\"sv-s\"><li><b>Sayıları karşılaştır</b> Oyun (45) &gt; sosyal ağ (25) &gt; araştırma (20) &gt; haber (10).</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Yarısı (50) bilgi aramıyor; araştırma 20.</td></tr><tr class=\"ok\"><td>B</td><td>Playing online games is the most popular activity → doğru.</td></tr><tr><td>C</td><td>%10 haber okuyor; \"never\" yanlış.</td></tr><tr><td>D</td><td>Sosyal medya (25) araştırmadan (20) daha popüler.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 19 · 4. soru"
+ },
+ "mebi-ing-y19-5": {
+  "t": "ing-internet",
+  "a": "C",
+  "o": 100277,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Şifre kuralları: 1) en az 8 karakter 2) ad veya doğum tarihi yok 3) harf ve sayı karışımı 4) 678 veya xyz gibi sıralı olmasın.</li></ul><b>İstenen</b><p>Terry için doğru şifre.</p></div><ol class=\"sv-s\"><li><b>Şıkları kurallara göre ele</b> Her şık 4 kuralı sağlamalı.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>terry1990 → adı ve doğum yılı içerir.</td></tr><tr><td>B</td><td>123456789 → sıralı, harf yok.</td></tr><tr class=\"ok\"><td>C</td><td>Summer!42 → 9 karakter, harf+sayı+sembol karışımı, sıralı değil → doğru.</td></tr><tr><td>D</td><td>abcdef.- → sıralı harfler, sayı yok.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 19 · 5. soru"
+ },
+ "mebi-ing-y19-6": {
+  "t": "ing-internet",
+  "a": "A",
+  "o": 100278,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Alice: Proje ödevini Mr Clark'a gönderdin mi? Tom: Evet, on dakika önce e-posta - - - - olarak gönderdim.</li></ul><b>İstenen</b><p>Boşluğu tamamla.</p></div><ol class=\"sv-s\"><li><b>Anlam</b> E-postaya eklenen dosya = <b>attachment</b>.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>attachment → ek dosya → doğru.</td></tr><tr><td>B</td><td>browser → tarayıcı.</td></tr><tr><td>C</td><td>comment → yorum.</td></tr><tr><td>D</td><td>engine → motor.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 19 · 6. soru"
+ },
+ "mebi-ing-y19-7": {
+  "t": "ing-internet",
+  "a": "C",
+  "o": 100279,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Clara kalabalık ve gürültülü AVM'lerden nefret eder; kıyafet, kitap ve elektronik eşyayı internetten almayı tercih eder; daha hızlı, kolay ve ucuz.</li></ul><b>İstenen</b><p>Clara hakkında doğru.</p></div><ol class=\"sv-s\"><li><b>Anahtar</b> \"prefers buying ... on the Internet\".</li></ol><table class=\"sv-c\"><tr><td>A</td><td>AVM'leri sevmiyor.</td></tr><tr><td>B</td><td>Online alışverişi pahalı bulmuyor; \"cheaper\".</td></tr><tr class=\"ok\"><td>C</td><td>She prefers doing online shopping → doğru.</td></tr><tr><td>D</td><td>İnterneti alışveriş için hiç kullanmıyor demek yanlış.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 19 · 7. soru"
+ },
+ "mebi-ing-y19-8": {
+  "t": "ing-internet",
+  "a": "D",
+  "o": 100280,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Brian: Birlikte online oyun oynayalım. Jack: Harika! Ama önce sitede e-posta adresinle - - - - zorundasın.</li></ul><b>İstenen</b><p>Boşluğu tamamla.</p></div><ol class=\"sv-s\"><li><b>Anlam</b> Siteye üye olmak = <b>register</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>download → indirmek.</td></tr><tr><td>B</td><td>upload → yüklemek.</td></tr><tr><td>C</td><td>delete → silmek.</td></tr><tr class=\"ok\"><td>D</td><td>register → kayıt olmak → doğru.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 19 · 8. soru"
+ },
+ "mebi-ing-y19-9": {
+  "t": "ing-internet",
+  "a": "B",
+  "o": 100281,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Mark: Kızgın görünüyorsun. David: İnternetim bozuk. Bilgisayarımda - - - - yok, ödevimi yapamıyorum.</li></ul><b>İstenen</b><p>Boşluğu tamamla.</p></div><ol class=\"sv-s\"><li><b>İpucu</b> \"My Internet is broken\" → <b>connection</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>account → hesap.</td></tr><tr class=\"ok\"><td>B</td><td>connection → bağlantı → doğru.</td></tr><tr><td>C</td><td>screen → ekran.</td></tr><tr><td>D</td><td>webcam → web kamerası.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 19 · 9. soru"
+ },
+ "mebi-ing-y19-10": {
+  "t": "ing-internet",
+  "a": "D",
+  "o": 100282,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Jack siteye giriş yapamıyor; site kullanıcı adı ve şifre istiyor, ama onlara sahip değil. Alex: Ne demek istiyorsun? Jack: Yani - - - -.</li></ul><b>İstenen</b><p>Konuşmayı tamamla.</p></div><ol class=\"sv-s\"><li><b>Durumu anla</b> Kullanıcı adı ve şifre yok → önce <b>üye olmalı (sign up)</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Bağlantı sorunu yok; Jack internetin bozuk olmadığını söyledi.</td></tr><tr><td>B</td><td>Hesabını silmek istemiyor.</td></tr><tr><td>C</td><td>Yüz yüze iletişimle ilgisi yok.</td></tr><tr class=\"ok\"><td>D</td><td>I have to sign up to the site first → siteye önce kaydolmalıyım → doğru.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 19 · 10. soru"
+ },
+ "mebi-ing-y20-1": {
+  "t": "ing-internet",
+  "a": "D",
+  "o": 100283,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Mandy: - - - -? Jack: Genelde günde iki üç saat.</li></ul><b>İstenen</b><p>Soruyu tamamla.</p></div><ol class=\"sv-s\"><li><b>Cevaba bak</b> \"Usually two or three hours a day\" → sıklık/süre sorusu → <b>How often</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Why → neden kullanıyorsun.</td></tr><tr><td>B</td><td>What is your password → şifren ne.</td></tr><tr><td>C</td><td>Which browser → hangi tarayıcı.</td></tr><tr class=\"ok\"><td>D</td><td>How often do you use the Internet → ne sıklıkla kullanırsın → doğru.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 20 · 1. soru"
+ },
+ "mebi-ing-y20-2": {
+  "t": "ing-internet",
+  "a": "D",
+  "o": 100284,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Bazı gençler kişisel bilgilerini sosyal medyada paylaşır, yabancıların isteklerini kabul eder ve onlarla buluşur. Bu ciddi sorunlara yol açabilir.</li></ul><b>İstenen</b><p>Doğru olan.</p></div><ol class=\"sv-s\"><li><b>Ana fikir</b> Kişisel bilgi paylaşmak tehlikelidir.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Metin arkadaşlığı geliştirmekten söz etmiyor.</td></tr><tr><td>B</td><td>Yeni arkadaş sevgisi ana fikir değil.</td></tr><tr><td>C</td><td>İnternet tamamen güvenli değil.</td></tr><tr class=\"ok\"><td>D</td><td>Sharing personal information online is risky → doğru.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 20 · 2. soru"
+ },
+ "mebi-ing-y20-3": {
+  "t": "ing-internet",
+  "a": "B",
+  "o": 100285,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Ebeveynler çocuklarıyla internet güvenliği hakkında konuşmalı; şifre paylaşmamalarını ve sosyal medyada yabancılarla buluşmamalarını söylemeli.</li></ul><b>İstenen</b><p>Ebeveynler çocuklarıyla neden konuşmalı?</p></div><ol class=\"sv-s\"><li><b>Amaç</b> Çocukları tehlikelerden <b>korumak</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Ünlü olmak değil.</td></tr><tr class=\"ok\"><td>B</td><td>To protect them from online dangers → doğru.</td></tr><tr><td>C</td><td>Daha çok online olmak değil.</td></tr><tr><td>D</td><td>Oyun indirmeyi öğretmek değil.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 20 · 3. soru"
+ },
+ "mebi-ing-y20-4": {
+  "t": "ing-internet",
+  "a": "A",
+  "o": 100286,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Örnekler: akrabalarla iletişim, çevrimiçi kurs izlemek, film izlemek ve kıyafet almak.</li></ul><b>İstenen</b><p>Amacı örneklerle UYUŞMAYAN kişi.</p></div><ol class=\"sv-s\"><li><b>Karşılaştır</b> Kevin: gece boyu oyun oynamak → listede yok. Linda: film → var. Brian: kuzenleriyle konuşmak → var. Amy: gitar öğrenmek (kurs) → var.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>Kevin oyun oynuyor → örneklerde yok, doğru cevap.</td></tr><tr><td>B</td><td>Linda film izliyor → listede var.</td></tr><tr><td>C</td><td>Brian akrabalarıyla iletişimde → listede var.</td></tr><tr><td>D</td><td>Amy öğreniyor → listede var.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 20 · 4. soru"
+ },
+ "mebi-ing-y20-5": {
+  "t": "ing-internet",
+  "a": "A",
+  "o": 100287,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Kurallar: Şifrelerini paylaşma. Yabancıların arkadaşlık isteğini kabul etme. Güçlü şifre kullan. Rahatsız olursan ailene söyle.</li></ul><b>İstenen</b><p>Kuralların amacı.</p></div><ol class=\"sv-s\"><li><b>Genel anlam</b> İnternette güvende olma kuralları.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>To inform children about Internet safety → çocukları internet güvenliği hakkında bilgilendirmek → doğru.</td></tr><tr><td>B</td><td>Turnuva düzenlemek değil.</td></tr><tr><td>C</td><td>Sosyal medya uygulaması tanıtmak değil.</td></tr><tr><td>D</td><td>Online alışveriş öğretmek değil.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 20 · 5. soru"
+ },
+ "mebi-ing-y20-6": {
+  "t": "ing-internet",
+  "a": "B",
+  "o": 100288,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>İnternet iletişimi kolaylaştırır; e-posta, mesaj ve görüntülü sohbetle dünyanın her yerindeki insanlarla saniyeler içinde iletişim kurabilirsin.</li></ul><b>İstenen</b><p>Metindeki avantaj.</p></div><ol class=\"sv-s\"><li><b>Anahtar</b> \"in seconds\" → <b>hızlı iletişim</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Çok zaman harcamak dezavantaj.</td></tr><tr class=\"ok\"><td>B</td><td>Fast communication → doğru.</td></tr><tr><td>C</td><td>Yabancılarla tanışmak avantaj olarak verilmemiş.</td></tr><tr><td>D</td><td>Bağımlılık dezavantaj.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 20 · 6. soru"
+ },
+ "mebi-ing-y20-7": {
+  "t": "ing-internet",
+  "a": "C",
+  "o": 100289,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>40 öğrenci: eğitici video izleme 18, online oyun 9, haber 8, online alışveriş 5.</li></ul><b>İstenen</b><p>Doğru olan.</p></div><ol class=\"sv-s\"><li><b>Karşılaştır</b> 18 / 40 = %45 → yaklaşık yarısı. En az: alışveriş (5).</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Alışveriş en az (5).</td></tr><tr><td>B</td><td>Haber (8) oyundan (9) az.</td></tr><tr class=\"ok\"><td>C</td><td>Nearly half (18/40) use the Internet for learning → doğru.</td></tr><tr><td>D</td><td>En az popüler alışveriş; video değil.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 20 · 7. soru"
+ },
+ "mebi-ing-y20-8": {
+  "t": "ing-internet",
+  "a": "D",
+  "o": 100290,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Arthur: Çoğu zamanım sosyal medyada. George: Yalnız bir şey almam gerektiğinde. Betty: Sabahtan akşama online. Helen: Haftada sadece iki saat e-posta. Mandy: Hayatım internet, neredeyse her gün online.</li></ul><b>İstenen</b><p>İnterneti en az kullanan iki kişi.</p></div><ol class=\"sv-s\"><li><b>Sırala</b> En çok: Betty, Mandy, Arthur. En az: <b>Helen</b> (haftada 2 saat) ve <b>George</b> (yalnız alışverişte).</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Arthur çok kullanıyor.</td></tr><tr><td>B</td><td>Mandy ve Betty en çok kullananlar.</td></tr><tr><td>C</td><td>Mandy çok kullanıyor.</td></tr><tr class=\"ok\"><td>D</td><td>George and Helen → doğru.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 20 · 8. soru"
+ },
+ "mebi-ing-y20-9": {
+  "t": "ing-internet",
+  "a": "C",
+  "o": 100291,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Kurallar: Şifreni kimseyle paylaşma. Çevrimiçi arkadaşlarınla gerçek hayatta buluşma. Yabancıdan gelen e-posta ekleri konusunda dikkatli ol. Ev adresini veya telefon numaranı verme.</li></ul><b>İstenen</b><p>Kurallara UYMAYAN kişi.</p></div><ol class=\"sv-s\"><li><b>Karşılaştır</b> Leo, Clara, Sarah kurallara uyar. Mark online tanıştığı biriyle bugün buluşacak → kuralı çiğniyor.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Leo yabancıdan gelen dosyaları açmaz → uyar.</td></tr><tr><td>B</td><td>Clara şifresini paylaşmaz → uyar.</td></tr><tr class=\"ok\"><td>C</td><td>Mark online tanıştığı biriyle buluşacak → kurala uymuyor, doğru cevap.</td></tr><tr><td>D</td><td>Sarah adresini söylemez → uyar.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 20 · 9. soru"
+ },
+ "mebi-ing-y20-10": {
+  "t": "ing-internet",
+  "a": "A",
+  "o": 100292,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Tina ve Sam okul projeleri ve film izlemeyi konuşuyor. Sam: Ben de, ama bugün internet bağlantım çok yavaş. - - - -.</li></ul><b>İstenen</b><p>Konuşmayı tamamla.</p></div><ol class=\"sv-s\"><li><b>Bağlam</b> Film izleme ve yavaş bağlantı → bağlantı yavaş olunca <b>indirme ve izleme</b> yapılamaz.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>Şu an hiçbir şey indiremiyorum veya izleyemiyorum → bağlantı sorununa uygun → doğru.</td></tr><tr><td>B</td><td>Ödev için gezmeyi sevmek konuyla ilgisiz.</td></tr><tr><td>C</td><td>Arama motoru kullanımı yavaşlığı açıklamaz.</td></tr><tr><td>D</td><td>Günde on saat online olmak konuyla ilgisiz.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 20 · 10. soru"
  }
 });

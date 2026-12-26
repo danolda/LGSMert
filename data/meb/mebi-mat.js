@@ -2168,5 +2168,341 @@ LGS.addMeb({
   "o": 100263,
   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>100 cm'lik şerit 5 cm'lik 20 farklı renkli parçaya boyanmış. Kırmızı uçtan başlanarak 4 cm'lik parçalara kesiliyor.</li></ul><b>İstenen</b><p>Tek renkli parça seçme olasılığı.</p></div><ol class=\"sv-s\"><li><b>Parça sayısı</b> 100 ÷ 4 = <b>25</b> parça.</li><li><b>Renk sınırları</b> 5, 10, 15, …, 95 cm → 19 sınır. Bunlardan 4'ün de katı olanlar (20, 40, 60, 80) kesim çizgisine denk gelir, parçayı bölmez.</li><li><b>İki renkli parçalar</b> 19 − 4 = 15 sınır parçaların içinde kalır; her biri ayrı bir parçayı iki renkli yapar → 15 parça.</li><li><b>Tek renkli</b> 25 − 15 = 10 → {{10|25}} = {{2|5}}.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Yanlış.</td></tr><tr class=\"ok\"><td>B</td><td>{{2|5}} → doğru.</td></tr><tr><td>C</td><td>Yanlış.</td></tr><tr><td>D</td><td>Yanlış.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
   "lb": "MEB Yaprak Test 17 · 16. soru"
+ },
+ "mebi-mat-y18-1": {
+  "t": "mat-cebir",
+  "a": "D",
+  "o": 100264,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Üç terimli, iki değişkenli, katsayıları toplamı 9.</li></ul><b>İstenen</b><p>Bu özellikleri sağlayan ifade.</p></div><ol class=\"sv-s\"><li><b>Şıkları sına</b> Önce terim ve değişken sayısına, sonra katsayılar toplamına bak.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>4x<sup>2</sup> − 5x + 8 → tek değişken (x); olmaz.</td></tr><tr><td>B</td><td>4x<sup>2</sup> + 3xy<sup>2</sup> → iki terimli; olmaz.</td></tr><tr><td>C</td><td>2x<sup>3</sup> + 6y<sup>2</sup> → iki terimli; olmaz.</td></tr><tr class=\"ok\"><td>D</td><td>3x<sup>2</sup> + 2xy + 4y<sup>2</sup> → 3 terim, x ve y, 3 + 2 + 4 = <b>9</b> → doğru.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 18 · 1. soru"
+ },
+ "mebi-mat-y18-2": {
+  "t": "mat-cebir",
+  "a": "B",
+  "o": 100265,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul></ul><b>İstenen</b><p>x<sup>2</sup> + 5x − 7 ifadesinin katsayıları toplamı.</p></div><ol class=\"sv-s\"><li><b>Katsayıları topla</b> x<sup>2</sup> in katsayısı 1, x in katsayısı 5, sabit terim −7 → 1 + 5 − 7 = <b>−1</b>.<span class=\"sv-m\">Kısa yol: x = 1 yaz → 1 + 5 − 7 = −1.</span></li></ol><table class=\"sv-c\"><tr><td>A</td><td>−2 değil.</td></tr><tr class=\"ok\"><td>B</td><td>−1 → doğru.</td></tr><tr><td>C</td><td>1 değil.</td></tr><tr><td>D</td><td>2 değil.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 18 · 2. soru"
+ },
+ "mebi-mat-y18-3": {
+  "t": "mat-cebir",
+  "a": "D",
+  "o": 100266,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>xy<sup>2</sup> − 5x + 4y − 11</li></ul><b>İstenen</b><p>YANLIŞ olan ifade.</p></div><ol class=\"sv-s\"><li><b>Her şıkkı kontrol et</b> Terimler: xy<sup>2</sup>, −5x, 4y, −11 → 4 terim. Katsayılar: 1, −5, 4, −11 → toplam −11. Sabit terim −11.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Terim sayısı 4 → doğru bilgi.</td></tr><tr><td>B</td><td>1 − 5 + 4 − 11 = −11 → doğru bilgi.</td></tr><tr><td>C</td><td>Sabit terim −11 → doğru bilgi.</td></tr><tr class=\"ok\"><td>D</td><td>Değişkenler yalnız x ve y (<b>iki</b> değişken) → \"üç\" yanlış, aranan cevap.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 18 · 3. soru"
+ },
+ "mebi-mat-y18-4": {
+  "t": "mat-cebir",
+  "a": "B",
+  "o": 100267,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul></ul><b>İstenen</b><p>12x<sup>3</sup>y<sup>2</sup> ye EŞİT OLMAYAN.</p></div><ol class=\"sv-s\"><li><b>Her şıkkı çarp</b> Katsayıları çarp, aynı değişkenlerin üslerini topla.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>3x<sup>3</sup> · 4y<sup>2</sup> = 12x<sup>3</sup>y<sup>2</sup> → eşit.</td></tr><tr class=\"ok\"><td>B</td><td>3x<sup>2</sup> · 4y<sup>3</sup> = 12x<sup>2</sup>y<sup>3</sup> → eşit değil, doğru cevap.</td></tr><tr><td>C</td><td>2x<sup>3</sup> · 6y<sup>2</sup> = 12x<sup>3</sup>y<sup>2</sup> → eşit.</td></tr><tr><td>D</td><td>6xy<sup>2</sup> · 2x<sup>2</sup> = 12x<sup>3</sup>y<sup>2</sup> → eşit.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 18 · 4. soru"
+ },
+ "mebi-mat-y18-5": {
+  "t": "mat-cebir",
+  "a": "C",
+  "o": 100268,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>PRST dikdörtgeni EF ile ikiye ayrılmış: |PE| = b, |ER| = 3, |PT| = a.</li></ul><b>İstenen</b><p>PRST nin alanı.</p></div><ol class=\"sv-s\"><li><b>Kenarları bul</b> |PR| = b + 3, |PT| = a.</li><li><b>Alan</b> a · (b + 3) = <b>ab + 3a</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>ab + 3 → a çarpılmamış.</td></tr><tr><td>B</td><td>ab + 3b → 3 un yanına a gelmeli.</td></tr><tr class=\"ok\"><td>C</td><td>ab + 3a → doğru.</td></tr><tr><td>D</td><td>3a + 3b → hatalı.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 18 · 5. soru"
+ },
+ "mebi-mat-y18-6": {
+  "t": "mat-cebir",
+  "a": "D",
+  "o": 100269,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul></ul><b>İstenen</b><p>2x · (3x − 4) − 3x · (6 − x) işleminin sonucu.</p></div><ol class=\"sv-s\"><li><b>Dağıt</b> 2x · (3x − 4) = 6x<sup>2</sup> − 8x. 3x · (6 − x) = 18x − 3x<sup>2</sup>.</li><li><b>Çıkar</b> 6x<sup>2</sup> − 8x − 18x + 3x<sup>2</sup> = <b>9x<sup>2</sup> − 26x</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Hatalı.</td></tr><tr><td>B</td><td>−8x − 18x = −26x; −10x değil.</td></tr><tr><td>C</td><td>Hatalı.</td></tr><tr class=\"ok\"><td>D</td><td>9x<sup>2</sup> − 26x → doğru.</td></tr></table><div class=\"sv-w\"><b>Tuzak:</b> Çıkarma işleminde ikinci parantezin işaretleri değişir.</div><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 18 · 6. soru"
+ },
+ "mebi-mat-y18-7": {
+  "t": "mat-cebir",
+  "a": "C",
+  "o": 100270,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>(2x + a) · (bx − 4) = 6x<sup>2</sup> + cx − 16</li></ul><b>İstenen</b><p>a + b + c.</p></div><ol class=\"sv-s\"><li><b>Çarp</b> 2b x<sup>2</sup> + (ab − 8)x − 4a.</li><li><b>Eşitle</b> 2b = 6 → b = 3. −4a = −16 → a = 4. c = ab − 8 = 12 − 8 = 4.</li><li><b>Topla</b> 4 + 3 + 4 = <b>11</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>8 değil.</td></tr><tr><td>B</td><td>10 değil.</td></tr><tr class=\"ok\"><td>C</td><td>11 → doğru.</td></tr><tr><td>D</td><td>14 değil.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 18 · 7. soru"
+ },
+ "mebi-mat-y18-8": {
+  "t": "mat-cebir",
+  "a": "C",
+  "o": 100271,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Dikdörtgenin kenarları (2x − 1) cm ve (x + 3) cm.</li></ul><b>İstenen</b><p>Alan.</p></div><ol class=\"sv-s\"><li><b>Çarp</b> (2x − 1)(x + 3) = 2x<sup>2</sup> + 6x − x − 3 = <b>2x<sup>2</sup> + 5x − 3</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Orta terim 6x − x = 5x olmalı.</td></tr><tr><td>B</td><td>Hatalı.</td></tr><tr class=\"ok\"><td>C</td><td>2x<sup>2</sup> + 5x − 3 → doğru.</td></tr><tr><td>D</td><td>Hatalı.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 18 · 8. soru"
+ },
+ "mebi-mat-y18-9": {
+  "t": "mat-cebir",
+  "a": "B",
+  "o": 100272,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>(2x − 5)(3x − A) ifadesinin katsayıları toplamı −3.</li></ul><b>İstenen</b><p>A.</p></div><ol class=\"sv-s\"><li><b>Katsayılar toplamı</b> x = 1 yaz → (2 − 5)(3 − A) = −3 · (3 − A).</li><li><b>Denklemi kur</b> −3(3 − A) = −3 → 3 − A = 1 → <b>A = 2</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>3 olsaydı çarpım 0 olurdu.</td></tr><tr class=\"ok\"><td>B</td><td>2 → doğru.</td></tr><tr><td>C</td><td>−2 olsaydı −15 çıkardı.</td></tr><tr><td>D</td><td>−3 olsaydı −18 çıkardı.</td></tr></table><div class=\"sv-t\"><b>Püf nokta:</b> Katsayılar toplamı = ifadede değişkeni 1 yazmak.</div><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 18 · 9. soru"
+ },
+ "mebi-mat-y18-10": {
+  "t": "mat-cebir",
+  "a": "C",
+  "o": 100273,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>a ≠ b doğal sayılar; (3x + a)(2x + b) ifadesinin sabit terimi 6 → ab = 6.</li></ul><b>İstenen</b><p>Katsayılar toplamı OLAMAYAN değer.</p></div><ol class=\"sv-s\"><li><b>Çarpan çiftleri</b> (a, b) = (1, 6), (6, 1), (2, 3), (3, 2). (a ≠ b)</li><li><b>Katsayılar toplamı</b> x = 1 → (3 + a)(2 + b).<span class=\"sv-m\">(1, 6): 4 · 8 = 32 | (6, 1): 9 · 3 = 27 | (2, 3): 5 · 5 = 25 | (3, 2): 6 · 4 = 24.</span></li><li><b>Seçeneklerle karşılaştır</b> 24, 25, 27 çıkıyor; <b>26</b> çıkmıyor.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>24 olabilir.</td></tr><tr><td>B</td><td>25 olabilir.</td></tr><tr class=\"ok\"><td>C</td><td>26 olamaz → doğru cevap.</td></tr><tr><td>D</td><td>27 olabilir.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 18 · 10. soru"
+ },
+ "mebi-mat-y18-11": {
+  "t": "mat-cebir",
+  "a": "A",
+  "o": 100274,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Karton (2x − 4) × (x + 12) cm; kısa ve uzun kenara paralel 6 cm genişliğinde birer şerit kesiliyor.</li></ul><b>İstenen</b><p>Kalan kısmın alanı.</p></div><ol class=\"sv-s\"><li><b>Yeni kenarlar</b> Kısa kenar 2x − 4 − 6 = 2x − 10. Uzun kenar x + 12 − 6 = x + 6.</li><li><b>Alan</b> (2x − 10)(x + 6) = 2x<sup>2</sup> + 12x − 10x − 60 = <b>2x<sup>2</sup> + 2x − 60</b>.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>2x<sup>2</sup> + 2x − 60 → doğru.</td></tr><tr><td>B</td><td>Orta terim +2x olmalı.</td></tr><tr><td>C</td><td>Hatalı.</td></tr><tr><td>D</td><td>Hatalı.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 18 · 11. soru"
+ },
+ "mebi-mat-y18-12": {
+  "t": "mat-cebir",
+  "a": "A",
+  "o": 100275,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>4 özdeş şerit, her biri (3x − 2) cm; birleşirken 3 yerde 1 cm üst üste biniyor.</li></ul><b>İstenen</b><p>Yeni şeridin uzun kenarı.</p></div><ol class=\"sv-s\"><li><b>Toplam uzunluk</b> 4 · (3x − 2) = 12x − 8.</li><li><b>Binen kısımlar</b> 3 birleşim yeri × 1 cm = 3 cm çıkar → 12x − 8 − 3 = <b>12x − 11</b>.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>12x − 11 → doğru.</td></tr><tr><td>B</td><td>Üst üste binen kısım çıkarılmamış.</td></tr><tr><td>C</td><td>Hatalı.</td></tr><tr><td>D</td><td>Hatalı.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 18 · 12. soru"
+ },
+ "mebi-mat-y18-13": {
+  "t": "mat-cebir",
+  "a": "A",
+  "o": 100276,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Her kutuda (x + 2) çikolata var; kutu sayısı (2x − 1).</li></ul><b>İstenen</b><p>Toplam çikolata sayısı.</p></div><ol class=\"sv-s\"><li><b>Çarp</b> (2x − 1)(x + 2) = 2x<sup>2</sup> + 4x − x − 2 = <b>2x<sup>2</sup> + 3x − 2</b>.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>2x<sup>2</sup> + 3x − 2 → doğru.</td></tr><tr><td>B</td><td>4x ile −x toplanınca 3x olur.</td></tr><tr><td>C</td><td>Hatalı.</td></tr><tr><td>D</td><td>Hatalı.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 18 · 13. soru"
+ },
+ "mebi-mat-y18-14": {
+  "t": "mat-cebir",
+  "a": "B",
+  "o": 100277,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Cebir karoları: 4 tane x · x, 4 tane x · 1 (sarı) ve 2 tane 1 · 1 (mavi) ile dikdörtgen kurulmuş.</li></ul><b>İstenen</b><p>Dikdörtgenin alanı.</p></div><ol class=\"sv-s\"><li><b>Kenarları oku</b> Yatayda 2 kırmızı + 2 sarı → 2x + 2. Dikeyde 2 kırmızı + 1 sarı → 2x + 1.</li><li><b>Alan</b> <b>(2x + 2)(2x + 1)</b>. Kontrol: 4x<sup>2</sup> + 6x + 2 → karo sayılarıyla uyar.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Kenarlar yanlış.</td></tr><tr class=\"ok\"><td>B</td><td>(2x + 2)(2x + 1) → doğru.</td></tr><tr><td>C</td><td>Çarpım değil toplam.</td></tr><tr><td>D</td><td>Dikeyde 2x + 1 olmalı.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 18 · 14. soru"
+ },
+ "mebi-mat-y18-15": {
+  "t": "mat-cebir",
+  "a": "B",
+  "o": 100278,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Duvar (3x − 1) × (2x + 3) m; pano her kenardan 2 m içeride.</li></ul><b>İstenen</b><p>Panonun dışında kalan alan.</p></div><ol class=\"sv-s\"><li><b>Pano kenarları</b> 3x − 1 − 4 = 3x − 5 ve 2x + 3 − 4 = 2x − 1.</li><li><b>Alanlar</b> Duvar: (3x − 1)(2x + 3) = 6x<sup>2</sup> + 7x − 3. Pano: (3x − 5)(2x − 1) = 6x<sup>2</sup> − 13x + 5.</li><li><b>Fark</b> 6x<sup>2</sup> + 7x − 3 − 6x<sup>2</sup> + 13x − 5 = <b>20x − 8</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Yalnız duvarın alanı.</td></tr><tr class=\"ok\"><td>B</td><td>20x − 8 → doğru.</td></tr><tr><td>C</td><td>Hatalı.</td></tr><tr><td>D</td><td>Yalnız panonun alanı.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 18 · 15. soru"
+ },
+ "mebi-mat-y18-16": {
+  "t": "mat-cebir",
+  "a": "C",
+  "o": 100279,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Üç dairenin yarıçapları ardışık tek sayı; en küçüğü x − 1. Görselde daireler köşegen üzerinde, her bölgenin kenarlarına değiyor.</li></ul><b>İstenen</b><p>Kartonun alanı.</p></div><ol class=\"sv-s\"><li><b>Yarıçaplar</b> x − 1, x + 1, x + 3 (ardışık tek sayılar 2 şer artar).</li><li><b>Kenar uzunluğu</b> Köşegen boyunca üç dairenin çapları yan yana: 2(x − 1) + 2(x + 1) + 2(x + 3) = <b>6x + 6</b>. Karton kare.</li><li><b>Alan</b> (6x + 6)<sup>2</sup> = 36x<sup>2</sup> + 72x + 36.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Ortadaki terim eksik.</td></tr><tr><td>B</td><td>Ortadaki terim yok.</td></tr><tr class=\"ok\"><td>C</td><td>36x<sup>2</sup> + 72x + 36 → doğru.</td></tr><tr><td>D</td><td>2·6x·6 = 72x olmalı.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 18 · 16. soru"
+ },
+ "mebi-mat-y19-1": {
+  "t": "mat-cebir",
+  "a": "B",
+  "o": 100280,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul></ul><b>İstenen</b><p>Özdeşlik OLMAYAN eşitlik.</p></div><ol class=\"sv-s\"><li><b>Özdeşlik nedir</b> Değişkenin <b>her</b> değeri için doğru olan eşitliktir.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>4(x − 2) = 4x − 8 → dağılma özelliği, özdeşlik.</td></tr><tr class=\"ok\"><td>B</td><td>5x + 1 = 11 yalnız x = 2 için doğru → denklem, özdeşlik değil.</td></tr><tr><td>C</td><td>x · x = x<sup>2</sup> → özdeşlik.</td></tr><tr><td>D</td><td>(a + 3)<sup>2</sup> = a<sup>2</sup> + 6a + 9 → özdeşlik.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 19 · 1. soru"
+ },
+ "mebi-mat-y19-2": {
+  "t": "mat-cebir",
+  "a": "C",
+  "o": 100281,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>3(x<sup>2</sup> − 2) + 4x = 3x<sup>2</sup> + M</li></ul><b>İstenen</b><p>Özdeşlik için M.</p></div><ol class=\"sv-s\"><li><b>Sol tarafı aç</b> 3x<sup>2</sup> − 6 + 4x.</li><li><b>Karşılaştır</b> 3x<sup>2</sup> + M ile eşit olması için M = <b>4x − 6</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Sabit terim −6 olmalı.</td></tr><tr><td>B</td><td>Sabit terim −6 olmalı.</td></tr><tr class=\"ok\"><td>C</td><td>4x − 6 → doğru.</td></tr><tr><td>D</td><td>x in katsayısı 4 olmalı.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 19 · 2. soru"
+ },
+ "mebi-mat-y19-3": {
+  "t": "mat-cebir",
+  "a": "D",
+  "o": 100282,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul></ul><b>İstenen</b><p>(3x − 2)<sup>2</sup> nin özdeşi.</p></div><ol class=\"sv-s\"><li><b>Tam kare formülü</b> (a − b)<sup>2</sup> = a<sup>2</sup> − 2ab + b<sup>2</sup>, a = 3x, b = 2.</li><li><b>Hesapla</b> 9x<sup>2</sup> − 2 · 3x · 2 + 4 = <b>9x<sup>2</sup> − 12x + 4</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>İlk terim 9x<sup>2</sup> olmalı.</td></tr><tr><td>B</td><td>Hatalı.</td></tr><tr><td>C</td><td>Ortadaki terim −12x olmalı.</td></tr><tr class=\"ok\"><td>D</td><td>9x<sup>2</sup> − 12x + 4 → doğru.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 19 · 3. soru"
+ },
+ "mebi-mat-y19-4": {
+  "t": "mat-cebir",
+  "a": "A",
+  "o": 100283,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul></ul><b>İstenen</b><p>(5m + 4n)(5m − 4n) nin özdeşi.</p></div><ol class=\"sv-s\"><li><b>İki kare farkı</b> (a + b)(a − b) = a<sup>2</sup> − b<sup>2</sup>.</li><li><b>Uygula</b> (5m)<sup>2</sup> − (4n)<sup>2</sup> = <b>25m<sup>2</sup> − 16n<sup>2</sup></b>.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>25m<sup>2</sup> − 16n<sup>2</sup> → doğru.</td></tr><tr><td>B</td><td>Katsayıların da karesi alınır.</td></tr><tr><td>C</td><td>4n in karesi 16n<sup>2</sup>.</td></tr><tr><td>D</td><td>Hatalı.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 19 · 4. soru"
+ },
+ "mebi-mat-y19-5": {
+  "t": "mat-cebir",
+  "a": "B",
+  "o": 100284,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>my + ny = 40, m + n = 8</li></ul><b>İstenen</b><p>y.</p></div><ol class=\"sv-s\"><li><b>Ortak çarpan</b> my + ny = y(m + n).</li><li><b>Yerine yaz</b> y · 8 = 40 → <b>y = 5</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>4 olsaydı 32 olurdu.</td></tr><tr class=\"ok\"><td>B</td><td>5 → doğru.</td></tr><tr><td>C</td><td>7 olsaydı 56 olurdu.</td></tr><tr><td>D</td><td>10 olsaydı 80 olurdu.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 19 · 5. soru"
+ },
+ "mebi-mat-y19-6": {
+  "t": "mat-cebir",
+  "a": "D",
+  "o": 100285,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>5x<sup>2</sup> − 125 = (x − 5)(5x + n)</li></ul><b>İstenen</b><p>n.</p></div><ol class=\"sv-s\"><li><b>Çarpanlara ayır</b> 5x<sup>2</sup> − 125 = 5(x<sup>2</sup> − 25) = 5(x − 5)(x + 5).</li><li><b>Eşitle</b> 5(x + 5) = 5x + 25 → <b>n = 25</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>5 olmaz.</td></tr><tr><td>B</td><td>10 olmaz.</td></tr><tr><td>C</td><td>20 olmaz.</td></tr><tr class=\"ok\"><td>D</td><td>25 → doğru.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 19 · 6. soru"
+ },
+ "mebi-mat-y19-7": {
+  "t": "mat-cebir",
+  "a": "B",
+  "o": 100286,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Karolar: x<sup>2</sup> (mavi), x (mor), 1 (sarı). Dikdörtgende 2 mavi, 4 mor, 2 sarı karo var.</li></ul><b>İstenen</b><p>Alanın özdeşi.</p></div><ol class=\"sv-s\"><li><b>Kenarları oku</b> Uzunluk 2 mavi + 2 mor şerit → 2x + 2. Yükseklik 1 mavi + 1 mor şerit → x + 1.</li><li><b>Alan</b> (2x + 2)(x + 1) = 2x<sup>2</sup> + 4x + 2 → karolarla uyar.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Uzun kenar 2x + 2 olmalı.</td></tr><tr class=\"ok\"><td>B</td><td>(2x + 2)(x + 1) → doğru.</td></tr><tr><td>C</td><td>Hatalı.</td></tr><tr><td>D</td><td>Hatalı.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 19 · 7. soru"
+ },
+ "mebi-mat-y19-8": {
+  "t": "mat-cebir",
+  "a": "A",
+  "o": 100287,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>x<sup>2</sup> − 10x + 20 = (x + a)<sup>2</sup> + b</li></ul><b>İstenen</b><p>a + b.</p></div><ol class=\"sv-s\"><li><b>Tam kareye tamamla</b> x<sup>2</sup> − 10x + 25 − 5 = (x − 5)<sup>2</sup> − 5.</li><li><b>Eşleştir</b> a = −5, b = −5.</li><li><b>Topla</b> a + b = <b>−10</b>.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>−10 → doğru.</td></tr><tr><td>B</td><td>0 değil.</td></tr><tr><td>C</td><td>5 değil.</td></tr><tr><td>D</td><td>10 değil.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 19 · 8. soru"
+ },
+ "mebi-mat-y19-9": {
+  "t": "mat-cebir",
+  "a": "C",
+  "o": 100288,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>m = 2<sup>10</sup>, n = 2<sup>9</sup></li></ul><b>İstenen</b><p>(m + n)<sup>2</sup> − 4mn.</p></div><ol class=\"sv-s\"><li><b>Özdeşlik</b> (m + n)<sup>2</sup> − 4mn = (m − n)<sup>2</sup>.</li><li><b>Farkı bul</b> 2<sup>10</sup> − 2<sup>9</sup> = 2<sup>9</sup>(2 − 1) = 2<sup>9</sup>.</li><li><b>Karesi</b> (2<sup>9</sup>)<sup>2</sup> = <b>2<sup>18</sup></b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Hatalı.</td></tr><tr><td>B</td><td>Hatalı.</td></tr><tr class=\"ok\"><td>C</td><td>2<sup>18</sup> → doğru.</td></tr><tr><td>D</td><td>Hatalı.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 19 · 9. soru"
+ },
+ "mebi-mat-y19-10": {
+  "t": "mat-cebir",
+  "a": "C",
+  "o": 100289,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Kare kenarı k; dikdörtgen kenarları (k − 4) ve (k + 4).</li></ul><b>İstenen</b><p>Karenin alanı dikdörtgeninkinden ne kadar büyük.</p></div><ol class=\"sv-s\"><li><b>Alanlar</b> Kare: k<sup>2</sup>. Dikdörtgen: (k − 4)(k + 4) = k<sup>2</sup> − 16.</li><li><b>Fark</b> k<sup>2</sup> − (k<sup>2</sup> − 16) = <b>16</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>4 değil.</td></tr><tr><td>B</td><td>8 değil.</td></tr><tr class=\"ok\"><td>C</td><td>16 → doğru.</td></tr><tr><td>D</td><td>20 değil.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 19 · 10. soru"
+ },
+ "mebi-mat-y19-11": {
+  "t": "mat-cebir",
+  "a": "B",
+  "o": 100290,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Bardak kapasitesi (y + 5) mL; (2y − 10) adet.</li></ul><b>İstenen</b><p>Toplam su hacmi.</p></div><ol class=\"sv-s\"><li><b>Çarp</b> (y + 5)(2y − 10) = 2(y + 5)(y − 5).</li><li><b>İki kare farkı</b> 2(y<sup>2</sup> − 25).</li></ol><table class=\"sv-c\"><tr><td>A</td><td>2(y − 25) hatalı.</td></tr><tr class=\"ok\"><td>B</td><td>2(y<sup>2</sup> − 25) → doğru.</td></tr><tr><td>C</td><td>İşaret hatalı.</td></tr><tr><td>D</td><td>Hatalı.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 19 · 11. soru"
+ },
+ "mebi-mat-y19-12": {
+  "t": "mat-cebir",
+  "a": "D",
+  "o": 100291,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Şema: (x − 2) · (x + 2) çarpımı, buna 4(x + 2) eklenir → A.</li></ul><b>İstenen</b><p>A nın özdeşi.</p></div><ol class=\"sv-s\"><li><b>Çarpımı yaz</b> (x − 2)(x + 2) = x<sup>2</sup> − 4.</li><li><b>Ekle</b> A = (x − 2)(x + 2) + 4(x + 2).</li><li><b>Ortak çarpan</b> (x + 2)(x − 2 + 4) = (x + 2)(x + 2) = <b>(x + 2)<sup>2</sup></b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Hatalı.</td></tr><tr><td>B</td><td>Hatalı.</td></tr><tr><td>C</td><td>Hatalı.</td></tr><tr class=\"ok\"><td>D</td><td>(x + 2)<sup>2</sup> → doğru.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 19 · 12. soru"
+ },
+ "mebi-mat-y19-13": {
+  "t": "mat-cebir",
+  "a": "A",
+  "o": 100292,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Kırmızı &gt; mavi &gt; sarı; her biri bir öncekinin yarısı. Kırmızının çevresi 64x − 32.</li></ul><b>İstenen</b><p>Görünen mavi bölgenin alanı.</p></div><ol class=\"sv-s\"><li><b>Kırmızı kenar</b> (64x − 32) / 4 = 16x − 8.</li><li><b>Diğer kenarlar</b> Mavi: 8x − 4. Sarı: 4x − 2.</li><li><b>Görünen mavi</b> Mavi karenin alanı − üstündeki sarı karenin alanı = (8x − 4)<sup>2</sup> − (4x − 2)<sup>2</sup>.</li><li><b>Sadeleştir</b> (4x − 2)<sup>2</sup> · (4 − 1) = 3 · 4(2x − 1)<sup>2</sup> = <b>12(2x − 1)<sup>2</sup></b>.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>12(2x − 1)<sup>2</sup> → doğru.</td></tr><tr><td>B</td><td>48 çıkmaz.</td></tr><tr><td>C</td><td>Tam kare değil, iki kare farkı değil.</td></tr><tr><td>D</td><td>Hatalı.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 19 · 13. soru"
+ },
+ "mebi-mat-y19-14": {
+  "t": "mat-cebir",
+  "a": "A",
+  "o": 100293,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Eş dikdörtgenlerin kısa kenarı s = x + 2. |AC| − |BD| = 2x + 4 = 2s.</li></ul><b>İstenen</b><p>Bir dikdörtgenin alanı.</p></div><ol class=\"sv-s\"><li><b>Uzun kenarı L al</b> Sol sütunda 2 dikdörtgen dikey → |AC| = 2L.</li><li><b>|BD|</b> Sağdaki dikdörtgen L ile altındaki 3 yatay dikdörtgenin kalınlığı 3s → |BD| = L + 3s.</li><li><b>Denklem</b> 2L − (L + 3s) = 2s → L = 5s.</li><li><b>Alan</b> s · 5s = <b>5(x + 2)<sup>2</sup></b>.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>5(x + 2)<sup>2</sup> → doğru.</td></tr><tr><td>B</td><td>Hatalı.</td></tr><tr><td>C</td><td>(x + 2)<sup>2</sup> = x<sup>2</sup> + 4x + 4; x<sup>2</sup> + 4 değil.</td></tr><tr><td>D</td><td>Hatalı.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 19 · 14. soru"
+ },
+ "mebi-mat-y19-15": {
+  "t": "mat-cebir",
+  "a": "C",
+  "o": 100294,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Kare kapı alanı 16x<sup>2</sup> + 8x + 1 = (4x + 1)<sup>2</sup>. 2 m açılıyor.</li></ul><b>İstenen</b><p>Açılmayan bölümün alanı.</p></div><ol class=\"sv-s\"><li><b>Kenar</b> Alan tam kare → kenar <b>4x + 1</b>.</li><li><b>Açılmayan kısım</b> Yükseklik 4x + 1 − 2 = 4x − 1, genişlik 4x + 1.</li><li><b>Alan</b> (4x + 1)(4x − 1) = <b>16x<sup>2</sup> − 1</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Tüm kapının alanı.</td></tr><tr><td>B</td><td>Hatalı.</td></tr><tr class=\"ok\"><td>C</td><td>16x<sup>2</sup> − 1 → doğru.</td></tr><tr><td>D</td><td>Hatalı.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 19 · 15. soru"
+ },
+ "mebi-mat-y19-16": {
+  "t": "mat-cebir",
+  "a": "B",
+  "o": 100295,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Karton kısa kenar s = x + 2, uzun kenar 6s. İki yandan kırmızı kare (s × s) olacak biçimde katlanıyor.</li></ul><b>İstenen</b><p>Görünen mavi alan.</p></div><ol class=\"sv-s\"><li><b>Katlama</b> Her yanda s lik bir bölüm katlanıp kırmızı kare oluşturuyor; katlanan bölüm tabanda s lik yeri de kapatıyor.</li><li><b>Mavi uzunluk</b> 6s − 2s (katlanan uçlar) − 2s (üstü kapatılan yerler) = 2s.</li><li><b>Alan</b> 2s · s = 2s<sup>2</sup> = <b>2(x + 2)<sup>2</sup> = 2x<sup>2</sup> + 8x + 8</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Hatalı.</td></tr><tr class=\"ok\"><td>B</td><td>2x<sup>2</sup> + 8x + 8 → doğru.</td></tr><tr><td>C</td><td>Hatalı.</td></tr><tr><td>D</td><td>Hatalı.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 19 · 16. soru"
+ },
+ "mebi-mat-y20-1": {
+  "t": "mat-cebir",
+  "a": "A",
+  "o": 100296,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>(3x − 2)<sup>2</sup> = Ax<sup>2</sup> + Bx + C</li></ul><b>İstenen</b><p>A + B + C.</p></div><ol class=\"sv-s\"><li><b>Aç</b> (3x − 2)<sup>2</sup> = 9x<sup>2</sup> − 12x + 4 → A = 9, B = −12, C = 4.</li><li><b>Topla</b> 9 − 12 + 4 = <b>1</b>.<span class=\"sv-m\">Kısa yol: x = 1 yaz → (3 − 2)<sup>2</sup> = 1.</span></li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>1 → doğru.</td></tr><tr><td>B</td><td>2 değil.</td></tr><tr><td>C</td><td>3 değil.</td></tr><tr><td>D</td><td>4 değil.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 20 · 1. soru"
+ },
+ "mebi-mat-y20-2": {
+  "t": "mat-cebir",
+  "a": "C",
+  "o": 100297,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>(5x − A)<sup>2</sup> = 25x<sup>2</sup> − 40x + C</li></ul><b>İstenen</b><p>C.</p></div><ol class=\"sv-s\"><li><b>Orta terim</b> 2 · 5x · A = 40x → A = 4.</li><li><b>Son terim</b> C = A<sup>2</sup> = <b>16</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>4 değil.</td></tr><tr><td>B</td><td>9 değil.</td></tr><tr class=\"ok\"><td>C</td><td>16 → doğru.</td></tr><tr><td>D</td><td>64 değil.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 20 · 2. soru"
+ },
+ "mebi-mat-y20-3": {
+  "t": "mat-cebir",
+  "a": "B",
+  "o": 100298,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>a − b = 4</li></ul><b>İstenen</b><p>a(a − 2b) + b<sup>2</sup>.</p></div><ol class=\"sv-s\"><li><b>Dağıt</b> a<sup>2</sup> − 2ab + b<sup>2</sup>.</li><li><b>Tam kare</b> = (a − b)<sup>2</sup> = 4<sup>2</sup> = <b>16</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>12 değil.</td></tr><tr class=\"ok\"><td>B</td><td>16 → doğru.</td></tr><tr><td>C</td><td>20 değil.</td></tr><tr><td>D</td><td>24 değil.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 20 · 3. soru"
+ },
+ "mebi-mat-y20-4": {
+  "t": "mat-cebir",
+  "a": "D",
+  "o": 100299,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul></ul><b>İstenen</b><p>3750 · 4250 a eşit olan.</p></div><ol class=\"sv-s\"><li><b>Ortayı bul</b> 3750 ve 4250 nin ortası 4000; fark 250 → 3750 = 4000 − 250, 4250 = 4000 + 250.</li><li><b>İki kare farkı</b> (4000 − 250)(4000 + 250) = <b>4000<sup>2</sup> − 250<sup>2</sup></b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>500 olmaz.</td></tr><tr><td>B</td><td>Hatalı.</td></tr><tr><td>C</td><td>Hatalı.</td></tr><tr class=\"ok\"><td>D</td><td>4000<sup>2</sup> − 250<sup>2</sup> → doğru.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 20 · 4. soru"
+ },
+ "mebi-mat-y20-5": {
+  "t": "mat-cebir",
+  "a": "A",
+  "o": 100300,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>x<sup>2</sup> + ax + 25 ve y<sup>2</sup> + by + a<sup>2</sup> tam kare; a, b tam sayı.</li></ul><b>İstenen</b><p>a + b nin en küçük değeri.</p></div><ol class=\"sv-s\"><li><b>İlk ifade</b> 25 = 5<sup>2</sup> → ax = ±2 · 5x → a = ±10.</li><li><b>İkinci ifade</b> Son terim a<sup>2</sup> = 100 = 10<sup>2</sup> → by = ±2 · 10y → b = ±20.</li><li><b>En küçük toplam</b> a = −10, b = −20 → a + b = <b>−30</b>.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>−30 → doğru.</td></tr><tr><td>B</td><td>−10 en küçük değil.</td></tr><tr><td>C</td><td>10 en küçük değil.</td></tr><tr><td>D</td><td>30 en büyüktür.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 20 · 5. soru"
+ },
+ "mebi-mat-y20-6": {
+  "t": "mat-cebir",
+  "a": "D",
+  "o": 100301,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul></ul><b>İstenen</b><p>6y<sup>2</sup> − 12y nin çarpanı OLMAYAN.</p></div><ol class=\"sv-s\"><li><b>Çarpanlara ayır</b> 6y<sup>2</sup> − 12y = 6y(y − 2).</li><li><b>Çarpanlar</b> 3, 2, 6, y, (y − 2), (2 − y) gibi ifadeler çarpandır.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>3, 6 nın çarpanı → çarpan.</td></tr><tr><td>B</td><td>2 − y = −(y − 2) → çarpan.</td></tr><tr><td>C</td><td>y → çarpan.</td></tr><tr class=\"ok\"><td>D</td><td>y + 2 listede yok → çarpan değil, doğru cevap.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 20 · 6. soru"
+ },
+ "mebi-mat-y20-7": {
+  "t": "mat-cebir",
+  "a": "A",
+  "o": 100302,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>L biçimli şekil: genişlik 4x + 5, yükseklik 2x + 5; sağ üstte 2x yüksekliğinde bir bölüm yok.</li></ul><b>İstenen</b><p>Şeklin alanı.</p></div><ol class=\"sv-s\"><li><b>Tüm dikdörtgen</b> (4x + 5)(2x + 5).</li><li><b>Boş kısım</b> Genişlik (4x + 5) − 2x = 2x + 5, yükseklik 2x → 2x(2x + 5).</li><li><b>Fark</b> (2x + 5)(4x + 5 − 2x) = <b>(2x + 5)<sup>2</sup></b>.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>(2x + 5)<sup>2</sup> → doğru.</td></tr><tr><td>B</td><td>Hatalı.</td></tr><tr><td>C</td><td>Hatalı.</td></tr><tr><td>D</td><td>Hatalı.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 20 · 7. soru"
+ },
+ "mebi-mat-y20-8": {
+  "t": "mat-cebir",
+  "a": "D",
+  "o": 100303,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Eşkenar üçgenin bir kenarı 3a<sup>2</sup> − 27.</li></ul><b>İstenen</b><p>Çevre.</p></div><ol class=\"sv-s\"><li><b>Çevre</b> 3 · (3a<sup>2</sup> − 27) = 9a<sup>2</sup> − 81.</li><li><b>İki kare farkı</b> (3a)<sup>2</sup> − 9<sup>2</sup> = <b>(3a − 9)(3a + 9)</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Hatalı.</td></tr><tr><td>B</td><td>Tam kare değil.</td></tr><tr><td>C</td><td>Tam kare değil.</td></tr><tr class=\"ok\"><td>D</td><td>(3a − 9)(3a + 9) → doğru.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 20 · 8. soru"
+ },
+ "mebi-mat-y20-9": {
+  "t": "mat-cebir",
+  "a": "B",
+  "o": 100304,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>(2x − 1)<sup>2</sup> = Ax<sup>2</sup> + Bx + C ; (3y − 1)(1 + 3y) = Dy<sup>2</sup> + E</li></ul><b>İstenen</b><p>A + B + C − D − E.</p></div><ol class=\"sv-s\"><li><b>Birinci özdeşlik</b> 4x<sup>2</sup> − 4x + 1 → A = 4, B = −4, C = 1.</li><li><b>İkinci özdeşlik</b> (3y − 1)(3y + 1) = 9y<sup>2</sup> − 1 → D = 9, E = −1.</li><li><b>Hesapla</b> 4 − 4 + 1 − 9 + 1 = <b>−7</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>−9 değil.</td></tr><tr class=\"ok\"><td>B</td><td>−7 → doğru.</td></tr><tr><td>C</td><td>1 değil.</td></tr><tr><td>D</td><td>9 değil.</td></tr></table><div class=\"sv-w\"><b>Tuzak:</b> E = −1 olduğundan \"− E\" toplamda +1 olur.</div><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 20 · 9. soru"
+ },
+ "mebi-mat-y20-10": {
+  "t": "mat-cebir",
+  "a": "C",
+  "o": 100305,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>İlk gün x<sup>2</sup> + 3; her gün öncekinden 4x + 4 fazla; 4 gün.</li></ul><b>İstenen</b><p>Toplam soru.</p></div><ol class=\"sv-s\"><li><b>Günler</b> x<sup>2</sup> + 3, x<sup>2</sup> + 4x + 7, x<sup>2</sup> + 8x + 11, x<sup>2</sup> + 12x + 15.</li><li><b>Topla</b> 4x<sup>2</sup> + 24x + 36.</li><li><b>Tam kare</b> 4(x<sup>2</sup> + 6x + 9) = 4(x + 3)<sup>2</sup> = <b>(2x + 6)<sup>2</sup></b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Hatalı.</td></tr><tr><td>B</td><td>Hatalı.</td></tr><tr class=\"ok\"><td>C</td><td>(2x + 6)<sup>2</sup> → doğru.</td></tr><tr><td>D</td><td>Hatalı.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 20 · 10. soru"
+ },
+ "mebi-mat-y20-11": {
+  "t": "mat-cebir",
+  "a": "B",
+  "o": 100306,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>ABCD karesinin kenarı a, |AE| = 2; boyalı bölgeler iki kare.</li></ul><b>İstenen</b><p>Boyalı alanlar toplamı.</p></div><ol class=\"sv-s\"><li><b>Küçük kare</b> Kenar 2 → alan 4.</li><li><b>Büyük kare</b> Kenar a − 2 → alan (a − 2)<sup>2</sup> = a<sup>2</sup> − 4a + 4.</li><li><b>Topla</b> 4 + a<sup>2</sup> − 4a + 4 = <b>a<sup>2</sup> − 4a + 8</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Küçük kare unutulmuş.</td></tr><tr class=\"ok\"><td>B</td><td>a<sup>2</sup> − 4a + 8 → doğru.</td></tr><tr><td>C</td><td>Hatalı.</td></tr><tr><td>D</td><td>Hatalı.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 20 · 11. soru"
+ },
+ "mebi-mat-y20-12": {
+  "t": "mat-cebir",
+  "a": "B",
+  "o": 100307,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Alış fiyatı 3a − 2b, satış fiyatı 2a − b; (a + b) adet satılıyor.</li></ul><b>İstenen</b><p>Toplam kâr.</p></div><ol class=\"sv-s\"><li><b>Bir cihazın kârı</b> (2a − b) − (3a − 2b) = <b>b − a</b>.</li><li><b>Toplam</b> (b − a)(a + b) = <b>b<sup>2</sup> − a<sup>2</sup></b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Terslenmiş işaret.</td></tr><tr class=\"ok\"><td>B</td><td>b<sup>2</sup> − a<sup>2</sup> → doğru.</td></tr><tr><td>C</td><td>Hatalı.</td></tr><tr><td>D</td><td>Hatalı.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 20 · 12. soru"
+ },
+ "mebi-mat-y20-13": {
+  "t": "mat-cebir",
+  "a": "C",
+  "o": 100308,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Tel uzunluğu (3x + 5)<sup>2</sup>; bahçe alanı 9x<sup>2</sup> + 18x + 9 m<sup>2</sup> (kare); 2 sıra tel.</li></ul><b>İstenen</b><p>Kullanılmayan tel uzunluğu.</p></div><ol class=\"sv-s\"><li><b>Bahçe kenarı</b> 9(x + 1)<sup>2</sup> = (3x + 3)<sup>2</sup> → kenar 3x + 3.</li><li><b>Kullanılan tel</b> Çevre 4(3x + 3) = 12x + 12; 2 sıra → 24x + 24.</li><li><b>Kalan</b> 9x<sup>2</sup> + 30x + 25 − 24x − 24 = 9x<sup>2</sup> + 6x + 1 = <b>(3x + 1)<sup>2</sup></b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Hatalı.</td></tr><tr><td>B</td><td>Orta terim −6x olurdu.</td></tr><tr class=\"ok\"><td>C</td><td>(3x + 1)<sup>2</sup> → doğru.</td></tr><tr><td>D</td><td>Hatalı.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 20 · 13. soru"
+ },
+ "mebi-mat-y20-14": {
+  "t": "mat-cebir",
+  "a": "A",
+  "o": 100309,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Çıtalar 2 cm genişlikte; uzunlukların toplamı 4x + 8, farkı 6.</li></ul><b>İstenen</b><p>Resmin görünen alanı.</p></div><ol class=\"sv-s\"><li><b>Uzunlukları bul</b> Uzun = (4x + 8 + 6) / 2 = 2x + 7. Kısa = (4x + 8 − 6) / 2 = 2x + 1.</li><li><b>Çerçeve</b> Dış ölçüler 2x + 7 ve 2x + 1; her kenarda 2 cm çıta.</li><li><b>Resim</b> (2x + 7 − 4) · (2x + 1 − 4) = (2x + 3)(2x − 3) = <b>4x<sup>2</sup> − 9</b>.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>4x<sup>2</sup> − 9 → doğru.</td></tr><tr><td>B</td><td>Hatalı.</td></tr><tr><td>C</td><td>Tam kare değil.</td></tr><tr><td>D</td><td>Tam kare değil.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 20 · 14. soru"
+ },
+ "mebi-mat-y20-15": {
+  "t": "mat-cebir",
+  "a": "D",
+  "o": 100310,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Kırmızı çubuk 8x<sup>2</sup> − 80x + 200, mavi çubuk 2x<sup>2</sup> − 50; her kare çevresi x − 5.</li></ul><b>İstenen</b><p>Kırmızı kare sayısı mavi kare sayısından kaç fazla.</p></div><ol class=\"sv-s\"><li><b>Çarpanlara ayır</b> Kırmızı: 8(x − 5)<sup>2</sup>. Mavi: 2(x − 5)(x + 5).</li><li><b>Kare sayıları</b> Kırmızı: 8(x − 5)<sup>2</sup> / (x − 5) = 8x − 40. Mavi: 2(x + 5) = 2x + 10.</li><li><b>Fark</b> 8x − 40 − 2x − 10 = <b>6x − 50</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Hatalı.</td></tr><tr><td>B</td><td>Hatalı.</td></tr><tr><td>C</td><td>Hatalı.</td></tr><tr class=\"ok\"><td>D</td><td>6x − 50 → doğru.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 20 · 15. soru"
+ },
+ "mebi-mat-y20-16": {
+  "t": "mat-cebir",
+  "a": "A",
+  "o": 100311,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Karton (4x + 2) × (4x − 6); (x − 2) genişliğinde 3 sarı şerit: bir dikey (tüm yükseklik), iki yatay (dikey şeridin solunda ve sağında).</li></ul><b>İstenen</b><p>Görünen mavi alan.</p></div><ol class=\"sv-s\"><li><b>Karton alanı</b> (4x + 2)(4x − 6) = 16x<sup>2</sup> − 16x − 12.</li><li><b>Dikey şerit</b> (x − 2)(4x − 6).</li><li><b>Yatay şeritler</b> Toplam uzunluk (4x + 2) − (x − 2) = 3x + 4 → (x − 2)(3x + 4).</li><li><b>Sarı toplam</b> (x − 2)(7x − 2) = 7x<sup>2</sup> − 16x + 4.</li><li><b>Mavi</b> 16x<sup>2</sup> − 16x − 12 − 7x<sup>2</sup> + 16x − 4 = 9x<sup>2</sup> − 16 = <b>(3x + 4)(3x − 4)</b>.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>(3x + 4)(3x − 4) → doğru.</td></tr><tr><td>B</td><td>Hatalı.</td></tr><tr><td>C</td><td>Hatalı.</td></tr><tr><td>D</td><td>Hatalı.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 20 · 16. soru"
  }
 });

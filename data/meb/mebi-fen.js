@@ -1426,5 +1426,166 @@ LGS.addMeb({
   "o": 100149,
   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul></ul><b>İstenen</b><p>Soldan sağa gidildikçe GERÇEKLEŞMEYEN durum.</p></div><ol class=\"sv-s\"><li><b>Soldan sağa</b> Atom (proton) numarası artar, grup numarası artar, metalik özellik azalır.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Gerçekleşir.</td></tr><tr><td>B</td><td>Gerçekleşir.</td></tr><tr class=\"ok\"><td>C</td><td>Proton sayısı artar; \"değişmez\" gerçekleşmez → doğru cevap.</td></tr><tr><td>D</td><td>Gerçekleşir.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
   "lb": "MEB Yaprak Test 11 · 14. soru"
+ },
+ "mebi-fen-y12-1": {
+  "t": "fen-madde",
+  "a": "B",
+  "o": 100150,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>1. Bulut oluşumu 2. Şekerin suda çözünmesi 3. Demirin paslanması 4. Bakır telin genleşmesi 5. Gümüşün kararması 6. Üzüm suyundan sirke yapılması. Fiziksel olanlar mavi, kimyasal olanlar sarı.</li></ul><b>İstenen</b><p>Doğru boyama.</p></div><ol class=\"sv-s\"><li><b>Fiziksel değişim</b> Madde kimliğini korur: <b>1</b> (hâl değişimi), <b>2</b> (çözünme), <b>4</b> (genleşme).</li><li><b>Kimyasal değişim</b> Yeni madde oluşur: <b>3</b> (pas), <b>5</b> (kararma), <b>6</b> (sirke).</li><li><b>Boya</b> 1, 2, 4 mavi; 3, 5, 6 sarı.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Dağılım yanlış.</td></tr><tr class=\"ok\"><td>B</td><td>1, 2, 4 mavi; 3, 5, 6 sarı → doğru.</td></tr><tr><td>C</td><td>Dağılım yanlış.</td></tr><tr><td>D</td><td>Dağılım yanlış.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 12 · 1. soru"
+ },
+ "mebi-fen-y12-2": {
+  "t": "fen-madde",
+  "a": "D",
+  "o": 100151,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Tablo: tanecikler arası boşluğun artması, küf oluşması, iki maddenin karışınca gaz ve ısı çıkması, katının sıvıda çözünmesi.</li></ul><b>İstenen</b><p>Sıralı F.D. / K.D. işaretleri.</p></div><ol class=\"sv-s\"><li><b>Her satırı değerlendir</b> Boşluk artması (genleşme) → <b>F.D.</b> Küf oluşması → <b>K.D.</b> Gaz ve ısı çıkışı (yeni madde) → <b>K.D.</b> Çözünme → <b>F.D.</b></li><li><b>Sırayı yaz</b> F.D., K.D., K.D., F.D.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Son satır K.D. olmaz.</td></tr><tr><td>B</td><td>İlk satır K.D. olmaz.</td></tr><tr><td>C</td><td>İlk satır K.D. olmaz.</td></tr><tr class=\"ok\"><td>D</td><td>F.D., K.D., K.D., F.D. → doğru.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 12 · 2. soru"
+ },
+ "mebi-fen-y12-3": {
+  "t": "fen-madde",
+  "a": "C",
+  "o": 100152,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>1. değişim: yeni madde oluşur. 2. değişim: madde kendisini oluşturan maddelerin özelliklerini taşır.</li></ul><b>İstenen</b><p>I, II, III, IV ün eşleşmesi.</p></div><ol class=\"sv-s\"><li><b>Değişim türleri</b> 1. değişim = <b>kimyasal</b>, 2. değişim = <b>fiziksel</b>.</li><li><b>Örnekleri ayır</b> I (ayıklama) fiziksel. II (solunum) kimyasal. III (karamelize olma) kimyasal. IV (süblimleşme) fiziksel.</li><li><b>Eşleştir</b> 1. değişim: II ve III. 2. değişim: I ve IV.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Hatalı.</td></tr><tr><td>B</td><td>Hatalı.</td></tr><tr class=\"ok\"><td>C</td><td>II ve III | I ve IV → doğru.</td></tr><tr><td>D</td><td>Hatalı.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 12 · 3. soru"
+ },
+ "mebi-fen-y12-4": {
+  "t": "fen-madde",
+  "a": "A",
+  "o": 100153,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>I. Soyma II. Dilimleme III. Kızgın yağda kızartma</li></ul><b>İstenen</b><p>Kimyasal değişim olanlar.</p></div><ol class=\"sv-s\"><li><b>Her işlemi sına</b> Soymak ve dilimlemek yalnız şekli değiştirir (fiziksel). Kızartmada pişme olur, yeni maddeler oluşur (kimyasal).</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>Yalnız III → doğru.</td></tr><tr><td>B</td><td>I ve II fiziksel.</td></tr><tr><td>C</td><td>I fiziksel.</td></tr><tr><td>D</td><td>II fiziksel.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 12 · 4. soru"
+ },
+ "mebi-fen-y12-5": {
+  "t": "fen-madde",
+  "a": "A",
+  "o": 100154,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Karın erimesi, gümüşün kararması, fotosentez, elektrik tellerinin sarkması, çiy oluşması.</li></ul><b>İstenen</b><p>F / K sırası.</p></div><ol class=\"sv-s\"><li><b>Değerlendir</b> Erime → F. Kararma → K. Fotosentez → K. Tel sarkması (genleşme) → F. Çiy (yoğuşma) → F.</li><li><b>Sıra</b> F, K, K, F, F.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>F K K F F → doğru.</td></tr><tr><td>B</td><td>İlk satır F olmalı.</td></tr><tr><td>C</td><td>Hatalı.</td></tr><tr><td>D</td><td>Hatalı.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 12 · 5. soru"
+ },
+ "mebi-fen-y12-6": {
+  "t": "fen-madde",
+  "a": "D",
+  "o": 100155,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>I. Süt → peynir II. Gümüşün kararması III. Ekmeğin küflenmesi</li></ul><b>İstenen</b><p>Kimyasal olanlar.</p></div><ol class=\"sv-s\"><li><b>Her biri</b> Peynir oluşumu (yeni madde) kimyasal. Kararma (gümüş sülfür) kimyasal. Küflenme (bozulma) kimyasal.</li><li><b>Sonuç</b> Üçü de kimyasal → <b>I, II ve III</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>III de kimyasal.</td></tr><tr><td>B</td><td>II de kimyasal.</td></tr><tr><td>C</td><td>I de kimyasal.</td></tr><tr class=\"ok\"><td>D</td><td>I, II ve III → doğru.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 12 · 6. soru"
+ },
+ "mebi-fen-y12-7": {
+  "t": "fen-madde",
+  "a": "D",
+  "o": 100156,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>1. değişim modelinde atomlar birleşip yeni moleküller oluşuyor. 2. değişim modelinde iki farklı molekül yalnız karışıyor, molekül yapıları aynı kalıyor.</li></ul><b>İstenen</b><p>Doğru yorum.</p></div><ol class=\"sv-s\"><li><b>1. değişim</b> Yeni molekül çeşidi oluşur → <b>kimyasal</b>.</li><li><b>2. değişim</b> Moleküller aynı kalır, sadece karışır → <b>fiziksel</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>1. değişim kimyasal; iç yapı değişir.</td></tr><tr><td>B</td><td>2. değişimde bağ kopmaz; yeni madde oluşmaz.</td></tr><tr><td>C</td><td>Kimyasal değişimle oluşan madde fiziksel yöntemle geri dönmez.</td></tr><tr class=\"ok\"><td>D</td><td>2. değişim fiziksel, maddeler kendi özelliklerini korur → doğru.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 12 · 7. soru"
+ },
+ "mebi-fen-y12-8": {
+  "t": "fen-madde",
+  "a": "C",
+  "o": 100157,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Kaşarlı menemen aşamaları.</li></ul><b>İstenen</b><p>YANLIŞ yargı.</p></div><ol class=\"sv-s\"><li><b>Aşamaları sınıflandır</b> 1 (doğrama), 5 (çırpma), 7 (rendeleme) → fiziksel. 2, 3, 4, 6 (yakma, kavurma, pişirme) → kimyasal. 8: peynirin erimesi → fiziksel.</li><li><b>Yargıları karşılaştır</b> 1 ve 8 fiziksel; 3 ve 6 kimyasal → türleri <b>farklı</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>1, 5, 7 fiziksel → doğru yargı.</td></tr><tr><td>B</td><td>3, 4, 6 kimyasal → doğru yargı.</td></tr><tr class=\"ok\"><td>C</td><td>1 ve 8 fiziksel, 3 ve 6 kimyasal; aynı değil → yanlış yargı, doğru cevap.</td></tr><tr><td>D</td><td>Tereyağı hem erir (fiziksel) hem yanar (kimyasal) → doğru yargı.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 12 · 8. soru"
+ },
+ "mebi-fen-y12-9": {
+  "t": "fen-madde",
+  "a": "C",
+  "o": 100158,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>I. Bakırın oksitlenmesi II. Sütten yoğurt III. Havucun rendelenmesi IV. Kırağı oluşması</li></ul><b>İstenen</b><p>Fiziksel olanlar.</p></div><ol class=\"sv-s\"><li><b>Ayır</b> Oksitlenme ve yoğurt mayalanması yeni madde oluşturur (kimyasal). Rendeleme ve kırağı (donma) maddenin kimliğini değiştirmez (fiziksel).</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Hatalı.</td></tr><tr><td>B</td><td>II kimyasal.</td></tr><tr class=\"ok\"><td>C</td><td>III ve IV → doğru.</td></tr><tr><td>D</td><td>I kimyasal.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 12 · 9. soru"
+ },
+ "mebi-fen-y12-10": {
+  "t": "fen-madde",
+  "a": "B",
+  "o": 100159,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Tablo: fiziksel değişim ve kimyasal değişim özellikleri. Yorumlar: Melih \"sadece\" silinmeli. Ali gaz çıkışı yalnız kimyasal. Rukiye süblimleşme ile haşlanma yer değiştirmeli.</li></ul><b>İstenen</b><p>Doğru yorum yapan öğrenciler.</p></div><ol class=\"sv-s\"><li><b>Melih</b> Kimyasal değişim iç yapıyla birlikte dış görünümü de değiştirir → \"sadece\" silinmeli → <b>doğru</b>.</li><li><b>Ali</b> Kaynama, süblimleşme gibi fiziksel olaylarda da gaz çıkışı olur → <b>yanlış</b>.</li><li><b>Rukiye</b> Süblimleşme fiziksel, haşlanma kimyasal; tablo zaten doğru → <b>yanlış</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Rukiye yanlış.</td></tr><tr class=\"ok\"><td>B</td><td>Yalnız Melih doğru → doğru cevap.</td></tr><tr><td>C</td><td>Ali yanlış.</td></tr><tr><td>D</td><td>İkisi de yanlış.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 12 · 10. soru"
+ },
+ "mebi-fen-y12-11": {
+  "t": "fen-madde",
+  "a": "A",
+  "o": 100160,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>1. Şeker suda çözünüyor (fiziksel). 2. Demir pas tutuyor (kimyasal). 3. Kâğıt yanıyor (kimyasal). 4. Tereyağı eriyor (fiziksel).</li></ul><b>İstenen</b><p>Doğru yargı.</p></div><ol class=\"sv-s\"><li><b>Grupla</b> Fiziksel: 1 ve 4. Kimyasal: 2 ve 3.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>1 ve 4 de kimlik değişmez, aynı grupta → doğru.</td></tr><tr><td>B</td><td>Pas yeni madde olduğundan kimyasal.</td></tr><tr><td>C</td><td>Yanma kimyasaldır; gaz çıkışı tek başına hâl değişimi göstermez.</td></tr><tr><td>D</td><td>Çözünme fiziksel; tanecik yapısı (molekül) değişmez.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 12 · 11. soru"
+ },
+ "mebi-fen-y13-1": {
+  "t": "fen-madde",
+  "a": "A",
+  "o": 100161,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Kütle-zaman grafiği: K 30 g → 0, L 20 g → 0 (azalıyor), M 0 → 50 g (artıyor).</li></ul><b>İstenen</b><p>Doğru yargılar.</p></div><ol class=\"sv-s\"><li><b>Tepkime</b> K + L → M. Girenler biter, ürün oluşur.</li><li><b>I</b> M yeni maddedir; özellikleri farklıdır → <b>doğru</b>.</li><li><b>II</b> Başta 30 + 20 = 50 g, sonda 50 g → kütle korunur → <b>doğru</b>.</li><li><b>III</b> Atomlar yok olmaz; yalnız yeniden düzenlenir → <b>yanlış</b>.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>I ve II → doğru.</td></tr><tr><td>B</td><td>III yanlış.</td></tr><tr><td>C</td><td>III yanlış.</td></tr><tr><td>D</td><td>III yanlış.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 13 · 1. soru"
+ },
+ "mebi-fen-y13-2": {
+  "t": "fen-madde",
+  "a": "D",
+  "o": 100162,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Grafikte L 55 g dan 10 g a, M 32 g dan 0 a iniyor; K 0 dan artıyor. Başlangıç toplamı 55 + 32 = 87 g.</li></ul><b>İstenen</b><p>Doğru yargı.</p></div><ol class=\"sv-s\"><li><b>Tepkime</b> L + M → K. L nin 45 g ı, M nin 32 g ı harcanır → K = 77 g; L den 10 g artar.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Kapta K ile birlikte artan 10 g L de var.</td></tr><tr><td>B</td><td>Yeni madde K, kendi özelliklerini taşır; girenlerin özelliklerini taşımaz.</td></tr><tr><td>C</td><td>Kaptaki toplam kütle 87 g (77 g K + 10 g artan L) olur.</td></tr><tr class=\"ok\"><td>D</td><td>M bittiği için tepkime durmuştur; artan L varken M eklenirse tepkime devam eder → doğru.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 13 · 2. soru"
+ },
+ "mebi-fen-y13-3": {
+  "t": "fen-madde",
+  "a": "C",
+  "o": 100163,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Grafik: Y ve Z azalıyor (Y den 10 g artıyor), V ve T artıyor; toplam başlangıç kütlesi 70 g.</li></ul><b>İstenen</b><p>YANLIŞ yargı.</p></div><ol class=\"sv-s\"><li><b>Tepkime</b> Y + Z → V + T. Artan madde Y (10 g).</li><li><b>Kullanılan kütle</b> 70 − 10 = <b>60 g</b> (70 g değil).</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Y + Z → V + T → doğru yargı.</td></tr><tr><td>B</td><td>V, T ve artan Y → üç madde → doğru yargı.</td></tr><tr class=\"ok\"><td>C</td><td>Girenlerden 60 g kullanılmıştır, 70 g değil → yanlış yargı, doğru cevap.</td></tr><tr><td>D</td><td>Kütle korunur; toplam 70 g → doğru yargı.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 13 · 3. soru"
+ },
+ "mebi-fen-y13-4": {
+  "t": "fen-madde",
+  "a": "D",
+  "o": 100164,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>V: 30 g → 0, Y: 25 g → 0, Z: 0 → 55 g.</li></ul><b>İstenen</b><p>Doğru yargılar.</p></div><ol class=\"sv-s\"><li><b>Tepkime</b> V ve Y biter, Z oluşur → V + Y → Z. Bu yüzden I doğru.</li><li><b>II</b> Y nin 25 g ının tamamı kullanılmış → doğru.</li><li><b>III</b> Başta 30 + 25 = 55 g, sonda 55 g → kütle korunmuş → doğru.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>III de doğru.</td></tr><tr><td>B</td><td>II de doğru.</td></tr><tr><td>C</td><td>I de doğru.</td></tr><tr class=\"ok\"><td>D</td><td>I, II ve III → doğru.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 13 · 4. soru"
+ },
+ "mebi-fen-y13-5": {
+  "t": "fen-madde",
+  "a": "C",
+  "o": 100165,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Büretteki K, erlendeki L nin üzerine damlatılıyor; renk değişiyor ve çökelti oluşuyor.</li></ul><b>İstenen</b><p>YANLIŞ yargı.</p></div><ol class=\"sv-s\"><li><b>Gözlem</b> Renk değişimi ve çökelti → yeni madde oluşmuş → kimyasal tepkime.</li><li><b>Atomlar</b> Çökelti ve sıvıdaki maddeler K ve L nin atomlarının yeniden düzenlenmesiyle oluşur.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>K ve L arasında kimyasal tepkime olmuştur → doğru yargı.</td></tr><tr><td>B</td><td>Çökelti yeni maddedir, girenlerden farklıdır → doğru yargı.</td></tr><tr class=\"ok\"><td>C</td><td>Sıvıda K nin atomları da vardır; \"sadece L\" yanlış → doğru cevap.</td></tr><tr><td>D</td><td>L tepkimeye girdikçe azalır → doğru yargı.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 13 · 5. soru"
+ },
+ "mebi-fen-y13-6": {
+  "t": "fen-madde",
+  "a": "B",
+  "o": 100166,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>8 g hidrojen + 64 g oksijen → su. Model: 2 H<sup>2</sup> + O<sup>2</sup> → 2 H<sup>2</sup>O; artan yok.</li></ul><b>İstenen</b><p>YANLIŞ yargı.</p></div><ol class=\"sv-s\"><li><b>Molekül sayıları</b> Girenler: 2 H<sup>2</sup> + 1 O<sup>2</sup> = <b>3</b> molekül. Ürün: 2 H<sup>2</sup>O = <b>2</b> molekül.</li><li><b>Kütle</b> 8 + 64 = 72 g su.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Atom sayısı ve türü korunur → doğru yargı.</td></tr><tr class=\"ok\"><td>B</td><td>Girenlerin molekül sayısı (3) ürünlerinkinden (2) çoktur → yargı yanlış, doğru cevap.</td></tr><tr><td>C</td><td>72 g su oluşur → doğru yargı.</td></tr><tr><td>D</td><td>Bağlar kopar, yeni bağlar oluşur → doğru yargı.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 13 · 6. soru"
+ },
+ "mebi-fen-y13-7": {
+  "t": "fen-madde",
+  "a": "A",
+  "o": 100167,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Giren: 4 hidrojen atomu (2 H<sup>2</sup> molekülü) + 1 O<sup>2</sup> molekülü (2 oksijen atomu).</li></ul><b>İstenen</b><p>Ürün modeli.</p></div><ol class=\"sv-s\"><li><b>Atomları say</b> 4 H ve 2 O → toplam korunmalı.</li><li><b>Molekül kur</b> Her suda 2 H ve 1 O → <b>2 H<sup>2</sup>O</b>: 4 H, 2 O.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>Her molekülde 2 H ve 1 O var (O ortada, iki yanında H) → doğru.</td></tr><tr><td>B</td><td>Her molekülde 1 H + 1 O; toplam H yetersiz.</td></tr><tr><td>C</td><td>Başka bir atom (kırmızı) içeriyor.</td></tr><tr><td>D</td><td>Oksijen fazla, hidrojen az.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 13 · 7. soru"
+ },
+ "mebi-fen-y13-8": {
+  "t": "fen-madde",
+  "a": "A",
+  "o": 100168,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Demir çivi nemli ortamda paslanıyor; kapta su azalıyor (buharlaşma).</li></ul><b>İstenen</b><p>Doğru yargı.</p></div><ol class=\"sv-s\"><li><b>Pas</b> Demir, havadaki oksijen ve nemle tepkimeye girip <b>demir oksit</b> (pas) oluşturur → kimyasal değişim.</li><li><b>Su azalması</b> Buharlaşma → fiziksel değişim; bağlar kopmaz.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>Pas, demirin oksijenle tepkimesiyle oluşur → doğru.</td></tr><tr><td>B</td><td>Buharlaşmada H–O bağları kopmaz.</td></tr><tr><td>C</td><td>Pas kimyasal, buharlaşma fiziksel; aynı değil.</td></tr><tr><td>D</td><td>Pas yeni maddedir; demirin özelliklerini göstermez.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 13 · 8. soru"
+ },
+ "mebi-fen-y13-9": {
+  "t": "fen-madde",
+  "a": "B",
+  "o": 100169,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Sirke + kabartma tozu: ısınma, gaz çıkışı, balon şişiyor; kütle ölçümü aynı.</li></ul><b>İstenen</b><p>Doğru yorumlar.</p></div><ol class=\"sv-s\"><li><b>I</b> Isı ve gaz çıkışı yeni madde oluştuğunu gösterir → doğru.</li><li><b>II</b> Kapalı sistemde kütle sabit → kütle korunumu → doğru.</li><li><b>III</b> Atomlar yeniden düzenlenir; yeni atom oluşmaz → yanlış.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>II de doğru.</td></tr><tr class=\"ok\"><td>B</td><td>I ve II → doğru.</td></tr><tr><td>C</td><td>III yanlış.</td></tr><tr><td>D</td><td>III yanlış.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 13 · 9. soru"
+ },
+ "mebi-fen-y13-10": {
+  "t": "fen-madde",
+  "a": "A",
+  "o": 100170,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Kapalı kapta, artansız tepkime.</li></ul><b>İstenen</b><p>Kesinlikle doğru yargılar.</p></div><ol class=\"sv-s\"><li><b>I</b> Atom sayısı korunur → doğru.</li><li><b>II</b> Kütle korunur → doğru.</li><li><b>III</b> Molekül sayısı artabilir, azalabilir veya aynı kalabilir (örn. H<sup>2</sup> + Cl<sup>2</sup> → 2HCl aynı kalır) → kesin değil.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>I ve II → doğru.</td></tr><tr><td>B</td><td>III kesin değil.</td></tr><tr><td>C</td><td>III kesin değil.</td></tr><tr><td>D</td><td>III kesin değil.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 13 · 10. soru"
+ },
+ "mebi-fen-y13-11": {
+  "t": "fen-madde",
+  "a": "D",
+  "o": 100171,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Model: 2 R<sup>2</sup> + B<sup>2</sup> → 2 R<sup>2</sup>B (kırmızı ve mavi atomlar).</li></ul><b>İstenen</b><p>YANLIŞ grafik.</p></div><ol class=\"sv-s\"><li><b>Girenler</b> B<sup>2</sup> ve R<sup>2</sup> zamanla azalır → A ve B doğru.</li><li><b>Ürün</b> R<sup>2</sup>B zamanla artar → C doğru.</li><li><b>Toplam kütle</b> Kapalı kapta değişmez; yatay doğru olmalı.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Mavi molekül azalıyor → doğru grafik.</td></tr><tr><td>B</td><td>Kırmızı molekül azalıyor → doğru grafik.</td></tr><tr><td>C</td><td>Ürün artıyor → doğru grafik.</td></tr><tr class=\"ok\"><td>D</td><td>Toplam kütle önce azalıp artmış → yanlış grafik, doğru cevap.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 13 · 11. soru"
+ },
+ "mebi-fen-y13-12": {
+  "t": "fen-madde",
+  "a": "B",
+  "o": 100172,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Kapalı kapta tepkime. Grafikler: I toplam kütle (sabit), II atom sayısı (sabit), III atom çeşidi (azalan).</li></ul><b>İstenen</b><p>Doğru çizilen grafikler.</p></div><ol class=\"sv-s\"><li><b>I</b> Toplam kütle sabit → doğru.</li><li><b>II</b> Atom sayısı sabit → doğru.</li><li><b>III</b> Atom çeşidi de korunur, sabit olmalı; azalan çizilmiş → yanlış.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>II de doğru.</td></tr><tr class=\"ok\"><td>B</td><td>I ve II → doğru.</td></tr><tr><td>C</td><td>III yanlış.</td></tr><tr><td>D</td><td>III yanlış.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 13 · 12. soru"
  }
 });
