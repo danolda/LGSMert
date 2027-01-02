@@ -1363,5 +1363,180 @@ LGS.addMeb({
   "o": 100134,
   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Medyenliler yol üstlerinde propaganda yaparak inananları yıldırıp Allah yolundan çevirmeye çalıştı (Araf 86).</li></ul><b>İstenen</b><p>Bu tutumla ilişkilendirilemeyen ayet.</p></div><ol class=\"sv-s\"><li><b>Tutumu adlandır</b> İnsanları <b>yoldan saptırmak, Allah yolundan alıkoymak</b>.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>Gayba inanan, namaz kılan, infak eden müminlerin özellikleri → ilgisiz, doğru cevap.</td></tr><tr><td>B</td><td>Başkalarının da sapmasını istiyorlar → ilgili.</td></tr><tr><td>C</td><td>Kendilerini saptırıyorlar → ilgili.</td></tr><tr><td>D</td><td>Allah yolundan alıkoyanlar → ilgili.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
   "lb": "MEB Yaprak Test 9 · 13. soru"
+ },
+ "mebi-din-y10-1": {
+  "t": "din-zekat",
+  "a": "A",
+  "o": 100136,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Maun 1-2: \"Gördün mü o hesap ve ceza gününü yalanlayanı! İşte o, yetimi itip kakan, yoksula yedirmeyi özendirmeyen kimsedir.\"</li></ul><b>İstenen</b><p>Ayetlerde vurgulanan.</p></div><ol class=\"sv-s\"><li><b>Ayeti ikiye ayır</b> Ahiret inancı yok + yetime ve yoksula kötü davranış → <b>iman ile ahlaki sorumluluk</b> birlikte.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>Gerçek imanın toplumsal sorumluluk ve ahlaki duyarlılıkla bütün olduğu → doğru cevap.</td></tr><tr><td>B</td><td>İnancın dışa yansıması tek başına değil; ayet iman-ahlak bağını kurar.</td></tr><tr><td>C</td><td>Manevi gelişime odaklanma ayette yok.</td></tr><tr><td>D</td><td>Ekonomik denge ayette yok.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 10 · 1. soru"
+ },
+ "mebi-din-y10-2": {
+  "t": "din-zekat",
+  "a": "D",
+  "o": 100138,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Maun 4-7: \"Yazıklar olsun o namaz kılanlara ki onlar namazlarını ciddiye almazlar. Onlar gösteriş yapanlardır, hayra da mâni olurlar.\"</li></ul><b>İstenen</b><p>Eleştirilen tutum.</p></div><ol class=\"sv-s\"><li><b>Ayetteki kusuru bul</b> Gösteriş (<b>riya</b>) + yardımı engellemek.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Şekil şartlarını ihmal etmek → ayette değil.</td></tr><tr><td>B</td><td>Ahlaki değerleri göz ardı etmek → ana eleştiri gösteriş.</td></tr><tr><td>C</td><td>Vaktinde kılmamak tek başına değil.</td></tr><tr class=\"ok\"><td>D</td><td>İbadetleri takdir kazanmak amacıyla yapmak → doğru cevap.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 10 · 2. soru"
+ },
+ "mebi-din-y10-3": {
+  "t": "din-zekat",
+  "a": "B",
+  "o": 100140,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Sure ahiret inkârını, yetime ve yoksula karşı duyarsızlığı, ibadette gösterişi ve yardıma engel olmayı eleştirir.</li></ul><b>İstenen</b><p>Ulaşılamayan.</p></div><ol class=\"sv-s\"><li><b>Suredeki konuları say</b> Ahiret, yetim-yoksul, gösteriş, yardım engeli. <b>Kul hakkı</b> ayrı bir konu.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Ahiret gününü inkâr toplumsal sorumlulukları zayıflatır → var.</td></tr><tr class=\"ok\"><td>B</td><td>Kul hakkını gözetmek ibadetlerin kabulünde belirleyicidir → surede yok, doğru cevap.</td></tr><tr><td>C</td><td>İhtiyaç sahiplerine duyarsızlık inanç zayıflığının göstergesi → var.</td></tr><tr><td>D</td><td>Gösteriş için ibadet samimiyeti zedeler → var.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 10 · 3. soru"
+ },
+ "mebi-din-y10-4": {
+  "t": "din-zekat",
+  "a": "D",
+  "o": 100142,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Mert: ihtiyaç sahiplerine duyarlı olmak. Elif: samimiyet ve Allah rızası. Kerem: insanların iyiliklerine engel olunmamalı. Zeynep: helal rızık için emek sarf etmek.</li></ul><b>İstenen</b><p>Maun suresinin içeriğiyle örtüşmeyen.</p></div><ol class=\"sv-s\"><li><b>Yorumları sureyle karşılaştır</b> Mert = yardım, Elif = samimiyet, Kerem = \"hayra mâni olma\" eleştirisi.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Elif → örtüşür.</td></tr><tr><td>B</td><td>Kerem → örtüşür.</td></tr><tr><td>C</td><td>Mert → örtüşür.</td></tr><tr class=\"ok\"><td>D</td><td>Zeynep → helal rızık surede yok, doğru cevap.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 10 · 4. soru"
+ },
+ "mebi-din-y10-5": {
+  "t": "din-zekat",
+  "a": "D",
+  "o": 100144,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Öğrenci düşünceleri: I İbadetlerin değeri samimi niyete bağlıdır; II Ahiret inancı bireyi merhametli yapar; III Basit yardımlardan bile kaçınmak yardımlaşma ruhuyla uyuşmaz; IV İbadetin düzenli yerine getirilmesi dinin temel gereğidir.</li></ul><b>İstenen</b><p>Maun'un mesajlarıyla ilişkili olanlar.</p></div><ol class=\"sv-s\"><li><b>Maun'un temaları</b> İhlas (I), ahiret-ahlak bağı (II), yardımlaşma (III).</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Yalnız I eksik.</td></tr><tr><td>B</td><td>II ve IV eksik, I ve III de ilişkili.</td></tr><tr><td>C</td><td>III ve IV eksik.</td></tr><tr class=\"ok\"><td>D</td><td>I, II ve III → doğru cevap.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 10 · 5. soru"
+ },
+ "mebi-din-y10-6": {
+  "t": "din-zekat",
+  "a": "A",
+  "o": 100146,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Maun'da hesap gününe inanmamak, yetime kötü davranmak, ibadette gösteriş ve yardıma engel olmak birlikte anılır.</li></ul><b>İstenen</b><p>Bu durum neyi gösterir?</p></div><ol class=\"sv-s\"><li><b>İnanç-ahlak ilişkisi</b> İnanç zayıflığı <b>ahlaki sorunlara</b> yol açar.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>İmanla ahlaki tutumlar arasında doğrudan bağ → doğru cevap.</td></tr><tr><td>B</td><td>Yardımlaşmanın bireysel ibadetlerin yerini tutması söylenmiyor.</td></tr><tr><td>C</td><td>Ahlakın inançtan bağımsız olduğu yanlış.</td></tr><tr><td>D</td><td>Şekilsel ibadetlerin yeterli olduğu yanlış.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 10 · 6. soru"
+ },
+ "mebi-din-y10-7": {
+  "t": "din-zekat",
+  "a": "C",
+  "o": 100148,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Tarık Bey çocuğu dışlar, yardım kuruluşuna yüklü bağış yaparak insanların takdirini toplamaya çalışır.</li></ul><b>İstenen</b><p>Maun'un mesajlarına göre ulaşılabilecek yargı.</p></div><ol class=\"sv-s\"><li><b>Davranışı tanımla</b> Bağışı <b>gösteriş</b> için yapıyor, ihtiyaç sahibi çocuğu reddediyor.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Ticari başarı ve huzur dürüstlükle ilgili; surenin konusu değil.</td></tr><tr><td>B</td><td>Ekonomik dengesizlik sureyle doğrudan ilgili değil.</td></tr><tr class=\"ok\"><td>C</td><td>Gerçek dindarlık bireysel ibadetin yanında içten yardımı kapsar → doğru cevap.</td></tr><tr><td>D</td><td>Yardımın değerinin miktarıyla ölçüldüğü yanlış.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 10 · 7. soru"
+ },
+ "mebi-din-y10-8": {
+  "t": "din-zekat",
+  "a": "D",
+  "o": 100149,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>I Anne-babaya saygıda kusur etmemek; II Yetimin hakkını koruyup şefkat göstermek; III İhtiyaç sahiplerinin doyurulması için çevreyi teşvik etmek; IV İbadetleri gösterişten uzak, samimi yapmak.</li></ul><b>İstenen</b><p>Maun'un mesajlarıyla ilişkili olanlar.</p></div><ol class=\"sv-s\"><li><b>Ayetlerle eşle</b> Yetim (II), yoksulu doyurma (III), gösteriş (IV); anne-baba konusu surede yok.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Yalnız I yanlış.</td></tr><tr><td>B</td><td>I ve IV; I yok.</td></tr><tr><td>C</td><td>II ve III eksik.</td></tr><tr class=\"ok\"><td>D</td><td>II, III ve IV → doğru cevap.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 10 · 8. soru"
+ },
+ "mebi-din-y10-9": {
+  "t": "din-zekat",
+  "a": "C",
+  "o": 100150,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Maun: hesap gününü yalanlamak, yetime ve yoksula duyarsızlık.</li></ul><b>İstenen</b><p>Surenin mesajıyla aynı doğrultudaki hadis.</p></div><ol class=\"sv-s\"><li><b>Mesajı bul</b> Muhtaçlara duyarsız kalmak imanla bağdaşmaz.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>İlim talep etmek farzdır → ilim.</td></tr><tr><td>B</td><td>Kolaylaştırın, zorlaştırmayın → kolaylık.</td></tr><tr class=\"ok\"><td>C</td><td>Komşusu açken tok yatan iman etmemiştir → doğru cevap.</td></tr><tr><td>D</td><td>Müslüman diğer Müslümanların elinden ve dilinden güvende olduğu kimsedir → güven.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 10 · 9. soru"
+ },
+ "mebi-din-y11-1": {
+  "t": "din-hayat",
+  "a": "C",
+  "o": 100151,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>İslam dininin iman, ibadet, ahlak ve sosyal hayatı Allah'ın varlığı ve birliği esasına kurulur.</li></ul><b>İstenen</b><p>Bu konuyu desteklemeyen ayet.</p></div><ol class=\"sv-s\"><li><b>Tevhidi destekleyen ayetleri ayır</b> Birlik (A), yalnız Allah'a kulluk (B), ilah olsaydı düzen bozulurdu (D).</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Bakara 163: ilah tektir → destekler.</td></tr><tr><td>B</td><td>Fatiha 4: yalnız sana kulluk → destekler.</td></tr><tr class=\"ok\"><td>C</td><td>Kehf 29: dileyen inansın dileyen inkâr etsin → irade serbestliği, tevhidi doğrudan desteklemez, doğru cevap.</td></tr><tr><td>D</td><td>Enbiya 22: çok ilah olsa düzen bozulurdu → destekler.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 11 · 1. soru"
+ },
+ "mebi-din-y11-2": {
+  "t": "din-hayat",
+  "a": "B",
+  "o": 100152,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Akıl ve irade sahibi insanları kendi tercihleriyle doğruya yönlendiren, dünya ve ahiret mutluluğunu hedefleyen ilahi kurallar bütünü.</li></ul><b>İstenen</b><p>Tanımı verilen kavram.</p></div><ol class=\"sv-s\"><li><b>Tanımı kavramla eşle</b> İlahi kurallar bütünü → <b>din</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Ahlak insanın davranış değerleridir.</td></tr><tr class=\"ok\"><td>B</td><td>Din → doğru cevap.</td></tr><tr><td>C</td><td>Hukuk toplum kurallarıdır.</td></tr><tr><td>D</td><td>Kader Allah'ın ilmine ilişkindir.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 11 · 2. soru"
+ },
+ "mebi-din-y11-3": {
+  "t": "din-hayat",
+  "a": "D",
+  "o": 100153,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Eski yazılı belgelerde, kutsal metinlerde ve kazılarda dinî inancın etkisi görülür; din insanlık tarihiyle birlikte vardır.</li></ul><b>İstenen</b><p>Ulaşılabilecek yargı.</p></div><ol class=\"sv-s\"><li><b>Ana fikri bul</b> Her devirde inanç izi var → <b>süreklilik</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Din belirli coğrafyalarda ortaya çıkmıştır: metinde yok.</td></tr><tr><td>B</td><td>Toplumların yaşam biçimleri dinî unsurlardan bağımsızdır: metne ters.</td></tr><tr><td>C</td><td>Din sonradan ortaya çıkmıştır: metne ters.</td></tr><tr class=\"ok\"><td>D</td><td>İnanç olgusu tarih boyunca varlığını sürdürmüştür → doğru cevap.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 11 · 3. soru"
+ },
+ "mebi-din-y11-4": {
+  "t": "din-hayat",
+  "a": "D",
+  "o": 100154,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Toplum ve ekonomiyle ilişkili ibadet; hak-sorumluluk dengesini güçlendirerek daha uyumlu sosyal ortam sağlar.</li></ul><b>İstenen</b><p>Vurgulanan ibadet.</p></div><ol class=\"sv-s\"><li><b>İbadeti tanı</b> Mal ile yapılan, toplumsal dengeyi sağlayan → <b>zekât</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Hac mekânla ilgili.</td></tr><tr><td>B</td><td>Namaz bireysel/manevi.</td></tr><tr><td>C</td><td>Oruç nefis terbiyesi.</td></tr><tr class=\"ok\"><td>D</td><td>Zekât → doğru cevap.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 11 · 4. soru"
+ },
+ "mebi-din-y11-5": {
+  "t": "din-hayat",
+  "a": "B",
+  "o": 100155,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>İman esasları; ibadetler hayatı düzenleyen ilkeler; sosyal hayatta adalet, yardımlaşma, güven; iktisadi hayatta helal kazanç, kul hakkı.</li></ul><b>İstenen</b><p>Ulaşılabilecek yargı.</p></div><ol class=\"sv-s\"><li><b>Metnin ana fikri</b> İman esasları → bireysel ve toplumsal davranışları şekillendirir.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Huzurlu ortam hukuki kurallarla mümkündür: metinde yok.</td></tr><tr class=\"ok\"><td>B</td><td>İman esasları insanın bireysel ve toplumsal davranışlarını şekillendiren temel ilkelerdir → doğru cevap.</td></tr><tr><td>C</td><td>Ahlaki ilkeler kâr amacı sonrası: metne ters.</td></tr><tr><td>D</td><td>Helal kazanç yalnız bireysel ibadetlerle ilgili: metne ters.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 11 · 5. soru"
+ },
+ "mebi-din-y11-6": {
+  "t": "din-hayat",
+  "a": "B",
+  "o": 100156,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Beş soru: din bilime karşı mı, ihtiyaç mı, belli bir millete mi ait, hayata anlam katar mı, insan doğasında bulunan bir yönelim mi.</li></ul><b>İstenen</b><p>Kaç soruya evet?</p></div><ol class=\"sv-s\"><li><b>Her soruyu cevapla</b> Bilime karşı? Hayır. İhtiyaç? Evet. Belli millete ait? Hayır. Anlam katar? Evet. Doğadaki yönelim (fıtrat)? Evet.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>2 eksik.</td></tr><tr class=\"ok\"><td>B</td><td>3 → doğru cevap.</td></tr><tr><td>C</td><td>4 fazla.</td></tr><tr><td>D</td><td>5 fazla.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 11 · 6. soru"
+ },
+ "mebi-din-y11-7": {
+  "t": "din-hayat",
+  "a": "D",
+  "o": 100157,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Dinin cevapladığı temel sorular: insanın yaratılışı, ölümden sonrası, ahlaki davranışlar.</li></ul><b>İstenen</b><p>Dinin cevaplamadığı soru.</p></div><ol class=\"sv-s\"><li><b>Konuya göre ayır</b> Din inanç ve ahlak sorularına cevap verir; bilimsel ve teknik gelişmelerin etkisi bilim alanıdır.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>İnsan niçin yaratılmıştır? → dinin konusu.</td></tr><tr><td>B</td><td>Ölümden sonra hayat var mıdır? → dinin konusu.</td></tr><tr><td>C</td><td>İyi ve kötü davranışların sonucu nedir? → dinin konusu.</td></tr><tr class=\"ok\"><td>D</td><td>Bilimsel gelişmelerin refaha etkisi → dinin cevaplayacağı soru değil, doğru cevap.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 11 · 7. soru"
+ },
+ "mebi-din-y11-8": {
+  "t": "din-hayat",
+  "a": "A",
+  "o": 100158,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Cemile oruç sayesinde sabretmeyi öğrendi, susuzluk ve açlıkla ihtiyaç sahiplerini anladı, paylaşımcı oldu.</li></ul><b>İstenen</b><p>En belirgin özellik.</p></div><ol class=\"sv-s\"><li><b>Davranışı adlandır</b> Sabır + iradeyi kullanma + paylaşma → <b>dayanışma ve irade</b>.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>Dayanışma duygusunun ve iradesinin gelişmesi → doğru cevap.</td></tr><tr><td>B</td><td>Maddi imkânını kendi istekleri için kullanma: metne ters.</td></tr><tr><td>C</td><td>Günlük sorumlulukları planlama: metinde yok.</td></tr><tr><td>D</td><td>Beden sağlığı: metinde yok.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 11 · 8. soru"
+ },
+ "mebi-din-y11-9": {
+  "t": "din-hayat",
+  "a": "A",
+  "o": 100159,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Yeme, içme, barınma vb. gereksinimler ----; varlığa itaat etme ve bağlılık gösterme ihtiyaçları ise ----.</li></ul><b>İstenen</b><p>Boşluk sırasıyla.</p></div><ol class=\"sv-s\"><li><b>İhtiyaçları sınıfla</b> Bedenî ihtiyaçlar → <b>maddi</b>; Allah'a bağlılık → <b>manevi</b>.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>Maddi - manevi → doğru cevap.</td></tr><tr><td>B</td><td>Maddi - bireysel; bağlılık bireysel değil manevi.</td></tr><tr><td>C</td><td>Manevi - bireysel ters.</td></tr><tr><td>D</td><td>Bireysel - toplumsal alakasız.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 11 · 9. soru"
+ },
+ "mebi-din-y11-10": {
+  "t": "din-hayat",
+  "a": "C",
+  "o": 100160,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>İnsanın yaratılıştan sahip olduğu yüce bir varlığa inanma eğilimine ---- denir.</li></ul><b>İstenen</b><p>Boşluğa gelecek kavram.</p></div><ol class=\"sv-s\"><li><b>Kavramı tanı</b> Doğuştan gelen inanma eğilimi → <b>fıtrat</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Ahlak davranış değerleri.</td></tr><tr><td>B</td><td>Din ilahi kurallar bütünü.</td></tr><tr class=\"ok\"><td>C</td><td>Fıtrat → doğru cevap.</td></tr><tr><td>D</td><td>Vicdan iyi-kötüyü ayıran iç ses.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 11 · 10. soru"
+ },
+ "mebi-din-y11-11": {
+  "t": "din-hayat",
+  "a": "B",
+  "o": 100161,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>I Günün belli zamanlarında Allah'a yönelmek; II Farklı milletlerden Müslümanları bir araya getirme; III Bedensel ve ruhsal arınma, nefis kontrolü; IV Malın gerçek sahibinin Allah olduğunu hatırlatma.</li></ul><b>İstenen</b><p>İfadeler sırasıyla hangi ibadet?</p></div><ol class=\"sv-s\"><li><b>İfadeleri ibadetle eşle</b> I namaz; II hac; III oruç; IV zekât.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Hac-namaz-oruç-zekât: ilk iki ters.</td></tr><tr class=\"ok\"><td>B</td><td>Namaz - hac - oruç - zekât → doğru cevap.</td></tr><tr><td>C</td><td>Hac-zekât-namaz-oruç yanlış.</td></tr><tr><td>D</td><td>Namaz-hac-zekât-oruç: III ve IV ters.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 11 · 11. soru"
+ },
+ "mebi-din-y11-12": {
+  "t": "din-hayat",
+  "a": "D",
+  "o": 100162,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Dinin bireysel faydalarına örnek soruluyor.</li></ul><b>İstenen</b><p>Bireysel fayda.</p></div><ol class=\"sv-s\"><li><b>Bireysel-toplumsal ayır</b> Kişinin iç dünyasına yönelen → bireysel.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Yardımlaşma ve dayanışma → toplumsal.</td></tr><tr><td>B</td><td>Adil sosyal düzen → toplumsal.</td></tr><tr><td>C</td><td>Birlik ve beraberlik → toplumsal.</td></tr><tr class=\"ok\"><td>D</td><td>İbadetle manevi huzura ulaşma → bireysel, doğru cevap.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 11 · 12. soru"
+ },
+ "mebi-din-y11-13": {
+  "t": "din-hayat",
+  "a": "C",
+  "o": 100163,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Din ile ilgili yargılar.</li></ul><b>İstenen</b><p>Söylenemeyen.</p></div><ol class=\"sv-s\"><li><b>Dinin işlevini hatırla</b> Din hem inanç hem ahlaki gelişim ve huzuru hedefler.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Doğruyla yanlışı ayırt etmede rehberlik eder → söylenir.</td></tr><tr><td>B</td><td>İnsanların huzur ve güven içinde bir arada yaşamasını amaçlar → söylenir.</td></tr><tr class=\"ok\"><td>C</td><td>Bireyin ruhsal ihtiyaçlarını karşılamaktan çok davranışlarına odaklanır → söylenemez, doğru cevap.</td></tr><tr><td>D</td><td>Ahlaki gelişime katkıda bulunur → söylenir.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 11 · 13. soru"
+ },
+ "mebi-din-y11-14": {
+  "t": "din-hayat",
+  "a": "A",
+  "o": 100164,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Dinî ilkelere uygun yaşayan kişi: I zorluklar karşısında sakin kalma; II adaletli olmaya çalışırken yakınlarını kayırma; III sorumluluk bilinciyle görev; IV iyilik yaparken takdir kazanmayı amaçlama.</li></ul><b>İstenen</b><p>Beklenen davranışlar.</p></div><ol class=\"sv-s\"><li><b>Dinî ilkelerle uyuşanları seç</b> Sabır (I) ve sorumluluk (III) uygun; kayırma (II) adaletle, takdir beklemek (IV) ihlasla bağdaşmaz.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>I ve III → doğru cevap.</td></tr><tr><td>B</td><td>I ve IV; IV yanlış.</td></tr><tr><td>C</td><td>II ve III; II yanlış.</td></tr><tr><td>D</td><td>II ve IV yanlış.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 11 · 14. soru"
+ },
+ "mebi-din-y11-15": {
+  "t": "din-hayat",
+  "a": "A",
+  "o": 100165,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>İslam'ın iktisadi hayatla ilişkisini en doğru yansıtan.</li></ul><b>İstenen</b><p>Doğru örnek.</p></div><ol class=\"sv-s\"><li><b>İslam'ın ekonomi ilkeleri</b> Helal kazanç, dürüstlük, kul hakkı.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>Ticarette dürüst davranarak helal kazancı öncelemek → doğru cevap.</td></tr><tr><td>B</td><td>İbadetleri yerine getirmeye özen göstermek → ibadet.</td></tr><tr><td>C</td><td>Kârı her şeyin önünde tutmak: İslam'a ters.</td></tr><tr><td>D</td><td>Ticari faaliyetlerle sosyal ilişki geliştirme → sosyal hayat.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 11 · 15. soru"
+ },
+ "mebi-din-y11-16": {
+  "t": "din-hayat",
+  "a": "C",
+  "o": 100166,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Dinin toplumsal faydalarına örnek soruluyor.</li></ul><b>İstenen</b><p>Toplumsal fayda.</p></div><ol class=\"sv-s\"><li><b>Nesilden nesile etkiye bak</b> Toplumun bütününe yayılan fayda.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Sabırlı ve şükreden insan olmayı öğütlemesi → bireysel.</td></tr><tr><td>B</td><td>Umutsuzluğa düşmeden mücadeleyi teşvik etmesi → bireysel.</td></tr><tr class=\"ok\"><td>C</td><td>Ahlaki değerlerin nesilden nesile aktarılması → toplumsal, doğru cevap.</td></tr><tr><td>D</td><td>Hesap gününü hatırlatarak sorumluluk bilinci → bireysel.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 11 · 16. soru"
  }
 });

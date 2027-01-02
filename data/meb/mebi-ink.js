@@ -1265,5 +1265,362 @@ LGS.addMeb({
   "o": 100130,
   "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Harita: Anzavur, Kuva-yı İnzibatiye, Bolu-Düzce, Çerkez Ethem, Demirci Mehmet Efe, Yozgat (Çapanoğlu), Koçgiri, Milli Aşireti, Pontus, Ermeni isyanları gibi pek çok ayaklanma Anadolu'nun farklı yerlerinde.</li></ul><b>İstenen</b><p>Haritaya göre söylenemeyen.</p></div><ol class=\"sv-s\"><li><b>Haritanın gösterdiği</b> Yalnızca isyanların <b>yerleri</b>; bastırılma yolları haritada yok.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Farklı bölgelere yayıldı → söylenir.</td></tr><tr><td>B</td><td>Bu kadar isyan meclis otoritesini sarstı → söylenir.</td></tr><tr class=\"ok\"><td>C</td><td>Kimin bastırdığı haritada yok → söylenemez, doğru cevap.</td></tr><tr><td>D</td><td>Çerkez Ethem ve Demirci Mehmet Efe Kuvayımilliye liderleriydi → bozulma, söylenir.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
   "lb": "MEB Yaprak Test 11 · 10. soru"
+ },
+ "mebi-ink-y12-1": {
+  "t": "ink-destan",
+  "a": "B",
+  "o": 100131,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Yüzbaşı Ali Saip (Ursavaş) Urfa'da üç bin kişilik Kuvayımilliye birliği oluşturdu; Fransızlar 24 saatlik ültimatomu reddedilince kuşatıldı, dışarıdan yardım alamadı, 11 Nisan 1920'de Urfa'yı terk etti.</li></ul><b>İstenen</b><p>Metinden ulaşılabilecek yargı.</p></div><ol class=\"sv-s\"><li><b>Olayı özetle</b> Subay önderliğinde halk örgütlendi → Fransızlar yardım alamadı → <b>silahlı direnişle</b> şehir kurtarıldı.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Fransızlar müttefiklerinden destek alamadı; uzun süre direnemedi.</td></tr><tr class=\"ok\"><td>B</td><td>Askerî tecrübeli Ali Saip direnişi örgütledi → doğru cevap.</td></tr><tr><td>C</td><td>Düzenli ordu yok; Kuvayımilliye birlikleri var.</td></tr><tr><td>D</td><td>Çözüm diplomasiyle değil silahlı direnişle geldi.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 12 · 1. soru"
+ },
+ "mebi-ink-y12-2": {
+  "t": "ink-destan",
+  "a": "C",
+  "o": 100132,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>TBMM–Ermenistan Gümrü Antlaşması (3 Aralık 1920): Ermeniler Sevr'i geçersiz sayacak, Kars-Sarıkamış-Iğdır TBMM'de kalacak; Doğu Cephesi kapandı, birlikler Batı'ya kaydırıldı. Zafer ilk askerî, antlaşma ilk siyasi başarı.</li></ul><b>İstenen</b><p>Ulaşılamayan.</p></div><ol class=\"sv-s\"><li><b>Seçenekleri metinle karşılaştır</b> Metin sınır, askerî-siyasi sonuç ve diğer cepheler hakkında bilgi veriyor.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Doğu sınırı güvence altına alındı → var.</td></tr><tr><td>B</td><td>Askerî ve diplomatik sonuçlar → var.</td></tr><tr class=\"ok\"><td>C</td><td>\"Düzenli ordu ilk zaferini kazandı\" metinde yok → doğru cevap.</td></tr><tr><td>D</td><td>Birlikler Batı Cephesi'ne kaydırıldı → var.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 12 · 2. soru"
+ },
+ "mebi-ink-y12-3": {
+  "t": "ink-destan",
+  "a": "A",
+  "o": 100133,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Maraş'ta Ulu Cami'de bayrağın indirildiğini gören halk \"Bayraksız namaz kılınmaz\" diyerek kaleye yürüdü.</li></ul><b>İstenen</b><p>Halkın önem verdiği değerler.</p></div><ol class=\"sv-s\"><li><b>Davranışı değerlere çevir</b> Bayrak için tepki → <b>vatanseverlik</b>; işgale karşı kalkış → <b>bağımsızlık duygusu</b>.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>I ve II → doğru cevap.</td></tr><tr><td>B</td><td>Millî egemenlik (III) metinde yok.</td></tr><tr><td>C</td><td>Barışseverlik (IV) metinde yok.</td></tr><tr><td>D</td><td>III ve IV metinde yok.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 12 · 3. soru"
+ },
+ "mebi-ink-y12-4": {
+  "t": "ink-destan",
+  "a": "C",
+  "o": 100134,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Gümrü Antlaşması sonuçları: Sevr kabul edilmedi ve Doğu Cephesi kapandı; halkın BMM'ye güveni arttı; birlikler Batı Cephesi'ne kaydırıldı.</li></ul><b>İstenen</b><p>Etkilenmediği alan.</p></div><ol class=\"sv-s\"><li><b>Sonuçları alanlara ayır</b> Sevr'in reddi → siyasi; birliklerin kaydırılması → askerî; güven → toplumsal.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Siyasi → etkilendi.</td></tr><tr><td>B</td><td>Askerî → etkilendi.</td></tr><tr class=\"ok\"><td>C</td><td>İktisadi etki metinde yok → doğru cevap.</td></tr><tr><td>D</td><td>Toplumsal (güven) → etkilendi.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 12 · 4. soru"
+ },
+ "mebi-ink-y12-5": {
+  "t": "ink-destan",
+  "a": "A",
+  "o": 100135,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Güney Cephesi'nde halk Fransızlara direndi; 20 Ekim 1921 Ankara Antlaşması ile Güney Cephesi kapandı. Hatay dışında bugünkü Türkiye-Suriye sınırı çizildi.</li></ul><b>İstenen</b><p>Ulaşılamayan.</p></div><ol class=\"sv-s\"><li><b>Sınırı dikkatle oku</b> <b>Hatay dışında</b> sınır çizildi, yani sınır bugünkü hâline henüz gelmedi.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>Güney sınırı bugünkü hâlini aldı → Hatay hariç olduğu için ulaşılamaz → doğru cevap.</td></tr><tr><td>B</td><td>Güney Cephesi gelişmeleri diğer cepheleri etkiledi (birlikler Batı'ya gitti) → var.</td></tr><tr><td>C</td><td>Askerî zafer diplomasiyi etkiledi → var.</td></tr><tr><td>D</td><td>Fransa politikasını gözden geçirdi → var.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 12 · 5. soru"
+ },
+ "mebi-ink-y12-6": {
+  "t": "ink-destan",
+  "a": "D",
+  "o": 100136,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Antep, Urfa, Maraş İngilizlerden Fransızlara bırakıldı; düzenli ordu yokken Kuvayımilliye ve halk direndi; Mustafa Kemal subaylar gönderip halkı örgütledi.</li></ul><b>İstenen</b><p>Söylenemeyen.</p></div><ol class=\"sv-s\"><li><b>Metnin sonucunu bul</b> Direniş <b>başlatıldı</b>; büyük başarı kazanıldığı söylenmiyor.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>İşgalciler paylaşım planlarını değiştirdi → var.</td></tr><tr><td>B</td><td>Halk tepki gösterdi → var.</td></tr><tr><td>C</td><td>Komutanlar direnişi teşkilatlı hâle getirdi → var.</td></tr><tr class=\"ok\"><td>D</td><td>Kuvayımilliye büyük başarı kazandı → metinde yok, doğru cevap.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 12 · 6. soru"
+ },
+ "mebi-ink-y12-7": {
+  "t": "ink-destan",
+  "a": "B",
+  "o": 100137,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Urfa, Maraş direniş sonrası terk edildi; Antep uzun süre kahramanca direndi. Ali Saip Bey, Şahin Bey, Sütçü İmam önemli rol oynadı.</li></ul><b>İstenen</b><p>Ulaşılamayan.</p></div><ol class=\"sv-s\"><li><b>Antep'in tutumunu karşılaştır</b> Antep <b>uzlaşmadı, direndi</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Azınlıklar İtilaf ile iş birliği yaptı → var.</td></tr><tr class=\"ok\"><td>B</td><td>Antep'in işgalde kalmasında halkın uzlaşmacı tutumu → metne ters, doğru cevap.</td></tr><tr><td>C</td><td>Öncülük eden sembol isimler → var.</td></tr><tr><td>D</td><td>Halkın katılımı toplumsal yönü güçlendirdi → var.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 12 · 7. soru"
+ },
+ "mebi-ink-y12-8": {
+  "t": "ink-destan",
+  "a": "C",
+  "o": 100138,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Millî Mücadele'de bir yandan işgalcilerle, bir yandan azınlıklarla mücadele edildi; Doğu Cephesi'nde Ermeni çetelere karşı savaşıldı.</li></ul><b>İstenen</b><p>Ulaşılabilecek.</p></div><ol class=\"sv-s\"><li><b>İç ve dış mücadeleyi ayır</b> İşgalciler = <b>dış</b>, azınlıklar = <b>iç</b>; ikisi birlikte yürütüldü.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>İtilaf azınlıkları kışkırttı demek metinde yok.</td></tr><tr><td>B</td><td>Kuvayımilliye çetelerle mücadele etti demek metinde yok.</td></tr><tr class=\"ok\"><td>C</td><td>Hem iç hem dış cephede birlikte yürütüldü → doğru cevap.</td></tr><tr><td>D</td><td>Ermenilerin Sevr'den cesaret aldığı yazmıyor.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 12 · 8. soru"
+ },
+ "mebi-ink-y12-9": {
+  "t": "ink-destan",
+  "a": "D",
+  "o": 100139,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Kâzım Karabekir komutasında Doğu Cephesi 28 Eylül 1920'de taarruz etti; Gümrü'ye ilerleyince Ermeniler barış istedi, Gümrü Antlaşması imzalandı.</li></ul><b>İstenen</b><p>Ulaşılabilecek.</p></div><ol class=\"sv-s\"><li><b>Antlaşmayı yorumla</b> Antlaşma iki tarafın <b>resmî muhatap</b> olmasını gerektirir.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Batı Cephesi'nin güçlendiği yazmıyor.</td></tr><tr><td>B</td><td>Millî Mücadele'nin başarıya ulaştığı henüz söylenemez.</td></tr><tr><td>C</td><td>Sınırın kesin çizildiği yazmıyor.</td></tr><tr class=\"ok\"><td>D</td><td>Ermenilerin BMM'yi resmen tanıdığı → doğru cevap.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 12 · 9. soru"
+ },
+ "mebi-ink-y12-10": {
+  "t": "ink-destan",
+  "a": "A",
+  "o": 100140,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Türk-Fransız: Fransızlarla Adana, Urfa, Antep, Maraş'ta savaş; Ankara Hükûmeti'ni resmen tanıyan ilk İtilaf Devleti Fransa; 20 Ekim 1921 antlaşmasıyla savaş bitti.</li></ul><b>İstenen</b><p>Bilgi verilen alanlar.</p></div><ol class=\"sv-s\"><li><b>Her ifadeyi alana bağla</b> Savaş → <b>askerî</b>; resmen tanıma ve antlaşma → <b>siyasi</b>.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>I ve II → doğru cevap (Siyasi, Askerî).</td></tr><tr><td>B</td><td>Sosyal metinde yok.</td></tr><tr><td>C</td><td>Ekonomik metinde yok.</td></tr><tr><td>D</td><td>Sosyal ve ekonomik yok.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 12 · 10. soru"
+ },
+ "mebi-ink-y12-11": {
+  "t": "ink-destan",
+  "a": "D",
+  "o": 100141,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Kâzım Karabekir Doğu'da Gümrü Antlaşması'yla Ermenistan'ın Sevr'deki haklarından vazgeçmesini sağladı; İstanbul Hükûmeti'nden görev almadı.</li></ul><b>İstenen</b><p>Söylenemeyen.</p></div><ol class=\"sv-s\"><li><b>İstanbul'un tutumunu bul</b> İstanbul Hükûmeti Millî Mücadele'ye karşıydı.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Doğuda asayiş sağlandı → var.</td></tr><tr><td>B</td><td>Ermenistan siyasi kazanımlardan vazgeçti → var.</td></tr><tr><td>C</td><td>Askerî başarılar diplomasiyle desteklendi → var.</td></tr><tr class=\"ok\"><td>D</td><td>İstanbul Hükûmeti merkezden yönetmeyi tercih etti → metinde yok, doğru cevap.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 12 · 11. soru"
+ },
+ "mebi-ink-y12-12": {
+  "t": "ink-destan",
+  "a": "B",
+  "o": 100142,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Gümrü: Kars, Sarıkamış, Iğdır TBMM'ye; sınır Aras ve Çıldır; Ermenistan Sevr ve aleyhine antlaşmaları geçersiz sayacak; ordu sınırlı, silah ithali yok.</li></ul><b>İstenen</b><p>Söylenemeyen.</p></div><ol class=\"sv-s\"><li><b>Maddeleri ilgili alana ayır</b> Sınır ve askerî kısıtlamalar var; <b>ticari ilişki</b> maddesi yok.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>İstanbul Hükûmeti yok sayıldı (Ermenistan yalnız TBMM ile antlaşma) → söylenebilir.</td></tr><tr class=\"ok\"><td>B</td><td>Ekonomik ve ticari ilişkilerin geliştirilmesi → maddelerde yok, doğru cevap.</td></tr><tr><td>C</td><td>Askerî kısıtlamalar güvenliği sağlar → söylenebilir.</td></tr><tr><td>D</td><td>Sevr'in geçersizliği kabul edildi → söylenebilir.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 12 · 12. soru"
+ },
+ "mebi-ink-y13-1": {
+  "t": "ink-destan",
+  "a": "B",
+  "o": 100143,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Kuvayımilliye birlikleri düşmana karşı sürekli başarı sağlayamıyor, iç ayaklanmalar bastırılıyor; meclisin hâkimiyetine zarar veren birlikler var.</li></ul><b>İstenen</b><p>Düzenli ordunun kuruluş amaçları arasında OLMAYAN.</p></div><ol class=\"sv-s\"><li><b>Sorunlardan amaçları çıkar</b> Başarısız dağınık birlikler → planlı, düzenli mücadele; meclisin otoritesi → ordu meclise bağlı.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Yunan ordusuna karşı üstünlük → amaç.</td></tr><tr class=\"ok\"><td>B</td><td>Taarruz gücünü artırmak → metinde amaç değil, doğru cevap.</td></tr><tr><td>C</td><td>Düşmanla sistemli ve planlı mücadele → amaç.</td></tr><tr><td>D</td><td>Meclisin otoritesini güçlendirmek → amaç.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 13 · 1. soru"
+ },
+ "mebi-ink-y13-2": {
+  "t": "ink-destan",
+  "a": "C",
+  "o": 100144,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Birinci İnönü zaferi sonrası İtilaf Devletleri Londra Konferansı'na İstanbul Hükûmeti'ni çağırdı; Mustafa Kemal TBMM'nin tek temsilci olduğunu söyledi, İstanbul'la birlikte katılmayacaklarını bildirdi; İtilaf TBMM'yi de davet etmek zorunda kaldı.</li></ul><b>İstenen</b><p>Söylenemeyen.</p></div><ol class=\"sv-s\"><li><b>TBMM'nin konferansa bakışını bul</b> TBMM katılımını <b>temsil yetkisini kanıtlamak</b> için kabul etti, barış yanlılığını göstermek için değil.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Zafer sonrası diplomatik girişimler hız kazandı → söylenebilir.</td></tr><tr><td>B</td><td>Zafer İtilaf'ın planlarını değiştirdi → söylenebilir.</td></tr><tr class=\"ok\"><td>C</td><td>Barış yanlılığını göstermek için katılma → metinde yok, doğru cevap.</td></tr><tr><td>D</td><td>İstanbul Hükûmeti üzerinden yürütülmek istendi → söylenebilir.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 13 · 2. soru"
+ },
+ "mebi-ink-y13-3": {
+  "t": "ink-destan",
+  "a": "B",
+  "o": 100145,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Moskova Antlaşması (16 Mart 1921): Kars, Ardahan, Artvin Türkiye'ye; Batum Gürcistan'a; Nahçıvan Azerbaycan'a bırakıldı; kapitülasyonlar kabul edilmedi; Sovyetler Millî Mücadele'ye yardım etti.</li></ul><b>İstenen</b><p>Söylenemeyen / yapılamayan.</p></div><ol class=\"sv-s\"><li><b>Misakımilli ile karşılaştır</b> Batum Misakımilli sınırları içindeydi ama Gürcistan'a bırakıldı.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Uluslararası alanda Sovyetlerle ortak hareket kararı → yapıldı.</td></tr><tr class=\"ok\"><td>B</td><td>Doğu sınırı Misakımilli'ye uygun çözüldü → Batum bırakıldığı için yapılamadı, doğru cevap.</td></tr><tr><td>C</td><td>Yeni müttefik kazanıldı → yapıldı.</td></tr><tr><td>D</td><td>Ekonomik bağımsızlık yolunda kapitülasyonların reddi → yapıldı.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 13 · 3. soru"
+ },
+ "mebi-ink-y13-4": {
+  "t": "ink-destan",
+  "a": "A",
+  "o": 100146,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>İtilaf Devletleri Sevr'i kabul ettirmek için Yunanları harekete geçirdi; Çerkes Ethem'den yararlanıp düzenli ordunu dağıtmak, Eskişehir'den Ankara'ya ulaşmak istiyor.</li></ul><b>İstenen</b><p>İtilaf amaçları.</p></div><ol class=\"sv-s\"><li><b>Amaçları çıkar</b> Meclisi ve düzenli orduyu dağıtmak → <b>millî iradeyi ortadan kaldırmak</b>; Yunan ilerleyişi → <b>işgal alanını genişletmek</b>.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>I ve II → doğru cevap.</td></tr><tr><td>B</td><td>Devlet başkentini ele geçirmek (III) doğrudan amaç olarak yazılmadı; I ve III eşleşmez.</td></tr><tr><td>C</td><td>Azınlıkları kışkırtmak (IV) metinde yok.</td></tr><tr><td>D</td><td>III ve IV metinde yok.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 13 · 4. soru"
+ },
+ "mebi-ink-y13-5": {
+  "t": "ink-destan",
+  "a": "D",
+  "o": 100147,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Teşkilat-ı Esasiye: egemenlik milletindir; yürütme ve yasama yetkisi TBMM'de toplanır; hükûmet TBMM Hükûmeti adıyla; seçimler iki yılda bir.</li></ul><b>İstenen</b><p>Ulaşılamayan.</p></div><ol class=\"sv-s\"><li><b>Yetkileri tek yerde topla</b> Yasama + yürütme <b>birleşik</b> → kuvvetler ayrılığı yok.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>TBMM tek yetkili kurum → var.</td></tr><tr><td>B</td><td>Halk iradesi yönetime yansıdı → var.</td></tr><tr><td>C</td><td>Seçimler düzenli aralıklarla → var.</td></tr><tr class=\"ok\"><td>D</td><td>Kuvvetler ayrılığı uygulanacak → yok, doğru cevap.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 13 · 5. soru"
+ },
+ "mebi-ink-y13-6": {
+  "t": "ink-destan",
+  "a": "C",
+  "o": 100148,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>TBMM Londra'ya heyet gönderip halkın sesini duyurmak ve Misakımilli'yi tanıtmak istedi; İtilaf Sevr'de değişiklikle Türk heyetine kabul ettirmek istedi.</li></ul><b>İstenen</b><p>Ulaşılabilecek yargılar.</p></div><ol class=\"sv-s\"><li><b>Her yargıyı metinle sına</b> I İtilaf kazanımlarını korumak → var; II konferans sonuçsuz kalınca yeni savaş → metinde yok; III TBMM tam bağımsızlıkla katıldı → var.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Yalnız I eksik.</td></tr><tr><td>B</td><td>I ve II olmaz (II metinde yok).</td></tr><tr class=\"ok\"><td>C</td><td>I ve III → doğru cevap.</td></tr><tr><td>D</td><td>II dahil olduğu için yanlış.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 13 · 6. soru"
+ },
+ "mebi-ink-y13-7": {
+  "t": "ink-destan",
+  "a": "D",
+  "o": 100149,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>TBMM–Afganistan Dostluk ve İş Birliği Antlaşması: karşılıklı elçiler, bağımsızlığın tanınması, saldırıda yardım, eğitim için subay ve öğrenci gönderimi.</li></ul><b>İstenen</b><p>Amaçlanmadığı söylenen.</p></div><ol class=\"sv-s\"><li><b>Antlaşmanın içeriği</b> Tanıma, yardım, iş birliği var; <b>ekonomik imtiyaz</b> yok.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Yeni müttefik kazanmak → amaç.</td></tr><tr><td>B</td><td>Diplomatik ilişkileri güçlendirmek → amaç.</td></tr><tr><td>C</td><td>İş birliğiyle etki alanını genişletmek → amaç.</td></tr><tr class=\"ok\"><td>D</td><td>Ekonomik imtiyaz kazanmak → yok, doğru cevap.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 13 · 7. soru"
+ },
+ "mebi-ink-y13-8": {
+  "t": "ink-destan",
+  "a": "A",
+  "o": 100150,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>İkinci İnönü sonrası düzenli orduya güven arttı; Fransa ve İtalya Anadolu'dan çekilmeye başladı, İngilizler Malta esirlerinden 40 kişiyi serbest bırakıp tavır değiştirdi.</li></ul><b>İstenen</b><p>Ulaşılamayan.</p></div><ol class=\"sv-s\"><li><b>Kesin ifadeleri yakala</b> Çekilmeler <b>başladı</b>, işgaller henüz bitmedi.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>İşgallerin sona erdiği → metinde yok, doğru cevap.</td></tr><tr><td>B</td><td>Askerî başarı siyasi sonuçlar doğurdu → var.</td></tr><tr><td>C</td><td>TBMM ciddiye alınmaya başlandı → var.</td></tr><tr><td>D</td><td>İtilaf'ın ortak hareket etmekte zorlandığı → var.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 13 · 8. soru"
+ },
+ "mebi-ink-y13-9": {
+  "t": "ink-destan",
+  "a": "C",
+  "o": 100151,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Mustafa Kemal: \"Siz orada yalnız düşmanı değil milletin makûs talihini de yendiniz… Düşmanın hırsı, azminizin ve vatanseverliğinizin kayalarına çarparak paramparça oldu.\"</li></ul><b>İstenen</b><p>Ulaşılabilecek yargılar.</p></div><ol class=\"sv-s\"><li><b>Sözleri yargılara çevir</b> Makûs talihi yenmek → <b>moral ve umudun artması</b>; yenilgilerden sonra başarı → kararlılık belirleyici.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>I (taarruz gücüne ulaşma) sözlerde yok; I yanlış.</td></tr><tr><td>B</td><td>I yanlış.</td></tr><tr class=\"ok\"><td>C</td><td>II ve III → doğru cevap.</td></tr><tr><td>D</td><td>I dahil olduğu için yanlış.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 13 · 9. soru"
+ },
+ "mebi-ink-y13-10": {
+  "t": "ink-destan",
+  "a": "B",
+  "o": 100152,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Kütahya-Eskişehir Savaşları'nda Sakarya gerisine çekilme; meclisin Kayseri'ye taşınması gündeme geldi; Mustafa Kemal'e yetki verildi; Fransa ve İtalya çekilmeye devam etti.</li></ul><b>İstenen</b><p>Ulaşılamayan.</p></div><ol class=\"sv-s\"><li><b>Gündem ile gerçeği ayır</b> Taşınma <b>gündeme geldi</b> ama yapılmadı.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>İşgalcilerin politikası değişti → var.</td></tr><tr class=\"ok\"><td>B</td><td>Yönetim merkezinde değişiklik olmuştur → yapılmadı, doğru cevap.</td></tr><tr><td>C</td><td>Yetki Mustafa Kemal'e verildi → var.</td></tr><tr><td>D</td><td>Yenilgiyle inanç azaldı → var.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 13 · 10. soru"
+ },
+ "mebi-ink-y13-11": {
+  "t": "ink-destan",
+  "a": "D",
+  "o": 100153,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>İkinci İnönü sonrası: Teşkilat-ı Esasiye, Londra Konferansı, düzenli orduya katılım, Moskova Antlaşması.</li></ul><b>İstenen</b><p>Yaşanmayan alan.</p></div><ol class=\"sv-s\"><li><b>Gelişmeleri alanlara ayır</b> Anayasa → hukuki; Londra ve Moskova → diplomatik; asker alımı → askerî.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Askerî → yaşandı.</td></tr><tr><td>B</td><td>Hukukî → yaşandı.</td></tr><tr><td>C</td><td>Diplomatik → yaşandı.</td></tr><tr class=\"ok\"><td>D</td><td>Ekonomik → yok, doğru cevap.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 13 · 11. soru"
+ },
+ "mebi-ink-y14-1": {
+  "t": "ink-destan",
+  "a": "A",
+  "o": 100154,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Maarif Kongresi'nde geçmiş öğretim yöntemlerinin milli değerleri unutturduğu, eğitimin millî ve çağdaş olması gerektiği, gençlere millî varlığı koruma bilinci verilmesi vurgulandı.</li></ul><b>İstenen</b><p>Ulaşılamayan.</p></div><ol class=\"sv-s\"><li><b>Kongrenin yönünü bul</b> Mevcut anlayış <b>eleştirildi</b>, yenisi önerildi.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>Mevcut eğitim anlayışının devam ettirileceği → ulaşılamaz, doğru cevap.</td></tr><tr><td>B</td><td>Eğitim toplumun gelişmesinde araç olacak → var.</td></tr><tr><td>C</td><td>Millî değerler temel alınacak → var.</td></tr><tr><td>D</td><td>Yenilikçi, çağdaş gençler yetiştirilecek → var.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 14 · 1. soru"
+ },
+ "mebi-ink-y14-2": {
+  "t": "ink-destan",
+  "a": "B",
+  "o": 100155,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Kütahya-Eskişehir Savaşı sürerken Mustafa Kemal Maarif Kongresi'nde: \"Silahla olduğu gibi beyniyle de mücadele etmek zorunda olan milletimizin, birincisinde gösterdiği gücü ikincisinde de göstereceğine asla şüphem yoktur.\"</li></ul><b>İstenen</b><p>Vurgu yapılan alanlar.</p></div><ol class=\"sv-s\"><li><b>Sözleri alana bağla</b> \"Silahla mücadele\" → <b>askerî</b>; \"beyniyle mücadele\" → <b>eğitim</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>I ve II → Ekonomi sözlerde yok.</td></tr><tr class=\"ok\"><td>B</td><td>I ve III → Eğitim ve Askerî → doğru cevap.</td></tr><tr><td>C</td><td>II ve IV yok.</td></tr><tr><td>D</td><td>III ve IV → Sağlık yok.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 14 · 2. soru"
+ },
+ "mebi-ink-y14-3": {
+  "t": "ink-destan",
+  "a": "D",
+  "o": 100156,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Maarif Kongresi'nde: okul ve öğretmen sayıları, ziraat-sanayi okulları, yabancı okulların denetimi, ilköğretim modeli, ilköğretimin beş seneye çıkarılması tartışıldı.</li></ul><b>İstenen</b><p>Söylenemeyen.</p></div><ol class=\"sv-s\"><li><b>Konuları ayıkla</b> Durum tespiti + ihtiyaca göre yeniden düzenleme var; <b>gelişmiş devletlerin sistemine göre</b> düzenleme yok.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Eğitim ihtiyaçlara göre yeniden düzenlenmek istendi → söylenebilir.</td></tr><tr><td>B</td><td>Mesleki eğitim güçlendirilmesi → söylenebilir.</td></tr><tr><td>C</td><td>Durum tespiti yapıldı → söylenebilir.</td></tr><tr class=\"ok\"><td>D</td><td>Gelişmiş devletlerin sistemlerine göre şekillendirileceği → metinde yok, doğru cevap.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 14 · 3. soru"
+ },
+ "mebi-ink-y14-4": {
+  "t": "ink-destan",
+  "a": "C",
+  "o": 100157,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Mustafa Kemal: kurtuluş çabalarında en önemli başarı, millet fertlerinin tüm varlık ve ruhuyla kuvvetlerini birleştirmesidir.</li></ul><b>İstenen</b><p>Bu sözlere uygun gelişme.</p></div><ol class=\"sv-s\"><li><b>Millî seferberliği ara</b> Halkın maddi kaynaklarını orduya toplamak → <b>Tekâlif-i Milliye</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>İstiklal Mahkemeleri adalet/iç düzen.</td></tr><tr><td>B</td><td>Başkomutanlık Yasası komuta birliğiyle ilgili.</td></tr><tr class=\"ok\"><td>C</td><td>Tekâlif-i Milliye Emirleri → doğru cevap.</td></tr><tr><td>D</td><td>Maarif Kongresi eğitimle ilgili.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 14 · 4. soru"
+ },
+ "mebi-ink-y14-5": {
+  "t": "ink-destan",
+  "a": "A",
+  "o": 100158,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Mustafa Kemal başkomutanlık yetkisi verilince: \"Ulusumuzu esir etmek isteyen düşmanları ne olursa olsun yeneceğimize olan iman ve güvenim bir dakika bile sarsılmamıştır.\"</li></ul><b>İstenen</b><p>Vurgu yapılan kavramlar.</p></div><ol class=\"sv-s\"><li><b>Anahtar ifadeleri bul</b> \"Ne olursa olsun yeneceğiz\" → <b>kararlılık</b>; \"Esir etmek isteyen düşmanlar\" → <b>bağımsızlık</b>.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>I ve II → doğru cevap.</td></tr><tr><td>B</td><td>Millî egemenlik (III) sözlerde yok.</td></tr><tr><td>C</td><td>Teşkilatçılık (IV) yok.</td></tr><tr><td>D</td><td>III ve IV yok.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 14 · 5. soru"
+ },
+ "mebi-ink-y14-6": {
+  "t": "ink-destan",
+  "a": "B",
+  "o": 100159,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Tekâlif-i Milliye: her aile çorap, çamaşır verecek; yiyecek maddelerinin %40'ı; taşıma araçları ayda 100 km askerî ulaşım; teknik araç gereç ordunun hizmetine.</li></ul><b>İstenen</b><p>Karşılanması amaçlanan ihtiyaçlar.</p></div><ol class=\"sv-s\"><li><b>Maddeleri eşle</b> Yiyecek → <b>gıda</b>; taşıma araçları → <b>ulaşım</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>I ve II → Eğitim yok.</td></tr><tr class=\"ok\"><td>B</td><td>I ve III → Gıda ve Ulaşım → doğru cevap.</td></tr><tr><td>C</td><td>II ve IV yok.</td></tr><tr><td>D</td><td>III ve IV → Sağlık yok.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 14 · 6. soru"
+ },
+ "mebi-ink-y14-7": {
+  "t": "ink-destan",
+  "a": "D",
+  "o": 100160,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Başkomutanlık Yasası: yetkiler üç ay kullanılacak, gerekirse uzatılacaktı; Mustafa Kemal meclisin yetkilerini üzerine alıp Tekâlif-i Milliye Emirleri'ni yayımladı.</li></ul><b>İstenen</b><p>Ulaşılabilecek.</p></div><ol class=\"sv-s\"><li><b>Yargıları sına</b> Süre sınırlı olduğundan I yanlış; meclisin yetkisi Mustafa Kemal'e geçtiği için <b>güçler birliği</b> (III) ve <b>yasama yetkisinin kullanımı</b> (IV) doğru.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>I (sınırsız yetki) yanlış; süre üç ay.</td></tr><tr><td>B</td><td>I yanlış.</td></tr><tr><td>C</td><td>II ile IV birlikte değil; III da doğru olduğundan eksik.</td></tr><tr class=\"ok\"><td>D</td><td>III ve IV → doğru cevap.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 14 · 7. soru"
+ },
+ "mebi-ink-y14-8": {
+  "t": "ink-destan",
+  "a": "A",
+  "o": 100161,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Mustafa Kemal: \"Gelecek için vatan çocuklarına baş eğmeyerek sabırla çalışmalarını… eğitimle… Büyük tehlikeler karşısında uyanan milletlerin ne kadar kararlı olduklarını tarihe ispat edilmiştir.\"</li></ul><b>İstenen</b><p>Ulaşılamayan.</p></div><ol class=\"sv-s\"><li><b>Konuşmanın ana fikri</b> Eğitim + sabır + fedakârlık; askerî zaferle <b>toplumsal kalkınma</b> iddiası yok.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>Toplumsal kalkınmanın askerî zaferlerle elde edileceği → sözlerde yok, doğru cevap.</td></tr><tr><td>B</td><td>Eğitimli nesiller için ebeveynler sorumluluk yüklendi → var.</td></tr><tr><td>C</td><td>Yaşanan sıkıntılı süreçlerde eğitime değer verildi → var.</td></tr><tr><td>D</td><td>Zorluklardan alınan tecrübeler → var.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 14 · 8. soru"
+ },
+ "mebi-ink-y14-9": {
+  "t": "ink-destan",
+  "a": "C",
+  "o": 100162,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Tarihçi: Tekâlif-i Milliye Emirleri yayımlandıktan sonra emirlerin aksamadan yürütülmesi, kaçakçılığın önlenmesi ve malzemelerin cepheye güvenle ulaştırılması amaçlanmıştır.</li></ul><b>İstenen</b><p>Düşünceye kanıt olacak gelişme.</p></div><ol class=\"sv-s\"><li><b>Denetim aracını bul</b> Emirlere uymayanları <b>yargılayacak</b> bir organ.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Düyun-ı Umûmiye ekonomik borçla ilgili.</td></tr><tr><td>B</td><td>Londra Konferansı diplomatik.</td></tr><tr class=\"ok\"><td>C</td><td>İstiklal Mahkemelerinin oluşturulması → doğru cevap.</td></tr><tr><td>D</td><td>Başkomutanlık Kanunu komuta yetkisiyle ilgili.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 14 · 9. soru"
+ },
+ "mebi-ink-y15-1": {
+  "t": "ink-destan",
+  "a": "A",
+  "o": 100163,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Sakarya sonrası: 1683'ten beri Avrupalıların karşısındaki geri çekilme sona erdi; İtalyanlar çekildi; Kars Antlaşması ile doğu sınırı kesinleşti; Ankara Antlaşması imzalandı.</li></ul><b>İstenen</b><p>Söylenemeyen.</p></div><ol class=\"sv-s\"><li><b>Olumlu gelişmeleri ayır</b> Türk ordusu <b>geri çekilmeyi durdurdu ve üstünlük sağladı</b>, yalnız \"konumunu korumadı\".</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>Türk ordusu savaştaki konumunu korumuştur → geri çekilişin bitmesinden daha zayıf bir ifade; metinle uyuşmaz, doğru cevap.</td></tr><tr><td>B</td><td>TBMM'nin saygınlığı arttı → söylenebilir.</td></tr><tr><td>C</td><td>İtilaf'ın planları değişti → söylenebilir.</td></tr><tr><td>D</td><td>Doğu ve güney sınırı şekillendi → söylenebilir.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 15 · 1. soru"
+ },
+ "mebi-ink-y15-2": {
+  "t": "ink-destan",
+  "a": "A",
+  "o": 100164,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Sakarya zaferiyle halkın orduya güveni arttı; Mustafa Kemal'e mareşallik; Kars ve Ankara Antlaşmaları; İtalyanlar Anadolu'dan tamamen çekildi.</li></ul><b>İstenen</b><p>Ulaşılabilecek yargılar.</p></div><ol class=\"sv-s\"><li><b>Yargıları sına</b> I Sevr'in geçersizliği kabul görmeye başlandı → var; II askerî safhanın sona ermesi → yok (Büyük Taarruz sonra); III İtilaf'ın ortak hareket edememesi → metinde ortak hareket zorunluluğu yok.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>Yalnız I → doğru cevap.</td></tr><tr><td>B</td><td>Yalnız II yanlış.</td></tr><tr><td>C</td><td>I ve III; III metinde yok.</td></tr><tr><td>D</td><td>II ve III yanlış.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 15 · 2. soru"
+ },
+ "mebi-ink-y15-3": {
+  "t": "ink-destan",
+  "a": "C",
+  "o": 100165,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Ankara Antlaşması ile Güney Cephesi kapandı; TBMM ilk kez İtilaf Devleti tarafından tanındı; İtilaf Devletleri arasındaki anlaşmazlıklar arttı; birlikler Batı'ya sevk edildi.</li></ul><b>İstenen</b><p>Ulaşılabilecek yargılar.</p></div><ol class=\"sv-s\"><li><b>Yargıları sına</b> I Misakımilli'den taviz → metinde yok; II İtilaf bloğu bölündü; III güçler tek hedefte (Batı) toplandı.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>I yanlış.</td></tr><tr><td>B</td><td>I yanlış.</td></tr><tr class=\"ok\"><td>C</td><td>II ve III → doğru cevap.</td></tr><tr><td>D</td><td>I içerdiği için yanlış.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 15 · 3. soru"
+ },
+ "mebi-ink-y15-4": {
+  "t": "ink-destan",
+  "a": "B",
+  "o": 100166,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Kütahya-Eskişehir Savaşları'ndan sonra Türk ordusu Sakarya'nın doğusuna çekildi; Yunanlar Ankara'yı ele geçirmek için ilerledi; Tekâlif-i Milliye ve Başkomutanlık yetkisi verildi.</li></ul><b>İstenen</b><p>Ulaşılamayan.</p></div><ol class=\"sv-s\"><li><b>Savaşın türünü düşün</b> Sakarya'da Türk ordusu <b>savunma</b> yaptı, Yunan taarruz etti.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Yunanlar yeni devleti ortadan kaldırmayı amaçladı → var.</td></tr><tr class=\"ok\"><td>B</td><td>Türk ordusu taarruz yapmak zorunda kaldı → savunma yapıldı, doğru cevap.</td></tr><tr><td>C</td><td>Türk milleti ordunun ihtiyaçlarını karşıladı → var (Tekâlif).</td></tr><tr><td>D</td><td>Coğrafi unsurlar savunmada etkili oldu → var.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 15 · 4. soru"
+ },
+ "mebi-ink-y15-5": {
+  "t": "ink-destan",
+  "a": "D",
+  "o": 100167,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Mustafa Kemal: \"Hattı müdafaa yoktur, sathı müdafaa vardır… küçük büyük her birlik ilk durabildiği noktada yeniden düşmana karşı cephe kurup savaşı sürdürür… Bulunduğu mevzide kalmak zorunda…\"</li></ul><b>İstenen</b><p>Ulaşılabilecek yargılar.</p></div><ol class=\"sv-s\"><li><b>Sözleri yargıya çevir</b> \"Hattı müdafaa yoktur\" → <b>klasik savaş anlayışı terk edildi</b>; \"vatan kurtulana kadar dayanmak\" → <b>Ya istiklal ya ölüm</b> kararlılığı.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Yalnız I → birliklerin ortak hareket etmesi planı sözlerde yok.</td></tr><tr><td>B</td><td>I ve II yanlış.</td></tr><tr><td>C</td><td>I ve II yanlış.</td></tr><tr class=\"ok\"><td>D</td><td>II ve III → doğru cevap.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 15 · 5. soru"
+ },
+ "mebi-ink-y15-6": {
+  "t": "ink-destan",
+  "a": "D",
+  "o": 100168,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Büyük Taarruz ile Anadolu düşman işgalinden temizlendi; zaferle İtilaf Devletleri silahlı çatışmayı sürdüremeyeceğini anlayarak Mudanya görüşmelerini başlattı.</li></ul><b>İstenen</b><p>Yapılamayan yorum.</p></div><ol class=\"sv-s\"><li><b>Sonucu doğru oku</b> Mudanya <b>ateşkes</b> görüşmesidir, sorunlar henüz çözülmedi.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Sevr uygulanamayacağı anlaşıldı → yapılabilir.</td></tr><tr><td>B</td><td>İtilaf askerî mücadeleyi göze alamadı → yapılabilir.</td></tr><tr><td>C</td><td>Zaferle siyasi müzakere dönemi başladı → yapılabilir.</td></tr><tr class=\"ok\"><td>D</td><td>Yunanistan ile sorunların Mudanya'da çözüldüğü → yapılamaz, doğru cevap.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 15 · 6. soru"
+ },
+ "mebi-ink-y15-7": {
+  "t": "ink-destan",
+  "a": "D",
+  "o": 100169,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Büyük Taarruz sonuçları: Lozan Barış Antlaşması'nın yapılması, Sevr'in geçersizliğinin kabulü, Yunan ordusunun büyük kısmı yok edildi ve Anadolu işgalden kurtuldu.</li></ul><b>İstenen</b><p>İlgili alanlar.</p></div><ol class=\"sv-s\"><li><b>Sonuçları alana ayır</b> Ordunun zaferi → <b>askerî</b>; antlaşma ve Sevr'in geçersizliği → <b>siyasi</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Ekonomik ve hukuki yok.</td></tr><tr><td>B</td><td>Ekonomik yok.</td></tr><tr><td>C</td><td>Ekonomik yok.</td></tr><tr class=\"ok\"><td>D</td><td>III ve IV → Askerî ve Siyasi → doğru cevap.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 15 · 7. soru"
+ },
+ "mebi-ink-y15-8": {
+  "t": "ink-destan",
+  "a": "C",
+  "o": 100170,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Mudanya Ateşkesi bir \"son\" değil, Lozan'a giden yolun başlangıcı olarak nitelendirilir; askerî zaferin ardından barış masasına taşınmıştır.</li></ul><b>İstenen</b><p>Ulaşılabilecek yargılar.</p></div><ol class=\"sv-s\"><li><b>Yargıları sına</b> I savaş alanındaki mücadele yerini diplomasiye bıraktı → var; II egemenliği kısıtlayan uygulamalar ortadan kalktı → Lozan'dan önce tam değil; III kazanılan tecrübe Lozan'da gücü artırdı → var.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>I ve II; II yanlış.</td></tr><tr><td>B</td><td>Yalnız II yanlış.</td></tr><tr class=\"ok\"><td>C</td><td>I ve III → doğru cevap.</td></tr><tr><td>D</td><td>II ve III; II yanlış.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 15 · 8. soru"
+ },
+ "mebi-ink-y15-9": {
+  "t": "ink-destan",
+  "a": "B",
+  "o": 100171,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Büyük Taarruz öncesi Yunanlar savunma hazırlığına başladı; İtilaf ateşkes teklif etti; TBMM Anadolu'nun boşaltılması şartıyla kabul edebileceğini bildirdi; teklif kabul edilmedi; hazırlıklar yaklaşık bir yıl sürdü.</li></ul><b>İstenen</b><p>Ulaşılabilecek yargılar.</p></div><ol class=\"sv-s\"><li><b>Yargıları sına</b> I barışla zaman kazanmak → metinde TBMM şart koşmuş, zaman kazanma yok; II hazırlıklar yapıldı → var; III diplomatik yollar tükendi → var; IV Yunanlar savunma hazırlığına başladı, yeni işgal değil.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>I ve III yanlış (I yok).</td></tr><tr class=\"ok\"><td>B</td><td>II ve III → doğru cevap.</td></tr><tr><td>C</td><td>I ve IV yanlış.</td></tr><tr><td>D</td><td>II ve IV yanlış.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 15 · 9. soru"
+ },
+ "mebi-ink-y15-10": {
+  "t": "ink-destan",
+  "a": "C",
+  "o": 100172,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Mudanya: silahlı çatışma sona erecek; Yunanlar Doğu Trakya'yı Meriç sınırına kadar boşaltacak; İtilaf kuvvetleri barış imzalanana dek İstanbul ve Boğazlar'da kalacak; Doğu Trakya TBMM'ye bırakılacak; 8000 jandarma.</li></ul><b>İstenen</b><p>Ulaşılamayan.</p></div><ol class=\"sv-s\"><li><b>Maddeleri yorumla</b> Osmanlı Devleti'nin sona ermesi bu ateşkeste yok; saltanat <b>sonradan</b> kaldırıldı.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Savaş üstünlüğü kazanıma dönüştü → var.</td></tr><tr><td>B</td><td>TBMM tek temsilci kabul edildi → var.</td></tr><tr class=\"ok\"><td>C</td><td>Osmanlı'nın varlığı resmen sona erdi → yok, doğru cevap.</td></tr><tr><td>D</td><td>Çatışmaların önüne geçilmek istendi → var.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 15 · 10. soru"
+ },
+ "mebi-ink-y16-1": {
+  "t": "ink-destan",
+  "a": "B",
+  "o": 100173,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Lozan ile yeni Türk devletinin varlığı ve bağımsızlığı tüm dünya tarafından kabul edildi; Mondros ve Sevr'e dayanarak vatanı işgal edenler milletin sömürgeci devletlere karşı var olma mücadelesini kazandığını belgeledi.</li></ul><b>İstenen</b><p>Yargı.</p></div><ol class=\"sv-s\"><li><b>Lozan'ın anlamı</b> Yeni devletin tanınması → <b>uluslararası meşruiyet</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Osmanlı Devleti Lozan ile sona erdi → yanlış; Saltanat 1922'de kalktı.</td></tr><tr class=\"ok\"><td>B</td><td>Yeni Türk devleti uluslararası alanda meşruiyet kazandı → doğru cevap.</td></tr><tr><td>C</td><td>Mücadele sömürülen devletlere örnek oldu → metinde vurgulanan değil.</td></tr><tr><td>D</td><td>Tam egemenlik (Boğazlar vs.) kısıtlıydı.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 16 · 1. soru"
+ },
+ "mebi-ink-y16-2": {
+  "t": "ink-destan",
+  "a": "D",
+  "o": 100174,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Lozan'da Türk heyeti: Ermeni devleti kurulmasına asla müsaade edilmeyecek; kapitülasyonlar kaldırılacak.</li></ul><b>İstenen</b><p>Önemi vurgulanan kavramlar.</p></div><ol class=\"sv-s\"><li><b>Şartları kavramlara bağla</b> Ermeni devleti istemiyor → <b>toprak bütünlüğü</b>; kapitülasyonsuz → <b>tam bağımsızlık</b>.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Yalnız I (ulusal egemenlik) yetmez.</td></tr><tr><td>B</td><td>I ve III eksik.</td></tr><tr><td>C</td><td>I ve II eksik.</td></tr><tr class=\"ok\"><td>D</td><td>II ve III → doğru cevap.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 16 · 2. soru"
+ },
+ "mebi-ink-y16-3": {
+  "t": "ink-destan",
+  "a": "C",
+  "o": 100175,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Boğazlar: Türk başkanlığında komisyon; iki yakada 15-20 km silahsız bölge; barışta ticaret gemileri serbest, savaş gemilerinin geçişi sınırlı; saldırıda Milletler Cemiyeti güvencesi.</li></ul><b>İstenen</b><p>Söylenemeyen.</p></div><ol class=\"sv-s\"><li><b>Her seçeneği maddelerle karşılaştır</b> Silahsızlandırma ve sınırlı geçiş var; Türklere savunma hakkı tanıyan madde yok.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Türklerin egemenlik haklarının kısıtlanması → maddelerle uyumlu.</td></tr><tr><td>B</td><td>Güvenlik endişeleri önlemlerle giderildi → maddelerle uyumlu.</td></tr><tr class=\"ok\"><td>C</td><td>Savaşta Türklerin Boğazları savunma hakkı → maddelerde yok, doğru cevap.</td></tr><tr><td>D</td><td>Ticari faaliyetlerin devamlılığı → barışta serbest geçiş maddesiyle uyumlu.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 16 · 3. soru"
+ },
+ "mebi-ink-y16-4": {
+  "t": "ink-destan",
+  "a": "A",
+  "o": 100176,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Ressamlar savaş ortamını tablolarına yansıttı; Bağımsızlık için zor şartlar altında kahramanlık ve fedakârlık ortaya kondu.</li></ul><b>İstenen</b><p>Ulaşılabilecek yargılar.</p></div><ol class=\"sv-s\"><li><b>Yargıları sına</b> I sanatçının bakış açısıyla yansıtma → var; II özverili tutum ön plana çıktı → var; III uluslararası takdir → metinde yok.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>I ve II → doğru cevap.</td></tr><tr><td>B</td><td>I ve III yanlış.</td></tr><tr><td>C</td><td>II ve III yanlış.</td></tr><tr><td>D</td><td>III dahil, yanlış.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 16 · 4. soru"
+ },
+ "mebi-ink-y16-5": {
+  "t": "ink-destan",
+  "a": "C",
+  "o": 100177,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Lozan'a giden heyete: \"Karşımızda yalnız Yunanistan değil, onun ardındaki büyük devletler vardı… Boğazlar ve Musul konusunda çetin tartışma oldu.\"</li></ul><b>İstenen</b><p>Ulaşılamayan.</p></div><ol class=\"sv-s\"><li><b>Konuşma zamanını dikkate al</b> Konuşma Lozan'a <b>giderken</b> yapılmış; sonuç bilinmiyor.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Konferansta diplomatik mücadele yaşanacak → söylenebilir.</td></tr><tr><td>B</td><td>İtilaf Türkiye'nin isteklerine karşı çıkacak → söylenebilir.</td></tr><tr class=\"ok\"><td>C</td><td>Türk heyeti müzakerelerden istediği sonucu almıştır → sonuç sözde yok, doğru cevap.</td></tr><tr><td>D</td><td>Görüşmelerde en çok tartışılan konu toprak bütünlüğü → sözlerde geçen (Boğazlar/Musul).</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 16 · 5. soru"
+ },
+ "mebi-ink-y16-6": {
+  "t": "ink-destan",
+  "a": "D",
+  "o": 100178,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Tarık Buğra'nın Küçük Ağa'sından bölüm: \"Başlangıç bugünler değildi, başlangıç zaferden sonra başlayacaktı; iyilerle kötüler, mideciler ve budalalarla vatanseverler arasında geçecekti.\"</li></ul><b>İstenen</b><p>Söylenemeyen.</p></div><ol class=\"sv-s\"><li><b>Zaferden sonraki süreci oku</b> Zafer bir <b>başlangıç</b>; asıl mücadele yenileşme.</li></ol><table class=\"sv-c\"><tr><td>A</td><td>Asıl mücadele çağdaşlaşma yolunda → söylenebilir.</td></tr><tr><td>B</td><td>Zaferden sonra fikir ayrılığı → söylenebilir.</td></tr><tr><td>C</td><td>Ölüm kalım savaşı olduğu → söylenebilir.</td></tr><tr class=\"ok\"><td>D</td><td>Değişim için askerî zaferlerin yeterli olacağı → metin tersini söylüyor, doğru cevap.</td></tr></table><div class=\"sv-a\">Cevap <b>D</b></div></div>",
+  "lb": "MEB Yaprak Test 16 · 6. soru"
+ },
+ "mebi-ink-y16-7": {
+  "t": "ink-destan",
+  "a": "A",
+  "o": 100179,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Lozan: azınlıklar Türk vatandaşı; Patrikhane'nin yetkileri kaldırıldı; Boğazlar komisyona; Ege adaları Yunanistan'a (İmroz-Bozcaada hariç); savaş tazminatı yerine Karaağaç.</li></ul><b>İstenen</b><p>Söylenemeyen.</p></div><ol class=\"sv-s\"><li><b>Maddeleri yorumla</b> İmroz ve Bozcaada Türkiye'de kaldığı için Türkiye Adalar Denizi'nde tamamen hâkimiyet kaybetmedi.</li></ol><table class=\"sv-c\"><tr class=\"ok\"><td>A</td><td>Adalar Denizi'ndeki hâkimiyetini kaybetmiştir → söylenemez (resmî anahtara göre), doğru cevap.</td></tr><tr><td>B</td><td>Patrikhane ve azınlık düzenlemeleri iç işlere karışmayı önledi.</td></tr><tr><td>C</td><td>Haklılığı Yunanistan tarafından kabul edildi (tazminat yerine Karaağaç).</td></tr><tr><td>D</td><td>Boğazlarda egemenlik komisyonla kısıtlandı.</td></tr></table><div class=\"sv-a\">Cevap <b>A</b></div></div>",
+  "lb": "MEB Yaprak Test 16 · 7. soru"
+ },
+ "mebi-ink-y16-8": {
+  "t": "ink-destan",
+  "a": "B",
+  "o": 100180,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>İtilaf Devletleri Lozan'a TBMM'nin yanı sıra İstanbul Hükûmeti'ni de davet etti; Tevfik Paşa birlikte hareket teklifinde bulundu; TBMM tepkiyle karşıladı ve saltanatı kaldırdı.</li></ul><b>İstenen</b><p>Ulaşılabilecek yargılar.</p></div><ol class=\"sv-s\"><li><b>Yargıları sına</b> I temsilin paylaşılması sorun çıkarırdı → var; II saltanatın kaldırılmasında İtilaf baskısı → metinde yok (tepkiyle kaldırıldı); III İtilaf ikilik çıkararak avantaj amaçladı → var; IV İstanbul Hükûmeti tek temsilci saydı → yok (iş birliği teklif etti).</li></ol><table class=\"sv-c\"><tr><td>A</td><td>I ve II; II yanlış.</td></tr><tr class=\"ok\"><td>B</td><td>I ve III → doğru cevap.</td></tr><tr><td>C</td><td>II ve IV yanlış.</td></tr><tr><td>D</td><td>III ve IV; IV yanlış.</td></tr></table><div class=\"sv-a\">Cevap <b>B</b></div></div>",
+  "lb": "MEB Yaprak Test 16 · 8. soru"
+ },
+ "mebi-ink-y16-9": {
+  "t": "ink-destan",
+  "a": "C",
+  "o": 100181,
+  "s": "<div class=\"sv\"><div class=\"sv-g\"><b>Verilen</b><ul><li>Sevr: Türk heyetine söz hakkı yok; doğu Ermenistan'a; Boğazlar uluslararası komisyona; ordu 50 bin askerle sınırlı. Lozan: Türk heyeti eşit taraf; doğunun egemenliği Türkiye'de; Boğazlar Türk başkanlığındaki komisyonda; asker ve silah kısıtlamaları kalktı.</li></ul><b>İstenen</b><p>Ulaşılabilecek çıkarımlar.</p></div><ol class=\"sv-s\"><li><b>Tabloyu yargılarla karşılaştır</b> Eşit taraf olma → <b>uluslararası saygınlık</b> (II); asker ve silah kısıtlamasının kalkması → <b>savunma engelleri aşıldı</b> (IV).</li></ol><table class=\"sv-c\"><tr><td>A</td><td>I (yönetim anlayışında millî egemenlik) tabloda doğrudan yok; I ve II olmaz.</td></tr><tr><td>B</td><td>III \"Boğazlarda mutlak denetim\" yanlış; komisyon var. I ve III olmaz.</td></tr><tr class=\"ok\"><td>C</td><td>II ve IV → doğru cevap.</td></tr><tr><td>D</td><td>III yanlış olduğundan olmaz.</td></tr></table><div class=\"sv-a\">Cevap <b>C</b></div></div>",
+  "lb": "MEB Yaprak Test 16 · 9. soru"
  }
 });
